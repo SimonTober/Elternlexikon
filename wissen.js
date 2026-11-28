@@ -2,7 +2,7 @@
  * Format der Artikel: siehe arbeit/ANLEITUNG_ARTIKEL.md */
 window.WISSEN = {
  "meta": {
-  "stand": "2026-11-24",
+  "stand": "2026-11-29",
   "hinweis": "Testversion: ausgewertet sind „Mutti ist die Beste“, „artgerecht“, „Familie Verstehen“ und „Das gewünschteste Wunschkind“. Gesundheits- und Rechtsthemen sind noch nicht fachlich geprüft."
  },
  "podcasts": {
@@ -1002,7 +1002,10 @@ window.WISSEN = {
     "Anziehen Machtkampf",
     "Mama-Tankstelle",
     "Anziehstraße",
-    "selbst anziehen lernen"
+    "selbst anziehen lernen",
+    "Kind trödelt morgens",
+    "Zeitdruck morgens",
+    "langsamer werden"
    ],
    "fragen": [
     "Mein Kind will sich nicht anziehen, was tun?",
@@ -1011,7 +1014,9 @@ window.WISSEN = {
     "Darf mein Kind im Schlafanzug in die Kita?",
     "Wie komme ich morgens pünktlich aus der Tür?",
     "Muss mein Kind einen Schlafanzug tragen?",
-    "Ab wann kann sich mein Kind allein anziehen?"
+    "Ab wann kann sich mein Kind allein anziehen?",
+    "Kind trödelt morgens, was tun?",
+    "Warum wird alles schlimmer, wenn ich mich beeile?"
    ],
    "alter": [
     "1-3",
@@ -1023,14 +1028,14 @@ window.WISSEN = {
     "grenzen",
     "gefuehle"
    ],
-   "kurz": "Beim Anziehen geht es meist um Autonomie und Übergänge, nicht um Auflehnung gegen die Eltern; die Hosts von mutti setzen auf kurzes Aktivieren, Spiele, ein klares Zeitfenster und wenig Druck. Nicola Schmidt nennt einen weiteren Grund: Morgens aus der warmen Decke in kalte Kleidung zu müssen, ist unangenehm. Sie rät zu angewärmter Kleidung und dazu, den Umzug am Morgen ganz wegzulassen.",
+   "kurz": "Beim Anziehen geht es meist um Autonomie und Übergänge, nicht um Auflehnung gegen die Eltern; die Hosts von mutti setzen auf kurzes Aktivieren, Spiele, ein klares Zeitfenster und wenig Druck. Nicola Schmidt nennt einen weiteren Grund: Morgens aus der warmen Decke in kalte Kleidung zu müssen, ist unangenehm. Sie rät zu angewärmter Kleidung und dazu, den Umzug am Morgen ganz wegzulassen; bei Widerstand rät sie, langsamer statt schneller zu werden und gemeinsam vorhersehbar vorzugehen.",
    "tipps": [
+    "Werdet bei Widerstand langsamer statt schneller: Sagt an, dass ihr zügig loswollt, und macht es gemeinsam, indem ihr Schritte benennt, das Kind beteiligt (etwa den Fuß entgegenstrecken lassen), kleine Erfolge feiert und immer dieselbe Reihenfolge nutzt; das gilt schon für Babys. Übt das, wenn ihr Ruhe habt.",
     "Sagt es einmal klar, macht dann selbst weiter und wartet ruhig an der Tür, statt hinterherzurennen.",
     "Bietet angewärmte Kleidung an, etwa Socken, die kurz auf der Heizung lagen, denn morgens aus der warmen Decke in kalte Sachen zu müssen, ist unangenehm.",
     "Spart euch das Umziehen am Morgen: Lasst das Kind in dem schlafen oder zieht ihm schon abends oder nachmittags an, was es am nächsten Tag braucht, und Kleidung darf auch zwei bis drei Tage getragen werden.",
-    "Aktiviert nur kurz, etwa indem ihr ein Shirt überstülpt oder eine Socke anzieht. Danach machen Kinder oft allein weiter.",
+    "Aktiviert nur kurz oder geht nonverbal vor: ein Shirt überstülpen, eine Socke anziehen, Hand nehmen, hinstellen, Oberteil über den Kopf ziehen. Danach machen Kinder oft allein weiter.",
     "Macht eine Anziehparty (Musik an, und wenn das Lied vorbei ist, soll das Kind angezogen sein) oder stellt einen Timer und lasst das Kind gegen euch antreten, aber nicht Geschwister gegeneinander, das befeuert Konkurrenz.",
-    "Geht nonverbal vor: Hand nehmen, hinstellen, Oberteil über den Kopf ziehen, ohne darüber zu reden.",
     "Nehmt Schuhe und Jacke notfalls mit und zieht sie draußen oder im Auto an, solange es dem Kind nicht schadet Geht es um die Jacke, nehmt sie mit und sagt, dass das Kind sie anziehen kann, wenn ihm kalt wird; Kälte wird laut Susanne Mierau unterschiedlich empfunden, ein Machtkampf steckt meist nicht dahinter.",
     "Prüft bei plötzlichen Wutanfällen, ob die Kleidung nach einem Wachstumsschub zu eng ist. Sucht gemeinsam passende Sachen aus und probiert sie an.",
     "Übt das Selbstanziehen schrittweise als Anziehstraße: Legt die Kleidung immer in derselben Reihenfolge hin, das Kind zieht zuerst ein Teil selbst an, jede Woche kommt ein Stück dazu, und ihr dürft den Erfolg feiern."
@@ -1042,7 +1047,7 @@ window.WISSEN = {
     },
     {
      "podcast": "artgerecht",
-     "text": "Nicola Schmidt erklärt, dass Kinder morgens aus der warmen Decke in kalte Kleidung müssen und danach eine Weile brauchen, bis ihnen wieder warm ist; sie vergleicht sie mit kleinen Tieren, die beim Aufschrecken ihre Wärme verlieren. Ihre Lösungen setzen deshalb bei den Umständen an: angewärmte Kleidung, Anziehen schon am Vortag, Kleidung mehrere Tage tragen und Ausziehen mit etwas Schönem wie der Badewanne verknüpfen. Das Weglassen von Schlafanzug und morgendlichem Umziehen sieht sie als Selfcare für Eltern, denn wer entspannt ist, ist oft freundlicher. Mit mutti stimmt sie überein, dass das Anziehen kein Machtkampf sein muss und Stress vermieden werden kann; mutti arbeitet mit Spiel, Aktivieren und Nonverbalem, sie mit Wärme und Vorbereitung."
+     "text": "Nicola Schmidt erklärt, dass Kinder morgens aus der warmen Decke in kalte Kleidung müssen und danach eine Weile brauchen, bis ihnen wieder warm ist; sie vergleicht sie mit kleinen Tieren, die beim Aufschrecken ihre Wärme verlieren. Ihre Lösungen setzen deshalb bei den Umständen an: angewärmte Kleidung, Anziehen schon am Vortag, Kleidung mehrere Tage tragen und Ausziehen mit etwas Schönem wie der Badewanne verknüpfen. Das Weglassen von Schlafanzug und morgendlichem Umziehen sieht sie als Selfcare für Eltern, denn wer entspannt ist, ist oft freundlicher. Mit mutti stimmt sie überein, dass das Anziehen kein Machtkampf sein muss und Stress vermieden werden kann; mutti arbeitet mit Spiel, Aktivieren und Nonverbalem, sie mit Wärme und Vorbereitung. In einer neueren Folge sieht sie das Morgentrödeln als normal und rät, bei Widerstand langsamer statt schneller zu werden: Wenn Eltern hektisch zugreifen und mehr reden, werde ihr Verhalten für das Kind unvorhersehbar und die Lage stressiger. Sie empfiehlt, zügig, aber gemeinsam und vorhersehbar vorzugehen, also Schritte zu benennen, das Kind mitmachen zu lassen und eine feste Reihenfolge zu nutzen; das gelte schon für Babys. Im Unterschied zu mutti, wo kurzes Aktivieren und Nonverbales im Vordergrund stehen, sagt sie, Spiele und Ablenkung seien nicht falsch."
     },
     {
      "podcast": "gfk",
@@ -1091,16 +1096,16 @@ window.WISSEN = {
      "nr": 4,
      "titel": "Mein Kind lässt sich morgens nicht anziehen",
      "datum": "2023-12-26",
-     "minute": "00:43",
-     "thema": "Die Frage und warum Umziehen für Kinder unangenehm ist"
+     "minute": "01:22",
+     "thema": "Angewärmte Kleidung und vorher anziehen"
     },
     {
      "podcast": "artgerecht",
-     "nr": 4,
-     "titel": "Mein Kind lässt sich morgens nicht anziehen",
-     "datum": "2023-12-26",
-     "minute": "01:22",
-     "thema": "Angewärmte Kleidung und vorher anziehen"
+     "nr": 66,
+     "titel": "Langsamer statt schneller werden",
+     "datum": "2026-11-24",
+     "minute": "01:08",
+     "thema": "Warum Hektik stressiger ist und Vorhersehbarkeit fehlt"
     },
     {
      "podcast": "wunschkind",
@@ -1377,7 +1382,7 @@ window.WISSEN = {
     "entwicklung",
     "gefuehle"
    ],
-   "kurz": "Kathy Weber setzt bei Aussehen und Filtern auf Ausprobieren, offene Fragen und Begleitung statt Verbote. Zwei Gästinnen im Podcast „Das gewünschteste Wunschkind“ sehen Schönheitsdruck vor allem bei Mädchen, die früh lernen, dass Aussehen Wert bringt, und raten ebenfalls zu Gesprächen statt Verboten. Sie empfehlen, den Blick auf das zu lenken, was ein Körper kann, und den eigenen Körper wohlwollend vorzuleben.",
+   "kurz": "Kathy Weber setzt bei Aussehen und Filtern auf Ausprobieren, offene Fragen und Begleitung statt Verbote. Gästinnen im Podcast „Das gewünschteste Wunschkind“ sehen Schönheitsdruck vor allem bei Mädchen, die früh lernen, dass Aussehen Wert bringt, und raten ebenfalls zu Gesprächen statt Verboten. Sie empfehlen, den Blick auf das zu lenken, was ein Körper kann, und den eigenen Körper wohlwollend vorzuleben.",
    "tipps": [
     "Lasst euer Kind ausprobieren und die Folgen selbst erfahren, zum Beispiel bei Nägeln, die im Alltag stören.",
     "Sprecht mit dem Kind über Filter und Echtheit, ohne zu bewerten, und stellt offene Fragen: Wie möchtest du dich zeigen, wie gesehen werden?",
@@ -1385,7 +1390,9 @@ window.WISSEN = {
     "Lebt vor, dass der Körper kein Projekt ist, sondern ein Zuhause: Sprecht wohlwollend über den eigenen Körper.",
     "Statt „du bist so hübsch“ oder „alle sind schön“ lenkt den Blick darauf, was der Körper kann und was ihr gemeinsam erlebt; achtet dabei darauf, nicht in Perfektionismus zu kippen.",
     "Schaut mit dem Blick auf euch selbst, mit dem ihr Menschen anschaut, die ihr liebt: Dort zählen Nase oder Gewicht nicht.",
-    "Schaut gemeinsam alte Fotos an, die ihr damals doof fandet, um zu spüren, dass sich die eigene Bewertung später verschiebt."
+    "Schaut gemeinsam alte Fotos an, die ihr damals doof fandet, um zu spüren, dass sich die eigene Bewertung später verschiebt.",
+    "Kommentiert Körper anderer möglichst gar nicht, auch nicht positiv, denn auch Lob vermittelt Kindern, dass Körper ständig bewertet werden.",
+    "Schaut mit euren Kindern auf Figuren in Märchen und Filmen: Laut der Gästin sind Bösewichte dort überproportional oft dick und die Guten schön."
    ],
    "sichtweisen": [
     {
@@ -1394,7 +1401,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Die Hosts besprechen das Thema nicht selbst, sondern über zwei Gästinnen in Folgen zu Essstörungen und Gleichberechtigung. Eine Gästin sieht gefilterte Körperbilder und Trends wie Skinny Talk in sozialen Netzwerken als Gefahr, weil Algorithmen immer extremere Inhalte nachliefern. Verbieten hält sie nicht für machbar; sie rät zu Gesprächen auf Augenhöhe und zu Zeitregeln je nach Alter. Das deckt sich mit Kathy Weber (gfk), die auf Neugier und Begleitung statt Verbote setzt. Eine zweite Gästin geht weiter: Mädchen lernen von klein auf, dass Schönsein Wert bringt, und selbst das gut gemeinte „alle sind schön“ bleibe im Schönheitsdenken hängen. Sie schlägt „Aussehen egal“ vor und den Blick auf das, was ein Körper kann. Eine der Hosts merkt an, ihr eigener erster Impuls wäre genau dieses „alle sind schön“ gewesen."
+     "text": "Die Hosts besprechen das Thema nicht selbst, sondern über zwei Gästinnen in Folgen zu Essstörungen und Gleichberechtigung. Eine Gästin sieht gefilterte Körperbilder und Trends wie Skinny Talk in sozialen Netzwerken als Gefahr, weil Algorithmen immer extremere Inhalte nachliefern. Verbieten hält sie nicht für machbar; sie rät zu Gesprächen auf Augenhöhe und zu Zeitregeln je nach Alter. Das deckt sich mit Kathy Weber (gfk), die auf Neugier und Begleitung statt Verbote setzt. Eine zweite Gästin geht weiter: Mädchen lernen von klein auf, dass Schönsein Wert bringt, und selbst das gut gemeinte „alle sind schön“ bleibe im Schönheitsdenken hängen. Sie schlägt „Aussehen egal“ vor und den Blick auf das, was ein Körper kann. Eine der Hosts merkt an, ihr eigener erster Impuls wäre genau dieses „alle sind schön“ gewesen. Eine dritte Gästin (Autorin) in einer weiteren Folge sieht Körperbilder schon im Kindergarten und in der Grundschule, bei Mädchen früher, inzwischen aber auch bei Jungen. Sie betont, dass Kinder viel davon übernehmen, wie Eltern selbst mit ihrem Körper umgehen, und dass auch positive Kommentare über andere Körper vermitteln, Körper würden ständig bewertet. Ihre Forschungsverweise nennt sie nicht genauer."
     }
    ],
    "quellen": [
@@ -1437,6 +1444,14 @@ window.WISSEN = {
      "datum": "2025-08-26",
      "minute": "18:12",
      "thema": "Schönheitsdruck und Skinny Talk"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 263,
+     "titel": "\"Aber patriarchale Kackscheiße darf man schon sagen, oder?\"",
+     "datum": "2026-11-24",
+     "minute": "20:51",
+     "thema": "Wie Eltern ihren eigenen Körper darstellen und kommentieren"
     }
    ],
    "verwandt": [
@@ -1556,7 +1571,10 @@ window.WISSEN = {
     "Schlafzyklen",
     "Pucken",
     "5 S",
-    "Schlaftagebuch"
+    "Schlaftagebuch",
+    "Schlaffenster",
+    "Baby schläft alleine ein",
+    "Babyfon"
    ],
    "fragen": [
     "Ist eine Federwiege schlecht?",
@@ -1565,7 +1583,8 @@ window.WISSEN = {
     "Darf ich mein Baby schreien lassen?",
     "Gibt es die 4-Monats-Schlafregression wirklich?",
     "Woran erkenne ich, dass mein Baby müde ist?",
-    "Wie viel Schlaf braucht mein Baby?"
+    "Wie viel Schlaf braucht mein Baby?",
+    "Was ist das Schlaffenster?"
    ],
    "alter": [
     "0-1"
@@ -1580,7 +1599,7 @@ window.WISSEN = {
     "Leiht euch eine Federwiege zuerst aus, auch online, bevor ihr eine teure kauft, weil nicht jedes Baby sie mag.",
     "Wenn ihr allein mit dem Baby seid, könnt ihr einen Schlaf in der Trage machen und euch zu einem anderen Schlaf mit hinlegen.",
     "Das Baby auf dem Rücken zu tragen kann gut funktionieren, um nebenbei etwas im Haushalt zu erledigen.",
-    "Entscheidet danach, was für eure Familie am besten ist, nicht nach dem, was im Internet gesagt wird.",
+    "Bei Zahnen oder Krankheit kuschelt es bis kurz vor dem Einschlafen, legt es hin und streichelt sein Gesicht; beruhigt es sich nach kurzer Zeit, ist laut den mutti-Hosts alles gut, sonst nehmt es wieder hoch.",
     "Haltet einen immer gleichen Ablauf vor dem Schlafen ein, etwa Baden, Massieren oder Kuscheln im selben Sessel, und wechselt ihn nicht bei jedem vermeintlichen Entwicklungsschub.",
     "Wenn das Baby weint, haltet es nach Möglichkeit im Arm, denn laut Nicola Schmidt ist Weinen am Körper weniger stressig als allein. Wenn ihr selbst am Ende seid, legt das Baby sicher ab und holt Hilfe.",
     "Achtet auf erste Müdigkeitszeichen wie schneller auf- und zugehende Augen und legt das Kind dann schlafen, nicht erst, wenn es in den Alltag passt.",
@@ -1590,7 +1609,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts sind klar für Federwiege und Schlafhilfen, wenn sie der Familie nutzen, und sprechen von Wohlstandsdebatten. Abstand durch eine Federwiege hat laut ihnen nichts mit Grenzensetzen gegenüber dem Kind zu tun, sondern ist eine Grenze für sich selbst. Sie raten, sich von Meinungen anderer nicht triggern zu lassen, aber auch selbst nicht gemein zu Eltern zu sein, die es anders machen. Ein Host kritisiert, dass Details wie Federwiege, Schnuller oder Stillen gegen Flasche isoliert diskutiert werden, man müsse das System als Ganzes sehen. Überlastete Eltern seien weniger geduldig mit dem Kind, deshalb zähle die eigene Entlastung. Eine Host merkt an, dass der Schlaf in der Federwiege nicht ganz so ruhig sei und nicht jedes Baby sie mag."
+     "text": "Die Hosts sind klar für Federwiege und Schlafhilfen, wenn sie der Familie nutzen, und sprechen von Wohlstandsdebatten. Abstand durch eine Federwiege hat laut ihnen nichts mit Grenzensetzen gegenüber dem Kind zu tun, sondern ist eine Grenze für sich selbst. Sie raten, sich von Meinungen anderer nicht triggern zu lassen, aber auch selbst nicht gemein zu Eltern zu sein, die es anders machen. Ein Host kritisiert, dass Details wie Federwiege, Schnuller oder Stillen gegen Flasche isoliert diskutiert werden, man müsse das System als Ganzes sehen. Überlastete Eltern seien weniger geduldig mit dem Kind, deshalb zähle die eigene Entlastung. Eine Host merkt an, dass der Schlaf in der Federwiege nicht ganz so ruhig sei und nicht jedes Baby sie mag. In einer neueren Folge erzählt eine Host, ihr Baby schlafe oft brabbelnd ein, nachdem sie das Zimmer verlassen hat; sie habe seine Weinarten kennengelernt. Das Schlaffenster (nach einer Host aus dem Studium etwa ein Zeitraum nach dem Aufwachen, in dem Einschlafen leichter fällt) finden die Hosts interessant, aber kein Muss: Es sei individuell, und Einschlafen sei auch außerhalb möglich. Körperkontakt halten sie bei Babys zum Beruhigen für hilfreich, wollen Nähe aber fein dosieren und Mikroschritte zum Alleineinschlafen probieren."
     },
     {
      "podcast": "artgerecht",
@@ -1616,11 +1635,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 60,
-     "titel": "Q&A Mama-Phase, Jungen zu Verantwortung erziehen, sind Federwiegen okay?",
-     "datum": "2026-09-30",
-     "minute": "38:38",
-     "thema": "Körperkontakt-Schlaf ist normal"
+     "nr": 68,
+     "titel": "Dein Kind im eigenen Bett? - So klappt es",
+     "datum": "2026-11-25",
+     "minute": "44:30",
+     "thema": "Müdigkeitsstufen und Schlaffenster beim Baby"
     },
     {
      "podcast": "artgerecht",
@@ -2443,7 +2462,8 @@ window.WISSEN = {
     "Wertschätzung statt Belohnung",
     "Verstärkerplan",
     "Sonne-Wolken-Kalender",
-    "Klassenampel"
+    "Klassenampel",
+    "Belohnung fürs Alleineschlafen"
    ],
    "fragen": [
     "Sind Belohnungssysteme schlecht?",
@@ -2452,7 +2472,8 @@ window.WISSEN = {
     "Sind Sticker fürs Zähneputzen sinnvoll?",
     "Soll mein Kind Taschengeld oder Belohnung fürs Mithelfen bekommen?",
     "Mein Kind will für jede Mithilfe einen Stern, was tun?",
-    "Sind Klassenampeln sinnvoll?"
+    "Sind Klassenampeln sinnvoll?",
+    "Soll ich das Alleinschlafen belohnen?"
    ],
    "alter": [
     "1-3",
@@ -2478,7 +2499,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts halten das pauschale Urteil, Belohnungssysteme seien schlecht, für zu plakativ und widersprechen damit Teilen der bedürfnisorientierten Erziehung. Sie erklären, dass Verstärkungslernen stattfindet: Wird jedes Brüllen mit Nachgeben beantwortet, lernt das Kind einfach, dass Brüllen funktioniert. Extrinsische Motivation sei nicht automatisch fremdbestimmt, denn auch Erwachsene tun den Großteil des Alltags aus äußeren Gründen. Ziel ist, dass Kinder ein Selbstverständnis entwickeln wie ich bin jemand, der aufräumt. Laut den Hosts zeigen Studien aber, dass Belohnung oder starkes Lob für ohnehin gern Getanes die Motivation senken kann. Ein Sticker beim Zähneputzen sei eher Gewohnheits-Tracking als klassische Belohnung und besser als Drohungen oder Anmeckern. Beim Thema Hauen sind sie nicht einig: Eine hält ein System dafür für ungeeignet, weil ein Ausrutscher alles zunichtemacht, die andere hält es mit sehr kleinen Zeiträumen für möglich. Zum Abgewöhnen schlechter Gewohnheiten empfehlen sie es nur kleinschrittig und bei stark festgefahrenem Verhalten. Wer in der Krise steckt, kann grundsätzliche Bedenken später klären."
+     "text": "Die Hosts halten das pauschale Urteil, Belohnungssysteme seien schlecht, für zu plakativ und widersprechen damit Teilen der bedürfnisorientierten Erziehung. Sie erklären, dass Verstärkungslernen stattfindet: Wird jedes Brüllen mit Nachgeben beantwortet, lernt das Kind einfach, dass Brüllen funktioniert. Extrinsische Motivation sei nicht automatisch fremdbestimmt, denn auch Erwachsene tun den Großteil des Alltags aus äußeren Gründen. Ziel ist, dass Kinder ein Selbstverständnis entwickeln wie ich bin jemand, der aufräumt. Laut den Hosts zeigen Studien aber, dass Belohnung oder starkes Lob für ohnehin gern Getanes die Motivation senken kann. Ein Sticker beim Zähneputzen sei eher Gewohnheits-Tracking als klassische Belohnung und besser als Drohungen oder Anmeckern. Beim Thema Hauen sind sie nicht einig: Eine hält ein System dafür für ungeeignet, weil ein Ausrutscher alles zunichtemacht, die andere hält es mit sehr kleinen Zeiträumen für möglich. Zum Abgewöhnen schlechter Gewohnheiten empfehlen sie es nur kleinschrittig und bei stark festgefahrenem Verhalten. Wer in der Krise steckt, kann grundsätzliche Bedenken später klären. Fürs Schlafen würden sie in einer neueren Folge kein Belohnungssystem nutzen: Es erzeuge Druck, und es sei unpassend, etwas zu belohnen, das Kinder ohnehin irgendwann von selbst können. Sie befürchten außerdem, dass Kinder aus Angst vor Verlust nicht mehr ehrlich sagen, wenn sie sich unwohl fühlen."
     },
     {
      "podcast": "artgerecht",
@@ -4216,7 +4237,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Bei Danielle Graf und Katja Seide ziehen sich Paarthemen durch viele Folgen mit Gästen. Übereinstimmung mit den anderen Podcasts: Eltern müssen nicht in allem einig sein, Kinder halten unterschiedliche Stile aus, und bei großen Werten sollte man an einem Strang ziehen (Yossi), bei kleinen Dingen nicht. Weiter gehen mehrere Gäste: Ein Gast hält die geschlossene Front sogar für anstrengend, und Stefanie Stahl hält Dauerstreit vor dem Kind für schlimmer als weichere und härtere Eltern. Neu sind der Blick auf Paarpflege und Konflikte (kurze tägliche Gespräche, geplante Paarabende, Pausenzeichen im Streit) und die Idee, Erziehungsstreit als Stellvertreter für alte Kindheitsthemen oder fehlende Wertschätzung zu lesen. Abweichend vom Ruf nach Gleichverteilung sagt Carsten Vonnoh, eine strikte 50-50-Aufteilung sei wenig realistisch; wichtiger sei, offen zu sagen, wenn es nicht mehr geht. Eine Gästin rät als Reihenfolge: erst man selbst, dann das Paar, dann die Kinder."
+     "text": "Bei Danielle Graf und Katja Seide ziehen sich Paarthemen durch viele Folgen mit Gästen. Übereinstimmung mit den anderen Podcasts: Eltern müssen nicht in allem einig sein, Kinder halten unterschiedliche Stile aus, und bei großen Werten sollte man an einem Strang ziehen (Yossi), bei kleinen Dingen nicht. Weiter gehen mehrere Gäste: Ein Gast hält die geschlossene Front sogar für anstrengend, und Stefanie Stahl hält Dauerstreit vor dem Kind für schlimmer als weichere und härtere Eltern. Neu sind der Blick auf Paarpflege und Konflikte (kurze tägliche Gespräche, geplante Paarabende, Pausenzeichen im Streit) und die Idee, Erziehungsstreit als Stellvertreter für alte Kindheitsthemen oder fehlende Wertschätzung zu lesen. Abweichend vom Ruf nach Gleichverteilung sagt Carsten Vonnoh, eine strikte 50-50-Aufteilung sei wenig realistisch; wichtiger sei, offen zu sagen, wenn es nicht mehr geht. Eine Gästin rät als Reihenfolge: erst man selbst, dann das Paar, dann die Kinder. Eine weitere Gästin (Autorin) verweist darauf, dass sich die Werte eines Kindes laut ihrer Recherche vor allem an der Bezugsperson Nummer eins orientieren; sexistische Sprüche eines Elternteils schaden demnach nicht zwangsläufig, wenn der andere gegensteuert. Je gewaltfreier und auf Augenhöhe die Erziehung sei, desto eher übernähmen Kinder gute Werte. Sie ordnet das aus feministischer Sicht ein: Weil Care-Arbeit überwiegend bei Müttern liegt, seien diese meist die Bezugsperson Nummer eins."
     }
    ],
    "quellen": [
@@ -5550,14 +5571,14 @@ window.WISSEN = {
     "Probiert verschiedene Schlafarrangements aus und sprecht mit dem Kind darüber, was für alle passt.",
     "Betont im Alltag das Gemeinsame, zum Beispiel: Wir sind alle zusammen, keiner ist allein.",
     "Beim Baby im ersten Lebensjahr betonen Gästinnen die Regeln für sicheren Schlaf: Rückenlage, keine Kissen, keine schweren Decken, kein Wasserbett, Rausfallschutz, rauchfreie Umgebung. Frühgeborene oder vorerkrankte Babys sollen laut der Gästin besser im Beistellbett schlafen. Bei Unsicherheit fragt eine Ärztin oder einen Arzt.",
-    "Wenn alle gut schlafen, müsst ihr nichts ändern; auch ältere Kinder dürfen vorübergehend zurückkommen, ohne dass es heißt, na siehste.",
+    "Wenn alle gut schlafen, müsst ihr nichts ändern; wenn nicht, passt die Schlafsituation ohne schlechtes Gewissen an. Auch ältere Kinder dürfen vorübergehend zurückkommen, ohne dass es heißt, na siehste.",
     "Fragt das Kind, was es braucht, um allein schlafen zu können; manchmal helfen ungewöhnliche Ideen wie ein gemalter Ritter oder Monsterspray aus Wasser.",
     "Bei Alkohol, Schlafmitteln oder starker Erschöpfung schlaft nicht mit dem Baby auf derselben Fläche."
    ],
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Den Hosts geht es darum, dem Kind beizubringen, wie man sich in einer schlafenden Gruppe verhält. Eine Host erzählt, sie habe früher bei einem Kind mit zu wenig Schlaf zum Aufstehen mitgemacht und sich über den Schlafmangel geärgert; das jüngere Kind blieb von Anfang an entspannter liegen. In einem Fall blieben die Eltern eine Stunde liegen, bis das Kind aufgab, und das Kind verstand nach einer Erklärung, warum sie nicht reagiert hatten. Bei der Umsetzung sind sich die Hosts nicht ganz einig: Eine hält länger durch, die andere wird früher ungeduldig."
+     "text": "Den Hosts geht es darum, dem Kind beizubringen, wie man sich in einer schlafenden Gruppe verhält. Eine Host erzählt, sie habe früher bei einem Kind mit zu wenig Schlaf zum Aufstehen mitgemacht und sich über den Schlafmangel geärgert; das jüngere Kind blieb von Anfang an entspannter liegen. In einem Fall blieben die Eltern eine Stunde liegen, bis das Kind aufgab, und das Kind verstand nach einer Erklärung, warum sie nicht reagiert hatten. Bei der Umsetzung sind sich die Hosts nicht ganz einig: Eine hält länger durch, die andere wird früher ungeduldig. In einer neueren Folge erzählen die Hosts, sie hätten beim ersten Kind das Familienbett aus Überzeugung gewählt, obwohl es das Kind nicht gebraucht hätte; eine von ihnen schlief dort schlechter, der andere Host fand die Nähe schön. Sie sagen, Familienbett sei in Ordnung, wenn man es mag, und die Schlafsituation dürfe man jederzeit ohne schlechtes Gewissen ändern; dass andere Kulturen gemeinsam schlafen, sei kein Maßstab für unsere Lebensbedingungen."
     },
     {
      "podcast": "gfk",
@@ -5582,16 +5603,16 @@ window.WISSEN = {
      "nr": 23,
      "titel": "Das hilft, wenn Kinder ärgern und provozieren",
      "datum": "2025-05-27",
-     "minute": "09:05",
-     "thema": "Familienbett und weniger Schlaf für alle"
+     "minute": "13:53",
+     "thema": "Zwei Optionen für das Kind"
     },
     {
      "podcast": "mutti",
-     "nr": 23,
-     "titel": "Das hilft, wenn Kinder ärgern und provozieren",
-     "datum": "2025-05-27",
-     "minute": "13:53",
-     "thema": "Zwei Optionen für das Kind"
+     "nr": 68,
+     "titel": "Dein Kind im eigenen Bett? - So klappt es",
+     "datum": "2026-11-25",
+     "minute": "10:06",
+     "thema": "Familienbett-Erfahrungen der Hosts und warum es nicht gut lief"
     },
     {
      "podcast": "gfk",
@@ -6586,7 +6607,9 @@ window.WISSEN = {
     "Kind warten lassen",
     "Ozean des Nein",
     "Frust begleiten",
-    "Scheitern aushalten"
+    "Scheitern aushalten",
+    "kurz abwarten",
+    "Weinen beobachten"
    ],
    "fragen": [
     "Mein Kind rastet aus, wenn ich nicht sofort komme, was tun?",
@@ -6609,7 +6632,7 @@ window.WISSEN = {
    "kurz": "Frustrationstoleranz heißt, mit Enttäuschung, Warten und Langeweile zurechtzukommen. Sie ist großteils erlernt: Kinder üben sie in kleinen Alltagszumutungen, die Eltern aushalten und liebevoll begleiten. Wer dem Kind jede Frustration abnimmt, macht es ihm später schwerer.",
    "tipps": [
     "Entscheidet als Eltern klar, lasst das Weinen danach zu, ohne die Entscheidung zurückzunehmen, und wendet euch dem Kind liebevoll zu, sobald es sich beruhigt hat.",
-    "Macht kleine Dinge erst zu Ende, bevor ihr zum Kind geht, sagt ihm, dass es kurz warten kann, und sprecht auch mit Babys aus dem Raum, während sie warten.",
+    "Haltet im ersten Moment kurz inne und beobachtet, was passiert; laut den mutti-Hosts beruhigen sich Kinder oft innerhalb von etwa 20 bis 30 Sekunden. Macht kleine Dinge erst zu Ende, sagt dem Kind, dass es kurz warten kann, und sprecht auch mit Babys aus dem Raum.",
     "Bespaßt euer Kind im Alltag nicht bei jeder Langeweile, mutet ihm Wartezeiten zu, etwa bei Familienfeiern oder im Restaurant, und gebt nach einem schlechten Mal nicht auf.",
     "Übt Regeln und Verlieren mit Brett- und Kartenspielen und lasst das Kind nicht grundsätzlich gewinnen.",
     "Bringt bei Frustausbrüchen in Sicherheit, was kaputtgehen könnte, und kommentiert den Frust nicht groß. Oft findet das Kind dann selbst eine Lösung.",
@@ -6621,7 +6644,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts sehen mangelnde Frustrationstoleranz überwiegend als Folge elterlichen Verhaltens: Wer immer sofort springt, jeden Wunsch erfüllt und jedes Gefühl lange begleitet, bringt dem Kind das Aushalten nicht bei. Sie halten das auch für einen Grund, warum manche Kinder ein Geschwisterkind schwer verkraften. Gleichzeitig kritisieren sie die Vorstellung, Babys dürften nie warten oder weinen, als zu schwarz-weiß. Schädlich sei laut ihnen, ein Kind lange allein und verzweifelt schreien zu lassen, was sie ablehnen; kurzes Warten in Anwesenheit der Eltern sei etwas anderes. Frust sehen sie im Kern als Wut oder deren Vorstufe, die sich eher als Nörgeln oder destruktives Verhalten zeigt. Kritisch betrachten sie Eltern, die anstrengende Unternehmungen dauerhaft meiden. Für Erwachsene beschreiben sie Frustrationstoleranz als größtenteils Gewohnheit, die man mit kleinen Schritten und Übungsfeldern wie Sport trainieren kann; ihre Erklärungen zu Dopamin und Emotionen sind dabei ihre eigene Einordnung."
+     "text": "Die Hosts sehen mangelnde Frustrationstoleranz überwiegend als Folge elterlichen Verhaltens: Wer immer sofort springt, jeden Wunsch erfüllt und jedes Gefühl lange begleitet, bringt dem Kind das Aushalten nicht bei. Sie halten das auch für einen Grund, warum manche Kinder ein Geschwisterkind schwer verkraften. Gleichzeitig kritisieren sie die Vorstellung, Babys dürften nie warten oder weinen, als zu schwarz-weiß. Schädlich sei laut ihnen, ein Kind lange allein und verzweifelt schreien zu lassen, was sie ablehnen; kurzes Warten in Anwesenheit der Eltern sei etwas anderes. Frust sehen sie im Kern als Wut oder deren Vorstufe, die sich eher als Nörgeln oder destruktives Verhalten zeigt. Kritisch betrachten sie Eltern, die anstrengende Unternehmungen dauerhaft meiden. Für Erwachsene beschreiben sie Frustrationstoleranz als größtenteils Gewohnheit, die man mit kleinen Schritten und Übungsfeldern wie Sport trainieren kann; ihre Erklärungen zu Dopamin und Emotionen sind dabei ihre eigene Einordnung. In einer neueren Folge ergänzen sie: Viele Eltern empfänden jedes Weinen ohne sofortiges Trösten schon als Schreienlassen, was die Hosts für weit von der Realität entfernt halten. Kurze Wartezeiten wie ein Toilettengang seien normale Zumutungen, und zuerst kurz zu beobachten statt sofort einzugreifen zeige oft Nuancen im Weinen; stunden- oder minutenlanges Weinenlassen meinen sie ausdrücklich nicht."
     },
     {
      "podcast": "gfk",
@@ -6651,11 +6674,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 35,
-     "titel": "Elternschaft mit ADHS",
-     "datum": "2025-10-07",
-     "minute": "48:08",
-     "thema": "Eltern treffen die Entscheidung, Frustration aushalten"
+     "nr": 68,
+     "titel": "Dein Kind im eigenen Bett? - So klappt es",
+     "datum": "2026-11-25",
+     "minute": "14:06",
+     "thema": "Das Missverständnis: jedes Weinen ohne Aktion sei Schreienlassen"
     },
     {
      "podcast": "gfk",
@@ -7007,7 +7030,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "In den Folgen von Danielle Graf und Katja Seide kommen Gäste und Gästinnen überwiegend positiv zum Begleiten und zur Co-Regulation, und die Hosts stimmen meist zu. Eine Gästin sagt, im Gefühlssturm sei Reden und Erklären zwecklos, das Kind brauche Raum und einen sicheren Rahmen, und nonverbal komme am meisten an (Augenhöhe, offene Arme, höchstens ein ich bin da). Nora Imlau empfiehlt, selbst ruhig zu werden und Berührung anzubieten, aber nicht aufzudrängen; manche Kinder mögen verbales Spiegeln, andere reagieren allergisch darauf, was Katja Seide aus ihrer Familie bestätigt. Eine weitere Gästin erklärt Regulation als etwas, das Babys mit Erwachsenen erst entwickeln, und warnt zugleich, dass manche Eltern es zu gut meinen und zu wenig zumuten. Anders als die mutti-Hosts, die Co-Regulation und Gefühle begleiten für irreführend halten, benutzen diese Gäste die Begriffe ohne Vorbehalt, ähnlich wie Nicola Schmidt (artgerecht) und Kathy Weber (gfk). Gemeinsam ist allen, dass Eltern erst ihre eigenen Gefühle annehmen sollen, und dass niemand es perfekt machen muss. Nicola Schmidt hält in Zeitnot sogar Ablenken für legitim."
+     "text": "In den Folgen von Danielle Graf und Katja Seide kommen Gäste und Gästinnen überwiegend positiv zum Begleiten und zur Co-Regulation, und die Hosts stimmen meist zu. Eine Gästin sagt, im Gefühlssturm sei Reden und Erklären zwecklos, das Kind brauche Raum und einen sicheren Rahmen, und nonverbal komme am meisten an (Augenhöhe, offene Arme, höchstens ein ich bin da). Nora Imlau empfiehlt, selbst ruhig zu werden und Berührung anzubieten, aber nicht aufzudrängen; manche Kinder mögen verbales Spiegeln, andere reagieren allergisch darauf, was Katja Seide aus ihrer Familie bestätigt. Eine weitere Gästin erklärt Regulation als etwas, das Babys mit Erwachsenen erst entwickeln, und warnt zugleich, dass manche Eltern es zu gut meinen und zu wenig zumuten. Anders als die mutti-Hosts, die Co-Regulation und Gefühle begleiten für irreführend halten, benutzen diese Gäste die Begriffe ohne Vorbehalt, ähnlich wie Nicola Schmidt (artgerecht) und Kathy Weber (gfk). Gemeinsam ist allen, dass Eltern erst ihre eigenen Gefühle annehmen sollen, und dass niemand es perfekt machen muss. Nicola Schmidt hält in Zeitnot sogar Ablenken für legitim. In einer weiteren Folge geht es speziell um Söhne: Eine Gästin (Autorin) sagt, Jungen seien gesellschaftlich in engere Rollen gedrängt, und ihnen fehlten häufiger die Worte für Gefühle, weil sie sie seltener vorgelebt bekämen. Sie fragt bei ihrem Sohn bewusst tiefer nach als bei ihrer Tochter und bietet Gefühlsworte an; dass ihm das manchmal zu therapeutisch ist, nimmt sie in Kauf. Die Beispiele betreffen einen älteren Sohn, ihre Aussagen zur Wissenschaft belegt sie nicht."
     }
    ],
    "quellen": [
@@ -9435,7 +9458,10 @@ window.WISSEN = {
     "Verantwortung Sohn",
     "Rollenklischees",
     "Nagellack bei Jungen",
-    "Mädchen stärken"
+    "Mädchen stärken",
+    "feministische Erziehung",
+    "Rosa und Prinzessinnen",
+    "Spielzeug ohne Geschlechtervorgaben"
    ],
    "fragen": [
     "Erziehen wir Jungen anders als Mädchen?",
@@ -9444,7 +9470,8 @@ window.WISSEN = {
     "Sollen Väter Söhne genauso trösten wie Töchter?",
     "Wie bringe ich meinem Sohn Verantwortung bei?",
     "Darf mein Sohn Nagellack und Kleider tragen?",
-    "Wie stärke ich meine Tochter?"
+    "Wie stärke ich meine Tochter?",
+    "Meine Tochter liebt nur Rosa und Prinzessinnen, ist das schlimm?"
    ],
    "alter": [
     "1-3",
@@ -9460,8 +9487,8 @@ window.WISSEN = {
    "tipps": [
     "Bringt Jungen genauso wie Mädchen bei, an andere zu denken, zum Beispiel zu fragen, ob noch jemand etwas möchte, bevor sie das Letzte nehmen.",
     "Bindet euren Sohn von Anfang an in Haushaltsaufgaben ein, etwa indem er den eigenen Teller selbst in die Spülmaschine räumt.",
-    "Räumt Kindern nicht stillschweigend alles hinterher, sondern sprecht an, was zu tun ist.",
-    "Nehmt Kindern nicht ständig ab, was sie selbst können, auch nicht als engagierter Elternteil.",
+    "Bietet allen Kindern alles Spielzeug an, auch Puppe für den Sohn oder Lego für die Tochter, und lasst das Kind entscheiden; nehmt Rosa und Glitzer nicht weg und wertet sie nicht ab.",
+    "Lasst Töchter bei Wünschen wie mehr Medienzeit oder längerem Aufbleiben argumentieren und verhandeln, statt sie abzuwürgen; so üben sie Verhandlungsgeschick.",
     "Väter, nehmt eure Söhne in den Arm, wenn sie hinfallen, kuschelt viel mit ihnen und lasst Traurigkeit zu.",
     "Zeigt Jungen, dass sich um andere zu kümmern ein Teil von Liebe und Beziehung ist.",
     "Achtet darauf, was ihr als Paar vorlebt, etwa wer tröstet und wer wie viel redet, und stellt euch bei der Übertragung von Aufgaben an das Kind nicht gegeneinander.",
@@ -9475,7 +9502,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide sprechen das Thema aus mehreren Richtungen an und stimmen mit mutti überein, dass Rollenbilder vor allem über Alltag, Sprache und Vorbilder weitergegeben werden. Gäste wie Susanne Mierau und Felix Schenk betonen, dass Sprüche wie „Stell dich nicht so an“ oder „sei kein Mädchen“ prägen, und raten, Jungen Nagellack, Kleider und Gefühle ausprobieren zu lassen. Mierau hält feste Zuschreibungen wie „Jungs sind wild, Mädchen empathisch“ für problematisch und verweist auf das individuelle Temperament; die Hosts nennen dazu Studien, laut denen Unterschiede vor allem kulturell geprägt seien. Neu gegenüber mutti ist der Blick auf Mädchen: Eine Gästin sieht bei ihnen einen besonderen Stärkungsbedarf, etwa weil sie stärker zum Anpassen erzogen und häufiger als süß bezeichnet würden, betont aber, dass auch Jungen zu Empathie erzogen werden sollen. Katja Seide räumt ehrlich ein, dass sich Rollenbilder bei älteren Kindern verfestigen und es sie traurig macht, wenn ihr Sohn sich nicht traut, einen glitzernden Pullover zu tragen."
+     "text": "Danielle Graf und Katja Seide sprechen das Thema aus mehreren Richtungen an und stimmen mit mutti überein, dass Rollenbilder vor allem über Alltag, Sprache und Vorbilder weitergegeben werden. Gäste wie Susanne Mierau und Felix Schenk betonen, dass Sprüche wie „Stell dich nicht so an“ oder „sei kein Mädchen“ prägen, und raten, Jungen Nagellack, Kleider und Gefühle ausprobieren zu lassen. Mierau hält feste Zuschreibungen wie „Jungs sind wild, Mädchen empathisch“ für problematisch und verweist auf das individuelle Temperament; die Hosts nennen dazu Studien, laut denen Unterschiede vor allem kulturell geprägt seien. Neu gegenüber mutti ist der Blick auf Mädchen: Eine Gästin sieht bei ihnen einen besonderen Stärkungsbedarf, etwa weil sie stärker zum Anpassen erzogen und häufiger als süß bezeichnet würden, betont aber, dass auch Jungen zu Empathie erzogen werden sollen. Katja Seide räumt ehrlich ein, dass sich Rollenbilder bei älteren Kindern verfestigen und es sie traurig macht, wenn ihr Sohn sich nicht traut, einen glitzernden Pullover zu tragen. Eine weitere Gästin (Autorin) vertritt in einer neueren Folge ausdrücklich eine feministische Haltung und sieht noch ein Patriarchat. Sie behandelt Sohn und Tochter bewusst ungleich, um auszugleichen, was von außen ungleich an sie herangetragen wird: Der Sohn muss öfter im Haushalt mit anfassen, die Tochter darf Wünsche aktiv aushandeln. Bei Spielzeug will sie nichts wegnehmen, sondern allen Kindern alles anbieten; Rosa und Glitzer sollen nicht abgewertet werden, denn das werte Weibliches ab. Die Studien, auf die sie sich bezieht, nennt sie nicht genau."
     }
    ],
    "quellen": [
@@ -9529,19 +9556,19 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 85,
-     "titel": "„Unsere Töchter für ein gleichberechtigtes Leben stärken “New Moms for Rebel Girls - mit Susanne Mierau",
-     "datum": "2022-04-19",
-     "minute": "16:50",
-     "thema": "Temperamentsdimensionen statt Geschlechterklischees"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 237,
      "titel": "Sei mutig, gerade jetzt – Kinder in unsicheren Zeiten stark machen",
      "datum": "2026-05-26",
      "minute": "07:26",
      "thema": "Mädchen stärken: nicht aufs Äußere reduzieren, nicht fürs Bravsein loben"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 263,
+     "titel": "\"Aber patriarchale Kackscheiße darf man schon sagen, oder?\"",
+     "datum": "2026-11-24",
+     "minute": "06:06",
+     "thema": "Warum Söhne und Töchter bewusst ungleich behandelt werden"
     }
    ],
    "verwandt": [
@@ -9826,7 +9853,9 @@ window.WISSEN = {
     "Einschlafsignal",
     "Einschlaftragen abgewöhnen",
     "Schlafassoziation",
-    "Kind knibbelt beim Einschlafen"
+    "Kind knibbelt beim Einschlafen",
+    "Kind im eigenen Bett schlafen",
+    "Kind steht abends wieder auf"
    ],
    "fragen": [
     "Kind braucht abends ewig zum Einschlafen",
@@ -9837,7 +9866,8 @@ window.WISSEN = {
     "Mein Kind dreht abends durch, was tun?",
     "Wie lösen wir das Einschlaftragen ab?",
     "Mein Kind will nicht schlafen",
-    "Kind will abends nicht ins Bett"
+    "Kind will abends nicht ins Bett",
+    "Wie höre ich mit der Einschlafbegleitung auf?"
    ],
    "alter": [
     "0-1",
@@ -9855,8 +9885,8 @@ window.WISSEN = {
     "Lernt zu unterscheiden, ob euer Kind schon drüber oder noch nicht müde ist: Ist es drüber und zappelig, sagt bestimmt, dass es jetzt ins Bett geht, und begleitet es; ist es noch nicht müde, nehmt es entspannt zu eurer eigenen ruhigen Tätigkeit mit.",
     "Wenn ihr unsicher seid, ob euer Kind früher oder später ins Bett muss, probiert aus, es eine halbe bis eine Stunde später hinzulegen.",
     "Sorgt dafür, dass euer Kind schon früher am Tag Verbindung bekommt, und bietet abends Verbindungsspiele wie Tanzen, Kuscheln oder Lesen an. Sagt klar Stopp, wenn das Toben gefährlich wird.",
-    "Zum sanften Abgewöhnen legt ihr das Kind hin, lest vor, geht kurz hinaus und bleibt in Hörweite, während es einschläft, oder lasst eine Hörgeschichte laufen.",
-    "Sorgt für weniger Reize und ein Runterkommen vor dem Schlafen, und setzt Fernsehen nicht als Einschlafhilfe ein, denn es entspannt nur scheinbar.",
+    "Löst die Begleitung in kleinen Schritten ab: Kündigt an, dass ihr kurz aufsteht, und kommt wieder. Dann rückt ihr schrittweise ab, erst daneben liegen, dann an der Bettkante oder auf einem Stuhl, später zwischendurch rausgehen, mit angelehnter Tür und Hörspiel oder gedimmtem Licht. Plant dafür laut den Hosts von mutti Monate ein.",
+    "Steht das Kind wieder auf, bleibt unaufgeregt, bringt es ruhig zurück und sagt klar, dass jetzt Erwachsenenzeit ist; das müsst ihr durchhalten, auch wenn es das Kind anfangs schwer findet. Lasst Fernsehen als Einschlafhilfe weg, es entspannt nur scheinbar.",
     "Behaltet beim Einschlafen eine feste Reihenfolge von Schlafsignalen bei (Ausziehen, Zähneputzen, Schlafanzug, Lied); neue Signale brauchen ein paar Wochen, und wehtuende wie Tragen löst ihr sanft ab, indem ihr das Kind kurz vor dem Einschlafen hinsetzt oder Ersatz anbietet.",
     "Bietet bei Hunger im Bett eine schlichte Banane oder ein Brot an und stellt eine Wasserflasche ans Bett; Kinder, die nochmal aufstehen, bringt ihr ohne viele Worte mit einem Kuss zurück.",
     "Soll jemand anderes das Kind ins Bett bringen, übt das tagsüber oder beim Mittagsschlaf, wenn die Person fit und das Kind nicht sehr müde ist, und zwingt das Kind nicht in Phasen, in denen es besonders an euch hängt."
@@ -9864,7 +9894,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts plädieren für mehr Gelassenheit beim Schlaf und grenzen sich von der Vorstellung ab, gute Eltern müssten ihr Kind pünktlich um 19 Uhr mit festem Ritual ins Bett bringen. Die Angst, das Kind könne ohne Begleitung nicht schlafen oder werde übermüdet, sehen sie als Teil des Problems. Laut ihnen schlafen Kinder nach einem reizüberfluteten Tag schlechter ein, und übermüdete Kinder schlafen nicht länger, sondern wachen früher auf. Eine Hostin hält echte Nachteulen bei Kindern für selten und vermutet eher, dass sie abends nicht runterkommen und erst einschlafen, wenn der Schlafdruck übermächtig wird. Der andere Host stimmt zu, dass es individuelle Vorlieben gibt. Nähe beim Einschlafen halten sie für kleine Kinder für sinnvoll, empfehlen aber, in einem passenden Alter ohne Druck auszuprobieren, ob das Kind allein einschlafen kann. Einer der Hosts räumt ein, früher selbst zu verkrampft gewesen zu sein und das beim älteren Kind eher hätte ausprobieren können. Uneinig sind sie sich, wie stark Temperament und wie stark das Verhalten der Eltern zählt. Bei Hunger im Bett ist einer der Hosts strenger: Extra-Essen soll keine Gewohnheit werden."
+     "text": "Die Hosts plädieren für mehr Gelassenheit beim Schlaf und grenzen sich von der Vorstellung ab, gute Eltern müssten ihr Kind pünktlich um 19 Uhr mit festem Ritual ins Bett bringen. Die Angst, das Kind könne ohne Begleitung nicht schlafen oder werde übermüdet, sehen sie als Teil des Problems. Laut ihnen schlafen Kinder nach einem reizüberfluteten Tag schlechter ein, und übermüdete Kinder schlafen nicht länger, sondern wachen früher auf. Eine Hostin hält echte Nachteulen bei Kindern für selten und vermutet eher, dass sie abends nicht runterkommen und erst einschlafen, wenn der Schlafdruck übermächtig wird. Der andere Host stimmt zu, dass es individuelle Vorlieben gibt. Nähe beim Einschlafen halten sie für kleine Kinder für sinnvoll, empfehlen aber, in einem passenden Alter ohne Druck auszuprobieren, ob das Kind allein einschlafen kann. Einer der Hosts räumt ein, früher selbst zu verkrampft gewesen zu sein und das beim älteren Kind eher hätte ausprobieren können. Uneinig sind sie sich, wie stark Temperament und wie stark das Verhalten der Eltern zählt. Bei Hunger im Bett ist einer der Hosts strenger: Extra-Essen soll keine Gewohnheit werden. In einer neueren Folge betonen sie, dass Einschlafbegleitung in Ordnung ist, solange alle sie schön finden; wer daneben liegt, ist aber immer auch Gesprächspartner, und lange Begleitung kann in Wachliegen und Übermüdung münden. Allein einschlafen sehen sie als normale, machbare Zumutung, die eher mit Gewöhnung als mit dem Alter zu tun hat, und sie raten zu kleinen Schritten über viele Monate."
     },
     {
      "podcast": "artgerecht",
@@ -9889,20 +9919,20 @@ window.WISSEN = {
      "thema": "Übermüdung und Einschlafbegleitung, die Stunden dauert"
     },
     {
-     "podcast": "mutti",
-     "nr": 27,
-     "titel": "Kinder stressfrei ins Bett bringen",
-     "datum": "2025-08-05",
-     "minute": "43:11",
-     "thema": "Alleine einschlafen sanft ausprobieren"
-    },
-    {
      "podcast": "artgerecht",
      "nr": 64,
      "titel": "Mein Kind dreht abends durch",
      "datum": "2026-10-27",
      "minute": "01:07",
      "thema": "Übermüdung und der Extra-Akku"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 68,
+     "titel": "Dein Kind im eigenen Bett? - So klappt es",
+     "datum": "2026-11-25",
+     "minute": "39:49",
+     "thema": "Wiederaufstehen und Mikroschritte beim Alleineinschlafen"
     },
     {
      "podcast": "artgerecht",
@@ -13848,7 +13878,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "wunschkind",
-     "text": "Die Gäste sehen Rassismus als strukturelles Machtsystem mit Hierarchie und sagen deshalb, es gebe keinen Rassismus gegen weiße Menschen, auch wenn persönliche Beleidigungen verletzen können. Sie raten, auch Weißsein als Kategorie zu benennen und die Begriffe Rassismus und rassistisch früh zu nutzen. Begriffe wie farbig oder dunkelhäutig lehnen sie ab, weil sie eine unbenannte Norm voraussetzen; die Frage Woher kommst du? wirke von Fremden oft ausgrenzend. Danielle Graf räumt ein, dass sein erster Impuls bei rassistischen Äußerungen Empörung ist; die Gäste erlauben Emotionen, empfehlen aber, danach in die Begleitung zu gehen. Sie ermutigen auch nicht betroffene Eltern, in Kita und Schule aktiv zu werden, selbst wenn sie als schwierige Eltern gelten könnten. Aussagen zu Studien, etwa zu schlechterer Benotung bei migrantischen Namen, nennen sie nur kurz."
+     "text": "Die Gäste sehen Rassismus als strukturelles Machtsystem mit Hierarchie und sagen deshalb, es gebe keinen Rassismus gegen weiße Menschen, auch wenn persönliche Beleidigungen verletzen können. Sie raten, auch Weißsein als Kategorie zu benennen und die Begriffe Rassismus und rassistisch früh zu nutzen. Begriffe wie farbig oder dunkelhäutig lehnen sie ab, weil sie eine unbenannte Norm voraussetzen; die Frage Woher kommst du? wirke von Fremden oft ausgrenzend. Danielle Graf räumt ein, dass sein erster Impuls bei rassistischen Äußerungen Empörung ist; die Gäste erlauben Emotionen, empfehlen aber, danach in die Begleitung zu gehen. Sie ermutigen auch nicht betroffene Eltern, in Kita und Schule aktiv zu werden, selbst wenn sie als schwierige Eltern gelten könnten. Aussagen zu Studien, etwa zu schlechterer Benotung bei migrantischen Namen, nennen sie nur kurz. Eine weitere Gästin (Autorin) kommt aus feministischer Perspektive zum selben Thema: Die Sorge, Kinder damit zu überfordern, ließe sich auf jede Wertevermittlung übertragen. Wer selbst von Rassismus, Sexismus oder Queerfeindlichkeit betroffen ist, könne sich nicht entziehen; privilegierte Eltern hätten daher die Verantwortung, ihre Kinder früh und kindgerecht zu sensibilisieren und zu Verbündeten zu machen. Das sei schon im Kindergartenalter möglich und dürfe nicht allein Privatsache sein, sondern gehöre auch in Schulen, Kitas, Lehrpläne und Politik."
     }
    ],
    "quellen": [
@@ -13891,6 +13921,22 @@ window.WISSEN = {
      "datum": "2025-04-15",
      "minute": "52:02",
      "thema": "Rassismus in Kostümen und Kinderliedern erkennen"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 263,
+     "titel": "\"Aber patriarchale Kackscheiße darf man schon sagen, oder?\"",
+     "datum": "2026-11-24",
+     "minute": "48:24",
+     "thema": "Überfordern wir unsere Kinder damit?"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 263,
+     "titel": "\"Aber patriarchale Kackscheiße darf man schon sagen, oder?\"",
+     "datum": "2026-11-24",
+     "minute": "51:38",
+     "thema": "Privilegierte Kinder und Verantwortung, früh kindgerecht beginnen"
     }
    ],
    "verwandt": [
@@ -15929,13 +15975,15 @@ window.WISSEN = {
     "Schreienlassen",
     "Einschlaftraining",
     "Schlafambulanz",
-    "Schlafberatung"
+    "Schlafberatung",
+    "Jedes Kind kann schlafen lernen"
    ],
    "fragen": [
     "Soll ich mein Baby schreien lassen?",
     "Was ist von Schlaflernprogrammen zu halten?",
     "Ist Schlaftraining schädlich?",
-    "Woran erkenne ich eine gute Schlafberatung?"
+    "Woran erkenne ich eine gute Schlafberatung?",
+    "Ist Schreienlassen wissenschaftlich belegt schädlich?"
    ],
    "alter": [
     "0-1",
@@ -15946,14 +15994,19 @@ window.WISSEN = {
     "baby",
     "gefuehle"
    ],
-   "kurz": "Die Hosts und ihre Gäste lehnen Schlaflernprogramme, bei denen Babys schreien gelassen und in wachsenden Abständen beruhigt werden, deutlich ab. Ihre Begründung: Das Kind schlafe aus Resignation oder Erschöpfung ein, nicht aus Sicherheit, und lerne nicht selbstständig zu schlafen. Das ist ihre Einschätzung, belegt wird sie in den Folgen nicht im Detail; bei Schlafproblemen kann ärztlicher oder fachlicher Rat sinnvoll sein.",
+   "kurz": "Die Hosts und ihre Gäste lehnen Schlaflernprogramme, bei denen Babys schreien gelassen und in wachsenden Abständen beruhigt werden, deutlich ab. Ihre Begründung: Das Kind schlafe aus Resignation oder Erschöpfung ein, nicht aus Sicherheit, und lerne nicht selbstständig zu schlafen. Das ist ihre Einschätzung, belegt wird sie in den Folgen nicht im Detail; bei Schlafproblemen kann ärztlicher oder fachlicher Rat sinnvoll sein. Die mutti-Hosts würden selbst kein Schlaftraining machen, sehen einen Schaden aber nach ihrer Lesart der Studien nicht belegt.",
    "tipps": [
     "Lasst euer Baby für ein Schlaftraining nicht schreien, auch wenn Expertinnen oder Bücher es empfehlen, so die Hosts.",
     "Wählt eine Beratung, die auf eure Bedenken eingeht, Alternativen zeigt und euch erlaubt, euer Kind zu trösten.",
     "Seid vorsichtig, wenn Druck entsteht, es müsse um jeden Preis so gemacht werden.",
-    "Sucht bei Unterstützungsbedarf bindungs- und beziehungsorientierte Beraterinnen oder Berater; laut einer Gästin gibt es davon immer mehr."
+    "Sucht bei Unterstützungsbedarf bindungs- und beziehungsorientierte Beraterinnen oder Berater; laut einer Gästin gibt es davon immer mehr.",
+    "Lasst euch nicht von der Sorge treiben, dass jedes kurze Weinen schadet, und schaut euch die Hintergründe an, bevor ihr Methoden pauschal verurteilt, so die mutti-Hosts."
    ],
    "sichtweisen": [
+    {
+     "podcast": "mutti",
+     "text": "Die mutti-Hosts würden persönlich kein Schlaftraining machen, wünschen sich aber eine sachliche Darstellung. Sie trennen kurzes Weinen im Alltag von Schreienlassen und sagen, viele Eltern hielten jedes Weinen ohne sofortiges Trösten schon für Schreienlassen. Eine Host hat ein bekanntes Schlaftrainingsbuch gelesen und erlebte die Methode als schrittweises Ausweiten der Zeit außerhalb des Zimmers; Einsperren größerer Kinder lehnt sie als verantwortungslos ab. Laut den Hosts zeigte sich der befürchtete Cortisolanstieg in einer Laborstudie, ließ sich aber in späteren, größeren Studien nicht wiederholen, und Bindungsstudien hätten keinen Einfluss auf die Bindung gefunden. Das widerspricht der deutlichen Ablehnung der wunschkind-Hosts nicht in der Praxis, setzt aber einen anderen Akzent: Sie kritisieren Schwarz-Weiß-Denken und aus dem Kontext gerissene Zitate in der bedürfnisorientierten Szene. Das sind ihre Aussagen zur Studienlage, hier nicht geprüft."
+    },
     {
      "podcast": "wunschkind",
      "text": "In der ersten Folge des Podcasts lehnen die Hosts Schlaflernprogramme sehr deutlich ab. Sie führen sie auf die Methode eines Arztes zurück, der verzweifelten Müttern ein Notfallprogramm gab: schreien lassen, in wachsenden Abständen kurz beruhigen, wieder gehen. Die Methode wirke liebevoll und funktioniere, doch laut den Hosts schlafe das Kind aus Resignation; sie sprechen von Stress und Cortisol, das Gehirn und Angstzentrum beeinflussen könne. Diese Aussagen sind ihre Sicht und werden nicht belegt. Sie kritisieren auch, dass die Methode noch von Eltern, Hebammen und Kinderärzten weiterempfohlen wird. Eine Gästin in einer späteren Folge formuliert vorsichtiger: Kinder lernten vermutlich eher, dass ihr Appell nicht erwidert wird, und forderten bei Entwicklungsphasen oder Krankheit wieder Nähe. Sie schildert zugleich eine Schlafambulanz, die auf ihre Bedenken einging und keinen Druck machte. Katja Seide bleibt dabei: Babys auf keinen Fall schreien lassen."
@@ -15991,6 +16044,22 @@ window.WISSEN = {
      "datum": "2024-01-23",
      "minute": "35:38",
      "thema": "Gute Schlafambulanz erkennen"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 68,
+     "titel": "Dein Kind im eigenen Bett? - So klappt es",
+     "datum": "2026-11-25",
+     "minute": "19:08",
+     "thema": "Was ist Schlaftraining? Buch und Methode"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 68,
+     "titel": "Dein Kind im eigenen Bett? - So klappt es",
+     "datum": "2026-11-25",
+     "minute": "24:48",
+     "thema": "Cortisolstudie und Bindungsstudien (Aussage der Hosts)"
     }
    ],
    "verwandt": [
@@ -20893,7 +20962,10 @@ window.WISSEN = {
     "Pubertät vorbereiten",
     "Kind wird frech und zieht sich zurück",
     "Präpubertät",
-    "Teen Time"
+    "Teen Time",
+    "Teenager redet nicht",
+    "Teenager genervt",
+    "Teenager duscht nicht"
    ],
    "fragen": [
     "Wann fängt die Pubertät an und woran erkenne ich es?",
@@ -20901,7 +20973,8 @@ window.WISSEN = {
     "Wie bereite ich mich als Elternteil eines Schulkinds auf die Pubertät vor?",
     "Was braucht mein Kind in der Vorpubertät?",
     "Dinge, die lange klappten, funktionieren plötzlich nicht mehr",
-    "Mein Kind rebelliert nicht, ist das ein schlechtes Zeichen?"
+    "Mein Kind rebelliert nicht, ist das ein schlechtes Zeichen?",
+    "Warum redet mein Jugendlicher so wenig und ist ständig genervt?"
    ],
    "alter": [
     "6-10"
@@ -20920,13 +20993,13 @@ window.WISSEN = {
     "Beschreibt in Konflikten, was ihr beobachtet („Der Müll liegt noch da“), statt zu bewerten („schon wieder vergessen“).",
     "Baut Wertschätzung bewusst ein („Danke fürs Mitmachen“) und behandelt das Kind so, wie ihr selbst behandelt werden möchtet.",
     "Formuliert eure Gedanken über die Pubertät um: statt „Oh Gott, dann wird es schlimm“ lieber „Ich freue mich darauf und gehe in meine Verantwortung“.",
-    "Führt regelmäßig Gespräche auf Augenhöhe und bereitet euch schon beim Schulkind vor, indem ihr Wissen holt und übt.",
+    "Seid einfach da, ohne etwas zu erwarten, zum Beispiel still zusammen in der Küche, und fragt bei vermuteter Genervtheit nach, statt zu deuten; ein Ja lasst gelten. Kathy Weber erlebt das bei ihrem jugendlichen Sohn, übertragen lässt es sich auf ältere Schulkinder.",
     "Behaltet Familienrituale aus der Grundschulzeit bei, denn sie bleiben im Jugendalter eher bestehen und bieten Gelegenheit zur Nähe (Inke Hummel)."
    ],
    "sichtweisen": [
     {
      "podcast": "gfk",
-     "text": "Kathy Weber möchte das Bild der Pubertät als Damoklesschwert auflösen und sieht sie als Geschenk und Finale der Elternschaft. Wer Teenager von vornherein für anstrengend halte, stecke schon in der Verurteilung, aus der keine Verbindung entstehe. In ihrem Konzept gibt es drei Autonomiephasen: etwa 2 bis 5 Jahre („ich will es allein machen“), etwa 5 bis 8 („ich will allein entscheiden“) und ab etwa 9 („ich will selbst Erfahrungen machen“); die Zahlen nennt sie Pi mal Daumen und die Übergänge fließend. Das Oberbedürfnis der dritten Phase sei Achtung, sie komme aber erst zum Zug, wenn Sicherheit und Zugehörigkeit weitgehend erfüllt sind. Sie widerspricht der verbreiteten Idee, jetzt müsse man härter durchgreifen, und betont, das Kind sei nicht gleichgültig und müsse nicht funktionieren. Ihr Bild: In der ersten Phase umschließen die Arme das Kind, in der dritten öffnen sie sich, bleiben aber offen, sodass es zurückkommen kann. Sie räumt ein, dass das ihr eigenes Konzept ist, dass es keine Rezepte für einzelne Situationen liefert und dass die meisten Eltern dieser Generation diese Phase selbst nicht so erlebt haben. Die Altersangaben der Psychologie, wonach die Pubertät mit etwa 16 endet, stellt sie infrage. Die meisten Beispiele in den Folgen betreffen Jugendliche über zehn und sind hier nicht aufgenommen."
+     "text": "Kathy Weber möchte das Bild der Pubertät als Damoklesschwert auflösen und sieht sie als Geschenk und Finale der Elternschaft. Wer Teenager von vornherein für anstrengend halte, stecke schon in der Verurteilung, aus der keine Verbindung entstehe. In ihrem Konzept gibt es drei Autonomiephasen: etwa 2 bis 5 Jahre („ich will es allein machen“), etwa 5 bis 8 („ich will allein entscheiden“) und ab etwa 9 („ich will selbst Erfahrungen machen“); die Zahlen nennt sie Pi mal Daumen und die Übergänge fließend. Das Oberbedürfnis der dritten Phase sei Achtung, sie komme aber erst zum Zug, wenn Sicherheit und Zugehörigkeit weitgehend erfüllt sind. Sie widerspricht der verbreiteten Idee, jetzt müsse man härter durchgreifen, und betont, das Kind sei nicht gleichgültig und müsse nicht funktionieren. Ihr Bild: In der ersten Phase umschließen die Arme das Kind, in der dritten öffnen sie sich, bleiben aber offen, sodass es zurückkommen kann. Sie räumt ein, dass das ihr eigenes Konzept ist, dass es keine Rezepte für einzelne Situationen liefert und dass die meisten Eltern dieser Generation diese Phase selbst nicht so erlebt haben. Die Altersangaben der Psychologie, wonach die Pubertät mit etwa 16 endet, stellt sie infrage. Die meisten Beispiele in den Folgen betreffen Jugendliche über zehn und sind hier nicht aufgenommen. In einer neueren Folge über Teenager nennt sie Sätze wie „Jugendliche reden wenig“ oder „sind ständig genervt“ Interpretationen und rät, stattdessen zu beschreiben, was man sieht, und bei Verdacht einfach nachzufragen. Das Genervtsein erklärt sie auch damit, dass Jugendliche ständig Erwartungen von außen begegnen; Körperpflege stehe bei vielen eben weiter unten auf der Liste, und tagelang ungeduscht sei niemand umgekommen. Elterliche Führung bleibt dabei bestehen, nur ohne Beurteilung. Die zweite Stufe fasst sie dort etwas weiter (etwa 5 bis 9 Jahre, individuell); diese Beispiele stammen von Jugendlichen und gelten für jüngere Kinder nur sinngemäß."
     },
     {
      "podcast": "wunschkind",
@@ -20960,19 +21033,19 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
+     "nr": 229,
+     "titel": "Teenager genervt, schweigsam, ungeduscht? Was hinter dem Verhalten steckt",
+     "datum": "2026-11-23",
+     "minute": "04:01",
+     "thema": "Teenager sind mit sich beschäftigt: Individualität, Integrität, Respekt, Autonomie"
+    },
+    {
+     "podcast": "gfk",
      "nr": 222,
      "titel": "Pubertät verstehen: Warum die Teenagerzeit das große Finale deiner Elternschaft ist",
      "datum": "2026-07-06",
      "minute": "14:37",
      "thema": "Negative Glaubenssätze über die Pubertät auflösen"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 137,
-     "titel": "Mediennutzung bei Kindern: Wie du dein Teenager-Kind entspannt in die Eigenverantwortung begleitest",
-     "datum": "2024-11-25",
-     "minute": "18:56",
-     "thema": "Der Dreiklang der lila Liebe: Autonomie, Kooperation, Zuverlässigkeit"
     },
     {
      "podcast": "gfk",
