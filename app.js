@@ -1195,7 +1195,7 @@
     document.body.classList.toggle("unterseite", unter);
     $("#nav-back").hidden = !unter;
     $("#nav-back-text").textContent = m ? "Podcasts" : "Zurück";
-    $("#nav-titel").textContent = m && W.podcasts[decodeURIComponent(m[1])] ? kurzName(decodeURIComponent(m[1])) : "";
+    $("#nav-titel").textContent = m && W.podcasts[decodeURIComponent(m[1])] ? kurzName(decodeURIComponent(m[1])) : h === "#/profil" ? "Profil" : "";
     // Seitenwechsel: tiefer = von rechts herein, zurück = von links
     if (vorher == null) return;
     var r = tiefe(h) - tiefe(vorher), klasse = r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
@@ -1219,6 +1219,7 @@
     if (h === "#/podcasts") return zeigePodcasts();
     if ((m = /^#\/podcast\/(.+)$/.exec(h))) return zeigePodcast(decodeURIComponent(m[1]));
     if (h === "#/notfall") return zeigeNotfall();
+    if (h === "#/profil") return zeigeProfil();
     if (h === "#/check") return zeigeCheck();
     if ((m = /^#\/soforthilfe\/(.+)$/.exec(h))) return zeigeSoforthilfe(decodeURIComponent(m[1]));
     kamVonListe = false;
@@ -1502,6 +1503,104 @@
     try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
   });
 
+  /* ---------- Farbschema: hell, dunkel oder automatisch wie das Gerät ---------- */
+  var DUNKEL = matchMedia("(prefers-color-scheme: dark)");
+  function themaModus() { try { return localStorage.getItem("theme") || "auto"; } catch (e) { return "auto"; } }
+  function setzeThema(m) {
+    try { if (m === "auto") localStorage.removeItem("theme"); else localStorage.setItem("theme", m); } catch (e) {}
+    document.documentElement.dataset.theme = m === "auto" ? (DUNKEL.matches ? "dark" : "light") : m;
+    document.querySelectorAll("[data-thema]").forEach(function (b) { b.setAttribute("aria-checked", b.dataset.thema === m ? "true" : "false"); });
+  }
+  if (DUNKEL.addEventListener) DUNKEL.addEventListener("change", function () { if (themaModus() === "auto") setzeThema("auto"); });
+  var SONNE = '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
+  var MOND = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>';
+  var AUTO = '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M12 7v10" /><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor"/></svg>';
+  var THEMEN = [["light", "Hell", SONNE], ["dark", "Dunkel", MOND], ["auto", "Automatisch", AUTO]];
+  function themaWahl() {
+    var m = themaModus();
+    return '<div class="segment" role="radiogroup" aria-label="Farbschema">' + THEMEN.map(function (t) {
+      return '<button type="button" role="radio" aria-checked="' + (m === t[0]) + '" data-thema="' + t[0] + '">' + t[2] + "<span>" + t[1] + "</span></button>";
+    }).join("") + "</div>";
+  }
+  function themaKarten() {
+    var m = themaModus();
+    return '<div class="thema-karten" role="radiogroup" aria-label="Farbschema">' + THEMEN.map(function (t) {
+      return '<button type="button" class="thema-karte thema-' + t[0] + '" role="radio" aria-checked="' + (m === t[0]) + '" data-thema="' + t[0] + '">' +
+        '<span class="thema-vorschau" aria-hidden="true"><i></i><i></i><i></i></span><span class="thema-name">' + t[2] + t[1] + "</span></button>";
+    }).join("") + "</div>";
+  }
+  function schriftWahl() {
+    return '<div class="segment schrift-wahl" role="radiogroup" aria-label="Schriftgröße">' + ["normal", "größer", "am größten"].map(function (n, i) {
+      return '<button type="button" role="radio" aria-label="Schrift ' + n + '" aria-checked="' + (stufe === i) + '" data-schrift="' + i + '"><span style="font-size:' + (14 + i * 4) + 'px">A</span></button>';
+    }).join("") + "</div>";
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-thema]");
+    if (t) { setzeThema(t.dataset.thema); return; }
+    if ((t = e.target.closest("[data-schrift]"))) {
+      stufe = Number(t.dataset.schrift); schreib("schrift", stufe); schriftSetzen();
+      document.querySelectorAll("[data-schrift]").forEach(function (b) { b.setAttribute("aria-checked", Number(b.dataset.schrift) === stufe ? "true" : "false"); });
+    }
+  });
+
+  /* ---------- Profil: Übersicht wie ein Konto ---------- */
+  function zeigeProfil() {
+    document.body.classList.add("compact");
+    $("#search-area").hidden = true;
+    setzeNav("");
+    var name = profilName(), ks = kinderProfil();
+    var kinder = ks.filter(function (k) { return k.name || k.geb || k.alter; }).map(function (k, i) {
+      var mon = kindMonate(k);
+      return (k.name || "Kind " + (i + 1)) + (mon != null ? ", " + alterText(mon, true) : k.alter ? ", " + W.alter[k.alter] : "");
+    }).join(" · ") || (kindalter ? "Kind: " + W.alter[kindalter] : "Noch kein Kind eingetragen");
+    var erl = lies("erledigt", {}), tipps = 0;
+    Object.keys(erl).forEach(function (id) { tipps += (erl[id] || []).length; });
+    var pfeil = '<svg class="konto-pfeil" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>';
+    function zeile(icon, titel, sub, attr, extra) {
+      var tag = /^href=/.test(attr) ? "a" : "button";
+      return "<li><" + tag + (tag === "button" ? ' type="button"' : "") + ' class="konto-zeile' + (extra || "") + '" ' + attr + '><span class="konto-icon" aria-hidden="true"><svg viewBox="0 0 24 24">' + icon + "</svg></span>" +
+        '<span class="konto-text"><strong>' + titel + "</strong>" + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" + pfeil + "</" + tag + "></li>";
+    }
+    view.innerHTML =
+      '<div class="konto-kopf"><span class="konto-bild" aria-hidden="true">' + (name ? esc(name.charAt(0).toUpperCase()) : '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/></svg>') + "</span>" +
+      "<div><h1>" + (name ? esc(name) : "Dein Profil") + "</h1><p>" + esc(kinder) + "</p></div></div>" +
+
+      '<h2 class="section-title">Darstellung</h2><div class="konto-karte">' +
+      '<div class="konto-einstellung"><span>Farbschema</span>' + themaWahl() + "</div>" +
+      '<div class="konto-einstellung"><span>Schriftgröße</span>' + schriftWahl() + "</div></div>" +
+
+      '<h2 class="section-title">Dein Eli</h2><ul class="konto-liste">' +
+      zeile('<circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/>', name || ks.length ? "Name und Kinder" : "Profil anlegen", name || ks.length ? kinder : "Für passende Themen auf der Startseite", 'data-konto="bearbeiten"') +
+      zeile('<path d="M6 4h12v17l-6-4-6 4z"/>', "Merkliste", favoriten.length + " gemerkt" + (tipps ? " · " + tipps + (tipps === 1 ? " Tipp" : " Tipps") + " ausprobiert" : ""), 'href="#/favoriten"') +
+      zeile('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>', "Notfall-Nummern", "Notruf, Giftinformation, Elterntelefon", 'href="#/notfall"') +
+      zeile('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>', "Über Eli", "Was Eli ist und woher das Wissen kommt", 'data-konto="ueber"') +
+      zeile('<path d="M12 3v12M8 7l4-4 4 4M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>', "Eli weitersagen", "An andere Eltern schicken", "data-share-app") +
+      "</ul>" +
+
+      '<h2 class="section-title">Daten und Rechtliches</h2><ul class="konto-liste">' +
+      zeile('<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', "Suchverlauf löschen", letzteSuchen.length ? letzteSuchen.length + " Suchen gespeichert" : "Nichts gespeichert", 'data-konto="suchen-weg"') +
+      zeile('<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>', "Profil löschen", "Name und Kinder von diesem Gerät entfernen", 'data-konto="loeschen"', " konto-warn") +
+      zeile('<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/>', "Datenschutz", "", 'href="datenschutz.html"') +
+      zeile('<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/>', "Impressum", "", 'href="impressum.html"') +
+      '</ul><p class="muted konto-fuss">Profil, Merkliste und Verlauf bleiben nur auf diesem Gerät. Kein Konto, kein Tracking.</p>';
+    window.scrollTo(0, 0);
+    document.title = "Profil · Eli";
+  }
+  view.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-konto]");
+    if (!t) return;
+    var a = t.dataset.konto;
+    if (a === "bearbeiten") wkOeffne("profil");
+    else if (a === "ueber") wkOeffne("info");
+    else if (a === "suchen-weg") { letzteSuchen = []; schreib("suchen", []); toast("Suchverlauf gelöscht"); zeigeProfil(); }
+    else if (a === "loeschen") {
+      if (!confirm("Profil wirklich löschen? Name und Alter werden von diesem Gerät entfernt. Deine Merkliste bleibt.")) return;
+      profil = {}; kindalter = "";
+      try { localStorage.removeItem("profil"); localStorage.removeItem("kindalter"); } catch (x) {}
+      toast("Profil gelöscht"); zeigeProfil();
+    }
+  });
+
   /* ---------- Schriftgröße ---------- */
   var STUFEN = [1, 1.15, 1.3], stufe = Number(lies("schrift", 0)) || 0;
   if (stufe < 0 || stufe >= STUFEN.length) stufe = 0;
@@ -1531,7 +1630,7 @@
     return profilName() ? '<p class="gruss">' + eliLogo("gruss-eli") + '<span>Hallo <span class="gruss-name">' + esc(profilName()) + "</span>!</span></p>" : "";
   }
   var wk = $("#wk"), wkBox = $("#wk-box"), wkFokusZurueck = null;
-  var wkPflicht = false;
+  var wkPflicht = false, wkEinrichtung = false;
   function wkInfo(startSeite) {
     var hatProfil = profilName() || kindalter || kinderProfil().length;
     wkBox.innerHTML =
@@ -1552,9 +1651,11 @@
       '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Mediziner. Im Notfall hilft die Notfall-Seite.</p>' +
       '<p style="--i:1">Die Suche läuft nur auf deinem Gerät, ohne KI. Beim Zusammenfassen haben wir KI als Werkzeug genutzt.</p>' +
       '<p style="--i:2">Profil und Merkliste bleiben bei dir. Etwa alle zwei Wochen kommen neue Folgen dazu.</p></div>' +
-      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="profil">' + (hatProfil ? "Profil ansehen" : "Profil anlegen") + '</button>' +
-      '<button type="button" class="wk-sek" data-wk="zu">Los geht\'s</button></div>' +
-      '<label class="wk-check"><input type="checkbox" id="wk-nie"' + (lies("willkommen_aus", false) || !lies("willkommen_gesehen", false) ? " checked" : "") + '> Dieses Fenster nicht mehr von selbst zeigen</label></section></div>' +
+      (wkEinrichtung
+        ? '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="profil">Weiter: Profil anlegen</button>' +
+          '<button type="button" class="wk-sek" data-wk="darstellung">Überspringen</button></div>'
+        : '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="zu">Alles klar</button></div>') +
+      "</section></div>" +
       '<div class="wk-punkte" aria-hidden="true"><span class="an"></span><span></span></div>';
     var sl = $("#wk-slides"), s2 = $("#wk-s2"), pk = wkBox.querySelectorAll(".wk-punkte span");
     function zeigt() {
@@ -1599,22 +1700,29 @@
           '<p class="wk-alter-info" data-wk-kinfo="' + i + '">' + esc(wkAlterInfo(c)) + "</p></div>";
       }).join("") +
       (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres Kind hinzufügen</button>' : "") +
-      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="speichern">Speichern</button>' +
-      '<button type="button" class="wk-sek" data-wk="info">Zurück</button></div>' +
-      '<div class="wk-darstellung"><span class="wk-feld">Darstellung</span><div class="wk-aktionen">' +
-      '<button type="button" class="wk-sek" data-wk="schrift">Schrift: ' + ["normal", "größer", "am größten"][stufe] + "</button>" +
-      '<button type="button" class="wk-sek" data-wk="farbe">Hell / Dunkel</button></div></div>' +
-      (profilName() || kindalter || kinderProfil().length ? '<button type="button" class="wk-loeschen" data-wk="loeschen">Profil löschen</button>' : "");
+      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="speichern">' + (wkEinrichtung ? "Weiter" : "Speichern") + "</button>" +
+      (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="info">Zurück</button>' : '<button type="button" class="wk-sek" data-wk="zu">Abbrechen</button>') + "</div>" +
+      (wkEinrichtung ? '<div class="wk-punkte" aria-hidden="true"><span></span><span class="an"></span><span></span></div>' : "");
+  }
+  // Letzter Schritt der Einrichtung: Hell, Dunkel oder automatisch
+  function wkDarstellung() {
+    wkBox.innerHTML = eliLogo("wk-eulen", true) +
+      '<h2 id="wk-titel">Wie soll Eli aussehen?</h2>' +
+      "<p>Hell, dunkel oder automatisch wie dein Handy. Das kannst du später jederzeit im Profil ändern.</p>" +
+      themaKarten() +
+      '<span class="wk-feld">Schriftgröße</span>' + schriftWahl() +
+      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="fertig">Fertig</button></div>' +
+      '<div class="wk-punkte" aria-hidden="true"><span></span><span></span><span class="an"></span></div>';
   }
   function wkOeffne(seite, pflicht) {
     wkFokusZurueck = document.activeElement;
-    wkPflicht = !!pflicht;
+    wkPflicht = !!pflicht; wkEinrichtung = !!pflicht;
     (seite === "profil" ? wkProfil : wkInfo)();
     wk.hidden = false; document.body.classList.add("sheet-open");
     wkBox.focus();
   }
   function wkSchliessen() {
-    wkPflicht = false;
+    wkPflicht = false; wkEinrichtung = false;
     var nie = $("#wk-nie");
     if (nie) schreib("willkommen_aus", nie.checked);
     else if (!lies("willkommen_gesehen", false)) schreib("willkommen_aus", true); // Profil gespeichert: kein erneutes Pop-up
@@ -1622,7 +1730,10 @@
     wk.hidden = true; document.body.classList.remove("sheet-open");
     if (wkFokusZurueck && wkFokusZurueck.focus) wkFokusZurueck.focus();
   }
-  function wkNeuZeichnen() { if (!document.body.classList.contains("im-artikel") && /^(#\/)?$/.test(location.hash)) zeigeListe(); }
+  function wkNeuZeichnen() {
+    if (location.hash === "#/profil") return zeigeProfil();
+    if (!document.body.classList.contains("im-artikel") && /^(#\/)?$/.test(location.hash)) zeigeListe();
+  }
   wk.addEventListener("input", function (e) {
     var t = e.target.closest("[data-wk-kgeb]"); if (!t) return;
     var i = Number(t.dataset.wkKgeb); wkKinder[i].geb = monateAus(t.value) != null ? t.value : "";
@@ -1647,7 +1758,9 @@
     else if (a === "schrift") { $("#size-btn").click(); t.textContent = "Schrift: " + ["normal", "größer", "am größten"][stufe]; }
     else if (a === "farbe") $("#theme-btn").click();
     else if (a === "weiter") { var sl2 = $("#wk-slides"); $("#wk-s2").removeAttribute("inert"); $("#wk-s2").classList.add("wk-los"); sl2.scrollTo({ left: sl2.clientWidth, behavior: "smooth" }); setTimeout(function () { var b = $("#wk-s2 button"); if (b) b.focus({ preventScroll: true }); }, 350); }
-    else if (a === "profil") { wkPflicht = false; wkProfil(); }
+    else if (a === "profil") { if (!wkEinrichtung) wkPflicht = false; wkProfil(); }
+    else if (a === "darstellung") wkDarstellung();
+    else if (a === "fertig") { schreib("einrichtung", true); wkSchliessen(); wkNeuZeichnen(); toast(profilName() ? "Schön, dass du da bist, " + profilName() + "!" : "Schön, dass du da bist!"); }
     else if (a === "kind-plus") { wkLies(); wkKinder.push({ name: "", alter: "" }); wkProfil(false); var ns = wkBox.querySelectorAll("[data-wk-kname]"); if (ns.length) ns[ns.length - 1].focus(); }
     else if (a === "info") wkInfo(2);
     else if (a === "speichern") {
@@ -1659,6 +1772,7 @@
       var akt = Math.min(profil.aktiv || 0, Math.max(0, ks.length - 1));
       profil = { name: wkNameVal.trim().slice(0, 30), kinder: ks, aktiv: akt };
       kindalter = ks.length ? ks[akt].alter : ""; schreib("profil", profil); schreib("kindalter", kindalter);
+      if (wkEinrichtung) { wkDarstellung(); return; }
       wkSchliessen(); wkNeuZeichnen();
       toast(profilName() ? "Gespeichert, " + profilName() + "!" : "Gespeichert");
     } else if (a === "loeschen") {
@@ -1678,7 +1792,7 @@
       else if (!e.shiftKey && document.activeElement === letzt) { e.preventDefault(); erst.focus(); }
     }
   });
-  $("#profil-btn").addEventListener("click", function () { wkOeffne(profilName() || kindalter || kinderProfil().length ? "profil" : "info"); });
+  $("#profil-btn").addEventListener("click", function () { if (location.hash !== "#/profil") gehe("#/profil"); });
   // „Über die App“ in der Fußzeile und im Profil bleibt über das Profil erreichbar
   if (!lies("willkommen_aus", false)) setTimeout(function () { if (wk.hidden) wkOeffne("info", true); }, 500);
 

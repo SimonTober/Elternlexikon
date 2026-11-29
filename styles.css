@@ -1229,3 +1229,57 @@ body.titel-zeigen .nav-titel { opacity: 1; }
 body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .pod-text strong { display: block; margin-bottom: 4px; color: var(--text); font: 600 15px/1.3 var(--sans); }
 .pod-text p { margin: 0; }
+
+/* ---------- Auswahl-Leiste (Farbschema, Schriftgröße) ---------- */
+.segment { display: flex; gap: 4px; padding: 4px; border-radius: 16px; background: var(--surface-2); }
+.segment button { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 8px; border: 0; border-radius: 12px;
+  background: none; color: var(--muted); font: 600 14px/1 var(--sans); cursor: pointer; }
+.segment button svg { width: 18px; height: 18px; }
+.segment button[aria-checked="true"] { background: var(--surface); color: var(--accent); box-shadow: 0 1px 2px rgba(0, 0, 0, .08), 0 4px 12px rgba(50, 40, 100, .10); }
+.schrift-wahl button span { font-family: var(--serif); font-weight: 700; line-height: 1; }
+
+/* ---------- Einrichtung: Farbschema als Karten ---------- */
+.thema-karten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+.thema-karte { display: grid; gap: 8px; padding: 8px 8px 10px; border: 2px solid transparent; border-radius: 18px; background: var(--surface-2); cursor: pointer; color: var(--text); font: inherit; }
+.thema-karte[aria-checked="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.thema-vorschau { display: grid; gap: 4px; align-content: start; height: 74px; padding: 8px; border-radius: 12px; background: #f5f3fa; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06); }
+.thema-vorschau i { display: block; height: 8px; border-radius: 4px; background: #dcd7ee; }
+.thema-vorschau i:first-child { width: 60%; height: 10px; background: #5a49b0; }
+.thema-vorschau i:last-child { width: 80%; }
+.thema-dark .thema-vorschau { background: #16141f; }
+.thema-dark .thema-vorschau i { background: #38334b; }
+.thema-dark .thema-vorschau i:first-child { background: #aa9cf2; }
+.thema-auto .thema-vorschau { background: linear-gradient(135deg, #f5f3fa 50%, #16141f 50%); }
+.thema-name { display: inline-flex; align-items: center; justify-content: center; gap: 4px; font: 600 13.5px/1.2 var(--sans); }
+.thema-name svg { width: 16px; height: 16px; flex: none; }
+
+/* ---------- Profil-Seite ---------- */
+.konto-kopf { display: flex; align-items: center; gap: 16px; margin: 20px 0 4px; }
+.konto-bild { flex: none; width: 68px; height: 68px; border-radius: 50%; display: grid; place-items: center; color: var(--accent-ink);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 70%, #fff), var(--accent)); font: 700 30px/1 var(--serif); box-shadow: var(--card-shadow); }
+.konto-bild svg { width: 32px; height: 32px; stroke-width: 2; }
+.konto-kopf h1 { font: 700 28px/1.15 var(--serif); margin: 0; }
+.konto-kopf p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+.konto-karte { display: grid; gap: 14px; padding: 16px; border-radius: 22px; background: var(--surface); box-shadow: var(--card-shadow); }
+.konto-einstellung { display: grid; gap: 8px; }
+.konto-einstellung > span { font-weight: 600; font-size: 15px; }
+.konto-liste { list-style: none; margin: 0; padding: 4px 0; border-radius: 22px; background: var(--surface); box-shadow: var(--card-shadow); overflow: hidden; }
+.konto-liste li + li .konto-zeile { border-top: 1px solid var(--line); }
+.konto-zeile { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 60px; padding: 10px 16px; border: 0; background: none;
+  color: var(--text); font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.konto-liste li + li { margin: 0 0 0 0; }
+.konto-icon { flex: none; width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+.konto-icon svg { width: 20px; height: 20px; }
+.konto-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.konto-text strong { font-weight: 600; font-size: 16px; }
+.konto-text small { color: var(--muted); font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.konto-pfeil { width: 18px; height: 18px; color: var(--muted); flex: none; }
+.konto-warn .konto-icon { background: var(--warm-soft); color: var(--warm); }
+.konto-warn strong { color: var(--warm); }
+.konto-zeile:active { background: var(--surface-2); }
+.konto-fuss { font-size: 13.5px; margin: 14px 4px 0; }
+.wk-box .thema-karten { margin-top: 10px; }
+.wk-box .schrift-wahl { margin: 6px 0 14px; }
+.thema-karte { min-width: 0; }
+.thema-name { flex-direction: column; gap: 4px; font-size: 13px; }
+.thema-name svg { width: 18px; height: 18px; }
