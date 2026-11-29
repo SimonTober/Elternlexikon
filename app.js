@@ -116,6 +116,14 @@
   // Cover der Podcasts (liegen in cover/, gehören den jeweiligen Podcasts)
   var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 } };
   var TEMPOS = [1, 1.25, 1.5, 2];
+  var gehoert = lies("gehoert", {});
+  function istGehoert(k) { return !!gehoert[k]; }
+  // Erschienen in den letzten 7 Tagen
+  function istNeu(d) { return !!d && (Date.now() - new Date(d + "T12:00:00").getTime()) < 7.5 * 864e5; }
+  function wannText(d) {
+    var tage = Math.round((new Date(new Date().toDateString()) - new Date(d + "T00:00:00")) / 864e5);
+    return tage <= 0 ? "Heute" : tage === 1 ? "Gestern" : "Vor " + tage + " Tagen";
+  }
   var player = {
     el: null, audio: null, aktuell: null, queue: [], qi: -1, info: null, tempo: Number(lies("tempo", 1)) || 1,
     init: function () {
@@ -142,7 +150,12 @@
       fseek.addEventListener("input", function () { fziehen = true; self.fzieht = true; $("#fp-time").textContent = zeit(fseek.value / 1000 * a.duration); });
       fseek.addEventListener("change", function () { if (isFinite(a.duration)) a.currentTime = fseek.value / 1000 * a.duration; fziehen = false; self.fzieht = false; });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("#fullplayer").hidden) self.schliesseVoll(); });
-      a.addEventListener("ended", function () { self.weiter(); });
+      a.addEventListener("ended", function () {
+        self.alsGehoert(true);
+        if (self.timerMinuten === "ende") { self.timerSetzen(0); toast("Folge zu Ende. Gute Nacht!"); return; }
+        self.weiter();
+      });
+      $("#fp-gehoert").addEventListener("click", function () { self.alsGehoert(!istGehoert(self.folgeKey())); });
       a.addEventListener("ratechange", function () { self.positionState(); });
       a.addEventListener("seeked", function () { self.positionState(); });
       $("#pl-toggle").addEventListener("click", function () { a.paused ? a.play().catch(function () {}) : a.pause(); });
@@ -185,7 +198,7 @@
     // Schlaf-Timer: pausiert nach der gewählten Zeit (Lautstärke wird zuletzt ausgeblendet)
     timerMinuten: 0, timerEnde: 0, timerHandle: null,
     timerWeiter: function () {
-      var stufen = [0, 15, 30, 45, 60], i = (stufen.indexOf(this.timerMinuten) + 1) % stufen.length;
+      var stufen = [0, 15, 30, 45, 60, "ende"], i = (stufen.indexOf(this.timerMinuten) + 1) % stufen.length;
       this.timerSetzen(stufen[i]);
     },
     timerSetzen: function (min) {
@@ -193,7 +206,7 @@
       if (this.timerHandle) { clearInterval(this.timerHandle); this.timerHandle = null; }
       this.audio.volume = 1;
       this.timerMinuten = min;
-      if (min) {
+      if (min && min !== "ende") {
         this.timerEnde = Date.now() + min * 60000;
         this.timerHandle = setInterval(function () { self.timerTick(); }, 1000);
       }
@@ -213,6 +226,7 @@
       var b = $("#fp-timer");
       if (!b) return;
       if (!this.timerMinuten) { b.textContent = "Timer aus"; b.classList.remove("aktiv"); return; }
+      if (this.timerMinuten === "ende") { b.textContent = "Stopp nach dieser Folge"; b.classList.add("aktiv"); return; }
       var rest = Math.max(0, Math.ceil((this.timerEnde - Date.now()) / 60000));
       b.textContent = "Timer " + rest + " Min."; b.classList.add("aktiv");
     },
@@ -221,8 +235,24 @@
       var a = this.audio;
       if (!this.aktuell || !isFinite(a.duration) || a.duration < 60 || a.currentTime < 5) return;
       var teile = this.aktuell.split("|");
-      if (a.duration - a.currentTime < 30) { schreib("zuletzt", null); return; }
+      if (a.duration - a.currentTime < 30) { schreib("zuletzt", null); this.alsGehoert(true); return; }
       schreib("zuletzt", { p: teile[0], n: teile[1], pos: Math.floor(a.currentTime), dur: Math.floor(a.duration) });
+    },
+    folgeKey: function () { return this.aktuell ? this.aktuell.split("|").slice(0, 2).join("|") : ""; },
+    // Folge als gehört (oder wieder ungehört) markieren, ändert die Häkchen überall
+    alsGehoert: function (an) {
+      var k = this.folgeKey();
+      if (!k || istGehoert(k) === an) return;
+      if (an) gehoert[k] = Date.now(); else delete gehoert[k];
+      schreib("gehoert", gehoert);
+      this.gehoertAnzeige();
+      document.querySelectorAll('[data-folge="' + k + '"]').forEach(function (b) {
+        var z = b.closest(".folge-zeile, .neu-karte"); if (z) z.classList.toggle("gehoert", an);
+      });
+    },
+    gehoertAnzeige: function () {
+      var b = $("#fp-gehoert"), an = istGehoert(this.folgeKey());
+      b.textContent = an ? "✓ Gehört" : "Als gehört markieren"; b.classList.toggle("aktiv", an); b.setAttribute("aria-pressed", an);
     },
     // Fortschrittsbalken auf dem Sperrbildschirm
     positionState: function () {
@@ -284,6 +314,7 @@
       $("#fp-sub").textContent = kurzName(podcast) + " · Folge " + nr + (f.d ? " · " + datumDe(f.d) : "");
       var art = $("#fp-art"); art.className = "fp-art pod-" + podcast; $("#fp-mark").textContent = MONOGRAMM[podcast] || "♪";
       if (COVER[podcast]) { art.classList.add("hat-cover"); art.style.backgroundImage = 'url("' + COVER[podcast].src + '")'; } else { art.style.backgroundImage = ""; }
+      this.gehoertAnzeige();
       var link = $("#fp-link"), w = sicherUrl(f.w); link.hidden = !w; if (w) link.href = w;
       $("#fp-heading").textContent = this.qi >= 0 ? "Wiedergabeliste · " + (this.qi + 1) + " von " + this.queue.length : "Es läuft";
       var q = $("#fp-queue"), next = this.qi >= 0 ? this.queue.slice(this.qi + 1, this.qi + 6) : [];
@@ -692,6 +723,18 @@
     }
     return karten ? '<h2 class="section-title">Weitermachen</h2><div class="weiter-reihe">' + karten + "</div>" : "";
   }
+  // Neu erschienene, noch nicht gehörte Folgen ganz oben zeigen
+  function neuErschienen() {
+    var neu = folgenListe("alle", true).filter(function (x) { return istNeu(x.d) && !istGehoert(x.p + "|" + x.n); }).slice(0, 6);
+    if (!neu.length) return "";
+    return '<h2 class="section-title">Neu erschienen</h2><div class="weiter-reihe neu-reihe">' + neu.map(function (x) {
+      var f = FOLGEN[x.p][x.n];
+      return '<button type="button" class="weiter-karte neu-karte" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Neue Folge abspielen: ' + esc(f.t) + '">' +
+        '<span class="neu-cover">' + (COVER[x.p] ? '<img src="' + COVER[x.p].src + '" alt="" width="72" height="72">' : "") + '<span class="neu-play">' + PLAY_SVG + "</span></span>" +
+        '<span class="weiter-text"><small><span class="neu-marke">Neu</span>' + esc(kurzName(x.p)) + "</small><strong>" + esc(f.t) + "</strong><small>" +
+        esc(wannText(f.d)) + (f.l ? " · " + Math.max(1, Math.round(sekunden(f.l) / 60)) + " Min." : "") + "</small></span></button>";
+    }).join("") + "</div>";
+  }
   // Impuls für heute: jeden Tag ein anderes Thema, passend zum Alter des Kindes
   function impulsHeute() {
     var liste = KERN.map(function (id) { return NACH_ID[id]; }).filter(function (a) { return a && (a.tipps || []).length && !a.medizinisch; });
@@ -708,7 +751,7 @@
     return '<a class="impuls" href="#/artikel/' + encodeURIComponent(a.id) + '"><small>Impuls für heute</small><strong>' + esc(a.titel) + "</strong><span>" + esc(tipp) + "</span></a>";
   }
   function zeigeStart() {
-    var html = startKopf() + installHinweis() + weitermachen();
+    var neuKarten = neuErschienen(), html = startKopf() + installHinweis() + weitermachen() + neuKarten;
     var altersBlock = '<h2 class="section-title">' + (kindalter ? (profilName() ? "Für dich: Das ist jetzt dran" : "Das ist jetzt dran") : "Wie alt ist dein Kind?") + "</h2>" +
       kinderWahl() +
       (kinderMitAlter()
@@ -747,7 +790,7 @@
     html += sos + deine + altersBlock + impulsHeute();
 
     var neu = folgenListe("alle", true).slice(0, 3);
-    if (neu.length) {
+    if (neu.length && !neuKarten) {
       html += '<h2 class="section-title">Neu im Podcast</h2><ol class="folgen-liste start-folgen">' + neu.map(folgeZeileHtml).join("") + "</ol>" +
         '<a class="alle-btn start-alle-folgen" href="#/podcasts">Alle Podcasts und Folgen</a>';
     }
@@ -930,9 +973,9 @@
   var PLAY_SVG = '<svg class="i-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>' +
     '<svg class="i-pause" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z" fill="currentColor" stroke="none"/></svg>';
   function folgeZeileHtml(x) {
-    var f = FOLGEN[x.p][x.n];
-    return '<li class="folge-zeile pod-' + esc(x.p) + '"><button type="button" class="fz-play" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Folge abspielen: ' + esc(f.t) + '">' + PLAY_SVG + "</button>" +
-      '<div class="fz-body"><div class="fz-t">' + esc(f.t) + '</div><div class="fz-m">' + esc(kurzName(x.p)) + " · Folge " + esc(x.n) +
+    var f = FOLGEN[x.p][x.n], k = x.p + "|" + x.n, gh = istGehoert(k);
+    return '<li class="folge-zeile pod-' + esc(x.p) + (gh ? " gehoert" : "") + '"><button type="button" class="fz-play" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Folge abspielen: ' + esc(f.t) + '">' + PLAY_SVG + "</button>" +
+      '<div class="fz-body"><div class="fz-t">' + (!gh && istNeu(f.d) ? '<span class="neu-marke">Neu</span>' : "") + esc(f.t) + '</div><div class="fz-m"><span class="gehoert-marke">✓ Gehört · </span>' + esc(kurzName(x.p)) + " · Folge " + esc(x.n) +
       (f.d ? " · " + datumDe(f.d) : "") + (f.l ? " · " + esc(f.l.replace(/^0:/, "")) : "") + "</div></div></li>";
   }
   function rendereFolgen() {
