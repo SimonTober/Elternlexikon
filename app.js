@@ -1637,7 +1637,7 @@
       (wkPflicht ? "" : '<button type="button" class="icon-btn wk-x" data-wk="zu" aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') +
       '<div class="wk-slides" id="wk-slides">' +
       '<section class="wk-slide wk-los" aria-label="Seite 1 von 2">' +
-      eliLogo("wk-eulen", true) +
+      eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
       '<p style="--i:0"><strong id="wk-titel">Hallo, schön, dass du da bist!</strong> Ich bin Eli, dein Elternlexikon.</p>' +
       '<p style="--i:1">Ich sammle das Wissen aus ausgewählten Eltern-Podcasts und sortiere es nach Themen, vom Baby bis ins Grundschulalter.</p>' +
@@ -1646,7 +1646,7 @@
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="weiter">Weiter</button></div>' +
       '<p class="wk-tipp">Wisch nach links oder tipp auf „Weiter“.</p></section>' +
       '<section class="wk-slide" id="wk-s2" aria-label="Seite 2 von 2" inert>' +
-      eliLogo("wk-eulen", true) +
+      eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
       '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Mediziner. Im Notfall hilft die Notfall-Seite.</p>' +
       '<p style="--i:1">Die Suche läuft nur auf deinem Gerät, ohne KI. Beim Zusammenfassen haben wir KI als Werkzeug genutzt.</p>' +
@@ -1706,7 +1706,7 @@
   }
   // Letzter Schritt der Einrichtung: Hell, Dunkel oder automatisch
   function wkDarstellung() {
-    wkBox.innerHTML = eliLogo("wk-eulen", true) +
+    wkBox.innerHTML = eliLogo("wk-eulen") +
       '<h2 id="wk-titel">Wie soll Eli aussehen?</h2>' +
       "<p>Hell, dunkel oder automatisch wie dein Handy. Das kannst du später jederzeit im Profil ändern.</p>" +
       themaKarten() +
