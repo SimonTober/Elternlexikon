@@ -1398,3 +1398,22 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .wk-kind input[type="month"] { height: 48px; line-height: 46px; padding-top: 0; padding-bottom: 0; }
 .wk-kind input[type="month"]::-webkit-date-and-time-value { text-align: left; margin: 0; line-height: 46px; min-height: 46px; }
 .wk-kind input[type="month"]::-webkit-datetime-edit { padding: 0; line-height: 46px; }
+
+/* ---------- Themen: Hinweis und A–Z wie im Adressbuch ---------- */
+.themen-az-oben { margin: 0 0 14px; }
+.themen-hinweis { margin: 0 0 14px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.themen-zahl { white-space: nowrap; }
+.az-gruppe { margin: 0 34px 0 0; }
+.az-kopf { position: sticky; top: var(--az-oben, 64px); z-index: 2; margin: 0 -34px 0 0; padding: 6px 2px; font: 700 15px/1.2 var(--sans); color: var(--accent); background: var(--bg); }
+.az-liste { list-style: none; margin: 0 0 10px; padding: 0; border-radius: 18px; background: var(--surface); box-shadow: var(--card-shadow); overflow: hidden; }
+.az-liste li + li a { border-top: 1px solid var(--line); }
+.az-liste a { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 14px 10px 16px; color: var(--text); text-decoration: none; font-size: 16px; line-height: 1.3; }
+.az-liste a span { flex: 1; }
+.az-liste svg { flex: none; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 2; }
+.az-index { position: fixed; right: 2px; top: 50%; transform: translateY(-50%); z-index: 6; display: flex; flex-direction: column; align-items: center; padding: 6px 0; touch-action: none; user-select: none; -webkit-user-select: none; }
+.az-index button { display: block; width: 28px; padding: 1px 0; border: 0; background: none; color: var(--accent); font: 700 11.5px/1.25 var(--sans); cursor: pointer; border-radius: 8px; }
+.az-index button.an { background: var(--accent); color: var(--accent-ink); }
+.az-blase { position: fixed; right: 64px; top: 50%; transform: translateY(-50%); width: 64px; height: 64px; border-radius: 20px; display: none; place-items: center; background: var(--accent); color: var(--accent-ink); font: 700 30px/1 var(--sans); box-shadow: 0 10px 30px rgba(40, 20, 120, .3); }
+.az-index.zieht .az-blase { display: grid; }
+@media (min-width: 900px) { .az-index { right: max(12px, calc(50vw - 420px)); } }
+.themen-anzahl { display: block; margin-top: 4px; font: 600 13px/1.2 var(--sans); font-style: normal; color: var(--accent); }

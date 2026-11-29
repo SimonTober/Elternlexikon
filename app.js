@@ -1012,24 +1012,70 @@
     view.innerHTML = '<h1 class="gross-titel">Themen</h1>' +
       '<p class="gross-sub">Alles, was Eli aus den Podcasts gesammelt hat, sortiert nach Bereichen: vom Schlaf über Wutanfälle bis zur Kita. ' +
       "Jedes Thema erklärt kurz, was hilft, gibt Tipps zum Ausprobieren und zeigt die Stelle in der Folge zum Nachhören.</p>" +
+      '<a class="themen-az themen-az-oben" href="#/themen/a-z"><strong>Alle ' + W.artikel.length + " Themen von A bis Z</strong><span>Die komplette Liste, alphabetisch</span></a>" +
+      '<p class="themen-hinweis">Viele Themen passen in mehrere Bereiche, zum Beispiel „Wutanfall“ zu Gefühle und zu Grenzen. Sie stehen dann in jedem passenden Bereich.</p>' +
       '<ul class="themen-liste">' + Object.keys(W.bereiche).map(function (k) {
         var n = zaehleImBereich(k);
         return '<li><a class="themen-karte" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) +
-          '<span class="themen-text"><strong>' + esc(W.bereiche[k]) + "</strong><small>" + esc(BEREICH_TEXT[k] || "") + "</small></span>" +
-          '<span class="themen-zahl">' + n + "</span></a></li>";
+          '<span class="themen-text"><strong>' + esc(W.bereiche[k]) + "</strong><small>" + esc(BEREICH_TEXT[k] || "") + "</small><em class=\"themen-anzahl\">" + n + " Themen</em></span></a></li>";
       }).join("") + "</ul>" +
       '<a class="themen-az" href="#/themen/a-z"><strong>Alle ' + W.artikel.length + " Themen von A bis Z</strong><span>Die komplette Liste zum Durchblättern</span></a>";
     window.scrollTo(0, 0);
     document.title = "Themen · Eli";
   }
+  // A bis Z wie im iPhone-Adressbuch: Abschnitte je Buchstabe, Leiste rechts zum Springen
+  function azBuchstabe(t) {
+    var c = Suche.falte(String(t)).replace(/^[^a-z0-9]+/, "").charAt(0).toUpperCase();
+    return /[A-Z]/.test(c) ? c : "#";
+  }
+  function zeigeAZ(az) {
+    var gruppen = {}, reihe = [];
+    function schl(t) { return String(t).replace(/^[^0-9A-Za-zÄÖÜäöüß]+/, ""); }
+    az = az.slice().sort(function (a, b) { return schl(a.titel).localeCompare(schl(b.titel), "de"); });
+    az.forEach(function (a) { var b = azBuchstabe(a.titel); if (!gruppen[b]) { gruppen[b] = []; reihe.push(b); } gruppen[b].push(a); });
+    view.innerHTML = '<h1 class="gross-titel">Von A bis Z</h1><p class="gross-sub">Alle ' + az.length + " Themen im Lexikon. Rechts am Rand kannst du zu einem Buchstaben springen.</p>" +
+      reihe.map(function (b) {
+        return '<section class="az-gruppe"><h2 class="az-kopf" id="az-' + (b === "#" ? "0" : b) + '">' + b + '</h2><ul class="az-liste">' +
+          gruppen[b].map(function (a) {
+            return '<li><a href="#/artikel/' + encodeURIComponent(a.id) + '"><span>' + esc(a.titel) + '</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a></li>';
+          }).join("") + "</ul></section>";
+      }).join("");
+    var leiste = document.createElement("nav");
+    leiste.id = "az-index"; leiste.className = "az-index"; leiste.setAttribute("aria-label", "Zu Buchstabe springen");
+    leiste.innerHTML = reihe.map(function (b) { return '<button type="button" data-az="' + (b === "#" ? "0" : b) + '">' + b + "</button>"; }).join("") + '<div class="az-blase" aria-hidden="true"></div>';
+    document.body.appendChild(leiste);
+    var blase = leiste.querySelector(".az-blase"), zuletzt = "";
+    function springe(btn) {
+      if (!btn || !btn.dataset.az || btn.dataset.az === zuletzt) return;
+      zuletzt = btn.dataset.az;
+      var ziel = document.getElementById("az-" + zuletzt);
+      if (ziel) window.scrollTo(0, ziel.parentNode.getBoundingClientRect().top + window.scrollY - azOben());
+      blase.textContent = btn.textContent; leiste.classList.add("zieht");
+    }
+    function unter(e) { var t = e.touches ? e.touches[0] : e; return document.elementFromPoint(leiste.getBoundingClientRect().left + leiste.offsetWidth / 2, t.clientY); }
+    leiste.addEventListener("touchstart", function (e) { e.preventDefault(); zuletzt = ""; springe(unter(e)); }, { passive: false });
+    leiste.addEventListener("touchmove", function (e) { e.preventDefault(); springe(unter(e)); }, { passive: false });
+    leiste.addEventListener("touchend", function () { leiste.classList.remove("zieht"); });
+    leiste.addEventListener("click", function (e) { zuletzt = ""; springe(e.target.closest("[data-az]")); setTimeout(function () { leiste.classList.remove("zieht"); }, 400); });
+    document.title = "A bis Z · Eli"; window.scrollTo(0, 0); azMarkiere();
+  }
+  function azOben() { var t = $(".top"); return t ? t.getBoundingClientRect().bottom : 60; }
+  // Aktuellen Buchstaben in der Leiste hervorheben
+  function azMarkiere() {
+    var leiste = $("#az-index"); if (!leiste) return;
+    var oben = azOben() + 8, akt = null;
+    document.documentElement.style.setProperty("--az-oben", Math.round(azOben()) + "px");
+    document.querySelectorAll(".az-gruppe").forEach(function (g) { if (g.getBoundingClientRect().top <= oben + 30) akt = g.querySelector(".az-kopf").id.slice(3); });
+    leiste.querySelectorAll("[data-az]").forEach(function (b, i) { b.classList.toggle("an", akt ? b.dataset.az === akt : i === 0); });
+  }
+  window.addEventListener("scroll", function () { if ($("#az-index")) azMarkiere(); }, { passive: true });
   function zeigeBereich(k) {
     document.body.classList.add("compact");
     $("#search-area").hidden = true;
     setzeNav("themen");
     if (k === "a-z") {
       var az = W.artikel.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
-      view.innerHTML = '<h1 class="gross-titel">Von A bis Z</h1><p class="gross-sub">Alle ' + az.length + " Themen im Lexikon.</p>" + kartenListe(az);
-      document.title = "A bis Z · Eli"; window.scrollTo(0, 0); return;
+      zeigeAZ(az); return;
     }
     if (!W.bereiche[k]) { location.hash = "#/themen"; return; }
     var kern = BEREICH_KERN[k] || [];
@@ -1316,6 +1362,7 @@
     routeInhalt(h);
   }
   function routeInhalt(h) {
+    var azAlt = $("#az-index"); if (azAlt) azAlt.remove();
     document.title = "Eli – das Elternlexikon";
     document.body.classList.toggle("im-artikel", /^#\/(artikel|notfall)/.test(h));
     var m;
