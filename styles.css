@@ -1356,3 +1356,18 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 :root[data-glas="aus"] .tab.active { box-shadow: none; background: var(--accent-soft); }
 :root[data-glas="aus"] .wk-backdrop, :root[data-glas="aus"] .sheet-backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; }
 .konto-hinweis { color: var(--muted); font-size: 13px; line-height: 1.4; }
+
+/* ---------- Einrichtung: Themen antippen ---------- */
+.interessen-wahl { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+.interesse { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 10px; border: 2px solid transparent; border-radius: 999px;
+  background: var(--surface-2); color: var(--text); font: 600 14.5px/1.2 var(--sans); cursor: pointer; }
+.interesse .area-icon { width: 20px; height: 20px; margin: 0; stroke: var(--accent); }
+.interesse[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.interesse[aria-pressed="true"] .area-icon { stroke: var(--accent-ink); }
+.interesse[aria-pressed="true"]::after { content: "✓"; font-size: 13px; }
+.wk-klein-text { margin: 6px 0 12px !important; color: var(--muted); font-size: 13.5px !important; }
+.wk-box .segment { margin: 6px 0 4px; }
+/* Startseite: Deine Themen */
+.deine-chip { gap: 8px; background: var(--accent-soft); }
+.deine-chip .area-icon { width: 18px; height: 18px; margin: 0; stroke: var(--accent); }
+.deine-mehr { border: 0; font: inherit; font-weight: 600; cursor: pointer; background: var(--surface); box-shadow: var(--card-shadow); color: var(--accent); }

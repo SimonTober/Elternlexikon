@@ -695,6 +695,12 @@
   // Impuls für heute: jeden Tag ein anderes Thema, passend zum Alter des Kindes
   function impulsHeute() {
     var liste = KERN.map(function (id) { return NACH_ID[id]; }).filter(function (a) { return a && (a.tipps || []).length && !a.medizinisch; });
+    var ints = interessen();
+    if (ints.length) {
+      var aus = W.artikel.filter(function (a) { return (a.tipps || []).length && !a.medizinisch && (a.bereiche || []).some(function (b) { return ints.indexOf(b) >= 0; }); });
+      aus.sort(function (x, y) { return kernRang(x) - kernRang(y) || x.id.localeCompare(y.id); });
+      if (aus.length > 3) liste = aus;
+    }
     if (kindalter) { var p = liste.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; }); if (p.length > 4) liste = p; }
     if (!liste.length) return "";
     var heute = new Date(), tag = Math.floor(Date.UTC(heute.getFullYear(), heute.getMonth(), heute.getDate()) / 864e5);
@@ -734,7 +740,11 @@
       SOFORT.filter(function (x) { return NACH_ID[x[0]]; }).map(function (x) {
         return '<a class="akut-chip" href="#/soforthilfe/' + x[0] + '">' + esc(x[1]) + "</a>";
       }).join("") + "</div>";
-    html += sos + altersBlock + impulsHeute();
+    var ints = interessen();
+    var deine = ints.length ? '<h2 class="section-title">Deine Themen</h2><div class="akut-reihe deine-themen">' + ints.map(function (k) {
+      return '<a class="akut-chip deine-chip" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) + esc(W.bereiche[k]) + "</a>";
+    }).join("") + '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>+ Ändern</button></div>' : "";
+    html += sos + deine + altersBlock + impulsHeute();
 
     var neu = folgenListe("alle", true).slice(0, 3);
     if (neu.length) {
@@ -1378,6 +1388,7 @@
       player.spiele(wt[0], wt[1], zeit(Number(wt[2])));
       return;
     }
+    if (e.target.closest("[data-profil-themen]")) { wkOeffne("interessen"); return; }
     if (e.target.closest("[data-zur-suche]")) { e.preventDefault(); oeffneSuche(); return; }
     if (e.target.closest("[data-suchen-weg]")) { letzteSuchen = []; schreib("suchen", []); zeigeListe(); return; }
     if ((t = e.target.closest("[data-pod-start]"))) { player.startListe(folgenListe(t.dataset.podStart, true), 0); return; }
@@ -1610,6 +1621,14 @@
   });
 
   /* ---------- Profil: Übersicht wie ein Konto ---------- */
+  function profilZuruecksetzen() {
+    profil = {}; kindalter = "";
+    ["profil", "kindalter", "interessen", "einrichtung", "willkommen_aus", "willkommen_gesehen"].forEach(function (k) { try { localStorage.removeItem(k); } catch (x) {} });
+    setzeThema("auto"); setzeGlas("auto");
+    toast("Profil gelöscht");
+    gehe("#/");
+    setTimeout(function () { wkOeffne("info", true); }, 350);
+  }
   function zeigeProfil() {
     document.body.classList.add("compact");
     $("#search-area").hidden = true;
@@ -1639,6 +1658,8 @@
 
       '<h2 class="section-title">Dein Eli</h2><ul class="konto-liste">' +
       zeile('<circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/>', name || ks.length ? "Name und Kinder" : "Profil anlegen", name || ks.length ? kinder : "Für passende Themen auf der Startseite", 'data-konto="bearbeiten"') +
+      zeile('<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>', "Deine Themen",
+        interessen().length ? interessen().map(function (k) { return W.bereiche[k]; }).join(", ") : "Noch nichts ausgewählt", 'data-konto="interessen"') +
       zeile('<path d="M6 4h12v17l-6-4-6 4z"/>', "Merkliste", favoriten.length + " gemerkt" + (tipps ? " · " + tipps + (tipps === 1 ? " Tipp" : " Tipps") + " ausprobiert" : ""), 'href="#/favoriten"') +
       zeile('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>', "Notfall-Nummern", "Notruf, Giftinformation, Elterntelefon", 'href="#/notfall"') +
       zeile('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>', "Über Eli", "Was Eli ist und woher das Wissen kommt", 'data-konto="ueber"') +
@@ -1661,11 +1682,10 @@
     if (a === "bearbeiten") wkOeffne("profil");
     else if (a === "ueber") wkOeffne("info");
     else if (a === "suchen-weg") { letzteSuchen = []; schreib("suchen", []); toast("Suchverlauf gelöscht"); zeigeProfil(); }
+    else if (a === "interessen") wkOeffne("interessen");
     else if (a === "loeschen") {
-      if (!confirm("Profil wirklich löschen? Name und Alter werden von diesem Gerät entfernt. Deine Merkliste bleibt.")) return;
-      profil = {}; kindalter = "";
-      try { localStorage.removeItem("profil"); localStorage.removeItem("kindalter"); } catch (x) {}
-      toast("Profil gelöscht"); zeigeProfil();
+      if (!confirm("Profil wirklich löschen? Name, Kinder, deine Themen und die Einstellungen werden von diesem Gerät entfernt. Deine Merkliste bleibt. Danach startet die Einrichtung neu.")) return;
+      profilZuruecksetzen();
     }
   });
 
@@ -1770,7 +1790,7 @@
       (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres Kind hinzufügen</button>' : "") +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="speichern">' + (wkEinrichtung ? "Weiter" : "Speichern") + "</button>" +
       (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="info">Zurück</button>' : '<button type="button" class="wk-sek" data-wk="zu">Abbrechen</button>') + "</div>" +
-      (wkEinrichtung ? '<div class="wk-punkte" aria-hidden="true"><span></span><span class="an"></span><span></span></div>' : "");
+      (wkEinrichtung ? '<div class="wk-punkte" aria-hidden="true"><span class="an"></span><span></span><span></span></div>' : "");
   }
   // Letzter Schritt der Einrichtung: Hell, Dunkel oder automatisch
   function wkDarstellung() {
@@ -1778,14 +1798,35 @@
       '<h2 id="wk-titel">Wie soll Eli aussehen?</h2>' +
       "<p>Hell, dunkel oder automatisch wie dein Handy. Das kannst du später jederzeit im Profil ändern.</p>" +
       themaKarten() +
+      '<span class="wk-feld">Liquid Glass</span>' + glasWahl() +
+      '<p class="wk-klein-text">Durchscheinende Leisten wie bei iOS. „Wie iPhone“ richtet sich nach deinen Bedienungshilfen.</p>' +
       '<span class="wk-feld">Schriftgröße</span>' + schriftWahl() +
-      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="fertig">Fertig</button></div>' +
-      '<div class="wk-punkte" aria-hidden="true"><span></span><span></span><span class="an"></span></div>';
+      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="interessen">Weiter</button></div>' +
+      '<div class="wk-punkte" aria-hidden="true"><span></span><span class="an"></span><span></span></div>';
+  }
+  // Letzter Schritt: Welche Themen interessieren dich?
+  function wkInteressen() {
+    var gewaehlt = interessen();
+    wkBox.innerHTML = (wkEinrichtung ? "" : '<button type="button" class="icon-btn wk-x" data-wk="zu" aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') +
+      eliLogo("wk-eulen") +
+      '<h2 id="wk-titel">Was beschäftigt euch gerade?</h2>' +
+      "<p>Tipp an, was dich interessiert. Eli zeigt dir diese Themen dann zuerst. Mehrere sind möglich.</p>" +
+      '<div class="interessen-wahl" role="group" aria-label="Themen auswählen">' + Object.keys(W.bereiche).map(function (k) {
+        return '<button type="button" class="interesse" data-wk-interesse="' + esc(k) + '" aria-pressed="' + (gewaehlt.indexOf(k) >= 0) + '">' + bereichIcon(k) + "<span>" + esc(W.bereiche[k]) + "</span></button>";
+      }).join("") + "</div>" +
+      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="' + (wkEinrichtung ? "fertig" : "interessen-speichern") + '">' + (wkEinrichtung ? "Fertig" : "Speichern") + "</button>" +
+      (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="fertig-ohne">Überspringen</button>' : "") + "</div>" +
+      (wkEinrichtung ? '<div class="wk-punkte" aria-hidden="true"><span></span><span></span><span class="an"></span></div>' : "");
+  }
+  function interessen() { var l = lies("interessen", []); return Array.isArray(l) ? l.filter(function (k) { return W.bereiche[k]; }) : []; }
+  function wkInteressenLesen() {
+    var l = []; wkBox.querySelectorAll('[data-wk-interesse][aria-pressed="true"]').forEach(function (b) { l.push(b.dataset.wkInteresse); });
+    schreib("interessen", l);
   }
   function wkOeffne(seite, pflicht) {
     wkFokusZurueck = document.activeElement;
     wkPflicht = !!pflicht; wkEinrichtung = !!pflicht;
-    (seite === "profil" ? wkProfil : wkInfo)();
+    (seite === "profil" ? wkProfil : seite === "interessen" ? wkInteressen : wkInfo)();
     wk.hidden = false; document.body.classList.add("sheet-open");
     wkBox.focus();
   }
@@ -1819,6 +1860,7 @@
       });
       return;
     }
+    if ((t = e.target.closest("[data-wk-interesse]"))) { t.setAttribute("aria-pressed", t.getAttribute("aria-pressed") === "true" ? "false" : "true"); return; }
     if ((t = e.target.closest("[data-wk-weg]"))) { wkLies(); wkKinder.splice(Number(t.dataset.wkWeg), 1); wkProfil(false); return; }
     if (!(t = e.target.closest("[data-wk]"))) return;
     var a = t.dataset.wk;
@@ -1828,7 +1870,9 @@
     else if (a === "weiter") { var sl2 = $("#wk-slides"); $("#wk-s2").removeAttribute("inert"); $("#wk-s2").classList.add("wk-los"); sl2.scrollTo({ left: sl2.clientWidth, behavior: "smooth" }); setTimeout(function () { var b = $("#wk-s2 button"); if (b) b.focus({ preventScroll: true }); }, 350); }
     else if (a === "profil") { if (!wkEinrichtung) wkPflicht = false; wkProfil(); }
     else if (a === "darstellung") wkDarstellung();
-    else if (a === "fertig") { schreib("einrichtung", true); wkSchliessen(); wkNeuZeichnen(); toast(profilName() ? "Schön, dass du da bist, " + profilName() + "!" : "Schön, dass du da bist!"); }
+    else if (a === "interessen") wkInteressen();
+    else if (a === "interessen-speichern") { wkInteressenLesen(); wkSchliessen(); wkNeuZeichnen(); toast("Deine Themen sind gespeichert"); }
+    else if (a === "fertig" || a === "fertig-ohne") { if (a === "fertig") wkInteressenLesen(); schreib("einrichtung", true); wkSchliessen(); wkNeuZeichnen(); toast(profilName() ? "Schön, dass du da bist, " + profilName() + "!" : "Schön, dass du da bist!"); }
     else if (a === "kind-plus") { wkLies(); wkKinder.push({ name: "", alter: "" }); wkProfil(false); var ns = wkBox.querySelectorAll("[data-wk-kname]"); if (ns.length) ns[ns.length - 1].focus(); }
     else if (a === "info") wkInfo(2);
     else if (a === "speichern") {
@@ -1844,10 +1888,8 @@
       wkSchliessen(); wkNeuZeichnen();
       toast(profilName() ? "Gespeichert, " + profilName() + "!" : "Gespeichert");
     } else if (a === "loeschen") {
-      if (!confirm("Profil wirklich löschen? Name und Alter werden von diesem Gerät entfernt. Deine Merkliste bleibt.")) return;
-      profil = {}; kindalter = "";
-      try { localStorage.removeItem("profil"); localStorage.removeItem("kindalter"); } catch (x) {}
-      wkSchliessen(); wkNeuZeichnen(); toast("Profil gelöscht");
+      if (!confirm("Profil wirklich löschen? Name, Kinder, deine Themen und die Einstellungen werden von diesem Gerät entfernt. Deine Merkliste bleibt. Danach startet die Einrichtung neu.")) return;
+      wkSchliessen(); profilZuruecksetzen();
     }
   });
   document.addEventListener("keydown", function (e) {
