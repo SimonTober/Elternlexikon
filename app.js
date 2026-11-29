@@ -1613,6 +1613,66 @@
     route();
   });
 
+  // Nach unten ziehen zum Aktualisieren (in der installierten App; im Browser macht das Safari selbst)
+  var ziehAktualisieren = (function () {
+    var y0 = null, x0 = 0, weg = 0, aktiv = false, laeuft = false, SCHWELLE = 72;
+    var box = document.createElement("div");
+    box.className = "zieh-neu"; box.setAttribute("aria-hidden", "true");
+    box.innerHTML = '<span class="zieh-kreis"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/></svg></span><span class="zieh-text"></span>';
+    document.body.appendChild(box);
+    var kreis = box.querySelector(".zieh-kreis"), text = box.querySelector(".zieh-text");
+    function zeige(px) {
+      box.style.top = ($(".top") ? $(".top").getBoundingClientRect().bottom : 0) + "px";
+      box.style.transform = "translate(-50%," + (px - 56) + "px)";
+      box.style.opacity = Math.min(1, px / 40);
+      kreis.style.transform = "rotate(" + px * 4 + "deg)";
+      view.style.transform = px ? "translateY(" + Math.round(px * 0.6) + "px)" : "";
+      box.classList.toggle("bereit", px >= SCHWELLE);
+      text.textContent = px >= SCHWELLE ? "Loslassen zum Aktualisieren" : "Zum Aktualisieren ziehen";
+    }
+    function zurueckSetzen() {
+      box.style.transition = view.style.transition = "transform .25s ease, opacity .25s ease"; zeige(0);
+      setTimeout(function () { box.style.transition = view.style.transition = ""; }, 260);
+    }
+    function aktualisieren() {
+      laeuft = true; box.classList.add("laeuft"); text.textContent = "Wird aktualisiert …"; zeige(SCHWELLE); kreis.style.transform = "";
+      try { sessionStorage.setItem("gerade_aktualisiert", "1"); } catch (e) {}
+      // Neue Version holen (falls es eine gibt), dann neu laden; spätestens nach 2,5 Sekunden
+      var fertig = false, neuLaden = function () { if (!fertig) { fertig = true; location.reload(); } };
+      setTimeout(neuLaden, 2500);
+      if ("serviceWorker" in navigator && navigator.serviceWorker.getRegistration) {
+        navigator.serviceWorker.getRegistration().then(function (r) { return r && r.update(); }).then(function () { setTimeout(neuLaden, 300); }, neuLaden);
+      } else setTimeout(neuLaden, 400);
+    }
+    function blockiert() {
+      return laeuft || !$("#wk").hidden || document.body.classList.contains("sheet-open") || document.body.classList.contains("fp-offen");
+    }
+    if (istApp()) {
+      document.addEventListener("touchstart", function (e) {
+        if (blockiert() || e.touches.length !== 1 || window.scrollY > 0 || e.target.closest("#az-index, .player, input, textarea, select")) { y0 = null; return; }
+        y0 = e.touches[0].clientY; x0 = e.touches[0].clientX; weg = 0; aktiv = false;
+      }, { passive: true });
+      document.addEventListener("touchmove", function (e) {
+        if (y0 == null) return;
+        var t = e.touches[0], dy = t.clientY - y0;
+        if (!aktiv) {
+          if (Math.abs(t.clientX - x0) > Math.abs(dy) || dy < 0 || window.scrollY > 0) { y0 = null; return; }
+          if (dy > 8) aktiv = true; else return;
+        }
+        e.preventDefault();
+        weg = Math.min(130, dy * 0.55); zeige(weg);
+      }, { passive: false });
+      document.addEventListener("touchend", function () {
+        if (y0 == null) return;
+        y0 = null;
+        if (!aktiv) return;
+        if (weg >= SCHWELLE) aktualisieren(); else zurueckSetzen();
+      });
+    }
+    try { if (sessionStorage.getItem("gerade_aktualisiert")) { sessionStorage.removeItem("gerade_aktualisiert"); setTimeout(function () { toast("Eli ist auf dem neuesten Stand"); }, 400); } } catch (e) {}
+    return { zeige: zeige, aktualisieren: aktualisieren };
+  })();
+
   // Wischen vom linken Rand geht eine Seite zurück (in der installierten App; Safari hat das selbst)
   (function () {
     if (!(istApp() || !/iphone|ipad|ipod/i.test(navigator.userAgent))) return;

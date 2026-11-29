@@ -1417,3 +1417,13 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .az-index.zieht .az-blase { display: grid; }
 @media (min-width: 900px) { .az-index { right: max(12px, calc(50vw - 420px)); } }
 .themen-anzahl { display: block; margin-top: 4px; font: 600 13px/1.2 var(--sans); font-style: normal; color: var(--accent); }
+
+/* ---------- Nach unten ziehen zum Aktualisieren ---------- */
+.zieh-neu { position: fixed; left: 50%; top: 0; z-index: 4; display: flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; border-radius: 999px;
+  background: var(--surface); color: var(--text); box-shadow: 0 6px 20px rgba(40, 20, 120, .18); font: 600 13.5px/1 var(--sans); white-space: nowrap;
+  opacity: 0; transform: translate(-50%, -56px); pointer-events: none; }
+.zieh-kreis { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); }
+.zieh-kreis svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.zieh-neu.bereit .zieh-kreis, .zieh-neu.laeuft .zieh-kreis { background: var(--accent); color: var(--accent-ink); }
+.zieh-neu.laeuft .zieh-kreis svg { animation: ziehDreh .8s linear infinite; }
+@keyframes ziehDreh { to { transform: rotate(360deg); } }
