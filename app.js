@@ -1947,7 +1947,7 @@
       (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres Kind hinzufügen</button>' : "") +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="speichern">' + (wkEinrichtung ? "Weiter" : "Speichern") + "</button>" +
       (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="info">Zurück</button>' : '<button type="button" class="wk-sek" data-wk="zu">Abbrechen</button>') + "</div>" +
-      (wkEinrichtung ? '<div class="wk-punkte" aria-hidden="true"><span class="an"></span><span></span><span></span></div>' : "");
+      (wkEinrichtung ? wkPunkte(0) : "");
   }
   // Letzter Schritt der Einrichtung: Hell, Dunkel oder automatisch
   function wkDarstellung() {
@@ -1959,7 +1959,7 @@
       '<p class="wk-klein-text">Durchscheinende Leisten wie bei iOS. „Wie iPhone“ richtet sich nach deinen Bedienungshilfen.</p>' +
       '<span class="wk-feld">Schriftgröße</span>' + schriftWahl() +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="interessen">Weiter</button></div>' +
-      '<div class="wk-punkte" aria-hidden="true"><span></span><span class="an"></span><span></span></div>';
+      wkPunkte(1);
   }
   // Letzter Schritt: Welche Themen interessieren dich?
   function wkInteressen() {
@@ -1971,9 +1971,40 @@
       '<div class="interessen-wahl" role="group" aria-label="Themen auswählen">' + Object.keys(W.bereiche).map(function (k) {
         return '<button type="button" class="interesse" data-wk-interesse="' + esc(k) + '" aria-pressed="' + (gewaehlt.indexOf(k) >= 0) + '">' + bereichIcon(k) + "<span>" + esc(W.bereiche[k]) + "</span></button>";
       }).join("") + "</div>" +
-      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="' + (wkEinrichtung ? "fertig" : "interessen-speichern") + '">' + (wkEinrichtung ? "Fertig" : "Speichern") + "</button>" +
+      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="' + (wkEinrichtung ? "fertig" : "interessen-speichern") + '">' + (wkEinrichtung ? (installMoeglich() ? "Weiter" : "Fertig") : "Speichern") + "</button>" +
       (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="fertig-ohne">Überspringen</button>' : "") + "</div>" +
-      (wkEinrichtung ? '<div class="wk-punkte" aria-hidden="true"><span></span><span></span><span class="an"></span></div>' : "");
+      (wkEinrichtung ? wkPunkte(2) : "");
+  }
+  function wkPunkte(i) {
+    var n = installMoeglich() ? 4 : 3, h = "";
+    for (var j = 0; j < n; j++) h += j === i ? '<span class="an"></span>' : "<span></span>";
+    return '<div class="wk-punkte" aria-hidden="true">' + h + "</div>";
+  }
+  // Auf den Home-Bildschirm: Android per Knopf, iPhone nur von Hand (Apple erlaubt keinen Knopf)
+  function istIOS() { return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
+  function installMoeglich() { return !istApp() && (!!installEvent || istIOS()); }
+  var TEILEN_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
+  var PLUS_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
+  function wkInstall() {
+    var ios = !installEvent && istIOS();
+    wkBox.innerHTML = eliLogo("wk-eulen") +
+      '<h2 id="wk-titel">Eli auf den Home-Bildschirm</h2>' +
+      "<p>Dann öffnet sich Eli wie eine richtige App: mit eigenem Symbol, ohne Browserleiste und auch ohne Internet.</p>" +
+      (ios
+        ? '<ol class="install-schritte">' +
+            '<li><span class="install-icon">' + TEILEN_SVG + "</span><span>Tippe in Safari auf <strong>Teilen</strong>. Du findest es unten in der Leiste, manchmal hinter <strong>„⋯“</strong>.</span></li>" +
+            '<li><span class="install-icon">' + PLUS_SVG + "</span><span>Wähle <strong>„Zum Home-Bildschirm“</strong>. Eventuell musst du dafür etwas nach unten scrollen.</span></li>" +
+            '<li><span class="install-icon install-ok">✓</span><span>Oben rechts auf <strong>„Hinzufügen“</strong> tippen. Fertig!</span></li></ol>' +
+            '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="einrichtung-ende">Alles klar</button></div>'
+        : '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="install-jetzt">Eli installieren</button>' +
+            '<button type="button" class="wk-sek" data-wk="einrichtung-ende">Später</button></div>') +
+      wkPunkte(3);
+    document.body.classList.toggle("install-pfeil", ios);
+  }
+  function einrichtungEnde() {
+    document.body.classList.remove("install-pfeil");
+    schreib("einrichtung", true); wkSchliessen(); wkNeuZeichnen();
+    toast(profilName() ? "Schön, dass du da bist, " + profilName() + "!" : "Schön, dass du da bist!");
   }
   function interessen() { var l = lies("interessen", []); return Array.isArray(l) ? l.filter(function (k) { return W.bereiche[k]; }) : []; }
   function wkInteressenLesen() {
@@ -1993,7 +2024,7 @@
     if (nie) schreib("willkommen_aus", nie.checked);
     else if (!lies("willkommen_gesehen", false)) schreib("willkommen_aus", true); // Profil gespeichert: kein erneutes Pop-up
     schreib("willkommen_gesehen", true);
-    wk.hidden = true; document.body.classList.remove("sheet-open");
+    wk.hidden = true; document.body.classList.remove("sheet-open", "install-pfeil");
     if (wkFokusZurueck && wkFokusZurueck.focus) wkFokusZurueck.focus();
   }
   function wkNeuZeichnen() {
@@ -2029,7 +2060,13 @@
     else if (a === "darstellung") wkDarstellung();
     else if (a === "interessen") wkInteressen();
     else if (a === "interessen-speichern") { wkInteressenLesen(); wkSchliessen(); wkNeuZeichnen(); toast("Deine Themen sind gespeichert"); }
-    else if (a === "fertig" || a === "fertig-ohne") { if (a === "fertig") wkInteressenLesen(); schreib("einrichtung", true); wkSchliessen(); wkNeuZeichnen(); toast(profilName() ? "Schön, dass du da bist, " + profilName() + "!" : "Schön, dass du da bist!"); }
+    else if (a === "fertig" || a === "fertig-ohne") { if (a === "fertig") wkInteressenLesen(); if (installMoeglich()) wkInstall(); else einrichtungEnde(); }
+    else if (a === "einrichtung-ende") einrichtungEnde();
+    else if (a === "install-jetzt") {
+      if (!installEvent) { einrichtungEnde(); return; }
+      var ev = installEvent; installEvent = null; ev.prompt();
+      (ev.userChoice || Promise.resolve({})).then(function (w) { einrichtungEnde(); if (w && w.outcome === "accepted") setTimeout(function () { toast("Eli liegt jetzt auf deinem Startbildschirm"); }, 1800); });
+    }
     else if (a === "kind-plus") { wkLies(); wkKinder.push({ name: "", alter: "" }); wkProfil(false); var ns = wkBox.querySelectorAll("[data-wk-kname]"); if (ns.length) ns[ns.length - 1].focus(); }
     else if (a === "info") wkInfo(2);
     else if (a === "speichern") {

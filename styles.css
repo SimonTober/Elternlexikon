@@ -1427,3 +1427,14 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .zieh-neu.bereit .zieh-kreis, .zieh-neu.laeuft .zieh-kreis { background: var(--accent); color: var(--accent-ink); }
 .zieh-neu.laeuft .zieh-kreis svg { animation: ziehDreh .8s linear infinite; }
 @keyframes ziehDreh { to { transform: rotate(360deg); } }
+
+/* ---------- Einrichtung: auf den Home-Bildschirm ---------- */
+.install-schritte { list-style: none; margin: 16px 0 4px; padding: 0; display: grid; gap: 10px; text-align: left; }
+.install-schritte li { display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 16px; background: var(--surface-2); font-size: 15px; line-height: 1.4; }
+.install-icon { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--surface); color: #0a84ff; font: 700 20px/1 var(--sans); }
+.install-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.install-icon.install-ok { color: var(--accent); }
+body.install-pfeil::after { content: "↓"; position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 200; transform: translateX(-50%);
+  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 700 26px/1 var(--sans);
+  box-shadow: 0 8px 24px rgba(40, 20, 120, .35); animation: installHuepf 1.2s ease-in-out infinite; }
+@keyframes installHuepf { 50% { transform: translate(-50%, 8px); } }
