@@ -689,7 +689,7 @@
   function kinderWahl() {
     var ks = kinderProfil();
     if (ks.length < 2) return "";
-    return '<div class="kind-wahl" role="group" aria-label="Welches Kind?">' + ks.map(function (k, i) {
+    return '<div class="kind-wahl" role="group" aria-label="Welches Kind?"><button type="button" class="alter-chip" data-aktivkind="-1" aria-pressed="' + (profil.aktiv === -1) + '">' + (ks.length === 2 ? "Beide" : "Alle") + "</button>" + ks.map(function (k, i) {
       return '<button type="button" class="alter-chip" data-aktivkind="' + i + '" aria-pressed="' + ((profil.aktiv || 0) === i) + '">' +
         esc(k.name || "Kind " + (i + 1)) + (k.geb ? " · " + esc(alterText(kindMonate(k), true)) : k.alter ? " · " + esc(W.alter[k.alter].replace(" Jahre", " J.")) : "") + "</button>";
     }).join("") + "</div>";
@@ -698,7 +698,11 @@
   function tageszeitGruss() { var h = new Date().getHours(); return h < 11 ? "Guten Morgen" : h < 18 ? "Hallo" : "Guten Abend"; }
   function startKopf() {
     var k = aktivesKind(), mon = kindMonate(k), name = profilName();
-    var fuer = k && (k.name || mon != null || k.alter)
+    var ks = kinderProfil(), namen = ks.map(function (x) { return x.name; }).filter(Boolean);
+    if (ks.length > 1) k = null;
+    var fuer = ks.length > 1
+      ? (namen.length ? "Für " + namen.map(function (n) { return "<strong>" + esc(n) + "</strong>"; }).join(namen.length === 2 ? " und " : ", ") : "Für eure Kinder")
+      : k && (k.name || mon != null || k.alter)
       ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
         ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
       : "Kurze Antworten auf Erziehungsfragen, aus ausgewählten Eltern-Podcasts.";
@@ -750,57 +754,57 @@
     var a = liste[tag % liste.length], tipp = a.tipps[tag % a.tipps.length];
     return '<a class="impuls" href="#/artikel/' + encodeURIComponent(a.id) + '"><small>Impuls für heute</small><strong>' + esc(a.titel) + "</strong><span>" + esc(tipp) + "</span></a>";
   }
+  // Themen sortiert nach Passung zu einer Altersgruppe (und genauem Alter, falls bekannt)
+  function passendFuer(alter, mon) {
+    return W.artikel.filter(function (a) { return (a.alter || []).indexOf(alter) >= 0; })
+      .sort(function (x, y) {
+        var ax = (x.alter || []).length >= 4 ? 1 : 0, ay = (y.alter || []).length >= 4 ? 1 : 0; // für alle Altersstufen getaggte Themen später
+        var bx = alter === "0-1" && (x.bereiche || []).indexOf("baby") >= 0 ? 0 : 1, by = alter === "0-1" && (y.bereiche || []).indexOf("baby") >= 0 ? 0 : 1;
+        var rx = alter === "0-1" ? BABY_KERN.indexOf(x.id) : -1, ry = alter === "0-1" ? BABY_KERN.indexOf(y.id) : -1;
+        if (rx >= 0 || ry >= 0) return (rx < 0 ? 999 : rx) - (ry < 0 ? 999 : ry);
+        return (x.medizinisch ? 1 : 0) - (y.medizinisch ? 1 : 0) || bx - by || ax - ay || (mon != null ? altersNaehe(x, mon) - altersNaehe(y, mon) : 0) || ((x.alter || []).length - (y.alter || []).length) || kernRang(x) - kernRang(y) || relevanz(x, y);
+      });
+  }
+  // "Das ist jetzt dran": für ein Kind, oder (bei "Beide/Alle") gemischt für alle Kinder
+  function dranBlock() {
+    var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1;
+    var html = '<h2 class="section-title">' + (kindalter || alle ? "Das ist jetzt dran" : "Wie alt ist dein Kind?") + "</h2>" + kinderWahl();
+    if (alle) {
+      var listen = ks.filter(function (k) { return k.alter; }).map(function (k) { return passendFuer(k.alter, kindMonate(k)); });
+      var gemeinsam = (listen[0] || []).filter(function (a) { return listen.every(function (l) { return l.indexOf(a) >= 0; }) && (a.alter || []).length < 4; });
+      var wahl = gemeinsam.slice(0, 1);
+      for (var r = 0; wahl.length < 3 && r < 20; r++) listen.forEach(function (l) { if (wahl.length < 3 && l[r] && wahl.indexOf(l[r]) < 0) wahl.push(l[r]); });
+      return html + kartenListe(wahl);
+    }
+    if (!kinderMitAlter()) {
+      html += '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' + Object.keys(W.alter).map(function (k) {
+        return '<button type="button" class="alter-chip" data-kindalter="' + k + '" aria-pressed="' + (kindalter === k) + '">' + esc(W.alter[k]) + "</button>";
+      }).join("") + "</div>";
+    }
+    if (!kindalter) return html;
+    var passend = passendFuer(kindalter, kindMonate(aktivesKind()));
+    return html + kartenListe(passend.slice(0, 3)) +
+      '<button type="button" class="alle-btn" data-alle-alter>Alle ' + passend.length + " Themen für " + esc(W.alter[kindalter]) + "</button>";
+  }
   function zeigeStart() {
-    var neuKarten = neuErschienen(), html = startKopf() + installHinweis() + weitermachen() + neuKarten;
-    var altersBlock = '<h2 class="section-title">' + (kindalter ? (profilName() ? "Für dich: Das ist jetzt dran" : "Das ist jetzt dran") : "Wie alt ist dein Kind?") + "</h2>" +
-      kinderWahl() +
-      (kinderMitAlter()
-        ? (kindalter ? '<p class="dran-sub dran-doppelt">Passend für ' + esc(aktivesKind() && aktivesKind().name ? aktivesKind().name : mehrereKinder() ? "Kind " + ((profil.aktiv || 0) + 1) : "dein Kind") + " (" +
-            esc(kindMonate(aktivesKind()) != null ? alterText(kindMonate(aktivesKind())) : W.alter[kindalter]) + '). <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button></p>' : "")
-        : (kindalter ? '<p class="dran-sub">Passend für dein Kind (' + esc(W.alter[kindalter]) + "). Alter ändern:</p>" : "") +
-          '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' +
-          Object.keys(W.alter).map(function (k) {
-            return '<button type="button" class="alter-chip" data-kindalter="' + k + '" aria-pressed="' + (kindalter === k) + '">' + esc(W.alter[k]) + "</button>";
-          }).join("") + "</div>");
-    if (kindalter) {
-      var mon = kindMonate(aktivesKind());
-      var passend = W.artikel.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; })
-        .sort(function (x, y) {
-          var ax = (x.alter || []).length >= 4 ? 1 : 0, ay = (y.alter || []).length >= 4 ? 1 : 0; // für alle Altersstufen getaggte Themen später
-          var bx = kindalter === "0-1" && (x.bereiche || []).indexOf("baby") >= 0 ? 0 : 1, by = kindalter === "0-1" && (y.bereiche || []).indexOf("baby") >= 0 ? 0 : 1;
-          var rx = kindalter === "0-1" ? BABY_KERN.indexOf(x.id) : -1, ry = kindalter === "0-1" ? BABY_KERN.indexOf(y.id) : -1;
-          if (rx >= 0 || ry >= 0) return (rx < 0 ? 999 : rx) - (ry < 0 ? 999 : ry);
-          return (x.medizinisch ? 1 : 0) - (y.medizinisch ? 1 : 0) || bx - by || ax - ay || (mon != null ? altersNaehe(x, mon) - altersNaehe(y, mon) : 0) || ((x.alter || []).length - (y.alter || []).length) || kernRang(x) - kernRang(y) || relevanz(x, y);
-        });
-      altersBlock += kartenListe(passend.slice(0, 3)) +
-        '<button type="button" class="alle-btn" data-alle-alter>Alle ' + passend.length + " Themen für diese Altersgruppe</button>";
-    }
-    if (mehrereKinder()) {
-      var nGe = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf("geschwister") >= 0; }).length;
-      altersBlock += '<button type="button" class="check-card geschwister-card" data-bereich="geschwister"><strong>Ihr habt mehrere Kinder</strong><span>' + nGe + " Themen rund um Geschwister: Streit, Eifersucht, Gerechtigkeit und mehr.</span></button>";
-    }
-    var sos = '<h2 class="section-title" id="soforthilfe">Gerade akut?</h2><div class="akut-reihe">' +
+    // Schnellzugriff: akute Situationen und die eigenen Themen in einer Reihe
+    var ints = interessen();
+    var schnell = '<div class="akut-reihe schnell-reihe" id="soforthilfe" aria-label="Schnell zu">' +
       SOFORT.filter(function (x) { return NACH_ID[x[0]]; }).map(function (x) {
         return '<a class="akut-chip" href="#/soforthilfe/' + x[0] + '">' + esc(x[1]) + "</a>";
-      }).join("") + "</div>";
-    var ints = interessen();
-    var deine = ints.length ? '<h2 class="section-title">Deine Themen</h2><div class="akut-reihe deine-themen">' + ints.map(function (k) {
-      return '<a class="akut-chip deine-chip" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) + esc(W.bereiche[k]) + "</a>";
-    }).join("") + '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>+ Ändern</button></div>' : "";
-    html += sos + deine + altersBlock + impulsHeute();
-
-    var neu = folgenListe("alle", true).slice(0, 3);
-    if (neu.length && !neuKarten) {
-      html += '<h2 class="section-title">Neu im Podcast</h2><ol class="folgen-liste start-folgen">' + neu.map(folgeZeileHtml).join("") + "</ol>" +
-        '<a class="alle-btn start-alle-folgen" href="#/podcasts">Alle Podcasts und Folgen</a>';
-    }
+      }).join("") +
+      ints.map(function (k) {
+        return '<a class="akut-chip deine-chip" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) + esc(W.bereiche[k]) + "</a>";
+      }).join("") +
+      '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>' + (ints.length ? "+ Ändern" : "+ Deine Themen") + "</button></div>";
+    // Weitermachen und neue Folgen in einer Reihe
+    var weiter = weitermachen(), neu = neuErschienen();
+    var reihe = (weiter + neu).replace(/<h2[^>]*>.*?<\/h2>/g, "").replace(/<\/div><div class="weiter-reihe[^"]*">/, "");
+    var html = startKopf() + schnell + installHinweis() +
+      (reihe ? '<h2 class="section-title">' + (weiter ? "Weitermachen" : "Neu erschienen") + "</h2>" + reihe : "") +
+      dranBlock() + impulsHeute();
     html += '<a class="check-card" href="#/check"><strong>Eltern-Check</strong><span>Was kostet euch gerade am meisten Kraft? Wählt aus, wir zeigen passende Themen.</span></a>';
-    html += '<aside class="notfall" id="hilfe"><strong>Bei akuten Sorgen</strong> (Fieber, Entwicklung, Krise): Kinderarzt oder Kinderärztin, ' +
-      'Beratungsstellen oder das Elterntelefon <a href="tel:08001110550">0800 111 0 550</a> (kostenlos, anonym). ' +
-      'Im Notfall <a href="tel:112">112</a>. <a href="#/notfall"><strong>Alle Notfall-Nummern</strong></a></aside>';
-    html += '<div class="share-card"><div><strong>Kennst du Eltern, die das gebrauchen können?</strong>' +
-      "<span>Schick ihnen Eli, das Elternlexikon, zum Beispiel wer gerade ein Baby bekommt.</span></div>" +
-      '<button type="button" class="primary-btn" data-share-app>Weitersagen</button></div>';
+    html += '<aside class="notfall notfall-kurz" id="hilfe"><strong>Akute Sorge?</strong> Im Notfall <a href="tel:112">112</a>, Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>. <a href="#/notfall">Alle Nummern</a></aside>';
     view.innerHTML = html;
     document.title = "Eli – das Elternlexikon";
   }
@@ -1386,13 +1390,16 @@
     }
     if ((t = e.target.closest("[data-back]"))) { zurueck(); return; }
     if ((t = e.target.closest("[data-aktivkind]"))) {
-      profil.aktiv = Number(t.dataset.aktivkind); kindalter = kinderProfil()[profil.aktiv].alter || "";
+      var ziel = Number(t.dataset.aktivkind);
+      // Nochmal auf das gewählte Kind tippen hebt die Auswahl auf
+      profil.aktiv = ziel === (profil.aktiv || 0) && ziel >= 0 ? -1 : ziel;
+      kindalter = profil.aktiv >= 0 ? kinderProfil()[profil.aktiv].alter || "" : "";
       schreib("profil", profil); schreib("kindalter", kindalter); zeigeListe(); return;
     }
     if ((t = e.target.closest("[data-kindalter]"))) {
       kindalter = kindalter === t.dataset.kindalter ? "" : t.dataset.kindalter;
       schreib("kindalter", kindalter);
-      if (kinderProfil().length) { kinderProfil()[profil.aktiv || 0].alter = kindalter; schreib("profil", profil); }
+      if (aktivesKind()) { aktivesKind().alter = kindalter; schreib("profil", profil); }
       if (location.hash === "#/check") { var y = window.scrollY; zeigeCheck(); window.scrollTo(0, y); } else zeigeListe();
       return;
     }
@@ -1924,9 +1931,9 @@
         var mo = monateAus(c.geb);
         return { name: c.name.trim(), geb: mo != null ? c.geb : "", alter: mo != null ? bereichAus(mo) : c.alter };
       });
-      var akt = Math.min(profil.aktiv || 0, Math.max(0, ks.length - 1));
+      var akt = profil.aktiv === -1 && ks.length > 1 ? -1 : Math.min(Math.max(0, profil.aktiv || 0), Math.max(0, ks.length - 1));
       profil = { name: wkNameVal.trim().slice(0, 30), kinder: ks, aktiv: akt };
-      kindalter = ks.length ? ks[akt].alter : ""; schreib("profil", profil); schreib("kindalter", kindalter);
+      kindalter = ks.length && akt >= 0 ? ks[akt].alter : ""; schreib("profil", profil); schreib("kindalter", kindalter);
       if (wkEinrichtung) { wkDarstellung(); return; }
       wkSchliessen(); wkNeuZeichnen();
       toast(profilName() ? "Gespeichert, " + profilName() + "!" : "Gespeichert");

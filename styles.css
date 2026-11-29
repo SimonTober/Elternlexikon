@@ -1386,3 +1386,10 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .folge-zeile.gehoert .gehoert-marke { display: inline; }
 .folge-zeile.gehoert .fz-t { color: var(--muted); }
 .fp-extra { flex-wrap: wrap; justify-content: center; }
+
+/* ---------- Startseite aufgeräumt ---------- */
+.start-kopf h1 { font-size: 28px; hyphens: manual; -webkit-hyphens: manual; overflow-wrap: normal; word-break: normal; text-wrap: balance; }
+.gruss-name { white-space: nowrap; }
+.start-eli { width: 52px; height: 52px; border-radius: 14px; }
+.schnell-reihe { margin-top: 4px; margin-bottom: 6px; }
+.notfall-kurz { font-size: 14.5px; line-height: 1.5; }
