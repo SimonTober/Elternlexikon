@@ -1283,3 +1283,23 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .thema-karte { min-width: 0; }
 .thema-name { flex-direction: column; gap: 4px; font-size: 13px; }
 .thema-name svg { width: 18px; height: 18px; }
+
+/* Such-Taste immer fest und deckend, auch aktiv und im dunklen Modus */
+@media (max-width: 999px) {
+  .tabbar .tab.tab-suche, .tabbar .tab.tab-suche.active,
+  :root[data-theme="dark"] .tabbar .tab.tab-suche, :root[data-theme="dark"] .tabbar .tab.tab-suche.active {
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 78%, #fff), var(--accent));
+    color: var(--accent-ink);
+    border: 3px solid var(--bg);
+    box-shadow: 0 8px 22px color-mix(in srgb, var(--accent) 40%, transparent), inset 0 1px 0 rgba(255, 255, 255, .45);
+    position: relative; z-index: 1; isolation: isolate;
+  }
+  :root[data-theme="dark"] .tabbar .tab.tab-suche, :root[data-theme="dark"] .tabbar .tab.tab-suche.active {
+    background: linear-gradient(160deg, #c4b8ff, #8f7ee6);
+    color: #1b1442;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .5);
+  }
+  .tabbar .tab.tab-suche svg { color: inherit; }
+}
+/* Podcast-Leiste in der Suche: erste Karte nicht am Rand abschneiden */
+.pod-pills { scroll-padding-inline: 16px; }
