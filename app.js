@@ -671,7 +671,7 @@
       ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
         ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
       : "Kurze Antworten auf Erziehungsfragen, aus ausgewählten Eltern-Podcasts.";
-    return '<div class="start-kopf"><h1>' + esc(tageszeitGruss()) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + "</h1><p>" + fuer + "</p></div>" +
+    return '<div class="start-kopf">' + eliLogo("start-eli") + '<div class="start-kopf-text"><h1>' + esc(tageszeitGruss()) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + "</h1><p>" + fuer + "</p></div></div>" +
       '<a class="such-knopf" href="#/suche" data-zur-suche><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Was beschäftigt euch gerade?</span></a>';
   }
   function weitermachen() {
@@ -946,6 +946,52 @@
     player.markiere();
   }
 
+  /* ---------- Themen: alle Bereiche auf einer eigenen Seite ---------- */
+  function zaehleImBereich(k) { return W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; }).length; }
+  function zeigeThemen() {
+    document.body.classList.add("compact");
+    $("#search-area").hidden = true;
+    setzeNav("themen");
+    view.innerHTML = '<h1 class="gross-titel">Themen</h1>' +
+      '<p class="gross-sub">Alles, was Eli aus den Podcasts gesammelt hat, sortiert nach Bereichen: vom Schlaf über Wutanfälle bis zur Kita. ' +
+      "Jedes Thema erklärt kurz, was hilft, gibt Tipps zum Ausprobieren und zeigt die Stelle in der Folge zum Nachhören.</p>" +
+      '<ul class="themen-liste">' + Object.keys(W.bereiche).map(function (k) {
+        var n = zaehleImBereich(k);
+        return '<li><a class="themen-karte" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) +
+          '<span class="themen-text"><strong>' + esc(W.bereiche[k]) + "</strong><small>" + esc(BEREICH_TEXT[k] || "") + "</small></span>" +
+          '<span class="themen-zahl">' + n + "</span></a></li>";
+      }).join("") + "</ul>" +
+      '<a class="themen-az" href="#/themen/a-z"><strong>Alle ' + W.artikel.length + " Themen von A bis Z</strong><span>Die komplette Liste zum Durchblättern</span></a>";
+    window.scrollTo(0, 0);
+    document.title = "Themen · Eli";
+  }
+  function zeigeBereich(k) {
+    document.body.classList.add("compact");
+    $("#search-area").hidden = true;
+    setzeNav("themen");
+    if (k === "a-z") {
+      var az = W.artikel.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
+      view.innerHTML = '<h1 class="gross-titel">Von A bis Z</h1><p class="gross-sub">Alle ' + az.length + " Themen im Lexikon.</p>" + kartenListe(az);
+      document.title = "A bis Z · Eli"; window.scrollTo(0, 0); return;
+    }
+    if (!W.bereiche[k]) { location.hash = "#/themen"; return; }
+    var kern = BEREICH_KERN[k] || [];
+    var liste = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; });
+    var top = liste.slice().sort(function (x, y) {
+      var kx = kern.indexOf(x.id), ky = kern.indexOf(y.id);
+      if (kx >= 0 || ky >= 0) return (kx < 0 ? 999 : kx) - (ky < 0 ? 999 : ky);
+      return (x.medizinisch ? 1 : 0) - (y.medizinisch ? 1 : 0) || relevanz(x, y);
+    }).slice(0, 4);
+    var rest = liste.filter(function (a) { return top.indexOf(a) < 0; }).sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
+    var passend = kindalter ? rest.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; }) : [];
+    var sonst = kindalter ? rest.filter(function (a) { return passend.indexOf(a) < 0; }) : rest;
+    view.innerHTML = '<div class="bereich-kopf">' + bereichIcon(k) + "<h1>" + esc(W.bereiche[k]) + "</h1><p>" + esc(BEREICH_TEXT[k] || "") + "</p><span>" + liste.length + (liste.length === 1 ? " Thema" : " Themen") + "</span></div>" +
+      '<h2 class="section-title">Zuerst lesen</h2>' + kartenListe(top) +
+      (passend.length ? '<h2 class="section-title">Passend für ' + esc(W.alter[kindalter]) + "</h2>" + kartenListe(passend) : "") +
+      (sonst.length ? '<h2 class="section-title">' + (passend.length ? "Weitere Themen" : "Alle weiteren Themen") + "</h2>" + kartenListe(sonst) : "");
+    window.scrollTo(0, 0);
+    document.title = W.bereiche[k] + " · Eli";
+  }
   function themenAusPodcast(k) { return W.artikel.filter(function (x) { return podcastsVon(x).indexOf(k) >= 0; }).length; }
   function zeigePodcasts() {
     document.body.classList.add("compact");
@@ -1158,10 +1204,10 @@
 
   function setzeNav(aktiv) {
     document.querySelectorAll(".menu-link").forEach(function (l) { l.classList.remove("active"); });
-    var el = $({ start: '.menu [data-ziel="start"]', suche: "#nav-suche", fav: "#nav-fav", podcasts: "#nav-podcasts" }[aktiv] || "#nichts");
+    var el = $({ start: '.menu [data-ziel="start"]', suche: "#nav-suche", fav: "#nav-fav", podcasts: "#nav-podcasts", themen: "#nav-themen" }[aktiv] || "#nichts");
     if (el) el.classList.add("active");
     document.querySelectorAll(".tab").forEach(function (t) { t.classList.remove("active"); t.removeAttribute("aria-current"); });
-    var tab = $({ start: "#tab-start", suche: "#tab-suche", fav: "#tab-fav", podcasts: "#tab-podcasts" }[aktiv] || "#nichts");
+    var tab = $({ start: "#tab-start", suche: "#tab-suche", fav: "#tab-fav", podcasts: "#tab-podcasts", themen: "#tab-themen" }[aktiv] || "#nichts");
     if (tab) { tab.classList.add("active"); tab.setAttribute("aria-current", "page"); }
   }
   function zeigeFavZahl() {
@@ -1177,10 +1223,10 @@
   /* ---------- Navigation ---------- */
   var kamVonListe = false;
   /* Seiten wie in einer App: Hauptseiten (Tabs) und Unterseiten mit Zurück-Knopf */
-  var HAUPT = ["#/", "#/suche", "#/podcasts", "#/favoriten"];
+  var HAUPT = ["#/", "#/suche", "#/podcasts", "#/favoriten", "#/themen"];
   var stapel = [], schonGerendert = null;
   function tiefe(h) { return HAUPT.indexOf(h) >= 0 ? 0 : 1; }
-  function elternSeite(h) { return /^#\/podcast\//.test(h) ? "#/podcasts" : "#/"; }
+  function elternSeite(h) { return /^#\/podcast\//.test(h) ? "#/podcasts" : /^#\/themen\//.test(h) ? "#/themen" : "#/"; }
   function gehe(h, fn) {
     if ((location.hash || "#/") !== h) { schonGerendert = h; location.hash = h; }
     route();
@@ -1194,8 +1240,10 @@
     var unter = tiefe(h) > 0, m = /^#\/podcast\/(.+)$/.exec(h);
     document.body.classList.toggle("unterseite", unter);
     $("#nav-back").hidden = !unter;
-    $("#nav-back-text").textContent = m ? "Podcasts" : "Zurück";
-    $("#nav-titel").textContent = m && W.podcasts[decodeURIComponent(m[1])] ? kurzName(decodeURIComponent(m[1])) : h === "#/profil" ? "Profil" : "";
+    var mb = /^#\/themen\/(.+)$/.exec(h), bk = mb ? decodeURIComponent(mb[1]) : "";
+    $("#nav-back-text").textContent = m ? "Podcasts" : mb && stapel.length < 2 ? "Themen" : mb && stapel[stapel.length - 2] === "#/themen" ? "Themen" : "Zurück";
+    $("#nav-titel").textContent = m && W.podcasts[decodeURIComponent(m[1])] ? kurzName(decodeURIComponent(m[1])) : h === "#/profil" ? "Profil" :
+      bk === "a-z" ? "A bis Z" : bk && W.bereiche[bk] ? W.bereiche[bk] : "";
     // Seitenwechsel: tiefer = von rechts herein, zurück = von links
     if (vorher == null) return;
     var r = tiefe(h) - tiefe(vorher), klasse = r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
@@ -1217,6 +1265,8 @@
     if ((m = /^#\/artikel\/(.+)$/.exec(h))) return zeigeArtikel(decodeURIComponent(m[1]));
     if (h === "#/favoriten") return zeigeFavoriten();
     if (h === "#/podcasts") return zeigePodcasts();
+    if (h === "#/themen") return zeigeThemen();
+    if ((m = /^#\/themen\/(.+)$/.exec(h))) return zeigeBereich(decodeURIComponent(m[1]));
     if ((m = /^#\/podcast\/(.+)$/.exec(h))) return zeigePodcast(decodeURIComponent(m[1]));
     if (h === "#/notfall") return zeigeNotfall();
     if (h === "#/profil") return zeigeProfil();
@@ -1268,9 +1318,8 @@
       input.value = t.dataset.q; zustand.q = t.dataset.q; $("#q-clear").hidden = false; zeigeListe(); return;
     }
     if ((t = e.target.closest("[data-bereich]"))) {
-      zustand.q = ""; input.value = ""; $("#q-clear").hidden = true;
-      zustand.filter.bereich.clear(); zustand.filter.bereich.add(t.dataset.bereich); aktualisiereChips();
-      gehe("#/suche", function () { window.scrollTo(0, 0); }); return;
+      kamVonListe = true;
+      gehe("#/themen/" + encodeURIComponent(t.dataset.bereich)); return;
     }
     if ((t = e.target.closest("[data-fav]"))) {
       toggleFavorit(t.dataset.fav);
@@ -1360,7 +1409,7 @@
     zustand.q = ""; input.value = ""; $("#q-clear").hidden = true;
     zustand.filter.alter.clear(); zustand.filter.bereich.clear(); zustand.filter.podcast.clear();
     aktualisiereChips();
-    gehe(ziel === "az" || ziel === "bereiche" ? "#/suche" : "#/");
+    gehe(ziel === "az" ? "#/themen/a-z" : ziel === "bereiche" ? "#/themen" : "#/");
     if (ziel === "start") { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
     var el = document.getElementById(ziel);
     if (!el) return;
@@ -1408,7 +1457,7 @@
     document.body.classList.remove("sheet-open");
     if (fokus) themenTab.focus();
   }
-  themenTab.addEventListener("click", function () { if (blatt.hidden) oeffneBlatt(); else schliesseBlatt(true); });
+  themenTab.addEventListener("click", function (e) { e.preventDefault(); schliesseBlatt(false); gehe("#/themen"); });
   $("#sheet-close").addEventListener("click", function () { schliesseBlatt(true); });
   blattHinter.addEventListener("click", function () { schliesseBlatt(true); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") schliesseBlatt(true); });

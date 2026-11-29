@@ -1312,3 +1312,33 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .wk-box .wk-blase strong { color: #fff; }
 :root[data-theme="dark"] .wk-blase { background: #2d2852; color: #eae7f4; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
 :root[data-theme="dark"] .wk-blase::before { border-bottom-color: #2d2852; }
+
+/* ---------- Startseite: Eli begrüßt ---------- */
+.start-kopf { display: flex; align-items: center; gap: 14px; }
+.start-eli { flex: none; width: 60px; height: 60px; border-radius: 16px; box-shadow: 0 8px 20px rgba(60, 40, 140, .25); }
+.start-kopf-text { min-width: 0; }
+
+/* ---------- Themen-Seite ---------- */
+.themen-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+@media (min-width: 1000px) { .themen-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.themen-karte { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 22px; background: var(--surface);
+  box-shadow: var(--card-shadow); color: var(--text); text-decoration: none; min-height: 76px; }
+.themen-karte:active { transform: scale(.98); }
+.themen-liste li:nth-child(odd) .themen-karte .area-icon { background: var(--accent-soft); stroke: var(--accent); }
+.themen-liste li:nth-child(even) .themen-karte .area-icon { background: var(--warm-soft); stroke: var(--warm); }
+.themen-karte .area-icon { flex: none; width: 46px; height: 46px; padding: 11px; margin: 0; border-radius: 14px; box-sizing: border-box; }
+.themen-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.themen-text strong { font: 600 18px/1.25 var(--serif); }
+.themen-text small { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.themen-zahl { flex: none; min-width: 34px; padding: 4px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); font: 600 13px/1 var(--sans); text-align: center; }
+.themen-az { display: grid; gap: 2px; margin-top: 16px; padding: 16px 18px; border-radius: 22px; text-decoration: none; color: var(--text);
+  background: linear-gradient(135deg, var(--accent-soft), var(--warm-soft)); box-shadow: var(--card-shadow); }
+.themen-az strong { font: 600 18px/1.25 var(--serif); }
+.themen-az span { color: var(--muted); font-size: 14px; }
+
+/* ---------- Seite eines Bereichs ---------- */
+.bereich-kopf { display: grid; gap: 4px; margin-top: 16px; padding: 20px; border-radius: 24px; background: var(--accent-soft); }
+.bereich-kopf .area-icon { width: 30px; height: 30px; margin: 0 0 6px; stroke: var(--accent); }
+.bereich-kopf h1 { font: 700 30px/1.15 var(--serif); margin: 0; }
+.bereich-kopf p { margin: 0; color: var(--muted); line-height: 1.45; }
+.bereich-kopf span { margin-top: 6px; font-size: 13.5px; font-weight: 600; color: var(--accent); }
