@@ -22,7 +22,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=72">
+  <link rel="stylesheet" href="styles.css?v=73">
   <script>
     // Theme vor dem ersten Rendern setzen, damit nichts aufblitzt
     try { var t = localStorage.getItem("theme"); document.documentElement.dataset.theme = t || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { document.documentElement.dataset.theme = "light"; }
@@ -33,6 +33,9 @@
 
   <header class="top">
     <div class="top-inner">
+      <button type="button" class="nav-back" id="nav-back" aria-label="Zurück" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span id="nav-back-text">Zurück</span></button>
+      <div class="nav-titel" id="nav-titel" aria-hidden="true"></div>
       <a class="brand" href="#/" aria-label="Eli – das Elternlexikon, Startseite">
         <img src="icon.svg" alt="" width="32" height="32">
         <span class="brand-name">Eli<small>das Elternlexikon</small></span>
@@ -49,11 +52,12 @@
     <nav class="menu" aria-label="Hauptmenü">
       <div class="menu-inner">
         <a href="#/" class="menu-link" data-ziel="start"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Start</a>
+        <a href="#/suche" class="menu-link" id="nav-suche"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Suche</a>
         <a href="#/" class="menu-link" data-ziel="soforthilfe"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>Soforthilfe</a>
         <a href="#/" class="menu-link" data-ziel="bereiche"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Bereiche</a>
         <a href="#/" class="menu-link" data-ziel="az"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg>A–Z</a>
         <a href="#/podcasts" class="menu-link" id="nav-podcasts"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Podcasts</a>
-        <a href="#/favoriten" class="menu-link" id="nav-fav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Favoriten</a>
+        <a href="#/favoriten" class="menu-link" id="nav-fav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Merkliste</a>
         <a href="#/" class="menu-link menu-hilfe" data-ziel="hilfe"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Notruf</a>
       </div>
     </nav>
@@ -61,7 +65,7 @@
 
   <main id="main" tabindex="-1">
     <section class="search-area" id="search-area">
-      <h1 class="hero-title" id="hero-title">Was beschäftigt euch gerade?</h1>
+      <h1 class="hero-title" id="hero-title">Suche</h1>
       <p class="hero-sub" id="hero-sub">Kurze, verständliche Antworten auf Erziehungsfragen, zusammengefasst aus ausgewählten Eltern-Podcasts – mit Tipps zum Ausprobieren und der Stelle zum Nachhören.</p>
       <form class="search" role="search" onsubmit="return false">
         <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
@@ -171,12 +175,14 @@
   </div>
 
   <nav class="tabbar" aria-label="Hauptmenü">
-    <a href="#/" class="tab" id="tab-start" data-ziel="start">
+    <a href="#/" class="tab" id="tab-start">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg><span>Start</span></a>
-    <button type="button" class="tab" id="tab-suche">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Suche</span></button>
     <button type="button" class="tab" id="tab-themen" aria-haspopup="dialog" aria-expanded="false">
       <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Themen</span></button>
+    <a href="#/suche" class="tab tab-suche" id="tab-suche" aria-label="Suche">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+    <a href="#/podcasts" class="tab" id="tab-podcasts">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Podcasts</span></a>
     <a href="#/favoriten" class="tab" id="tab-fav">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>Merkliste</span></a>
   </nav>
@@ -184,6 +190,6 @@
   <script src="wissen.js"></script>
   <script src="folgen.js"></script>
   <script src="suche.js?v=25"></script>
-  <script src="app.js?v=83"></script>
+  <script src="app.js?v=84"></script>
 </body>
 </html>

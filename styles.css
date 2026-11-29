@@ -1041,3 +1041,189 @@ body.start .search input { min-height: 60px; font-size: 19px; border-width: 2px;
 .art-aktionen .actions { flex-wrap: wrap; margin-bottom: 0; }
 .act-merken[aria-pressed="true"] { background: var(--peach-soft, var(--accent-soft)); border-color: var(--peach, var(--accent)); }
 @media (max-width: 420px) { .info-zeile { grid-template-columns: 1fr; gap: 6px; } .info-label { padding-top: 0; } }
+
+/* =====================================================================
+   Redesign 29.11.2026: Liquid Glass, App-Navigation, Start/Suche getrennt,
+   Podcast-Seiten
+   ===================================================================== */
+
+/* ---------- Liquid Glass: nur auf schwebenden Ebenen ---------- */
+:root {
+  --glass-fill: linear-gradient(180deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .26));
+  --glass-edge: rgba(255, 255, 255, .9);
+  --glass-rim: rgba(255, 255, 255, .65);
+  --glass-shadow: 0 12px 32px rgba(50, 40, 110, .16), 0 2px 8px rgba(50, 40, 110, .08);
+  --glass-blur: blur(10px) saturate(200%);
+  --card-shadow: 0 1px 2px rgba(50, 40, 100, .05), 0 8px 24px rgba(50, 40, 100, .07);
+}
+:root[data-theme="dark"] {
+  --glass-fill: linear-gradient(180deg, rgba(48, 43, 70, .62), rgba(30, 27, 45, .42));
+  --glass-edge: rgba(255, 255, 255, .28);
+  --glass-rim: rgba(255, 255, 255, .14);
+  --glass-shadow: 0 12px 32px rgba(0, 0, 0, .45), 0 2px 8px rgba(0, 0, 0, .25);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+}
+html, body { overflow-x: clip; }
+
+.card, .area-tile, .sos-btn, .view, .source, .stimme, .weiter-card, .check-card,
+.weiter-hoeren, .nummern li, details.alle, .share-card, .nkarte, .pod-info-in {
+  border-color: transparent !important; box-shadow: var(--card-shadow); border-radius: 22px;
+}
+.search input { border-radius: 22px; }
+.chip, .alter-chip { box-shadow: var(--card-shadow); border-color: transparent !important; }
+
+.top, .tabbar, .player-inner, .sheet {
+  background: var(--glass-fill) !important;
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-rim) !important;
+  box-shadow: inset 0 1px 0 var(--glass-edge), inset 0 -1px 0 rgba(255, 255, 255, .12), var(--glass-shadow);
+}
+.top { border-width: 0 0 1px !important; box-shadow: inset 0 -1px 0 var(--glass-rim); }
+.wk-backdrop, .sheet-backdrop { -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+
+/* ---------- Kopfzeile: Zurück-Knopf und Titel auf Unterseiten ---------- */
+.top-inner { position: relative; }
+.nav-back { display: inline-flex; align-items: center; gap: 2px; min-height: 44px; padding: 0 8px 0 0; margin-left: -6px; border: 0; background: none;
+  color: var(--accent); font: 500 17px/1 var(--sans); cursor: pointer; }
+.nav-back[hidden] { display: none; }
+.nav-back svg { width: 28px; height: 28px; stroke-width: 2.2; }
+.nav-titel { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: 45%; font: 600 16px/1.2 var(--sans);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+body.unterseite .brand { display: none; }
+
+@media (max-width: 999px) {
+  /* Schrift und Hell/Dunkel sind auf dem Handy im Profil */
+  #size-btn, #theme-btn { display: none; }
+  #profil-btn { margin-left: auto; }
+  /* Zurück steht oben in der Kopfzeile, der Knopf im Inhalt wäre doppelt */
+  body.unterseite #view .back { display: none; }
+
+  /* Tab-Leiste als schwebende Glas-Kapsel mit runder Such-Taste in der Mitte */
+  .tabbar { left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 6px; border-radius: 32px;
+    align-items: center; overflow: visible; }
+  .tab { max-width: none; border-radius: 26px; min-height: 54px; padding: 0 2px; }
+  .tab span { font-size: 11px; }
+  .tab.active::before { display: none; }
+  .tab.active { background: color-mix(in srgb, var(--accent) 14%, rgba(255, 255, 255, .35)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6); }
+  :root[data-theme="dark"] .tab.active { background: color-mix(in srgb, var(--accent) 22%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15); }
+  .tab.tab-suche {
+    flex: 0 0 64px; width: 64px; height: 64px; min-height: 64px; margin: -28px 4px 0; border-radius: 50%; padding: 0;
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 78%, #fff), var(--accent)); color: var(--accent-ink);
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 1px 0 rgba(255, 255, 255, .45);
+    border: 3px solid color-mix(in srgb, var(--bg) 70%, transparent);
+  }
+  .tab.tab-suche svg { width: 28px; height: 28px; stroke-width: 2.4; }
+  .tab.tab-suche.active { color: var(--accent-ink); background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 78%, #fff), var(--accent)); }
+  .tab.tab-suche:active { transform: scale(.94); }
+  body { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+  body.has-player { padding-bottom: calc(180px + env(safe-area-inset-bottom)); }
+  .player { bottom: calc(86px + env(safe-area-inset-bottom)); }
+  .player-inner { border-radius: 26px; }
+  .sheet { border-radius: 32px 32px 0 0; }
+  .toast { bottom: calc(170px + env(safe-area-inset-bottom)); }
+}
+@media (min-width: 1000px) {
+  .nav-back, .nav-titel { display: none !important; }
+  body.unterseite .brand { display: flex; }
+}
+
+/* ---------- Seitenwechsel wie in iOS ---------- */
+@keyframes reinRechts { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes reinLinks { from { transform: translateX(-28%); opacity: .5; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  #view.rein-rechts { animation: reinRechts .34s cubic-bezier(.2, .8, .2, 1) both; }
+  #view.rein-links { animation: reinLinks .3s cubic-bezier(.2, .8, .2, 1) both; }
+  #view.rein-rechts > *, #view.rein-links > * { animation: none; }
+}
+
+/* ---------- Große Seitentitel ---------- */
+.gross-titel { font: 700 34px/1.1 var(--serif); letter-spacing: -.01em; margin: 20px 0 6px; }
+.gross-sub { color: var(--muted); margin: 0 0 20px; font-size: 15.5px; line-height: 1.5; }
+
+/* ---------- Startseite ---------- */
+.start-kopf { margin: 20px 0 16px; }
+.start-kopf h1 { font: 700 32px/1.1 var(--serif); margin: 0; letter-spacing: -.01em; }
+.start-kopf p { margin: 6px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.45; }
+.start-kopf .link-btn { font-weight: 600; text-decoration: none; padding: 0; min-height: 0; }
+.such-knopf { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 18px; border-radius: 22px; background: var(--surface);
+  box-shadow: var(--card-shadow); color: var(--muted); text-decoration: none; font-size: 17px; }
+.such-knopf svg { width: 22px; height: 22px; flex: none; }
+.such-knopf:active { transform: scale(.98); }
+
+.weiter-reihe { display: grid; grid-auto-flow: column; grid-auto-columns: 84%; gap: 12px; overflow-x: auto; margin: 0 -16px; padding: 4px 16px 12px;
+  scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+.weiter-reihe::-webkit-scrollbar { display: none; }
+.weiter-reihe:has(> :only-child) { grid-auto-columns: 100%; }
+.weiter-karte { scroll-snap-align: start; display: flex; gap: 12px; align-items: center; padding: 12px; border: 0; border-radius: 22px; background: var(--surface);
+  box-shadow: var(--card-shadow); text-decoration: none; color: var(--text); text-align: left; font: inherit; cursor: pointer; min-width: 0; }
+.weiter-karte img, .weiter-icon { flex: none; width: 72px; height: 72px; border-radius: 16px; object-fit: cover; }
+.weiter-icon { display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+.weiter-icon svg { width: 30px; height: 30px; }
+.weiter-text { min-width: 0; display: grid; gap: 3px; }
+.weiter-text small { color: var(--muted); font-size: 12.5px; }
+.weiter-text small:first-child { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: 11.5px; }
+.weiter-text strong { font: 600 15.5px/1.3 var(--serif); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.weiter-balken { display: block; height: 4px; border-radius: 2px; background: var(--surface-2); overflow: hidden; margin-top: 2px; }
+.weiter-balken i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }
+
+.akut-reihe { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px; padding: 2px 16px 8px; scrollbar-width: none; }
+.akut-reihe::-webkit-scrollbar { display: none; }
+.akut-chip { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px;
+  background: var(--warm-soft); color: var(--text); font-weight: 600; font-size: 15px; text-decoration: none; }
+.akut-chip:active { transform: scale(.96); }
+
+.impuls { display: grid; gap: 6px; margin: 24px 0 8px; padding: 18px; border-radius: 24px; text-decoration: none; color: var(--text);
+  background: linear-gradient(135deg, var(--accent-soft), var(--warm-soft)); box-shadow: var(--card-shadow); }
+.impuls small { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: 12px; }
+.impuls strong { font: 600 20px/1.25 var(--serif); }
+.impuls span { color: var(--muted); font-size: 15px; line-height: 1.45; }
+
+/* ---------- Suchseite ---------- */
+body:not(.start) #search-area .hero-title { font: 700 34px/1.1 var(--serif); margin: 4px 0 14px; }
+body.compact .hero-title { display: none; }
+.zuletzt-gesucht { list-style: none; margin: 0; padding: 0; }
+.zuletzt-gesucht button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 0; border: 0; border-bottom: 1px solid var(--line);
+  background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.zuletzt-gesucht svg { width: 20px; height: 20px; color: var(--muted); flex: none; }
+.suchen-weg { margin-top: 6px; font-size: 14px; }
+.suggestion { border: 0 !important; background: var(--surface); box-shadow: var(--card-shadow); min-height: 44px; }
+.such-bereiche { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 1000px) { .such-bereiche { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Podcasts ---------- */
+.pod-kacheln { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; list-style: none; margin: 0; padding: 0; }
+@media (min-width: 1000px) { .pod-kacheln { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.pod-kachel { display: block; text-decoration: none; color: var(--text); }
+.pod-kachel img, .pod-kachel .pod-mark.big { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 22px;
+  box-shadow: 0 10px 24px rgba(40, 30, 90, .18), 0 2px 6px rgba(40, 30, 90, .10); transition: transform .15s ease; }
+.pod-kachel:active img { transform: scale(.97); }
+.pod-kachel strong { display: block; margin-top: 10px; font: 600 16px/1.25 var(--serif); }
+.pod-kachel span { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
+.pod-hinweis { font-size: 13.5px; margin: 18px 0 0; }
+
+.pod-seite-kopf { display: grid; justify-items: center; text-align: center; gap: 6px; padding-top: 14px; }
+.pod-seite-kopf img, .pod-seite-kopf .pod-mark.big { width: 220px; height: 220px; border-radius: 30px; object-fit: cover; margin-bottom: 10px;
+  box-shadow: 0 18px 40px rgba(40, 30, 90, .25), 0 4px 10px rgba(40, 30, 90, .12); }
+.pod-seite-kopf h1 { font: 700 26px/1.2 var(--serif); margin: 0; }
+.pod-hosts { color: var(--muted); font-size: 15px; }
+.pod-meta { color: var(--muted); font-size: 13.5px; }
+.pod-aktionen { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 6px; }
+.pod-play { flex: 1 1 100%; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; border-radius: 999px; font-size: 16px; }
+.pod-play svg { width: 18px; height: 18px; }
+.pod-play .i-pause { display: none; }
+.pod-aktionen .plat-btn { min-height: 44px; border-radius: 999px; }
+.pod-text { margin: 16px 0 0; padding: 14px 16px; border-radius: 18px; background: var(--surface-2); color: var(--muted); font-size: 15px; line-height: 1.5; }
+.pod-themen { width: 100%; text-align: left; font: inherit; cursor: pointer; background: var(--surface); margin-top: 16px; }
+details.playlist { margin-top: 18px; background: var(--surface); border-radius: 22px; box-shadow: var(--card-shadow); padding: 0 8px 8px; }
+details.playlist > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 0 10px; font: 600 17px/1.2 var(--sans); }
+details.playlist > summary span { color: var(--muted); font-weight: 500; }
+details.playlist > summary::-webkit-details-marker { display: none; }
+details.playlist > summary::after { content: "›"; margin-left: auto; font-size: 26px; color: var(--muted); transition: transform .2s; }
+details.playlist[open] > summary::after { transform: rotate(90deg); }
+details.playlist .folgen-liste { margin: 0; }
+
+.dran-doppelt { display: none; }
+/* Titel in der Kopfzeile erst beim Scrollen, wie bei iOS */
+.nav-titel { opacity: 0; max-width: 62%; transition: opacity .2s ease; }
+body.titel-zeigen .nav-titel { opacity: 1; }
+body.titel-zeigen.unterseite #nav-back-text { display: none; }

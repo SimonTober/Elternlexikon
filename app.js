@@ -437,14 +437,23 @@
   /* ---------- Ansichten ---------- */
   var view = $("#view");
 
-  function zeigeListe() {
+  function istSuchseite() { return location.hash === "#/suche"; }
+  function zeigeStartseite() {
     document.body.classList.remove("compact");
+    document.body.classList.add("start");
+    $("#search-area").hidden = true;
+    setzeNav("start");
+    zeigeStart();
+  }
+  function zeigeListe() {
+    if (!istSuchseite()) return zeigeStartseite();
+    document.body.classList.remove("compact", "start");
     $("#search-area").hidden = false;
-    setzeNav("");
+    setzeNav("suche");
+    document.title = "Suche · Eli";
     var q = zustand.q.trim();
-
-    document.body.classList.toggle("start", !q && !filterAktiv());
-    if (!q && !filterAktiv()) return zeigeStart();
+    if (!q && !filterAktiv()) return zeigeSucheLeer();
+    merkeSuche(q);
 
     var liste = q
       ? Suche.suche(INDEX, q).map(function (t) { return t.artikel; })
@@ -655,18 +664,49 @@
     }).join("") + "</div>";
   }
 
+  function tageszeitGruss() { var h = new Date().getHours(); return h < 11 ? "Guten Morgen" : h < 18 ? "Hallo" : "Guten Abend"; }
+  function startKopf() {
+    var k = aktivesKind(), mon = kindMonate(k), name = profilName();
+    var fuer = k && (k.name || mon != null || k.alter)
+      ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
+        ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
+      : "Kurze Antworten auf Erziehungsfragen, aus ausgewählten Eltern-Podcasts.";
+    return '<div class="start-kopf"><h1>' + esc(tageszeitGruss()) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + "</h1><p>" + fuer + "</p></div>" +
+      '<a class="such-knopf" href="#/suche" data-zur-suche><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Was beschäftigt euch gerade?</span></a>';
+  }
+  function weitermachen() {
+    var karten = "", z = lies("zuletzt", null);
+    if (z && z.p && FOLGEN[z.p] && FOLGEN[z.p][z.n] && sicherUrl(FOLGEN[z.p][z.n].a) && z.pos >= 10) {
+      var f = FOLGEN[z.p][z.n], rest = Math.max(0, z.dur - z.pos), pro = z.dur ? Math.min(100, Math.round(z.pos / z.dur * 100)) : 0;
+      karten += '<button type="button" class="weiter-karte" data-weiterhoeren="' + esc(z.p + "|" + z.n + "|" + z.pos) + '">' +
+        (COVER[z.p] ? '<img src="' + COVER[z.p].src + '" alt="" width="72" height="72">' : '<span class="weiter-icon">' + PLAY_SVG + "</span>") +
+        '<span class="weiter-text"><small>Weiterhören</small><strong>' + esc(f.t) + '</strong><span class="weiter-balken"><i style="width:' + pro + '%"></i></span>' +
+        "<small>" + esc(kurzName(z.p)) + " · noch " + Math.max(1, Math.round(rest / 60)) + " Min.</small></span></button>";
+    }
+    var a = verlauf.length ? NACH_ID[verlauf[0]] : null;
+    if (a) {
+      var erl = (lies("erledigt", {})[a.id] || []).length, n = (a.tipps || []).length;
+      karten += '<a class="weiter-karte" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="weiter-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span>' +
+        '<span class="weiter-text"><small>Weiterlesen</small><strong>' + esc(a.titel) + "</strong><small>" +
+        (n ? erl + " von " + n + " Tipps ausprobiert" : esc(lesedauer(a, true))) + "</small></span></a>";
+    }
+    return karten ? '<h2 class="section-title">Weitermachen</h2><div class="weiter-reihe">' + karten + "</div>" : "";
+  }
+  // Impuls für heute: jeden Tag ein anderes Thema, passend zum Alter des Kindes
+  function impulsHeute() {
+    var liste = KERN.map(function (id) { return NACH_ID[id]; }).filter(function (a) { return a && (a.tipps || []).length && !a.medizinisch; });
+    if (kindalter) { var p = liste.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; }); if (p.length > 4) liste = p; }
+    if (!liste.length) return "";
+    var heute = new Date(), tag = Math.floor(Date.UTC(heute.getFullYear(), heute.getMonth(), heute.getDate()) / 864e5);
+    var a = liste[tag % liste.length], tipp = a.tipps[tag % a.tipps.length];
+    return '<a class="impuls" href="#/artikel/' + encodeURIComponent(a.id) + '"><small>Impuls für heute</small><strong>' + esc(a.titel) + "</strong><span>" + esc(tipp) + "</span></a>";
+  }
   function zeigeStart() {
-    var html = gruss() + installHinweis() + weiterHoerenKarte();
-
-    var sos = '<h2 class="section-title" id="soforthilfe">Gerade akut?</h2><div class="sos">' +
-      SOFORT.filter(function (x) { return NACH_ID[x[0]]; }).map(function (x) {
-        return '<a class="sos-btn" href="#/soforthilfe/' + x[0] + '">' + esc(x[1]) + "</a>";
-      }).join("") + "</div>";
-
+    var html = startKopf() + installHinweis() + weitermachen();
     var altersBlock = '<h2 class="section-title">' + (kindalter ? (profilName() ? "Für dich: Das ist jetzt dran" : "Das ist jetzt dran") : "Wie alt ist dein Kind?") + "</h2>" +
       kinderWahl() +
       (kinderMitAlter()
-        ? (kindalter ? '<p class="dran-sub">Passend für ' + esc(aktivesKind() && aktivesKind().name ? aktivesKind().name : mehrereKinder() ? "Kind " + ((profil.aktiv || 0) + 1) : "dein Kind") + " (" +
+        ? (kindalter ? '<p class="dran-sub dran-doppelt">Passend für ' + esc(aktivesKind() && aktivesKind().name ? aktivesKind().name : mehrereKinder() ? "Kind " + ((profil.aktiv || 0) + 1) : "dein Kind") + " (" +
             esc(kindMonate(aktivesKind()) != null ? alterText(kindMonate(aktivesKind())) : W.alter[kindalter]) + '). <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button></p>' : "")
         : (kindalter ? '<p class="dran-sub">Passend für dein Kind (' + esc(W.alter[kindalter]) + "). Alter ändern:</p>" : "") +
           '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' +
@@ -690,43 +730,57 @@
       var nGe = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf("geschwister") >= 0; }).length;
       altersBlock += '<button type="button" class="check-card geschwister-card" data-bereich="geschwister"><strong>Ihr habt mehrere Kinder</strong><span>' + nGe + " Themen rund um Geschwister: Streit, Eifersucht, Gerechtigkeit und mehr.</span></button>";
     }
-    var bereicheBlock = '<h2 class="section-title" id="bereiche">Nach Bereich</h2><div class="swipe-wrap"><div class="grid-areas swipe-areas">' +
-      Object.keys(W.bereiche).map(function (k) {
-        var n = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; }).length;
-        return '<button type="button" class="area-tile" data-bereich="' + esc(k) + '">' + bereichIcon(k) + "<strong>" + esc(W.bereiche[k]) +
-          "</strong><span>" + n + (n === 1 ? " Thema" : " Themen") + "</span></button>";
-      }).join("") + '</div><div class="swipe-dots" aria-hidden="true"></div></div>';
-
-    // Reihenfolge: erst das Kind (Alter), dann akute Hilfe, dann Bereiche; Weiteres folgt darunter
-    html += altersBlock + sos + bereicheBlock;
+    var sos = '<h2 class="section-title" id="soforthilfe">Gerade akut?</h2><div class="akut-reihe">' +
+      SOFORT.filter(function (x) { return NACH_ID[x[0]]; }).map(function (x) {
+        return '<a class="akut-chip" href="#/soforthilfe/' + x[0] + '">' + esc(x[1]) + "</a>";
+      }).join("") + "</div>";
+    html += sos + altersBlock + impulsHeute();
 
     var neu = folgenListe("alle", true).slice(0, 3);
     if (neu.length) {
       html += '<h2 class="section-title">Neu im Podcast</h2><ol class="folgen-liste start-folgen">' + neu.map(folgeZeileHtml).join("") + "</ol>" +
-        '<a class="alle-btn start-alle-folgen" href="#/podcasts">Alle Folgen und Wiedergabeliste</a>';
+        '<a class="alle-btn start-alle-folgen" href="#/podcasts">Alle Podcasts und Folgen</a>';
     }
     html += '<a class="check-card" href="#/check"><strong>Eltern-Check</strong><span>Was kostet euch gerade am meisten Kraft? Wählt aus, wir zeigen passende Themen.</span></a>';
-
-    html += '<h2 class="section-title">Häufige Fragen</h2><div class="suggestions">' +
-      BEISPIELE.map(function (b) { return '<button type="button" class="suggestion" data-q="' + esc(b) + '">' + esc(b) + "</button>"; }).join("") +
-      "</div>";
-
     html += '<aside class="notfall" id="hilfe"><strong>Bei akuten Sorgen</strong> (Fieber, Entwicklung, Krise): Kinderarzt oder Kinderärztin, ' +
       'Beratungsstellen oder das Elterntelefon <a href="tel:08001110550">0800 111 0 550</a> (kostenlos, anonym). ' +
       'Im Notfall <a href="tel:112">112</a>. <a href="#/notfall"><strong>Alle Notfall-Nummern</strong></a></aside>';
-
-    if (verlauf.length) {
-      html += '<h2 class="section-title">Zuletzt angesehen</h2>' + kartenListe(verlauf.map(function (id) { return NACH_ID[id]; }).slice(0, 4));
-    }
-
-    var az = W.artikel.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
-    html += '<details class="alle" id="az"><summary>Alle ' + az.length + ' Themen von A bis Z</summary>' + kartenListe(az) + "</details>";
-
     html += '<div class="share-card"><div><strong>Kennst du Eltern, die das gebrauchen können?</strong>' +
       "<span>Schick ihnen Eli, das Elternlexikon, zum Beispiel wer gerade ein Baby bekommt.</span></div>" +
       '<button type="button" class="primary-btn" data-share-app>Weitersagen</button></div>';
     view.innerHTML = html;
-    richteWischEin();
+    document.title = "Eli – das Elternlexikon";
+  }
+
+  /* ---------- Suchseite ohne Suchbegriff: Stöbern ---------- */
+  var letzteSuchen = lies("suchen", []), suchTimer;
+  function merkeSuche(q) {
+    clearTimeout(suchTimer);
+    if (q.length < 3) return;
+    suchTimer = setTimeout(function () {
+      letzteSuchen = [q].concat(letzteSuchen.filter(function (x) { return x.toLowerCase() !== q.toLowerCase(); })).slice(0, 5);
+      schreib("suchen", letzteSuchen);
+    }, 1500);
+  }
+  function zeigeSucheLeer() {
+    var html = "";
+    if (letzteSuchen.length) {
+      html += '<h2 class="section-title">Zuletzt gesucht</h2><ul class="zuletzt-gesucht">' + letzteSuchen.map(function (x) {
+        return '<li><button type="button" data-q="' + esc(x) + '"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>' + esc(x) + "</button></li>";
+      }).join("") + '</ul><button type="button" class="link-btn suchen-weg" data-suchen-weg>Verlauf löschen</button>';
+    }
+    html += '<h2 class="section-title">Häufige Fragen</h2><div class="suggestions">' +
+      BEISPIELE.map(function (b) { return '<button type="button" class="suggestion" data-q="' + esc(b) + '">' + esc(b) + "</button>"; }).join("") + "</div>";
+    html += '<h2 class="section-title" id="bereiche">Stöbern nach Bereich</h2><div class="grid-areas such-bereiche">' +
+      Object.keys(W.bereiche).map(function (k) {
+        var n = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; }).length;
+        return '<button type="button" class="area-tile" data-bereich="' + esc(k) + '">' + bereichIcon(k) + "<strong>" + esc(W.bereiche[k]) +
+          "</strong><span>" + n + (n === 1 ? " Thema" : " Themen") + "</span></button>";
+      }).join("") + "</div>";
+    if (verlauf.length) html += '<h2 class="section-title">Zuletzt angesehen</h2>' + kartenListe(verlauf.map(function (id) { return NACH_ID[id]; }).slice(0, 4));
+    var az = W.artikel.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
+    html += '<details class="alle" id="az"><summary>Alle ' + az.length + " Themen von A bis Z</summary>" + kartenListe(az) + "</details>";
+    view.innerHTML = html;
   }
 
   function richteWischEin() {
@@ -892,30 +946,48 @@
     player.markiere();
   }
 
+  function themenAusPodcast(k) { return W.artikel.filter(function (x) { return podcastsVon(x).indexOf(k) >= 0; }).length; }
   function zeigePodcasts() {
     document.body.classList.add("compact");
     $("#search-area").hidden = true;
     setzeNav("podcasts");
-    var html = '<div class="article"><h1>Die Podcasts hinter dem Lexikon</h1>' +
-      '<p class="intro">Alle Inhalte sind eigene Zusammenfassungen von Folgen dieser Podcasts. Hört gern direkt rein. Die Cover-Bilder gehören den jeweiligen Podcasts.</p></div>' +
-      '<section class="neueste" id="folgen-sektion"></section><ul class="pod-list">';
+    var html = '<h1 class="gross-titel">Podcasts</h1><p class="gross-sub">Die Stimmen hinter Eli. Tippe auf einen Podcast, um ihn kennenzulernen und direkt reinzuhören.</p><ul class="pod-kacheln">';
     Object.keys(W.podcasts).forEach(function (k) {
-      var p = W.podcasts[k];
-      var n = W.artikel.filter(function (x) { return podcastsVon(x).indexOf(k) >= 0; }).length;
-      var folgen = Object.keys(FOLGEN[k] || {}).length;
-      var links = [];
-      if (sicherUrl(p.spotify)) links.push(plattformBtn("spotify", p.spotify, "Spotify"));
-      if (sicherUrl(p.apple)) links.push(plattformBtn("apple", p.apple, "Apple Podcasts"));
-      html += '<li class="pod-card pod-' + esc(k) + '">' + (COVER[k] ? '<img class="pod-cover" src="' + COVER[k].src + '" alt="" width="64" height="64" loading="lazy">' : '<span class="pod-mark big" aria-hidden="true">' + esc(MONOGRAMM[k] || "?") + "</span>") +
-        "<div><h3>" + esc(p.name) + '</h3><p class="muted">von ' + esc(p.hosts || "") + "</p>" +
-        "<p>" + (n ? n + (n === 1 ? " Thema" : " Themen") + " im Lexikon" : "Wird gerade ausgewertet, folgt bald") +
-        (folgen ? " · " + folgen + " Folgen" : "") + "</p>" +
-        '<div class="s-links">' + links.join("") + "</div></div></li>";
+      var p = W.podcasts[k], folgen = Object.keys(FOLGEN[k] || {}).length;
+      html += '<li><a class="pod-kachel" href="#/podcast/' + encodeURIComponent(k) + '">' +
+        (COVER[k] ? '<img src="' + COVER[k].src + '" alt="" width="300" height="300" loading="lazy">' : '<span class="pod-mark big" aria-hidden="true">' + esc(MONOGRAMM[k] || "?") + "</span>") +
+        "<strong>" + esc(kurzName(k)) + "</strong><span>" + esc(p.hosts || "") + "</span>" + (folgen ? "<span>" + folgen + " Folgen</span>" : "") + "</a></li>";
     });
-    view.innerHTML = html + "</ul>";
+    view.innerHTML = html + '</ul><p class="muted pod-hinweis">Alle Inhalte sind eigene Zusammenfassungen von Folgen dieser Podcasts. Die Cover-Bilder gehören den jeweiligen Podcasts.</p>' +
+      '<section class="neueste" id="folgen-sektion"></section>';
     rendereFolgen();
     window.scrollTo(0, 0);
     document.title = "Podcasts · Eli";
+  }
+  var podSeiteAnzahl = 10;
+  function zeigePodcast(k) {
+    var p = W.podcasts[k];
+    if (!p) { location.hash = "#/podcasts"; return; }
+    document.body.classList.add("compact");
+    $("#search-area").hidden = true;
+    setzeNav("podcasts");
+    var folgen = folgenListe(k, true), n = themenAusPodcast(k), links = [];
+    if (sicherUrl(p.spotify)) links.push(plattformBtn("spotify", p.spotify, "Spotify"));
+    if (sicherUrl(p.apple)) links.push(plattformBtn("apple", p.apple, "Apple Podcasts"));
+    view.innerHTML = '<div class="pod-seite pod-' + esc(k) + '"><button type="button" class="back" data-back>← Podcasts</button><div class="pod-seite-kopf">' +
+      (COVER[k] ? '<img src="' + COVER[k].src + '" alt="" width="220" height="220">' : '<span class="pod-mark big" aria-hidden="true">' + esc(MONOGRAMM[k] || "?") + "</span>") +
+      "<h1>" + esc(p.name) + '</h1><div class="pod-hosts">von ' + esc(p.hosts || "") + '</div><div class="pod-meta">' +
+      (folgen.length ? folgen.length + " Folgen" : "") + (n ? (folgen.length ? " · " : "") + n + (n === 1 ? " Thema" : " Themen") + " im Lexikon" : "") + "</div></div>" +
+      '<div class="pod-aktionen">' + (folgen.length ? '<button type="button" class="primary-btn pod-play" data-pod-start="' + esc(k) + '">' + PLAY_SVG + "Neueste Folge hören</button>" : "") +
+      links.join("") + "</div>" +
+      (p.beschreibung ? '<p class="pod-text">' + esc(p.beschreibung) + "</p>" : "") +
+      (n ? '<button type="button" class="weiter-card pod-themen" data-podthemen="' + esc(k) + '"><span class="weiter-label">Im Lexikon</span><strong>Alle ' + n + (n === 1 ? " Thema" : " Themen") + " aus diesem Podcast</strong></button>" : "") +
+      (folgen.length ? '<details class="playlist" open><summary>Alle Folgen <span>' + folgen.length + "</span></summary>" +
+        '<ol class="folgen-liste" data-folgenliste="' + esc(k) + '">' + folgen.slice(0, podSeiteAnzahl).map(folgeZeileHtml).join("") + "</ol>" +
+        (folgen.length > podSeiteAnzahl ? '<button type="button" class="alle-btn" data-podseite-mehr="' + esc(k) + '">Weitere Folgen laden</button>' : "") + "</details>" : "") +
+      "</div>";
+    player.markiere();
+    document.title = kurzName(k) + " · Eli";
   }
 
   function lesedauer(a, kurz) {
@@ -1062,7 +1134,7 @@
     $("#search-area").hidden = true;
     setzeNav("fav");
     var liste = favoriten.map(function (id) { return NACH_ID[id]; }).filter(Boolean);
-    view.innerHTML = '<div class="article"><h1>Favoriten</h1></div>' + (liste.length
+    view.innerHTML = '<h1 class="gross-titel">Merkliste</h1>' + (liste.length
       ? '<p class="result-meta">' + liste.length + " gemerkt</p>" + kartenListe(liste)
       : '<div class="empty">' + eliLogo("empty-eli") + '<strong>Noch nichts gemerkt</strong>Tippt in einem Artikel auf das Herz, dann merkt Eli sich das Thema hier für euch.<a class="primary-btn empty-btn" href="#/check">Eltern-Check starten</a></div>');
     // Ausprobierte Tipps: alles, was in Artikeln abgehakt wurde, an einem Ort
@@ -1085,11 +1157,10 @@
 
   function setzeNav(aktiv) {
     document.querySelectorAll(".menu-link").forEach(function (l) { l.classList.remove("active"); });
-    var ziel = aktiv === "fav" ? "#nav-fav" : aktiv === "podcasts" ? "#nav-podcasts" : '[data-ziel="start"]';
-    var el = $(ziel);
+    var el = $({ start: '.menu [data-ziel="start"]', suche: "#nav-suche", fav: "#nav-fav", podcasts: "#nav-podcasts" }[aktiv] || "#nichts");
     if (el) el.classList.add("active");
     document.querySelectorAll(".tab").forEach(function (t) { t.classList.remove("active"); t.removeAttribute("aria-current"); });
-    var tab = $(aktiv === "fav" ? "#tab-fav" : aktiv === "podcasts" ? "#tab-themen" : "#tab-start");
+    var tab = $({ start: "#tab-start", suche: "#tab-suche", fav: "#tab-fav", podcasts: "#tab-podcasts" }[aktiv] || "#nichts");
     if (tab) { tab.classList.add("active"); tab.setAttribute("aria-current", "page"); }
   }
   function zeigeFavZahl() {
@@ -1104,14 +1175,48 @@
 
   /* ---------- Navigation ---------- */
   var kamVonListe = false;
+  /* Seiten wie in einer App: Hauptseiten (Tabs) und Unterseiten mit Zurück-Knopf */
+  var HAUPT = ["#/", "#/suche", "#/podcasts", "#/favoriten"];
+  var stapel = [], schonGerendert = null;
+  function tiefe(h) { return HAUPT.indexOf(h) >= 0 ? 0 : 1; }
+  function elternSeite(h) { return /^#\/podcast\//.test(h) ? "#/podcasts" : "#/"; }
+  function gehe(h, fn) {
+    if ((location.hash || "#/") !== h) { schonGerendert = h; location.hash = h; }
+    route();
+    if (fn) fn();
+  }
+  function zurueck() {
+    if (stapel.length > 1) history.back();
+    else gehe(elternSeite(location.hash || "#/"));
+  }
+  function navKopf(h, vorher) {
+    var unter = tiefe(h) > 0, m = /^#\/podcast\/(.+)$/.exec(h);
+    document.body.classList.toggle("unterseite", unter);
+    $("#nav-back").hidden = !unter;
+    $("#nav-back-text").textContent = m ? "Podcasts" : "Zurück";
+    $("#nav-titel").textContent = m && W.podcasts[decodeURIComponent(m[1])] ? kurzName(decodeURIComponent(m[1])) : "";
+    // Seitenwechsel: tiefer = von rechts herein, zurück = von links
+    if (vorher == null) return;
+    var r = tiefe(h) - tiefe(vorher), klasse = r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
+    view.classList.remove("rein-rechts", "rein-links");
+    if (klasse) { void view.offsetWidth; view.classList.add(klasse); }
+  }
   function route() {
-    var h = location.hash || "#/";
+    var h = location.hash || "#/", vorher = stapel.length ? stapel[stapel.length - 1] : null;
+    if (stapel.length > 1 && stapel[stapel.length - 2] === h) stapel.pop();
+    else if (vorher !== h) stapel.push(h);
+    if (stapel.length > 30) stapel.splice(0, stapel.length - 30);
+    navKopf(h, vorher === h ? null : vorher);
+    routeInhalt(h);
+  }
+  function routeInhalt(h) {
     document.title = "Eli – das Elternlexikon";
     document.body.classList.toggle("im-artikel", /^#\/(artikel|notfall)/.test(h));
     var m;
     if ((m = /^#\/artikel\/(.+)$/.exec(h))) return zeigeArtikel(decodeURIComponent(m[1]));
     if (h === "#/favoriten") return zeigeFavoriten();
     if (h === "#/podcasts") return zeigePodcasts();
+    if ((m = /^#\/podcast\/(.+)$/.exec(h))) return zeigePodcast(decodeURIComponent(m[1]));
     if (h === "#/notfall") return zeigeNotfall();
     if (h === "#/check") return zeigeCheck();
     if ((m = /^#\/soforthilfe\/(.+)$/.exec(h))) return zeigeSoforthilfe(decodeURIComponent(m[1]));
@@ -1119,7 +1224,7 @@
     zeigeListe();
   }
   function geheZurListe() {
-    if (location.hash && location.hash !== "#/") location.hash = "#/";
+    if (!istSuchseite()) gehe("#/suche");
     else zeigeListe();
   }
 
@@ -1130,7 +1235,7 @@
     if (e.key === "/" && !tippt && !e.ctrlKey && !e.metaKey && !e.altKey) {
       var feld = $("#q");
       if (feld && !$("#search-area").hidden) { e.preventDefault(); feld.focus(); feld.select(); }
-      else if (feld) { e.preventDefault(); location.hash = "#/"; setTimeout(function () { feld.focus(); }, 60); }
+      else if (feld) { e.preventDefault(); gehe("#/suche", function () { feld.focus(); }); }
     }
   });
   var input = $("#q");
@@ -1163,8 +1268,7 @@
     if ((t = e.target.closest("[data-bereich]"))) {
       zustand.q = ""; input.value = ""; $("#q-clear").hidden = true;
       zustand.filter.bereich.clear(); zustand.filter.bereich.add(t.dataset.bereich); aktualisiereChips();
-      if (location.hash && location.hash !== "#/") { location.hash = "#/"; window.scrollTo(0, 0); return; }
-      zeigeListe(); $("#filters").scrollIntoView({ block: "nearest" }); return;
+      gehe("#/suche", function () { window.scrollTo(0, 0); }); return;
     }
     if ((t = e.target.closest("[data-fav]"))) {
       toggleFavorit(t.dataset.fav);
@@ -1176,10 +1280,7 @@
       player.spiele(p[0], p[1], p[2] || "0:00");
       return;
     }
-    if ((t = e.target.closest("[data-back]"))) {
-      if (kamVonListe) history.back(); else location.hash = "#/";
-      return;
-    }
+    if ((t = e.target.closest("[data-back]"))) { zurueck(); return; }
     if ((t = e.target.closest("[data-aktivkind]"))) {
       profil.aktiv = Number(t.dataset.aktivkind); kindalter = kinderProfil()[profil.aktiv].alter || "";
       schreib("profil", profil); schreib("kindalter", kindalter); zeigeListe(); return;
@@ -1198,8 +1299,8 @@
       $("#check-ergebnis").innerHTML = checkErgebnis(); return;
     }
     if (e.target.closest("[data-alle-alter]")) {
-      zustand.filter.alter.clear(); zustand.filter.alter.add(kindalter); aktualisiereChips(); zeigeListe();
-      $("#filters").scrollIntoView({ block: "nearest" }); return;
+      zustand.filter.alter.clear(); zustand.filter.alter.add(kindalter); aktualisiereChips();
+      gehe("#/suche", function () { window.scrollTo(0, 0); }); return;
     }
     if (e.target.closest("[data-install]") && installEvent) {
       installEvent.prompt(); installEvent = null; zeigeListe(); return;
@@ -1226,14 +1327,19 @@
       player.spiele(wt[0], wt[1], zeit(Number(wt[2])));
       return;
     }
+    if (e.target.closest("[data-zur-suche]")) { e.preventDefault(); oeffneSuche(); return; }
+    if (e.target.closest("[data-suchen-weg]")) { letzteSuchen = []; schreib("suchen", []); zeigeListe(); return; }
+    if ((t = e.target.closest("[data-pod-start]"))) { player.startListe(folgenListe(t.dataset.podStart, true), 0); return; }
+    if ((t = e.target.closest("[data-podthemen]"))) { podcastFilterSetzen(t.dataset.podthemen); return; }
+    if ((t = e.target.closest("[data-podseite-mehr]"))) { var yy = window.scrollY; podSeiteAnzahl += 20; zeigePodcast(t.dataset.podseiteMehr); window.scrollTo(0, yy); return; }
     var pf = e.target.closest("[data-pfilter]");
     if (pf) { podFolgenFilter = pf.dataset.pfilter; podFolgenAnzahl = 10; rendereFolgen(); return; }
     if (e.target.closest("[data-liste-start]")) { player.startListe(folgenListe(podFolgenFilter), 0); return; }
     if (e.target.closest("[data-folgen-mehr]")) { podFolgenAnzahl += 10; rendereFolgen(); return; }
     var fo = e.target.closest("[data-folge]");
     if (fo) {
-      var inPod = !!fo.closest("#folgen-sektion");
-      var liste = inPod ? folgenListe(podFolgenFilter) : folgenListe("alle", true), idx = -1;
+      var inPod = !!fo.closest("#folgen-sektion"), eigene = fo.closest("[data-folgenliste]");
+      var liste = eigene ? folgenListe(eigene.dataset.folgenliste, true) : inPod ? folgenListe(podFolgenFilter) : folgenListe("alle", true), idx = -1;
       for (var li = 0; li < liste.length; li++) if (liste[li].p + "|" + liste[li].n === fo.dataset.folge) { idx = li; break; }
       if (idx >= 0) player.startListe(liste, idx);
       return;
@@ -1249,10 +1355,10 @@
 
   // Menü (Seitenleiste, Tab-Leiste, Themen-Blatt): springt zu Abschnitten der Startseite
   function springeZu(ziel) {
-    if (location.hash !== "#/") { location.hash = "#/"; route(); }
     zustand.q = ""; input.value = ""; $("#q-clear").hidden = true;
     zustand.filter.alter.clear(); zustand.filter.bereich.clear(); zustand.filter.podcast.clear();
-    aktualisiereChips(); zeigeListe();
+    aktualisiereChips();
+    gehe(ziel === "az" || ziel === "bereiche" ? "#/suche" : "#/");
     if (ziel === "start") { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
     var el = document.getElementById(ziel);
     if (!el) return;
@@ -1269,13 +1375,20 @@
     });
   });
 
-  // Tab „Suche“: zur Startseite und ins Suchfeld
-  $("#tab-suche").addEventListener("click", function () {
+  // Runde Such-Taste: eigene Suchseite, Tastatur gleich offen
+  function oeffneSuche() {
     schliesseBlatt(false);
-    if (location.hash !== "#/") { location.hash = "#/"; route(); }
+    if (!istSuchseite()) { // frische Suche, wenn man von einer anderen Seite kommt
+      zustand.q = ""; input.value = ""; $("#q-clear").hidden = true;
+      zustand.filter.alter.clear(); zustand.filter.bereich.clear(); zustand.filter.podcast.clear();
+      aktualisiereChips();
+    }
+    gehe("#/suche");
     window.scrollTo({ top: 0 });
     input.focus();
-  });
+  }
+  $("#tab-suche").addEventListener("click", function (e) { e.preventDefault(); oeffneSuche(); });
+  $("#nav-back").addEventListener("click", zurueck);
 
   // Tab „Themen“: Blatt mit allen Bereichen
   var blatt = $("#sheet"), blattHinter = $("#sheet-backdrop"), themenTab = $("#tab-themen");
@@ -1302,12 +1415,11 @@
     var t = e.target.closest("[data-sheet-bereich]");
     if (!t) return;
     schliesseBlatt(false);
-    if (location.hash !== "#/") { location.hash = "#/"; route(); }
     zustand.q = ""; input.value = ""; $("#q-clear").hidden = true;
     zustand.filter.alter.clear(); zustand.filter.podcast.clear();
     zustand.filter.bereich.clear(); zustand.filter.bereich.add(t.dataset.sheetBereich);
-    aktualisiereChips(); zeigeListe();
-    $("#filters").scrollIntoView({ block: "start" });
+    aktualisiereChips();
+    gehe("#/suche", function () { window.scrollTo(0, 0); });
   });
 
   view.addEventListener("keydown", function (e) {
@@ -1336,9 +1448,49 @@
   }
   window.addEventListener("beforeprint", function () { document.querySelectorAll("details").forEach(function (d) { d.open = true; }); });
 
-  window.addEventListener("hashchange", route);
+  window.addEventListener("hashchange", function () {
+    if ((location.hash || "#/") === schonGerendert) { schonGerendert = null; return; }
+    schonGerendert = null;
+    route();
+  });
+
+  // Wischen vom linken Rand geht eine Seite zurück (in der installierten App; Safari hat das selbst)
+  (function () {
+    if (!(istApp() || !/iphone|ipad|ipod/i.test(navigator.userAgent))) return;
+    var x0 = null, y0 = 0, dx = 0, aktiv = false;
+    document.addEventListener("touchstart", function (e) {
+      if (!document.body.classList.contains("unterseite") || e.touches.length !== 1 || !$("#wk").hidden || document.body.classList.contains("sheet-open")) return;
+      var t = e.touches[0];
+      if (t.clientX > 24) return;
+      x0 = t.clientX; y0 = t.clientY; dx = 0; aktiv = false;
+    }, { passive: true });
+    document.addEventListener("touchmove", function (e) {
+      if (x0 == null) return;
+      var t = e.touches[0]; dx = t.clientX - x0;
+      if (!aktiv) {
+        if (Math.abs(t.clientY - y0) > Math.abs(dx)) { x0 = null; return; }
+        if (dx > 10) aktiv = true; else return;
+      }
+      view.style.transition = "none";
+      view.style.transform = "translateX(" + Math.max(0, dx) + "px)";
+    }, { passive: true });
+    document.addEventListener("touchend", function () {
+      if (x0 == null) return;
+      x0 = null;
+      if (!aktiv) return;
+      view.style.transition = "transform .25s ease";
+      if (dx > 90) {
+        view.style.transform = "translateX(100%)";
+        setTimeout(function () { view.style.transition = "none"; view.style.transform = ""; zurueck(); }, 200);
+      } else {
+        view.style.transform = "";
+        setTimeout(function () { view.style.transition = ""; }, 260);
+      }
+    });
+  })();
   window.addEventListener("scroll", function () {
     $(".top").classList.toggle("scrolled", window.scrollY > 4);
+    document.body.classList.toggle("titel-zeigen", window.scrollY > 240);
   }, { passive: true });
 
   // Dunkelmodus: folgt dem System, bis man selbst umschaltet
@@ -1448,6 +1600,9 @@
       (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres Kind hinzufügen</button>' : "") +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="speichern">Speichern</button>' +
       '<button type="button" class="wk-sek" data-wk="info">Zurück</button></div>' +
+      '<div class="wk-darstellung"><span class="wk-feld">Darstellung</span><div class="wk-aktionen">' +
+      '<button type="button" class="wk-sek" data-wk="schrift">Schrift: ' + ["normal", "größer", "am größten"][stufe] + "</button>" +
+      '<button type="button" class="wk-sek" data-wk="farbe">Hell / Dunkel</button></div></div>' +
       (profilName() || kindalter || kinderProfil().length ? '<button type="button" class="wk-loeschen" data-wk="loeschen">Profil löschen</button>' : "");
   }
   function wkOeffne(seite, pflicht) {
@@ -1488,6 +1643,8 @@
     if (!(t = e.target.closest("[data-wk]"))) return;
     var a = t.dataset.wk;
     if (a === "zu") wkSchliessen();
+    else if (a === "schrift") { $("#size-btn").click(); t.textContent = "Schrift: " + ["normal", "größer", "am größten"][stufe]; }
+    else if (a === "farbe") $("#theme-btn").click();
     else if (a === "weiter") { var sl2 = $("#wk-slides"); $("#wk-s2").removeAttribute("inert"); $("#wk-s2").classList.add("wk-los"); sl2.scrollTo({ left: sl2.clientWidth, behavior: "smooth" }); setTimeout(function () { var b = $("#wk-s2 button"); if (b) b.focus({ preventScroll: true }); }, 350); }
     else if (a === "profil") { wkPflicht = false; wkProfil(); }
     else if (a === "kind-plus") { wkLies(); wkKinder.push({ name: "", alter: "" }); wkProfil(false); var ns = wkBox.querySelectorAll("[data-wk-kname]"); if (ns.length) ns[ns.length - 1].focus(); }
