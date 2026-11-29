@@ -972,6 +972,7 @@
     $("#search-area").hidden = true;
     setzeNav("podcasts");
     var folgen = folgenListe(k, true), n = themenAusPodcast(k), links = [];
+    var text = (window.PODCAST_TEXTE || {})[k] || p.beschreibung || "";
     if (sicherUrl(p.spotify)) links.push(plattformBtn("spotify", p.spotify, "Spotify"));
     if (sicherUrl(p.apple)) links.push(plattformBtn("apple", p.apple, "Apple Podcasts"));
     view.innerHTML = '<div class="pod-seite pod-' + esc(k) + '"><button type="button" class="back" data-back>← Podcasts</button><div class="pod-seite-kopf">' +
@@ -980,7 +981,7 @@
       (folgen.length ? folgen.length + " Folgen" : "") + (n ? (folgen.length ? " · " : "") + n + (n === 1 ? " Thema" : " Themen") + " im Lexikon" : "") + "</div></div>" +
       '<div class="pod-aktionen">' + (folgen.length ? '<button type="button" class="primary-btn pod-play" data-pod-start="' + esc(k) + '">' + PLAY_SVG + "Neueste Folge hören</button>" : "") +
       links.join("") + "</div>" +
-      (p.beschreibung ? '<p class="pod-text">' + esc(p.beschreibung) + "</p>" : "") +
+      (text ? '<div class="pod-text"><strong>Über den Podcast</strong><p>' + esc(text) + "</p></div>" : "") +
       (n ? '<button type="button" class="weiter-card pod-themen" data-podthemen="' + esc(k) + '"><span class="weiter-label">Im Lexikon</span><strong>Alle ' + n + (n === 1 ? " Thema" : " Themen") + " aus diesem Podcast</strong></button>" : "") +
       (folgen.length ? '<details class="playlist" open><summary>Alle Folgen <span>' + folgen.length + "</span></summary>" +
         '<ol class="folgen-liste" data-folgenliste="' + esc(k) + '">' + folgen.slice(0, podSeiteAnzahl).map(folgeZeileHtml).join("") + "</ol>" +

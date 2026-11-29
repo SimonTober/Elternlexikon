@@ -17,6 +17,7 @@ import email.utils
 import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -34,17 +35,50 @@ KOPF = ("/* Automatisch erzeugt von werkzeuge/folgen_export.py – nicht von Han
         " * t = Titel, d = Datum, l = Dauer, w = Webseite, a = Audio (offizielle MP3 aus dem RSS-Feed), ap = Apple-Podcasts-Link der Folge, sp = Spotify-Episoden-ID */\n")
 
 
+def lies_wert(text, name):
+    marke = "window." + name + " = "
+    if marke not in text:
+        return None
+    start = text.index(marke) + len(marke)
+    return json.loads(text[start:text.index(";\n", start)])
+
+
 def lies_folgen_js():
     text = open(ZIEL, encoding="utf-8").read()
-    start = text.index("window.FOLGEN = ") + len("window.FOLGEN = ")
-    return json.loads(text[start:].strip().rstrip(";"))
+    return lies_wert(text, "FOLGEN"), lies_wert(text, "PODCAST_TEXTE") or {}
 
 
-def schreibe_folgen_js(daten):
+def schreibe_folgen_js(daten, texte):
     with open(ZIEL, "w", encoding="utf-8") as fh:
         fh.write(KOPF + "window.FOLGEN = ")
         json.dump(daten, fh, ensure_ascii=False, separators=(",", ":"))
         fh.write(";\n")
+        fh.write("/* Kurzvorstellung der Podcasts, aus der offiziellen Beschreibung im RSS-Feed (ohne Werbung und Links) */\n")
+        fh.write("window.PODCAST_TEXTE = ")
+        json.dump(texte, fh, ensure_ascii=False, separators=(",", ":"))
+        fh.write(";\n")
+
+
+# Sätze mit Werbung, Links oder Aufrufen gehören nicht in die Vorstellung
+WEG = re.compile(r"https?://|www\.|@|instagram|kooperation|rabatt|werbepartner|willst du mehr|folge meinem podcast|mehr infos|\+\+\+|impressum|vermarktet|produziert von", re.I)
+
+
+def kurztext(roh, ziel=300, maximal=650):
+    roh = html.unescape(re.sub(r"<[^>]+>", " ", roh or "")).replace("\r", "")
+    teile = []
+    for absatz in re.split(r"\n\s*\n", roh):
+        saetze = [x.strip() for x in re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", absatz).strip()) if x.strip()]
+        if not saetze or WEG.search(saetze[0]):
+            break
+        for satz in saetze:
+            if WEG.search(satz):
+                continue
+            if teile and len(" ".join(teile + [satz])) > maximal:
+                return " ".join(teile)
+            teile.append(satz)
+        if len(" ".join(teile)) >= ziel:
+            break
+    return " ".join(teile)
 
 
 def text_von(el, tag):
@@ -89,6 +123,7 @@ def lade(url, versuche=3):
 
 def lies_feed(url):
     kanal = ET.fromstring(lade(url)).find("channel")
+    beschreibung = kurztext(text_von(kanal, ITUNES + "summary") or text_von(kanal, "description"))
     folgen = []
     for item in kanal.findall("item"):
         enc = item.find("enclosure")
@@ -103,7 +138,7 @@ def lies_feed(url):
             "a": mp3,
         })
     folgen.sort(key=lambda f: (f["d"], f["t"]))
-    return folgen
+    return folgen, beschreibung
 
 
 def schluessel(f):
@@ -116,15 +151,18 @@ def audio_pfad(f):
 
 
 def main():
-    daten = lies_folgen_js()
+    daten, texte = lies_folgen_js()
+    texte_vorher = dict(texte)
     neu_gesamt, fehler = 0, []
     for p, url in FEEDS.items():
         try:
-            feed = lies_feed(url)
+            feed, beschreibung = lies_feed(url)
         except Exception as e:  # ein ausgefallener Feed soll die anderen nicht blockieren
             fehler.append(f"{p}: {e}")
             print(f"{p}: Feed nicht erreichbar ({e})")
             continue
+        if beschreibung:
+            texte[p] = beschreibung
         vorhanden = daten.setdefault(p, {})
         bekannt = {schluessel(f) for f in vorhanden.values()} | {audio_pfad(f) for f in vorhanden.values()}
         naechste = max([int(n) for n in vorhanden] or [0]) + 1
@@ -142,9 +180,9 @@ def main():
             naechste += 1
         neu_gesamt += len(neu)
         print(f"{p}: {len(neu)} neu" + ("".join("\n  + " + x for x in neu)))
-    if neu_gesamt:
-        schreibe_folgen_js(daten)
-        print(f"folgen.js aktualisiert: {neu_gesamt} neue Folge(n)")
+    if neu_gesamt or texte != texte_vorher:
+        schreibe_folgen_js(daten, texte)
+        print(f"folgen.js aktualisiert: {neu_gesamt} neue Folge(n)" + (", Podcast-Texte erneuert" if texte != texte_vorher else ""))
     else:
         print("Keine neuen Folgen.")
     if len(fehler) == len(FEEDS):
