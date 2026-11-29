@@ -265,7 +265,7 @@
       if (!("mediaSession" in navigator) || !window.MediaMetadata) return;
       var ms = navigator.mediaSession, self = this;
       ms.metadata = new MediaMetadata({
-        title: f.t, artist: W.podcasts[podcast].name, album: "Eli – das Elternlexikon",
+        title: f.t, artist: W.podcasts[podcast].name, album: "Eli – Antworten aus Eltern-Podcasts",
         artwork: (COVER[podcast] ? [{ src: COVER[podcast].src, sizes: COVER[podcast].w + "x" + COVER[podcast].w, type: COVER[podcast].t || "image/jpeg" }] : [])
           .concat([{ src: "icon-512.png", sizes: "512x512", type: "image/png" }, { src: "icon-192.png", sizes: "192x192", type: "image/png" }])
       });
@@ -806,7 +806,7 @@
     html += '<a class="check-card" href="#/check"><strong>Eltern-Check</strong><span>Was kostet euch gerade am meisten Kraft? Wählt aus, wir zeigen passende Themen.</span></a>';
     html += '<aside class="notfall notfall-kurz" id="hilfe"><strong>Akute Sorge?</strong> Im Notfall <a href="tel:112">112</a>, Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>. <a href="#/notfall">Alle Nummern</a></aside>';
     view.innerHTML = html;
-    document.title = "Eli – das Elternlexikon";
+    document.title = "Eli – Antworten aus Eltern-Podcasts";
   }
 
   /* ---------- Suchseite ohne Suchbegriff: Stöbern ---------- */
@@ -1363,7 +1363,7 @@
   }
   function routeInhalt(h) {
     var azAlt = $("#az-index"); if (azAlt) azAlt.remove();
-    document.title = "Eli – das Elternlexikon";
+    document.title = "Eli – Antworten aus Eltern-Podcasts";
     document.body.classList.toggle("im-artikel", /^#\/(artikel|notfall)/.test(h));
     var m;
     if ((m = /^#\/artikel\/(.+)$/.exec(h))) return zeigeArtikel(decodeURIComponent(m[1]));
@@ -1465,11 +1465,11 @@
     }
     if (e.target.closest("[data-install-zu]")) { installZu = true; schreib("installZu", true); zeigeListe(); return; }
     if (e.target.closest("[data-share-app]")) {
-      teilen("Eli – das Elternlexikon", "Antworten auf Erziehungsfragen aus Elternpodcasts, mit Soforthilfe und Tipps zum Ausprobieren.", location.href.split("#")[0]); return;
+      teilen("Eli – Antworten aus Eltern-Podcasts", "Antworten auf Erziehungsfragen aus Elternpodcasts, mit Soforthilfe und Tipps zum Ausprobieren.", location.href.split("#")[0]); return;
     }
     if (e.target.closest("[data-share-art]")) {
       var ar = NACH_ID[decodeURIComponent((/^#\/artikel\/(.+)$/.exec(location.hash) || [])[1] || "")];
-      teilen(ar ? ar.titel : "Eli – das Elternlexikon", ar ? ar.kurz : "", location.href); return;
+      teilen(ar ? ar.titel : "Eli – Antworten aus Eltern-Podcasts", ar ? ar.kurz : "", location.href); return;
     }
     if (e.target.closest("[data-print]")) { window.print(); return; }
     var tw = e.target.closest("[data-tipp-weg]");
@@ -1884,7 +1884,7 @@
       '<section class="wk-slide wk-los" aria-label="Seite 1 von 2">' +
       eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
-      '<p style="--i:0"><strong id="wk-titel">Hallo, schön, dass du da bist!</strong> Ich bin Eli, dein Elternlexikon.</p>' +
+      '<p style="--i:0"><strong id="wk-titel">Hallo, schön, dass du da bist!</strong> Ich bin Eli und finde für dich Antworten aus Eltern-Podcasts.</p>' +
       '<p style="--i:1">Ich sammle das Wissen aus ausgewählten Eltern-Podcasts und sortiere es nach Themen, vom Baby bis ins Grundschulalter.</p>' +
       '<p style="--i:2">Stell mir deine Frage in eigenen Worten, stöbere nach Alter oder Bereich, oder hör direkt an der passenden Stelle in die Folge rein.</p>' +
       '<p style="--i:3">Und was dir gefällt, merke ich mir gern für dich.</p></div>' +

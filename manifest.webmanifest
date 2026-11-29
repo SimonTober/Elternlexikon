@@ -1,7 +1,7 @@
 {
-  "name": "Eli – das Elternlexikon",
+  "name": "Eli – Antworten aus Eltern-Podcasts",
   "short_name": "Eli",
-  "description": "Erziehungsratgeber als Lexikon für Kinder von 0 bis 10 Jahren.",
+  "description": "Antworten auf Erziehungsfragen aus Eltern-Podcasts, für Kinder von 0 bis 10 Jahren.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
