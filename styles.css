@@ -1342,3 +1342,17 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .bereich-kopf h1 { font: 700 30px/1.15 var(--serif); margin: 0; }
 .bereich-kopf p { margin: 0; color: var(--muted); line-height: 1.45; }
 .bereich-kopf span { margin-top: 6px; font-size: 13.5px; font-weight: 600; color: var(--accent); }
+
+/* ---------- Ohne Glas: feste, ruhige Flächen ---------- */
+:root[data-glas="aus"] .top, :root[data-glas="aus"] .tabbar, :root[data-glas="aus"] .player-inner, :root[data-glas="aus"] .sheet {
+  background: var(--surface) !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  border-color: var(--line) !important;
+  box-shadow: 0 6px 20px rgba(40, 30, 90, .10) !important;
+}
+:root[data-glas="aus"] .top { box-shadow: none !important; }
+:root[data-theme="dark"][data-glas="aus"] .top, :root[data-theme="dark"][data-glas="aus"] .tabbar,
+:root[data-theme="dark"][data-glas="aus"] .player-inner, :root[data-theme="dark"][data-glas="aus"] .sheet { box-shadow: 0 6px 20px rgba(0, 0, 0, .4) !important; }
+:root[data-glas="aus"] .tab.active { box-shadow: none; background: var(--accent-soft); }
+:root[data-glas="aus"] .wk-backdrop, :root[data-glas="aus"] .sheet-backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.konto-hinweis { color: var(--muted); font-size: 13px; line-height: 1.4; }

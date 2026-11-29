@@ -1583,8 +1583,25 @@
       return '<button type="button" role="radio" aria-label="Schrift ' + n + '" aria-checked="' + (stufe === i) + '" data-schrift="' + i + '"><span style="font-size:' + (14 + i * 4) + 'px">A</span></button>';
     }).join("") + "</div>";
   }
+  /* ---------- Glas-Effekt: automatisch wie am Gerät, an oder aus ---------- */
+  var WENIG_TRANSPARENZ = matchMedia("(prefers-reduced-transparency: reduce)");
+  function glasModus() { try { return localStorage.getItem("glas") || "auto"; } catch (e) { return "auto"; } }
+  function setzeGlas(m) {
+    try { if (m === "auto") localStorage.removeItem("glas"); else localStorage.setItem("glas", m); } catch (e) {}
+    document.documentElement.dataset.glas = m === "auto" ? (WENIG_TRANSPARENZ.matches ? "aus" : "an") : m;
+    document.querySelectorAll("[data-glas-wahl]").forEach(function (b) { b.setAttribute("aria-checked", b.dataset.glasWahl === m ? "true" : "false"); });
+  }
+  if (WENIG_TRANSPARENZ.addEventListener) WENIG_TRANSPARENZ.addEventListener("change", function () { if (glasModus() === "auto") setzeGlas("auto"); });
+  function glasWahl() {
+    var m = glasModus();
+    return '<div class="segment" role="radiogroup" aria-label="Glas-Effekt">' + [["auto", "Wie iPhone"], ["an", "An"], ["aus", "Aus"]].map(function (t) {
+      return '<button type="button" role="radio" aria-checked="' + (m === t[0]) + '" data-glas-wahl="' + t[0] + '"><span>' + t[1] + "</span></button>";
+    }).join("") + "</div>";
+  }
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-thema]");
+    var t = e.target.closest("[data-glas-wahl]");
+    if (t) { setzeGlas(t.dataset.glasWahl); return; }
+    t = e.target.closest("[data-thema]");
     if (t) { setzeThema(t.dataset.thema); return; }
     if ((t = e.target.closest("[data-schrift]"))) {
       stufe = Number(t.dataset.schrift); schreib("schrift", stufe); schriftSetzen();
@@ -1616,7 +1633,9 @@
 
       '<h2 class="section-title">Darstellung</h2><div class="konto-karte">' +
       '<div class="konto-einstellung"><span>Farbschema</span>' + themaWahl() + "</div>" +
-      '<div class="konto-einstellung"><span>Schriftgröße</span>' + schriftWahl() + "</div></div>" +
+      '<div class="konto-einstellung"><span>Schriftgröße</span>' + schriftWahl() + "</div>" +
+      '<div class="konto-einstellung"><span>Glas-Effekt</span>' + glasWahl() +
+      '<small class="konto-hinweis">„Wie iPhone“ schaltet das Glas aus, wenn am Gerät „Transparenz reduzieren“ an ist (Bedienungshilfen › Anzeige &amp; Textgröße).</small></div></div>' +
 
       '<h2 class="section-title">Dein Eli</h2><ul class="konto-liste">' +
       zeile('<circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/>', name || ks.length ? "Name und Kinder" : "Profil anlegen", name || ks.length ? kinder : "Für passende Themen auf der Startseite", 'data-konto="bearbeiten"') +
