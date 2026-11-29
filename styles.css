@@ -1393,3 +1393,8 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .start-eli { width: 52px; height: 52px; border-radius: 14px; }
 .schnell-reihe { margin-top: 4px; margin-bottom: 6px; }
 .notfall-kurz { font-size: 14.5px; line-height: 1.5; }
+
+/* iOS: Monatsfeld wie die anderen Felder (Text links, senkrecht mittig) */
+.wk-kind input[type="month"] { height: 48px; line-height: 46px; padding-top: 0; padding-bottom: 0; }
+.wk-kind input[type="month"]::-webkit-date-and-time-value { text-align: left; margin: 0; line-height: 46px; min-height: 46px; }
+.wk-kind input[type="month"]::-webkit-datetime-edit { padding: 0; line-height: 46px; }
