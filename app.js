@@ -922,7 +922,6 @@
     var html = startKopf() + schnell + installHinweis() +
       '<h2 class="section-title">Dein Überblick</h2><div class="dashboard">' + kachelWeiter() + kachelNeu() + kachelDran() + kachelImpuls() + "</div>" +
       entdecken();
-    html += '<a class="check-card" href="#/check"><strong>Eltern-Check</strong><span>Was kostet euch gerade am meisten Kraft? Wählt aus, wir zeigen passende Themen.</span></a>';
     html += feedbackKasten();
     html += '<aside class="notfall notfall-kurz" id="hilfe"><strong>Akute Sorge?</strong> Im Notfall <a href="tel:112">112</a>, Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>. <a href="#/notfall">Alle Nummern</a></aside>';
     view.innerHTML = html;
@@ -982,45 +981,6 @@
     bau();
   }
 
-  /* ---------- Eltern-Check: Was belastet euch gerade? ---------- */
-  var CHECK = [
-    ["schlaf", "Schlaf", ["einschlafen", "durchschlafen", "babyschlaf", "mittagsschlaf", "familienbett"]],
-    ["wut", "Wutanfälle und große Gefühle", ["wutanfaelle", "trotz-autonomie", "gefuehle-begleiten", "frustrationstoleranz", "meltdown"]],
-    ["grenzen", "Grenzen und „Er hört nicht“", ["grenzen-setzen", "kooperation-zuhoeren", "strafe-konsequenz", "belohnungssysteme"]],
-    ["geschwister", "Streit unter Geschwistern", ["geschwisterstreit", "eifersucht-baby", "gerechtigkeit-geschwister", "geschwister-vorbereiten"]],
-    ["essen", "Essen und Stillen", ["waehlerisches-essen", "beikost", "stillen", "suessigkeiten"]],
-    ["medien", "Handy und Bildschirm", ["bildschirmzeit", "social-media-kinder"]],
-    ["kita", "Kita und Schule", ["kita-eingewoehnung", "schulstart", "schule-lernen", "schulangst"]],
-    ["ich", "Ich bin am Limit", ["erschoepfte-eltern", "elterliche-wut", "mental-load", "zeit-fuer-sich", "eltern-selbstregulation"]]
-  ];
-  var checkWahl = new Set();
-  function checkErgebnis() {
-    var html = "";
-    CHECK.forEach(function (c) {
-      if (!checkWahl.has(c[0])) return;
-      var liste = c[2].map(function (id) { return NACH_ID[id]; }).filter(Boolean);
-      var passend = kindalter ? liste.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; }) : liste;
-      if (passend.length) liste = passend;
-      html += '<h3 class="section-title">' + esc(c[1]) + "</h3>" + kartenListe(liste.slice(0, 3));
-    });
-    return html || '<p class="muted">Tippt oben an, was gerade am meisten Kraft kostet. Mehrere Antworten sind möglich.</p>';
-  }
-  function zeigeCheck() {
-    document.body.classList.add("compact");
-    $("#search-area").hidden = true;
-    setzeNav("");
-    view.innerHTML = '<article class="article check-seite"><button type="button" class="back" data-back>← Zurück</button>' +
-      "<h1>Eltern-Check</h1><p class=\"muted\">Was kostet euch gerade am meisten Kraft? Wählt aus, wir zeigen euch passende Themen.</p>" +
-      '<h2>Wie alt ist dein Kind?</h2><div class="alter-wahl" role="group" aria-label="Alter des Kindes">' +
-      Object.keys(W.alter).map(function (k) {
-        return '<button type="button" class="alter-chip" data-kindalter="' + k + '" aria-pressed="' + (kindalter === k) + '">' + esc(W.alter[k]) + "</button>";
-      }).join("") + "</div>" +
-      "<h2>Was belastet euch?</h2><div class=\"check-wahl\">" + CHECK.map(function (c) {
-        return '<button type="button" class="chip check-chip" data-check="' + c[0] + '" aria-pressed="' + checkWahl.has(c[0]) + '">' + esc(c[1]) + "</button>";
-      }).join("") + '</div><div id="check-ergebnis">' + checkErgebnis() + "</div></article>";
-    window.scrollTo(0, 0);
-    document.title = "Eltern-Check · Eli";
-  }
 
   function zeigeNotfall() {
     document.body.classList.add("compact");
@@ -1408,7 +1368,7 @@
     var liste = favoriten.map(function (id) { return NACH_ID[id]; }).filter(Boolean);
     view.innerHTML = '<h1 class="gross-titel">Merkliste</h1>' + (liste.length
       ? '<p class="result-meta">' + liste.length + " gemerkt</p>" + kartenListe(liste)
-      : '<div class="empty">' + eliLogo("empty-eli") + '<strong>Noch nichts gemerkt</strong>Tippt in einem Artikel auf das Herz, dann merkt Eli sich das Thema hier für euch.<a class="primary-btn empty-btn" href="#/check">Eltern-Check starten</a></div>');
+      : '<div class="empty">' + eliLogo("empty-eli") + '<strong>Noch nichts gemerkt</strong>Tippt in einem Artikel auf das Herz, dann merkt Eli sich das Thema hier für euch.<a class="primary-btn empty-btn" href="#/themen">Themen entdecken</a></div>');
     // Ausprobierte Tipps: alles, was in Artikeln abgehakt wurde, an einem Ort
     var erl = lies("erledigt", {}), zeilen = "", anzahl = 0;
     Object.keys(erl).forEach(function (id) {
@@ -1457,6 +1417,9 @@
     route();
     if (fn) fn();
   }
+  // Nach dem Zurückwischen: neue Seite ohne zweite Animation hereinholen
+  var perWisch = false;
+  function wischFertig() { perWisch = false; view.style.transition = "none"; view.style.transform = ""; }
   function zurueck() {
     if (stapel.length > 1) history.back();
     else gehe(elternSeite(location.hash || "#/"));
@@ -1471,7 +1434,7 @@
       bk === "a-z" ? "A bis Z" : bk && W.bereiche[bk] ? W.bereiche[bk] : "";
     // Seitenwechsel: tiefer = von rechts herein, zurück = von links
     if (vorher == null) return;
-    var r = tiefe(h) - tiefe(vorher), klasse = r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
+    var r = tiefe(h) - tiefe(vorher), klasse = perWisch ? "" : r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
     view.classList.remove("rein-rechts", "rein-links");
     if (klasse) { void view.offsetWidth; view.classList.add(klasse); }
   }
@@ -1480,8 +1443,10 @@
     if (stapel.length > 1 && stapel[stapel.length - 2] === h) stapel.pop();
     else if (vorher !== h) stapel.push(h);
     if (stapel.length > 30) stapel.splice(0, stapel.length - 30);
+    view.classList.toggle("ohne-anim", perWisch);
     navKopf(h, vorher === h ? null : vorher);
     routeInhalt(h);
+    if (perWisch) wischFertig();
   }
   function routeInhalt(h) {
     var azAlt = $("#az-index"); if (azAlt) azAlt.remove();
@@ -1496,7 +1461,6 @@
     if ((m = /^#\/podcast\/(.+)$/.exec(h))) return zeigePodcast(decodeURIComponent(m[1]));
     if (h === "#/notfall") return zeigeNotfall();
     if (h === "#/profil") return zeigeProfil();
-    if (h === "#/check") return zeigeCheck();
     if ((m = /^#\/soforthilfe\/(.+)$/.exec(h))) return zeigeSoforthilfe(decodeURIComponent(m[1]));
     kamVonListe = false;
     zeigeListe();
@@ -1569,14 +1533,8 @@
       kindalter = kindalter === t.dataset.kindalter ? "" : t.dataset.kindalter;
       schreib("kindalter", kindalter);
       if (aktivesKind()) { aktivesKind().alter = kindalter; schreib("profil", profil); }
-      if (location.hash === "#/check") { var y = window.scrollY; zeigeCheck(); window.scrollTo(0, y); } else zeigeListe();
+      zeigeListe();
       return;
-    }
-    if ((t = e.target.closest("[data-check]"))) {
-      var ck = t.dataset.check;
-      if (checkWahl.has(ck)) checkWahl.delete(ck); else checkWahl.add(ck);
-      t.setAttribute("aria-pressed", checkWahl.has(ck) ? "true" : "false");
-      $("#check-ergebnis").innerHTML = checkErgebnis(); return;
     }
     if (e.target.closest("[data-alle-alter]")) {
       zustand.filter.alter.clear(); zustand.filter.alter.add(kindalter); aktualisiereChips();
@@ -1808,66 +1766,6 @@
     route();
   });
 
-  // Nach unten ziehen zum Aktualisieren (in der installierten App; im Browser macht das Safari selbst)
-  var ziehAktualisieren = (function () {
-    var y0 = null, x0 = 0, weg = 0, aktiv = false, laeuft = false, SCHWELLE = 72;
-    var box = document.createElement("div");
-    box.className = "zieh-neu"; box.setAttribute("aria-hidden", "true");
-    box.innerHTML = '<span class="zieh-kreis"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/></svg></span><span class="zieh-text"></span>';
-    document.body.appendChild(box);
-    var kreis = box.querySelector(".zieh-kreis"), text = box.querySelector(".zieh-text");
-    function zeige(px) {
-      box.style.top = ($(".top") ? $(".top").getBoundingClientRect().bottom : 0) + "px";
-      box.style.transform = "translate(-50%," + (px - 56) + "px)";
-      box.style.opacity = Math.min(1, px / 40);
-      kreis.style.transform = "rotate(" + px * 4 + "deg)";
-      view.style.transform = px ? "translateY(" + Math.round(px * 0.6) + "px)" : "";
-      box.classList.toggle("bereit", px >= SCHWELLE);
-      text.textContent = px >= SCHWELLE ? "Loslassen zum Aktualisieren" : "Zum Aktualisieren ziehen";
-    }
-    function zurueckSetzen() {
-      box.style.transition = view.style.transition = "transform .25s ease, opacity .25s ease"; zeige(0);
-      setTimeout(function () { box.style.transition = view.style.transition = ""; }, 260);
-    }
-    function aktualisieren() {
-      laeuft = true; box.classList.add("laeuft"); text.textContent = "Wird aktualisiert …"; zeige(SCHWELLE); kreis.style.transform = "";
-      try { sessionStorage.setItem("gerade_aktualisiert", "1"); } catch (e) {}
-      // Neue Version holen (falls es eine gibt), dann neu laden; spätestens nach 2,5 Sekunden
-      var fertig = false, neuLaden = function () { if (!fertig) { fertig = true; location.reload(); } };
-      setTimeout(neuLaden, 2500);
-      if ("serviceWorker" in navigator && navigator.serviceWorker.getRegistration) {
-        navigator.serviceWorker.getRegistration().then(function (r) { return r && r.update(); }).then(function () { setTimeout(neuLaden, 300); }, neuLaden);
-      } else setTimeout(neuLaden, 400);
-    }
-    function blockiert() {
-      return laeuft || !$("#wk").hidden || document.body.classList.contains("sheet-open") || document.body.classList.contains("fp-offen");
-    }
-    if (istApp()) {
-      document.addEventListener("touchstart", function (e) {
-        if (blockiert() || e.touches.length !== 1 || window.scrollY > 0 || e.target.closest("#az-index, .player, input, textarea, select")) { y0 = null; return; }
-        y0 = e.touches[0].clientY; x0 = e.touches[0].clientX; weg = 0; aktiv = false;
-      }, { passive: true });
-      document.addEventListener("touchmove", function (e) {
-        if (y0 == null) return;
-        var t = e.touches[0], dy = t.clientY - y0;
-        if (!aktiv) {
-          if (Math.abs(t.clientX - x0) > Math.abs(dy) || dy < 0 || window.scrollY > 0) { y0 = null; return; }
-          if (dy > 8) aktiv = true; else return;
-        }
-        e.preventDefault();
-        weg = Math.min(130, dy * 0.55); zeige(weg);
-      }, { passive: false });
-      document.addEventListener("touchend", function () {
-        if (y0 == null) return;
-        y0 = null;
-        if (!aktiv) return;
-        if (weg >= SCHWELLE) aktualisieren(); else zurueckSetzen();
-      });
-    }
-    try { if (sessionStorage.getItem("gerade_aktualisiert")) { sessionStorage.removeItem("gerade_aktualisiert"); setTimeout(function () { toast("Eli ist auf dem neuesten Stand"); }, 400); } } catch (e) {}
-    return { zeige: zeige, aktualisieren: aktualisieren };
-  })();
-
   // Wischen vom linken Rand geht eine Seite zurück (in der installierten App; Safari hat das selbst)
   (function () {
     if (!(istApp() || !/iphone|ipad|ipod/i.test(navigator.userAgent))) return;
@@ -1895,7 +1793,11 @@
       view.style.transition = "transform .25s ease";
       if (dx > 90) {
         view.style.transform = "translateX(100%)";
-        setTimeout(function () { view.style.transition = "none"; view.style.transform = ""; zurueck(); }, 200);
+        // Die alte Seite bleibt draußen, bis die neue gezeichnet ist – sonst blitzt sie kurz auf
+        setTimeout(function () {
+          perWisch = true; zurueck();
+          setTimeout(function () { if (perWisch) wischFertig(); }, 700); // falls kein Seitenwechsel kommt
+        }, 200);
       } else {
         view.style.transform = "";
         setTimeout(function () { view.style.transition = ""; }, 260);
@@ -1942,8 +1844,8 @@
     }).join("") + "</div>";
   }
   function schriftWahl() {
-    return '<div class="segment schrift-wahl" role="radiogroup" aria-label="Schriftgröße">' + ["normal", "größer", "am größten"].map(function (n, i) {
-      return '<button type="button" role="radio" aria-label="Schrift ' + n + '" aria-checked="' + (stufe === i) + '" data-schrift="' + i + '"><span style="font-size:' + (14 + i * 4) + 'px">A</span></button>';
+    return '<div class="segment schrift-wahl" role="radiogroup" aria-label="Schriftgröße">' + SCHRIFT_NAMEN.map(function (n, i) {
+      return '<button type="button" role="radio" aria-label="Schrift ' + n + '" aria-checked="' + (stufe === i) + '" data-schrift="' + i + '"><span style="font-size:' + (15 + i * 5) + 'px">A</span><span class="schrift-name">' + (i ? "Groß" : "Normal") + "</span></button>";
     }).join("") + "</div>";
   }
   /* ---------- Glas-Effekt: automatisch wie am Gerät, an oder aus ---------- */
@@ -2043,17 +1945,25 @@
   });
 
   /* ---------- Schriftgröße ---------- */
-  var STUFEN = [1, 1.15, 1.3], stufe = Number(lies("schrift", 0)) || 0;
-  if (stufe < 0 || stufe >= STUFEN.length) stufe = 0;
+  var SCHRIFT_NAMEN = ["normal", "groß"];
+  // Zwei Stufen reichen: normal und groß (früher gab es drei; die alte größte Stufe wird zu „groß“)
+  var STUFEN = [1, 1.2], stufe = Number(lies("schrift", 0)) || 0;
+  if (stufe < 0) stufe = 0;
+  if (stufe >= STUFEN.length) stufe = STUFEN.length - 1;
   function schriftSetzen() {
-    $("#main").style.zoom = STUFEN[stufe] === 1 ? "" : String(STUFEN[stufe]);
+    var z = STUFEN[stufe], main = $("#main");
+    main.style.zoom = z === 1 ? "" : String(z);
+    // Gezoomt wird die Fläche breiter; deshalb schmaler machen, damit nichts aus dem Bild ragt
+    main.style.width = z === 1 ? "" : (100 / z) + "%";
+    main.style.maxWidth = z === 1 ? "" : "calc(var(--max) / " + z + ")";
+    document.documentElement.classList.toggle("schrift-gross", z > 1);
     var b = $("#size-btn");
-    b.setAttribute("aria-label", "Schriftgröße: " + ["normal", "größer", "am größten"][stufe] + ". Zum Ändern tippen.");
+    b.setAttribute("aria-label", "Schriftgröße: " + SCHRIFT_NAMEN[stufe] + ". Zum Ändern tippen.");
     b.dataset.stufe = String(stufe);
   }
   $("#size-btn").addEventListener("click", function () {
     stufe = (stufe + 1) % STUFEN.length; schreib("schrift", stufe); schriftSetzen();
-    toast(["Normale Schrift", "Größere Schrift", "Größte Schrift"][stufe]);
+    toast(stufe ? "Große Schrift" : "Normale Schrift");
   });
   schriftSetzen();
 
@@ -2249,7 +2159,7 @@
     if (!(t = e.target.closest("[data-wk]"))) return;
     var a = t.dataset.wk;
     if (a === "zu") wkSchliessen();
-    else if (a === "schrift") { $("#size-btn").click(); t.textContent = "Schrift: " + ["normal", "größer", "am größten"][stufe]; }
+    else if (a === "schrift") { $("#size-btn").click(); t.textContent = "Schrift: " + SCHRIFT_NAMEN[stufe]; }
     else if (a === "farbe") $("#theme-btn").click();
     else if (a === "weiter") { var sl2 = $("#wk-slides"); $("#wk-s2").removeAttribute("inert"); $("#wk-s2").classList.add("wk-los"); sl2.scrollTo({ left: sl2.clientWidth, behavior: "smooth" }); setTimeout(function () { var b = $("#wk-s2 button"); if (b) b.focus({ preventScroll: true }); }, 350); }
     else if (a === "profil") { if (!wkEinrichtung) wkPflicht = false; wkProfil(); }

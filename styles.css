@@ -494,6 +494,7 @@ details.mehr h3:first-of-type { margin-top: 4px; }
 #view > *:nth-child(3) { animation-delay: .08s; }
 #view > *:nth-child(n+4) { animation-delay: .12s; }
 @media (prefers-reduced-motion: reduce) { #view > * { animation: none; } }
+#view.ohne-anim > * { animation: none; }
 
 /* Mobil: Tab-Leiste als Glas, Blatt gleitet hoch */
 @media (max-width: 999px) {
@@ -709,13 +710,6 @@ body.start .filters { margin-top: 4px; }
   .alter-wahl .alter-chip { width: 100%; text-align: center; justify-content: center; }
 }
 
-/* ---- Eltern-Check ---- */
-.check-card { display: grid; gap: 4px; margin: 22px 0 4px; padding: 16px 18px; border-radius: 16px; background: var(--accent-soft); border: 1px solid var(--line); text-decoration: none; color: var(--text); }
-.check-card strong { font-family: var(--serif); font-size: 19px; }
-.check-card span { color: var(--muted); font-size: 15px; }
-.check-card:hover { border-color: var(--accent); }
-.check-wahl { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 20px; }
-.check-chip { min-height: 44px; }
 
 /* ---- Ausprobierte Tipps (Merkliste) ---- */
 .ausprobiert { margin: 32px 0 8px; }
@@ -1073,7 +1067,7 @@ body.start .search input { min-height: 60px; font-size: 19px; border-width: 2px;
 }
 html, body { overflow-x: clip; }
 
-.card, .area-tile, .sos-btn, .view, .source, .stimme, .weiter-card, .check-card,
+.card, .area-tile, .sos-btn, .view, .source, .stimme, .weiter-card,
 .weiter-hoeren, .nummern li, details.alle, .share-card, .nkarte, .pod-info-in {
   border-color: transparent !important; box-shadow: var(--card-shadow); border-radius: 22px;
 }
@@ -1426,15 +1420,8 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 @media (min-width: 900px) { .az-index { right: max(12px, calc(50vw - 420px)); } }
 .themen-anzahl { display: block; margin-top: 4px; font: 600 13px/1.2 var(--sans); font-style: normal; color: var(--accent); }
 
-/* ---------- Nach unten ziehen zum Aktualisieren ---------- */
-.zieh-neu { position: fixed; left: 50%; top: 0; z-index: 4; display: flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; border-radius: 999px;
   background: var(--surface); color: var(--text); box-shadow: 0 6px 20px rgba(40, 20, 120, .18); font: 600 13.5px/1 var(--sans); white-space: nowrap;
   opacity: 0; transform: translate(-50%, -56px); pointer-events: none; }
-.zieh-kreis { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); }
-.zieh-kreis svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.zieh-neu.bereit .zieh-kreis, .zieh-neu.laeuft .zieh-kreis { background: var(--accent); color: var(--accent-ink); }
-.zieh-neu.laeuft .zieh-kreis svg { animation: ziehDreh .8s linear infinite; }
-@keyframes ziehDreh { to { transform: rotate(360deg); } }
 
 /* ---------- Einrichtung: auf den Home-Bildschirm ---------- */
 .install-schritte { list-style: none; margin: 16px 0 4px; padding: 0; display: grid; gap: 10px; text-align: left; }
@@ -1580,3 +1567,10 @@ body.install-pfeil::after { content: "↓"; position: fixed; left: 50%; bottom: 
 .fp-minute { flex: none; min-width: 52px; min-height: 32px; border: 0; border-radius: 8px; background: var(--accent-soft); color: var(--accent-deep, var(--accent)); font: 700 12px/1 var(--sans); cursor: pointer; font-variant-numeric: tabular-nums; }
 .fp-eli a { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; color: var(--text); text-decoration: none; font: 600 15px/1.3 var(--serif); }
 .fp-eli a span { color: var(--muted); font-size: 20px; }
+
+/* Große Schrift: Auswahlknöpfe dürfen schrumpfen, Symbole weichen dem Text */
+.segment button { min-width: 0; }
+.segment button span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html.schrift-gross .segment button svg { display: none; }
+html.schrift-gross .segment button { padding: 0 4px; font-size: 13.5px; }
+html.schrift-gross .segment button span { white-space: normal; overflow: visible; text-align: center; line-height: 1.15; hyphens: auto; -webkit-hyphens: auto; }
