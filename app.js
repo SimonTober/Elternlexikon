@@ -455,7 +455,7 @@
   };
 
   var BRIEF = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>';
-  var HERZ = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.4 3.2 4.8 6.8 4.8c2 0 3.5 1.1 4.2 2.4.7-1.3 2.2-2.4 4.2-2.4 3.6 0 5.7 3.6 4.3 6.9C19.5 16.4 12 21 12 21z"/></svg>';
+  var HERZ = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20.5C12 20.5 4.5 15.9 2.5 11.2 1.1 7.9 3.2 4.5 6.8 4.5c2.4 0 4.4 1.5 5.2 3 .8-1.5 2.8-3 5.2-3 3.6 0 5.7 3.4 4.3 6.7-2 4.7-9.5 9.3-9.5 9.3z"/></svg>';
 
   /* ---------- Filter ---------- */
   var GRUPPEN = {
