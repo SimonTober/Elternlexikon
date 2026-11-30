@@ -1,4 +1,4 @@
-# Holt neue Podcast-Folgen automatisch in die App (folgen.js).
+# Holt neue Podcast-Folgen automatisch in die App (folgen.js) und speichert ihre Shownotes (shownotes/).
 # Die Podcasts erscheinen montags (Familie Verstehen), dienstags (Wunschkind, artgerecht)
 # und dienstags/mittwochs (Mutti ist die Beste). Zur Sicherheit wird jeden Tag mehrmals
 # nachgesehen; gibt es nichts Neues, passiert nichts.
@@ -31,12 +31,12 @@ jobs:
 
       - name: Speichern, falls es neue Folgen gibt
         run: |
-          if git diff --quiet -- folgen.js; then
+          if [ -z "$(git status --porcelain -- folgen.js shownotes)" ]; then
             echo "Keine neuen Folgen."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add folgen.js
+          git add folgen.js shownotes
           git commit -m "Neue Podcast-Folgen (automatisch)"
           git push
