@@ -214,6 +214,9 @@ mark { background: var(--warm-soft); color: inherit; border-radius: 3px; padding
 .article h1 { font: 600 clamp(30px, 7vw, 42px)/1.12 var(--serif); margin: 0; letter-spacing: -.01em; }
 .fav-btn { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); cursor: pointer; display: grid; place-items: center; }
 .fav-btn svg { width: 22px; height: 22px; }
+.head-btns { flex: 0 0 auto; display: flex; gap: 8px; }
+.mail-btn { color: var(--muted, var(--text)); text-decoration: none; }
+.mail-btn:hover { color: var(--accent); border-color: var(--accent); }
 .fav-btn[aria-pressed="true"] { color: var(--warm); border-color: var(--warm); }
 .fav-btn[aria-pressed="true"] svg { fill: currentColor; }
 .article .also { color: var(--muted); margin: 0 0 14px; }

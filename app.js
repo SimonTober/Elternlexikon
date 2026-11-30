@@ -380,6 +380,7 @@
     }
   };
 
+  var BRIEF = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>';
   var HERZ = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.4 3.2 4.8 6.8 4.8c2 0 3.5 1.1 4.2 2.4.7-1.3 2.2-2.4 4.2-2.4 3.6 0 5.7 3.6 4.3 6.9C19.5 16.4 12 21 12 21z"/></svg>';
 
   /* ---------- Filter ---------- */
@@ -1187,7 +1188,8 @@
     var html = '<article class="article">' +
       '<button type="button" class="back" data-back>← Zurück</button>' + kicker +
       '<div class="article-head"><h1>' + esc(a.titel) + "</h1>" +
-      '<button type="button" class="fav-btn" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '" aria-label="Als Favorit merken">' + HERZ + "</button></div>" +
+      '<div class="head-btns"><a class="fav-btn mail-btn" href="' + esc(feedbackMail(a.titel)) + '" aria-label="Feedback zu diesem Artikel schreiben" title="Feedback zu diesem Artikel">' + BRIEF + "</a>" +
+      '<button type="button" class="fav-btn" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '" aria-label="Als Favorit merken">' + HERZ + "</button></div></div>" +
       (a.einleitung ? '<p class="intro">' + esc(a.einleitung) + "</p>" : "") +
       '<div class="answer"><div class="answer-label">Kurz gesagt</div>' + esc(a.kurz) + "</div>" +
       (a.medizinisch
