@@ -93,6 +93,11 @@
       var kopf = q.slice(0, t.length + 1);
       if (distanz(kopf, t, max) <= max) return 0.4;
     }
+    // Tippfehler hat das Stemming verhindert ("fiber" bleibt "fiber", "fieber" wird "fieb"): Endung abziehen und erneut vergleichen
+    if (q.length >= 5 && /(er|en|el)$/.test(q)) {
+      var q2 = q.slice(0, -2), t2 = t.length > q2.length + 1 ? t.slice(0, q2.length + 1) : t;
+      if (q2.length >= 3 && t2.length >= 4 && distanz(q2, t2, 1) <= 1) return 0.35;
+    }
     return 0;
   }
 

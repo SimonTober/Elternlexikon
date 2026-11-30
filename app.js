@@ -3,6 +3,12 @@
   "use strict";
 
   var W = window.WISSEN;
+  // Zusätzliche Suchwörter für Großeltern und werdende Eltern (wissen.js wird automatisch erzeugt, daher hier)
+  W.synonymgruppen = (W.synonymgruppen || []).concat([
+    ["großeltern", "oma", "opa", "omi", "opi", "enkel", "enkelkind", "enkelin", "enkelsohn", "enkelkinder"],
+    ["schwangerschaft", "schwanger", "werdende", "entbindung", "geburtstermin", "kliniktasche", "kreißsaal"],
+    ["kindstod", "sids", "babyschlaf", "schlafsack"]
+  ]);
   var INDEX = Suche.baueIndex(W);
   var NACH_ID = {};
   W.artikel.forEach(function (a) { NACH_ID[a.id] = a; });
@@ -255,8 +261,15 @@
         if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused";
       });
       a.addEventListener("error", function () {
+        laedt(false);
         $("#pl-title").textContent = "Folge konnte nicht geladen werden (offline?)";
       });
+      // Ladeanzeige: Folgen kommen vom Podcast-Server und brauchen oft ein paar Sekunden bis zum ersten Ton
+      function laedt(an) { self.el.classList.toggle("laedt", an); document.body.classList.toggle("audio-laedt", an); }
+      a.addEventListener("loadstart", function () { if (!a.paused || a.autoplay) laedt(true); });
+      a.addEventListener("play", function () { if (a.readyState < 3) laedt(true); });
+      a.addEventListener("waiting", function () { laedt(true); });
+      ["playing", "pause", "canplaythrough", "emptied"].forEach(function (ev) { a.addEventListener(ev, function () { if (ev !== "pause" || a.paused) laedt(false); }); });
       if ("mediaSession" in navigator) {
         var ms = navigator.mediaSession;
         function handler(name, fn) { try { ms.setActionHandler(name, fn); } catch (e) {} }
@@ -591,8 +604,34 @@
         '<h3 class="section-title">Alle ' + liste.length + " Themen</h3>" + kartenListe(liste);
       return;
     }
-    view.innerHTML = '<p class="result-meta">' + liste.length + (liste.length === 1 ? " Thema" : " Themen") +
+    var hk = q ? heikel(q) : null;
+    if (hk) { // passende Themen nach vorn, davor ein klarer Hinweis auf Hilfe
+      var vorn = hk.ids.map(function (id) { return NACH_ID[id]; }).filter(Boolean);
+      liste = vorn.concat(liste.filter(function (a) { return vorn.indexOf(a) < 0; }));
+    }
+    view.innerHTML = (hk ? '<aside class="heikel-box" role="note"><strong>' + esc(hk.titel) + "</strong><p>" + hk.text + "</p>" + notfallKnopf("Alle Notfallnummern") + "</aside>" : "") +
+      '<p class="result-meta">' + liste.length + (liste.length === 1 ? " Thema" : " Themen") +
       (q ? " zu „" + esc(q) + "“" : "") + "</p>" + kartenListe(liste);
+  }
+  /* Heikle Suchen: erst Hilfe zeigen, dann die Themen, die wirklich passen */
+  var HEIKEL = [
+    { re: /kindstod|kindtod|sids|atmet nicht|atemaussetz|blau an|keine luft|erstick/, titel: "Wenn dein Kind nicht atmet: sofort 112 anrufen.",
+      text: 'Für sicheren Babyschlaf gilt: auf dem Rücken, im eigenen Schlafsack, ohne Kissen, Decke und Kuscheltiere im Bett, rauchfreie Umgebung, nicht zu warm. Frag deine Hebamme oder Kinderärztin, wenn du unsicher bist.',
+      ids: ["familienbett", "unfaelle-vorbeugen", "erste-hilfe"] },
+    { re: /vergift|giftig|verschluck|geschluckt|tablette|putzmittel|batterie/, titel: "Etwas verschluckt? Giftnotruf oder 112.",
+      text: 'Bei Atemnot, Bewusstlosigkeit oder Krämpfen sofort <a href="tel:112">112</a>. Sonst hilft der Giftnotruf deines Bundeslandes, die Nummer steht auf der Notfall-Seite.',
+      ids: ["erste-hilfe", "unfaelle-vorbeugen"] },
+    { re: /krampf|bewusstlos|ohnmacht|kopf gesto|gesturzt|sturz|verbruh|verbrenn|ertrink|ertrunk|unfall|blutet/, titel: "Im Notfall: 112.",
+      text: 'Wenn dein Kind bewusstlos ist, krampft, schlecht Luft bekommt oder stark blutet, ruf sofort <a href="tel:112">112</a>. Danach in Ruhe weiterlesen.',
+      ids: ["erste-hilfe", "unfaelle-vorbeugen"] },
+    { re: /suizid|selbstmord|umbringen|nicht mehr leben|schutteln|schuttel|gewalt|missbrauch|ich kann nicht mehr|halte es nicht aus/, titel: "Du musst das nicht allein schaffen.",
+      text: 'Wenn du kurz davor bist, die Kontrolle zu verlieren: Leg dein Kind an einen sicheren Ort und geh kurz raus. Kostenlos und anonym: Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>, Telefonseelsorge <a href="tel:08001110111">0800 111 0 111</a>. In akuter Gefahr <a href="tel:112">112</a>.',
+      ids: ["eltern-psyche-hilfe", "erschoepfte-eltern"] }
+  ];
+  function heikel(q) {
+    var f = Suche.falte(q);
+    for (var i = 0; i < HEIKEL.length; i++) if (HEIKEL[i].re.test(f)) return HEIKEL[i];
+    return null;
   }
   var BEREICH_KERN = {
     schlaf: ["einschlafen", "durchschlafen", "babyschlaf", "mittagsschlaf", "familienbett"],
@@ -740,6 +779,23 @@
     var h = new Date(), n = (h.getFullYear() - Number(m[1])) * 12 + (h.getMonth() + 1 - Number(m[2]));
     return n >= 0 && n < 240 ? n : null;
   }
+  // Geburtstermin in der Zukunft: Baby ist unterwegs. Gibt die Monate bis zur Geburt zurück (0–10), sonst null
+  function erwartetIn(geb) {
+    var m = /^(\d{4})-(\d{2})$/.exec(geb || ""); if (!m) return null;
+    var h = new Date(), n = (Number(m[1]) - h.getFullYear()) * 12 + (Number(m[2]) - h.getMonth() - 1);
+    return n > 0 && n <= 10 ? n : null;
+  }
+  function kindErwartet(k) { return !!k && erwartetIn(k.geb) != null; }
+  function erwartetText(n) { return n <= 1 ? "kommt bald" : "kommt in etwa " + n + " Monaten"; }
+  // Für werdende Eltern: Schwangerschaft, Geburt und die erste Zeit zuerst
+  var SCHWANGER_KERN = ["schwangerschaft", "geburt", "erwartungen-elternschaft", "wochenbett", "erste-zeit-mit-baby", "stillen", "babyschlaf", "baby-weinen", "kindersitz"];
+  function themenFuerKind(k) {
+    if (kindErwartet(k)) {
+      var vorn = SCHWANGER_KERN.map(function (id) { return NACH_ID[id]; }).filter(Boolean);
+      return vorn.concat(passendFuer("0-1", 0).filter(function (a) { return vorn.indexOf(a) < 0; }));
+    }
+    return passendFuer(k.alter, kindMonate(k));
+  }
   function bereichAus(mon) { return mon < 12 ? "0-1" : mon < 36 ? "1-3" : mon < 72 ? "3-6" : "6-10"; }
   function alterText(mon, kurz) {
     if (mon == null) return "";
@@ -766,22 +822,41 @@
     if (ks.length < 2) return "";
     return '<div class="kind-wahl" role="group" aria-label="Welches Kind?"><button type="button" class="alter-chip" data-aktivkind="-1" aria-pressed="' + (profil.aktiv === -1) + '">' + (ks.length === 2 ? "Beide" : "Alle") + "</button>" + ks.map(function (k, i) {
       return '<button type="button" class="alter-chip" data-aktivkind="' + i + '" aria-pressed="' + ((profil.aktiv || 0) === i) + '">' +
-        esc(k.name || "Kind " + (i + 1)) + (k.geb ? " · " + esc(alterText(kindMonate(k), true)) : k.alter ? " · " + esc(W.alter[k.alter].replace(" Jahre", " J.")) : "") + "</button>";
+        esc(k.name || kindWort() + " " + (i + 1)) + (kindErwartet(k) ? " · unterwegs" : k.geb ? " · " + esc(alterText(kindMonate(k), true)) : k.alter ? " · " + esc(W.alter[k.alter].replace(" Jahre", " J.")) : "") + "</button>";
     }).join("") + "</div>";
   }
 
-  function tageszeitGruss() { var h = new Date().getHours(); return h < 11 ? "Guten Morgen" : h < 18 ? "Hallo" : "Guten Abend"; }
+  // Einleitung und „Kurz gesagt“ sagen manchmal fast dasselbe: dann nur „Kurz gesagt“ zeigen
+  function fastGleich(a, b) {
+    function w(t) { var s = {}; String(t || "").toLowerCase().split(/[^a-zäöüß]+/).forEach(function (x) { if (x.length > 3) s[x] = 1; }); return Object.keys(s); }
+    var x = w(a), y = w(b); if (!x.length || !y.length) return false;
+    var gemeinsam = x.filter(function (v) { return y.indexOf(v) >= 0; }).length;
+    return gemeinsam / Math.min(x.length, y.length) >= 0.55;
+  }
+  // Gut sichtbarer Weg zu den Notfallnummern (Gesundheitsthemen, Onboarding, heikle Suchen)
+  function notfallKnopf(text) {
+    return '<a class="notfall-knopf" href="#/notfall"><span class="notfall-knopf-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>' +
+      "<span><strong>" + esc(text || "Akut in Sorge?") + "</strong><small>Notruf 112, Giftnotruf, Elterntelefon</small></span>" +
+      '<span class="kachel-pfeil" aria-hidden="true">›</span></a>';
+  }
+  // Nachts (0–4 Uhr) sind oft Eltern mit Baby wach: dann kein „Guten Morgen“, sondern „Noch wach?“
+  function tageszeitGruss() { var h = new Date().getHours(); return h < 5 ? "Noch wach" : h < 11 ? "Guten Morgen" : h < 18 ? "Hallo" : "Guten Abend"; }
   function startKopf() {
     var k = aktivesKind(), mon = kindMonate(k), name = profilName();
     var ks = kinderProfil(), namen = ks.map(function (x) { return x.name; }).filter(Boolean);
     if (ks.length > 1) k = null;
+    var ew = k ? erwartetIn(k.geb) : null, gr = istGrosseltern();
     var fuer = ks.length > 1
-      ? (namen.length ? "Für " + namen.map(function (n) { return "<strong>" + esc(n) + "</strong>"; }).join(namen.length === 2 ? " und " : ", ") : "Für eure Kinder")
+      ? (namen.length ? "Für " + namen.map(function (n) { return "<strong>" + esc(n) + "</strong>"; }).join(namen.length === 2 ? " und " : ", ") : gr ? "Für eure Enkelkinder" : "Für eure Kinder")
+      : ew != null
+      ? (k.name ? "<strong>" + esc(k.name) + "</strong> " : gr ? "Euer Enkelkind " : "Euer Baby ") + esc(erwartetText(ew)) + ". Schön, dass du dich vorbereitest." +
+        ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
       : k && (k.name || mon != null || k.alter)
-      ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
+      ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : gr ? "dein Enkelkind" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
         ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
       : "Kurze Antworten auf Erziehungsfragen, aus ausgewählten Eltern-Podcasts.";
-    return '<div class="start-kopf"><div class="start-kopf-text"><h1>' + esc(tageszeitGruss()) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + "</h1><p>" + fuer + "</p></div></div>" +
+    var tg = tageszeitGruss();
+    return '<div class="start-kopf"><div class="start-kopf-text"><h1>' + esc(tg) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + (tg === "Noch wach" ? "?" : "") + "</h1><p>" + fuer + "</p></div></div>" +
       '<a class="such-knopf" href="#/suche" data-zur-suche><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Was beschäftigt euch gerade?</span></a>';
   }
   // Impuls für heute: jeden Tag ein anderes Thema, passend zum Alter des Kindes
@@ -794,6 +869,19 @@
       if (aus.length > 3) liste = aus;
     }
     if (kindalter) { var p = liste.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; }); if (p.length > 4) liste = p; }
+    var ks = kinderProfil(), alleErwartet = ks.length && ks.every(kindErwartet);
+    if (alleErwartet) { // Baby unterwegs: Schwangerschaft, Geburt, erste Zeit
+      var sw = themenFuerKind(ks[0]).slice(0, 12).filter(function (a) { return (a.tipps || []).length; });
+      var ohneMed = sw.filter(function (a) { return !a.medizinisch; });
+      liste = ohneMed.length >= 3 ? ohneMed : sw.slice(0, 8);
+    } else if (!ks.length) {
+      // Ohne Kind im Profil keine Themen, die ein älteres Geschwisterkind voraussetzen (außer ausdrücklich gewählt)
+      liste = liste.filter(function (a) { return ints.indexOf("geschwister") >= 0 || (a.bereiche || []).indexOf("geschwister") < 0; });
+    }
+    if (istGrosseltern() && !alleErwartet) { // ab und zu ein Thema speziell für Großeltern
+      var gt = ["grosseltern", "frueher-nicht-geschadet"].map(function (id) { return NACH_ID[id]; }).filter(function (a) { return a && (a.tipps || []).length && liste.indexOf(a) < 0; });
+      liste = liste.concat(gt);
+    }
     if (!liste.length) return "";
     var heute = new Date(), tag = Math.floor(Date.UTC(heute.getFullYear(), heute.getMonth(), heute.getDate()) / 864e5);
     var a = liste[tag % liste.length], tipp = a.tipps[tag % a.tipps.length];
@@ -855,9 +943,10 @@
   function kachelDran() {
     var ks = kinderProfil().filter(function (k) { return k.alter; }).slice(0, 3), zeilen = [], schon = [];
     ks.forEach(function (k, i) {
-      var a = passendFuer(k.alter, kindMonate(k)).filter(function (x) { return schon.indexOf(x) < 0 && !x.medizinisch; })[0];
+      var kand = themenFuerKind(k).filter(function (x) { return schon.indexOf(x) < 0; });
+      var a = kindErwartet(k) ? kand[0] : kand.filter(function (x) { return !x.medizinisch; })[0];
       if (!a) return; schon.push(a);
-      var name = k.name || (ks.length > 1 ? "Kind " + (i + 1) : "Dein Kind");
+      var name = k.name || (ks.length > 1 ? kindWort() + " " + (i + 1) : kindErwartet(k) ? (istGrosseltern() ? "Enkelkind unterwegs" : "Baby unterwegs") : istGrosseltern() ? "Dein Enkelkind" : "Dein Kind");
       zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-' + (i % 3) + '" aria-hidden="true">' + esc(name.charAt(0).toUpperCase()) + "</span>" +
         '<span class="dran-text"><b>' + esc(name) + "</b><span>" + esc(a.titel) + "</span></span></a>");
     });
@@ -866,7 +955,8 @@
       if (b) zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(b.id) + '"><span class="dran-av av-0" aria-hidden="true">' + esc(W.alter[kindalter].charAt(0)) + "</span>" +
         '<span class="dran-text"><b>' + esc(W.alter[kindalter]) + "</b><span>" + esc(b.titel) + "</span></span></a>");
     }
-    if (!zeilen.length) return '<button type="button" class="kachel" data-profil-oeffnen><small>Jetzt dran</small><span class="kachel-leer">Wie alt ist dein Kind? Dann zeigen wir, was gerade passt.</span><span class="kachel-link">Kind eintragen ›</span></button>';
+    if (!zeilen.length) return '<button type="button" class="kachel" data-profil-oeffnen><small>Jetzt dran</small><span class="kachel-leer">Wie alt ist dein ' + kindWort() + "? Oder ist ein Baby unterwegs? Dann zeigen wir, was gerade passt.</span>" +
+      '<span class="kachel-link">' + kindWort() + " eintragen ›</span></button>";
     return '<div class="kachel kachel-dran"><small>Jetzt dran</small>' + zeilen.join("") + "</div>";
   }
   function kachelImpuls() {
@@ -877,12 +967,12 @@
   // Unten: Themen zum Entdecken, passend zu den Kindern (wischbare Karten)
   function entdecken() {
     var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1, wahl = [], etikett = {};
-    var html = '<h2 class="section-title">' + (kindalter || alle ? "Für euch entdecken" : "Wie alt ist dein Kind?") + "</h2>" + kinderWahl();
+    var html = '<h2 class="section-title">' + (kindalter || alle ? "Für euch entdecken" : "Wie alt ist dein " + kindWort() + "?") + "</h2>" + kinderWahl();
     if (alle) {
       var mitAlter = ks.filter(function (k) { return k.alter; });
-      var listen = mitAlter.map(function (k) { return passendFuer(k.alter, kindMonate(k)); });
+      var listen = mitAlter.map(themenFuerKind);
       for (var r = 0; wahl.length < 8 && r < 30; r++) listen.forEach(function (l, i) {
-        if (wahl.length < 8 && l[r] && wahl.indexOf(l[r]) < 0) { wahl.push(l[r]); etikett[l[r].id] = (mitAlter[i].name || "Kind " + (i + 1)) + (mitAlter[i].geb ? " · " + alterText(kindMonate(mitAlter[i]), true) : ""); }
+        if (wahl.length < 8 && l[r] && wahl.indexOf(l[r]) < 0) { wahl.push(l[r]); etikett[l[r].id] = (mitAlter[i].name || kindWort() + " " + (i + 1)) + (kindErwartet(mitAlter[i]) ? " · unterwegs" : mitAlter[i].geb ? " · " + alterText(kindMonate(mitAlter[i]), true) : ""); }
       });
     } else {
       if (!kinderMitAlter()) {
@@ -891,9 +981,9 @@
         }).join("") + "</div>";
       }
       if (!kindalter) return html;
-      var k = aktivesKind(), mon = kindMonate(k);
-      wahl = passendFuer(kindalter, mon).slice(0, 8);
-      var et = k && k.name ? k.name + (mon != null ? " · " + alterText(mon, true) : "") : W.alter[kindalter];
+      var k = aktivesKind(), mon = kindMonate(k), erw = kindErwartet(k);
+      wahl = (erw ? themenFuerKind(k) : passendFuer(kindalter, mon)).slice(0, 8);
+      var et = erw ? (k.name ? k.name + " · unterwegs" : "Baby unterwegs") : k && k.name ? k.name + (mon != null ? " · " + alterText(mon, true) : "") : W.alter[kindalter];
       wahl.forEach(function (a) { etikett[a.id] = et; });
     }
     html += '<div class="entdecken-reihe">' + wahl.map(function (a) {
@@ -1272,10 +1362,11 @@
       '<div class="article-head"><h1>' + esc(a.titel) + "</h1>" +
       '<div class="head-btns"><a class="fav-btn mail-btn" href="' + esc(feedbackMail(a.titel)) + '" aria-label="Feedback zu diesem Artikel schreiben" title="Feedback zu diesem Artikel">' + BRIEF + "</a>" +
       '<button type="button" class="fav-btn" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '" aria-label="Als Favorit merken">' + HERZ + "</button></div></div>" +
-      (a.einleitung ? '<p class="intro">' + esc(a.einleitung) + "</p>" : "") +
+      (a.einleitung && !fastGleich(a.einleitung, a.kurz) ? '<p class="intro">' + esc(a.einleitung) + "</p>" : "") +
       '<div class="answer"><div class="answer-label">Kurz gesagt</div>' + esc(a.kurz) + "</div>" +
       (a.medizinisch
-        ? '<p class="med-note"><strong>Gesundheitsthema:</strong> Das ist keine medizinische Beratung, sondern allgemeine Information. Bei Fragen zur Gesundheit deines Kindes sprich mit deiner Kinderärztin oder deinem Kinderarzt oder deiner Hebamme.</p>'
+        ? '<p class="med-note"><strong>Gesundheitsthema:</strong> Das ist keine medizinische Beratung, sondern allgemeine Information. Bei Fragen zur Gesundheit deines Kindes sprich mit deiner Kinderärztin oder deinem Kinderarzt oder deiner Hebamme.</p>' +
+          ((a.bereiche || []).indexOf("gesundheit") >= 0 ? notfallKnopf() : "")
         : "");
 
     if ((a.tipps || []).length) {
@@ -1486,6 +1577,14 @@
     if (h === "#/notfall") return zeigeNotfall();
     if (h === "#/profil") return zeigeProfil();
     if ((m = /^#\/soforthilfe\/(.+)$/.exec(h))) return zeigeSoforthilfe(decodeURIComponent(m[1]));
+    // Unbekannte Adressen (alte Links, Tippfehler) nicht still als Startseite zeigen
+    var ALIAS = { "#/merkliste": "#/favoriten", "#/merken": "#/favoriten", "#/start": "#/", "#/home": "#/", "#/hilfe": "#/notfall", "#/einstellungen": "#/profil" };
+    if (ALIAS[h]) { history.replaceState(null, "", ALIAS[h]); stapel.pop(); return route(); }
+    if (h !== "#/" && h !== "#" && h !== "#/suche" && h !== "") {
+      history.replaceState(null, "", "#/"); stapel.pop();
+      setTimeout(function () { toast("Diese Seite gibt es nicht. Hier ist der Start."); }, 300);
+      return route();
+    }
     kamVonListe = false;
     zeigeListe();
   }
@@ -1876,8 +1975,9 @@
     var name = profilName(), ks = kinderProfil();
     var kinder = ks.filter(function (k) { return k.name || k.geb || k.alter; }).map(function (k, i) {
       var mon = kindMonate(k);
-      return (k.name || "Kind " + (i + 1)) + (mon != null ? ", " + alterText(mon, true) : k.alter ? ", " + W.alter[k.alter] : "");
-    }).join(" · ") || (kindalter ? "Kind: " + W.alter[kindalter] : "Noch kein Kind eingetragen");
+      return (k.name || kindWort() + " " + (i + 1)) + (kindErwartet(k) ? ", " + erwartetText(erwartetIn(k.geb)) : mon != null ? ", " + alterText(mon, true) : k.alter ? ", " + W.alter[k.alter] : "");
+    }).join(" · ") || (kindalter ? kindWort() + ": " + W.alter[kindalter] : "Noch kein " + kindWort() + " eingetragen");
+    if (rolle()) kinder = ROLLEN[rolle()] + " · " + kinder;
     var erl = lies("erledigt", {}), tipps = 0;
     Object.keys(erl).forEach(function (id) { tipps += (erl[id] || []).length; });
     var pfeil = '<svg class="konto-pfeil" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>';
@@ -1897,7 +1997,7 @@
       '<small class="konto-hinweis">Durchscheinende Kopf- und Menüleiste wie bei iOS.</small></div></div>' +
 
       '<h2 class="section-title">Dein Eli</h2><ul class="konto-liste">' +
-      zeile('<circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/>', name || ks.length ? "Name und Kinder" : "Profil anlegen", name || ks.length ? kinder : "Für passende Themen auf der Startseite", 'data-konto="bearbeiten"') +
+      zeile('<circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/>', name || ks.length ? (istGrosseltern() ? "Name und Enkelkinder" : "Name, Rolle und Kinder") : "Profil anlegen", name || ks.length ? kinder : "Für passende Themen auf der Startseite", 'data-konto="bearbeiten"') +
       zeile('<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>', "Deine Themen",
         interessen().length ? interessen().map(function (k) { return W.bereiche[k]; }).join(", ") : "Noch nichts ausgewählt", 'data-konto="interessen"') +
       zeile('<path d="M6 4h12v17l-6-4-6 4z"/>', "Merkliste", favoriten.length + " gemerkt" + (tipps ? " · " + tipps + (tipps === 1 ? " Tipp" : " Tipps") + " ausprobiert" : ""), 'href="#/favoriten"') +
@@ -1939,9 +2039,11 @@
   function schriftSetzen() {
     var z = STUFEN[stufe], main = $("#main");
     main.style.zoom = z === 1 ? "" : String(z);
-    // Gezoomt wird die Fläche breiter; deshalb schmaler machen, damit nichts aus dem Bild ragt
-    main.style.width = z === 1 ? "" : (100 / z) + "%";
     main.style.maxWidth = z === 1 ? "" : "calc(var(--max) / " + z + ")";
+    // Manche Browser rechnen die Breite schon passend zum Zoom (Chrome), andere nicht (ältere Safari):
+    // nur schmaler machen, wenn die gezoomte Fläche wirklich aus dem Bild ragt
+    main.style.width = "";
+    if (z !== 1 && main.getBoundingClientRect().width > main.parentElement.clientWidth + 1) main.style.width = (100 / z) + "%";
     document.documentElement.classList.toggle("schrift-gross", z > 1);
     var b = $("#size-btn");
     b.setAttribute("aria-label", "Schriftgröße: " + SCHRIFT_NAMEN[stufe] + ". Zum Ändern tippen.");
@@ -1952,6 +2054,7 @@
     toast(stufe ? "Große Schrift" : "Normale Schrift");
   });
   schriftSetzen();
+  window.addEventListener("resize", function () { if (stufe) schriftSetzen(); }); // z. B. Handy gedreht
 
 
   /* ---------- Willkommen & Profil (alles bleibt auf diesem Gerät) ---------- */
@@ -1963,6 +2066,11 @@
     if (ks.length) { var ak = ks[profil.aktiv || 0]; if (ak && ak.alter && ak.alter !== kindalter) { kindalter = ak.alter; schreib("kindalter", kindalter); } }
   })();
   function profilName() { return String(profil.name || "").trim(); }
+  // Rolle: Mama, Papa, Oma oder Opa. Großeltern lesen „Enkelkind“ statt „Kind“.
+  var ROLLEN = { mama: "Mama", papa: "Papa", oma: "Oma", opa: "Opa" };
+  function rolle() { return ROLLEN[profil.rolle] ? profil.rolle : ""; }
+  function istGrosseltern(r) { r = r === undefined ? rolle() : r; return r === "oma" || r === "opa"; }
+  function kindWort(r) { return istGrosseltern(r) ? "Enkelkind" : "Kind"; }
   function gruss() {
     return profilName() ? '<p class="gruss">' + eliLogo("gruss-eli") + '<span>Hallo <span class="gruss-name">' + esc(profilName()) + "</span>!</span></p>" : "";
   }
@@ -1977,7 +2085,7 @@
       eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
       '<p style="--i:0"><strong id="wk-titel">Hallo, schön, dass du da bist!</strong> Ich bin Eli und finde für dich Antworten aus Eltern-Podcasts.</p>' +
-      '<p style="--i:1">Ich sammle das Wissen aus ausgewählten Eltern-Podcasts und sortiere es nach Themen, vom Baby bis ins Grundschulalter.</p>' +
+      '<p style="--i:1">Ich sammle das Wissen aus ausgewählten Eltern-Podcasts und sortiere es nach Themen: von der Schwangerschaft über die Babyzeit bis ins Grundschulalter. Für Mamas, Papas, Omas und Opas.</p>' +
       '<p style="--i:2">Stell mir deine Frage in eigenen Worten, stöbere nach Alter oder Bereich, oder hör direkt an der passenden Stelle in die Folge rein.</p>' +
       '<p style="--i:3">Und was dir gefällt, merke ich mir gern für dich.</p></div>' +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="weiter">Weiter</button></div>' +
@@ -1985,7 +2093,8 @@
       '<section class="wk-slide" id="wk-s2" aria-label="Seite 2 von 2" inert>' +
       eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
-      '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Mediziner. Im Notfall hilft die Notfall-Seite.</p>' +
+      '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Mediziner.</p>' +
+      '<p style="--i:0" class="wk-notfall"><strong>Im Notfall:</strong> <a href="tel:112">112</a> · Elterntelefon <a href="tel:08001110550">0800 111 0 550</a> (kostenlos). Alle Nummern findest du jederzeit im Profil unter „Notfall-Nummern“.</p>' +
       '<p style="--i:1">Die Suche läuft nur auf deinem Gerät, ohne KI. Beim Zusammenfassen haben wir KI als Werkzeug genutzt.</p>' +
       '<p style="--i:2">Profil und Merkliste bleiben bei dir. Etwa alle zwei Wochen kommen neue Folgen dazu.</p></div>' +
       (wkEinrichtung
@@ -1993,7 +2102,7 @@
           '<button type="button" class="wk-sek" data-wk="darstellung">Überspringen</button></div>'
         : '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="zu">Alles klar</button></div>') +
       "</section></div>" +
-      '<div class="wk-punkte" aria-hidden="true"><span class="an"></span><span></span></div>';
+      (wkEinrichtung ? wkPunkte(-2) : '<div class="wk-punkte" aria-hidden="true"><span class="an"></span><span></span></div>');
     var sl = $("#wk-slides"), s2 = $("#wk-s2"), pk = wkBox.querySelectorAll(".wk-punkte span");
     function zeigt() {
       var idx = sl.scrollLeft > sl.clientWidth / 2 ? 1 : 0;
@@ -2003,40 +2112,49 @@
     sl.addEventListener("scroll", zeigt, { passive: true });
     if (startSeite === 2) { s2.removeAttribute("inert"); s2.classList.add("wk-los"); requestAnimationFrame(function () { sl.scrollLeft = sl.clientWidth; zeigt(); }); }
   }
-  var wkKinder = [], wkNameVal = "";
+  var wkKinder = [], wkNameVal = "", wkRolle = "";
+  function gebGueltig(v) { return monateAus(v) != null || erwartetIn(v) != null; }
   function wkLies() {
     var n = $("#wk-name"); if (n) wkNameVal = n.value;
     wkBox.querySelectorAll("[data-wk-kname]").forEach(function (inp) { wkKinder[Number(inp.dataset.wkKname)].name = inp.value.slice(0, 30); });
-    wkBox.querySelectorAll("[data-wk-kgeb]").forEach(function (inp) { wkKinder[Number(inp.dataset.wkKgeb)].geb = monateAus(inp.value) != null ? inp.value : ""; });
+    wkBox.querySelectorAll("[data-wk-kgeb]").forEach(function (inp) { wkKinder[Number(inp.dataset.wkKgeb)].geb = gebGueltig(inp.value) ? inp.value : ""; });
   }
-  function gebMax() { var h = new Date(); return h.getFullYear() + "-" + ("0" + (h.getMonth() + 1)).slice(-2); }
+  // Bis zu 10 Monate in die Zukunft: werdende Eltern tragen den Geburtstermin ein
+  function gebMax() { var h = new Date(); h.setDate(1); h.setMonth(h.getMonth() + 10); return h.getFullYear() + "-" + ("0" + (h.getMonth() + 1)).slice(-2); }
   function gebMin() { var h = new Date(); return (h.getFullYear() - 14) + "-01"; }
   function wkAlterInfo(c) {
-    var mo = monateAus(c.geb);
+    var mo = monateAus(c.geb), ew = erwartetIn(c.geb);
+    if (ew != null) return "Schön! " + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Euer Baby ") + erwartetText(ew) + ". Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.";
     if (mo != null) return "Jetzt " + alterText(mo) + ". Das Alter rechnet sich automatisch weiter.";
     if (c.alter) return "Bisher: " + W.alter[c.alter] + ". Mit dem Geburtsmonat werden die Themen genauer.";
-    return "Daraus berechnen wir das genaue Alter, damit zuerst die passendsten Themen kommen.";
+    return "Daraus berechnen wir das genaue Alter. Ist das Baby noch unterwegs? Dann trag einfach den Geburtstermin ein.";
+  }
+  function wkRollenWahl() {
+    return '<span class="wk-feld" id="wk-rolle-l">Wer bist du?</span><div class="rollen-wahl" role="group" aria-labelledby="wk-rolle-l">' +
+      Object.keys(ROLLEN).map(function (r) { return '<button type="button" class="alter-chip" data-wk-rolle="' + r + '" aria-pressed="' + (wkRolle === r) + '">' + ROLLEN[r] + "</button>"; }).join("") + "</div>";
   }
   function wkProfil(neuStart) {
     if (neuStart !== false) {
-      wkNameVal = profilName();
+      wkNameVal = profilName(); wkRolle = rolle();
       var k = kinderProfil();
       wkKinder = k.length ? k.map(function (c) { return { name: c.name || "", alter: c.alter || "", geb: c.geb || "" }; }) : [{ name: "", alter: kindalter, geb: "" }];
     }
+    var kw = kindWort(wkRolle);
     wkBox.innerHTML =
       '<h2 id="wk-titel">Dein Profil</h2>' +
-      '<p>Alles optional. Mit Namen begrüßen wir dich, mit dem Alter zeigen wir dir passende Themen direkt auf der Startseite. Bei mehreren Kindern kannst du zwischen ihnen wechseln und bekommst Geschwister-Themen. Alles bleibt auf diesem Gerät.</p>' +
+      '<p>Alles optional. Mit Namen begrüßen wir dich, mit dem Alter zeigen wir dir passende Themen direkt auf der Startseite. Alles bleibt auf diesem Gerät.</p>' +
+      wkRollenWahl() +
       '<label class="wk-feld" for="wk-name">Wie dürfen wir dich nennen?</label>' +
       '<input id="wk-name" class="wk-input" type="text" maxlength="30" autocomplete="given-name" placeholder="Dein Vorname" value="' + esc(wkNameVal) + '">' +
       wkKinder.map(function (c, i) {
-        return '<div class="wk-kind"><div class="wk-kind-kopf"><span class="wk-feld" id="wk-k' + i + '">' + (wkKinder.length > 1 ? "Kind " + (i + 1) : "Dein Kind") + "</span>" +
+        return '<div class="wk-kind"><div class="wk-kind-kopf"><span class="wk-feld" id="wk-k' + i + '">' + (wkKinder.length > 1 ? kw + " " + (i + 1) : "Dein " + kw) + "</span>" +
           (wkKinder.length > 1 ? '<button type="button" class="wk-weg" data-wk-weg="' + i + '">Entfernen</button>' : "") + "</div>" +
-          '<input class="wk-input" type="text" maxlength="30" placeholder="Name (optional, z. B. Kind ' + (i + 1) + ')" aria-label="Name von Kind ' + (i + 1) + '" data-wk-kname="' + i + '" value="' + esc(c.name) + '">' +
-          '<label class="wk-klein" for="wk-geb' + i + '">Geburtsmonat</label>' +
+          '<input class="wk-input" type="text" maxlength="30" placeholder="Name (optional, z. B. ' + kw + " " + (i + 1) + ')" aria-label="Name von ' + kw + " " + (i + 1) + '" data-wk-kname="' + i + '" value="' + esc(c.name) + '">' +
+          '<label class="wk-klein" for="wk-geb' + i + '">Geburtsmonat oder Geburtstermin</label>' +
           '<input id="wk-geb' + i + '" class="wk-input" type="month" min="' + gebMin() + '" max="' + gebMax() + '" placeholder="JJJJ-MM" data-wk-kgeb="' + i + '" value="' + esc(c.geb) + '">' +
           '<p class="wk-alter-info" data-wk-kinfo="' + i + '">' + esc(wkAlterInfo(c)) + "</p></div>";
       }).join("") +
-      (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres Kind hinzufügen</button>' : "") +
+      (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres ' + kw + " hinzufügen</button>" : "") +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="speichern">' + (wkEinrichtung ? "Weiter" : "Speichern") + "</button>" +
       (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="info">Zurück</button>' : '<button type="button" class="wk-sek" data-wk="zu">Abbrechen</button>') + "</div>" +
       (wkEinrichtung ? wkPunkte(0) : "");
@@ -2050,11 +2168,13 @@
       glasSchalter("Glas-Effekt") +
       '<p class="wk-klein-text">Durchscheinende Kopf- und Menüleiste wie bei iOS.</p>' +
       '<span class="wk-feld">Schriftgröße</span>' + schriftWahl() +
-      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="interessen">Weiter</button></div>' +
+      '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="interessen">Weiter</button>' +
+      '<button type="button" class="wk-sek" data-wk="profil-zurueck">Zurück</button></div>' +
       wkPunkte(1);
   }
   // Letzter Schritt: Welche Themen interessieren dich?
   function wkInteressen() {
+    document.body.classList.remove("install-pfeil");
     var gewaehlt = interessen();
     wkBox.innerHTML = (wkEinrichtung ? "" : '<button type="button" class="icon-btn wk-x" data-wk="zu" aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') +
       eliLogo("wk-eulen") +
@@ -2064,17 +2184,20 @@
         return '<button type="button" class="interesse" data-wk-interesse="' + esc(k) + '" aria-pressed="' + (gewaehlt.indexOf(k) >= 0) + '">' + bereichIcon(k) + "<span>" + esc(W.bereiche[k]) + "</span></button>";
       }).join("") + "</div>" +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="' + (wkEinrichtung ? "fertig" : "interessen-speichern") + '">' + (wkEinrichtung ? (installMoeglich() ? "Weiter" : "Fertig") : "Speichern") + "</button>" +
-      (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="fertig-ohne">Überspringen</button>' : "") + "</div>" +
-      (wkEinrichtung ? wkPunkte(2) : "");
+      (wkEinrichtung ? '<button type="button" class="wk-sek" data-wk="darstellung">Zurück</button>' : "") + "</div>" +
+      (wkEinrichtung ? '<p class="wk-tipp">Nichts dabei? Tipp einfach auf „' + (installMoeglich() ? "Weiter" : "Fertig") + "“.</p>" + wkPunkte(2) : "");
   }
+  // Eine durchgehende Punktreihe für die ganze Einrichtung: 2 Willkommensseiten + Profil, Aussehen, Themen (+ Home-Bildschirm)
   function wkPunkte(i) {
-    var n = installMoeglich() ? 4 : 3, h = "";
-    for (var j = 0; j < n; j++) h += j === i ? '<span class="an"></span>' : "<span></span>";
+    var n = (installMoeglich() ? 4 : 3) + 2, h = "", an = i + 2;
+    for (var j = 0; j < n; j++) h += j === an ? '<span class="an"></span>' : "<span></span>";
     return '<div class="wk-punkte" aria-hidden="true">' + h + "</div>";
   }
   // Auf den Home-Bildschirm: Android per Knopf, iPhone nur von Hand (Apple erlaubt keinen Knopf)
-  function istIOS() { return /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
-  function installMoeglich() { return !istApp() && (!!installEvent || istIOS()); }
+  function istAndroid() { return /android/i.test(navigator.userAgent); }
+  function istIOS() { return !istAndroid() && (/iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)); }
+  function installMoeglich() { return !istApp() && (!!installEvent || istIOS() || istAndroid()); }
+  var MENUE_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="19" r="1.6" fill="currentColor"/></svg>';
   var TEILEN_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
   var PLUS_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
   function wkInstall() {
@@ -2087,7 +2210,15 @@
             '<li><span class="install-icon">' + TEILEN_SVG + "</span><span>Tippe in Safari auf <strong>Teilen</strong>. Du findest es unten in der Leiste, manchmal hinter <strong>„⋯“</strong>.</span></li>" +
             '<li><span class="install-icon">' + PLUS_SVG + "</span><span>Wähle <strong>„Zum Home-Bildschirm“</strong>. Eventuell musst du dafür etwas nach unten scrollen.</span></li>" +
             '<li><span class="install-icon install-ok">✓</span><span>Oben rechts auf <strong>„Hinzufügen“</strong> tippen. Fertig!</span></li></ol>' +
-            '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="einrichtung-ende">Alles klar</button></div>'
+            '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="einrichtung-ende">Alles klar</button>' +
+            '<button type="button" class="wk-sek" data-wk="interessen">Zurück</button></div>'
+        : !installEvent // Android ohne Installations-Knopf (z. B. Samsung Internet, Firefox): Anleitung von Hand
+        ? '<ol class="install-schritte">' +
+            '<li><span class="install-icon">' + MENUE_SVG + "</span><span>Tippe oben rechts im Browser auf das <strong>Menü „⋮“</strong>.</span></li>" +
+            '<li><span class="install-icon">' + PLUS_SVG + "</span><span>Wähle <strong>„App installieren“</strong> oder <strong>„Zum Startbildschirm hinzufügen“</strong>.</span></li>" +
+            '<li><span class="install-icon install-ok">✓</span><span>Mit <strong>„Installieren“</strong> bestätigen. Fertig!</span></li></ol>' +
+            '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="einrichtung-ende">Alles klar</button>' +
+            '<button type="button" class="wk-sek" data-wk="interessen">Zurück</button></div>'
         : '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="install-jetzt">Eli installieren</button>' +
             '<button type="button" class="wk-sek" data-wk="einrichtung-ende">Später</button></div>') +
       wkPunkte(3);
@@ -2125,7 +2256,7 @@
   }
   wk.addEventListener("input", function (e) {
     var t = e.target.closest("[data-wk-kgeb]"); if (!t) return;
-    var i = Number(t.dataset.wkKgeb); wkKinder[i].geb = monateAus(t.value) != null ? t.value : "";
+    var i = Number(t.dataset.wkKgeb); wkKinder[i].geb = gebGueltig(t.value) ? t.value : "";
     var info = wkBox.querySelector('[data-wk-kinfo="' + i + '"]'); if (info) info.textContent = wkAlterInfo(wkKinder[i]);
   });
   document.addEventListener("click", function (e) { if (e.target.closest("[data-profil-oeffnen]")) wkOeffne("profil"); });
@@ -2140,6 +2271,11 @@
       });
       return;
     }
+    if ((t = e.target.closest("[data-wk-rolle]"))) { // Rolle wählen (nochmal tippen = abwählen); Texte passen sich an
+      wkLies(); wkRolle = wkRolle === t.dataset.wkRolle ? "" : t.dataset.wkRolle; wkProfil(false);
+      var rb = wkBox.querySelector('[data-wk-rolle="' + (wkRolle || t.dataset.wkRolle) + '"]'); if (rb) rb.focus();
+      return;
+    }
     if ((t = e.target.closest("[data-wk-interesse]"))) { t.setAttribute("aria-pressed", t.getAttribute("aria-pressed") === "true" ? "false" : "true"); return; }
     if ((t = e.target.closest("[data-wk-weg]"))) { wkLies(); wkKinder.splice(Number(t.dataset.wkWeg), 1); wkProfil(false); return; }
     if (!(t = e.target.closest("[data-wk]"))) return;
@@ -2150,6 +2286,7 @@
     else if (a === "weiter") { var sl2 = $("#wk-slides"); $("#wk-s2").removeAttribute("inert"); $("#wk-s2").classList.add("wk-los"); sl2.scrollTo({ left: sl2.clientWidth, behavior: "smooth" }); setTimeout(function () { var b = $("#wk-s2 button"); if (b) b.focus({ preventScroll: true }); }, 350); }
     else if (a === "profil") { if (!wkEinrichtung) wkPflicht = false; wkProfil(); }
     else if (a === "darstellung") wkDarstellung();
+    else if (a === "profil-zurueck") wkProfil(false);
     else if (a === "interessen") wkInteressen();
     else if (a === "interessen-speichern") { wkInteressenLesen(); wkSchliessen(); wkNeuZeichnen(); toast("Deine Themen sind gespeichert"); }
     else if (a === "fertig" || a === "fertig-ohne") { if (a === "fertig") wkInteressenLesen(); if (installMoeglich()) wkInstall(); else einrichtungEnde(); }
@@ -2164,11 +2301,11 @@
     else if (a === "speichern") {
       wkLies();
       var ks = wkKinder.filter(function (c) { return c.geb || c.alter || c.name.trim(); }).map(function (c) {
-        var mo = monateAus(c.geb);
-        return { name: c.name.trim(), geb: mo != null ? c.geb : "", alter: mo != null ? bereichAus(mo) : c.alter };
+        var mo = monateAus(c.geb), ew = erwartetIn(c.geb);
+        return { name: c.name.trim(), geb: mo != null || ew != null ? c.geb : "", alter: mo != null ? bereichAus(mo) : ew != null ? "0-1" : c.alter };
       });
       var akt = profil.aktiv === -1 && ks.length > 1 ? -1 : Math.min(Math.max(0, profil.aktiv || 0), Math.max(0, ks.length - 1));
-      profil = { name: wkNameVal.trim().slice(0, 30), kinder: ks, aktiv: akt };
+      profil = { name: wkNameVal.trim().slice(0, 30), rolle: ROLLEN[wkRolle] ? wkRolle : "", kinder: ks, aktiv: akt };
       kindalter = ks.length && akt >= 0 ? ks[akt].alter : ""; schreib("profil", profil); schreib("kindalter", kindalter);
       if (wkEinrichtung) { wkDarstellung(); return; }
       wkSchliessen(); wkNeuZeichnen();
