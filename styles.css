@@ -676,9 +676,12 @@ body.start .filters { margin-top: 4px; }
   .stimmen-grid.mehrere .stimme { flex: 0 0 84%; scroll-snap-align: center; }
 }
 @media (min-width: 701px) {
-  .stimmen-grid.mehrere { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); align-items: start; }
+  /* Breiter Bildschirm: jede Stimme über die ganze Breite, untereinander – angenehmer zu lesen als schmale Spalten */
+  .stimmen-grid.mehrere { grid-template-columns: 1fr; }
+  .nur-mobil { display: none; }
 }
 .stimme p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 9; line-clamp: 9; overflow: hidden; }
+@media (min-width: 701px) { .stimme p { -webkit-line-clamp: 5; line-clamp: 5; } }
 .stimme:not(:has(.stimme-mehr)) p, .stimme.offen p { display: block; -webkit-line-clamp: unset; line-clamp: unset; overflow: visible; }
 .stimme-mehr { margin-top: 10px; min-height: 44px; padding: 0 2px; background: none; border: 0; color: var(--accent); font: 600 15px/1 var(--sans, inherit); cursor: pointer; }
 .dran-sub { margin: -4px 0 10px; color: var(--muted); font-size: 14px; }

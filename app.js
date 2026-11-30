@@ -1291,7 +1291,7 @@
     if ((a.sichtweisen || []).length) {
       var n = a.sichtweisen.length;
       stimmen = '<section class="stimmen"><h2>Was die Podcasts dazu sagen</h2>' +
-        '<p class="stimmen-sub">' + (n > 1 ? n + " Podcasts, " + n + " Blickwinkel. Wischt oder scrollt zum Vergleichen." : "Die Sicht des Podcasts auf dieses Thema.") + "</p>" +
+        '<p class="stimmen-sub">' + (n > 1 ? n + " Podcasts, " + n + ' Blickwinkel.<span class="nur-mobil"> Wischt oder scrollt zum Vergleichen.</span>' : "Die Sicht des Podcasts auf dieses Thema.") + "</p>" +
         '<div class="stimmen-grid' + (n > 1 ? " mehrere" : "") + '">' +
         a.sichtweisen.map(function (s) {
           return '<div class="stimme pod-' + esc(s.podcast) + '"><div class="stimme-kopf">' + podLabel(s.podcast) + "</div><p>" + esc(s.text) + "</p>" +
@@ -1357,6 +1357,7 @@
     }
     html += "</article>";
     view.innerHTML = html;
+    stimmenKuerzen();
     window.scrollTo(0, 0);
     document.title = a.titel + " · Eli";
   }
@@ -1404,6 +1405,18 @@
       } else if (c) c.remove();
     });
   }
+
+  // „Weiterlesen“ nur zeigen, wenn der Text wirklich abgeschnitten ist (hängt von der Breite ab)
+  function stimmenKuerzen() {
+    document.querySelectorAll(".stimme").forEach(function (st) {
+      var b = st.querySelector(".stimme-mehr"), p = st.querySelector("p");
+      if (!b || st.classList.contains("offen")) return;
+      b.hidden = false;
+      b.hidden = p.scrollHeight <= p.clientHeight + 2;
+    });
+  }
+  var stimmenTimer;
+  window.addEventListener("resize", function () { clearTimeout(stimmenTimer); stimmenTimer = setTimeout(stimmenKuerzen, 150); });
 
   /* ---------- Navigation ---------- */
   var kamVonListe = false;
