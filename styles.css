@@ -1419,7 +1419,9 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
 .az-index button.an { background: var(--accent); color: var(--accent-ink); }
 .az-blase { position: fixed; right: 64px; top: 50%; transform: translateY(-50%); width: 64px; height: 64px; border-radius: 20px; display: none; place-items: center; background: var(--accent); color: var(--accent-ink); font: 700 30px/1 var(--sans); box-shadow: 0 10px 30px rgba(40, 20, 120, .3); }
 .az-index.zieht .az-blase { display: grid; }
-@media (min-width: 900px) { .az-index { right: max(12px, calc(50vw - 420px)); } }
+@media (min-width: 900px) and (max-width: 999px) { .az-index { right: max(12px, calc(50vw - 420px)); } }
+/* Desktop: Leiste in der rechten Lücke neben der Liste (Inhalt mittig, max. 1120 px, 48 px Rand) */
+@media (min-width: 1000px) { .az-index { right: calc(max(48px, 50vw - 648px) + 3px); } }
 .themen-anzahl { display: block; margin-top: 4px; font: 600 13px/1.2 var(--sans); font-style: normal; color: var(--accent); }
 
   background: var(--surface); color: var(--text); box-shadow: 0 6px 20px rgba(40, 20, 120, .18); font: 600 13.5px/1 var(--sans); white-space: nowrap;

@@ -1141,7 +1141,8 @@
     leiste.addEventListener("click", function (e) { zuletzt = ""; springe(e.target.closest("[data-az]")); setTimeout(function () { leiste.classList.remove("zieht"); }, 400); });
     document.title = "A bis Z · Eli"; window.scrollTo(0, 0); azMarkiere();
   }
-  function azOben() { var t = $(".top"); return t ? t.getBoundingClientRect().bottom : 60; }
+  // Am Desktop ist .top die Seitenleiste links (volle Höhe), dort gibt es oben keine Kopfzeile
+  function azOben() { if (matchMedia("(min-width: 1000px)").matches) return 0; var t = $(".top"); return t ? t.getBoundingClientRect().bottom : 60; }
   // Aktuellen Buchstaben in der Leiste hervorheben
   function azMarkiere() {
     var leiste = $("#az-index"); if (!leiste) return;
