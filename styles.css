@@ -1449,3 +1449,16 @@ body.install-pfeil::after { content: "↓"; position: fixed; left: 50%; bottom: 
 
 .feedback-zeile { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
 .feedback-zeile a { color: var(--accent); font-weight: 600; }
+
+/* ---------- Weiches Ausblenden an Rändern horizontal scrollbarer Reihen ---------- */
+@property --fade-l { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --fade-r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.fade-x {
+  --fade-l: 0px; --fade-r: 0px;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent 100%);
+          mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent 100%);
+  transition: --fade-l .25s ease, --fade-r .25s ease;
+}
+.fade-x.mehr-links { --fade-l: 48px; }
+.fade-x.mehr-rechts { --fade-r: 48px; }
+@media (prefers-reduced-motion: reduce) { .fade-x { transition: none; } }

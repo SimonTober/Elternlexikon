@@ -2125,4 +2125,27 @@
     navigator.serviceWorker.register("sw.js").catch(function () {});
   }
 
+  /* Weiches Ausblenden: markiert horizontal scrollbare Reihen, je nachdem ob links/rechts noch Inhalt ist */
+  (function () {
+    var SEL = ".weiter-reihe, .akut-reihe, .chips, .suggestions, .pod-pills, .stimmen-grid.mehrere, .menu-inner";
+    function pruefe(el) {
+      var max = el.scrollWidth - el.clientWidth;
+      var scrollbar = max > 2 && getComputedStyle(el).overflowX !== "visible";
+      el.classList.toggle("fade-x", scrollbar);
+      el.classList.toggle("mehr-links", scrollbar && el.scrollLeft > 2);
+      el.classList.toggle("mehr-rechts", scrollbar && el.scrollLeft < max - 2);
+    }
+    function alle() { document.querySelectorAll(SEL).forEach(pruefe); }
+    var geplant = false;
+    function bald() { if (geplant) return; geplant = true; requestAnimationFrame(function () { geplant = false; alle(); }); }
+    document.addEventListener("scroll", function (e) {
+      var el = e.target;
+      if (el && el.nodeType === 1 && el.matches(SEL)) pruefe(el);
+    }, true);
+    window.addEventListener("resize", bald);
+    window.addEventListener("load", bald);
+    new MutationObserver(bald).observe(document.body, { childList: true, subtree: true });
+    bald();
+  })();
+
 })();
