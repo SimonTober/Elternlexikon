@@ -3,7 +3,7 @@
 window.WISSEN = {
  "meta": {
   "stand": "2026-11-30",
-  "hinweis": "Testversion: ausgewertet sind „Mutti ist die Beste“, „artgerecht“, „Familie Verstehen“ und „Das gewünschteste Wunschkind“. Gesundheits- und Rechtsthemen sind noch nicht fachlich geprüft."
+  "hinweis": "Testversion: ausgewertet sind „Mutti ist die Beste“, „artgerecht“, „Familie Verstehen“, „Das gewünschteste Wunschkind“ und „Die Kinderdolmetscher“. Gesundheits- und Rechtsthemen sind noch nicht fachlich geprüft."
  },
  "podcasts": {
   "mutti": {
@@ -314,6 +314,7 @@ window.WISSEN = {
    ],
    "verwandt": [
     "grosseltern",
+    "erziehung-geschichte",
     "eltern-selbstregulation",
     "trigger-inneres-kind",
     "eigene-kindheit-praegung"
@@ -635,7 +636,7 @@ window.WISSEN = {
     "selbststaendigkeit",
     "neurodivergenz",
     "frustrationstoleranz",
-    "drogen-alkohol-rauchen"
+    "diagnostik-kinder"
    ],
    "medizinisch": true,
    "einleitung": "Eltern von Kindern mit ADHS stehen vor der Frage, ob und wann Medikamente sinnvoll sind. Dabei sind sie unsicher, wie sie vorgehen und was sie vorher versuchen können."
@@ -846,10 +847,134 @@ window.WISSEN = {
     "impulskontrolle-kleinkind",
     "grenzen-setzen",
     "streit-unter-kindern",
-    "gefuehle-begleiten"
+    "gefuehle-begleiten",
+    "kita-gewalt-verdacht-kinderschutz"
    ],
    "medizinisch": true,
    "einleitung": "Dein Kind schlägt zu, tritt oder beißt, und du bist erschrocken, wütend oder ratlos. Aggression gehört laut den Podcasts zu den normalen Gefühlen, und bei kleinen Kindern geht es meist ums Durchsetzen und Ausprobieren, nicht darum, jemandem wehzutun. Hier geht es darum, wie du Grenzen setzt, ohne die Wut zu verbieten, und wann es sinnvoll ist, sich Hilfe zu holen."
+  },
+  {
+   "id": "anderssein-kommentare",
+   "titel": "Anderssein: Kommentare, Vergleiche und Unterschiede erklären",
+   "synonyme": [
+    "Kind zu groß",
+    "Kind zu klein",
+    "Kommentare über Körper",
+    "Du bist aber groß",
+    "Fremde kommentieren Kind",
+    "Anderssein",
+    "Zuschreibungen",
+    "Kind ist schüchtern",
+    "Behinderung erklären",
+    "Down-Syndrom erklären",
+    "Kind fragt nach Behinderung",
+    "normal sein",
+    "Vergleichen"
+   ],
+   "fragen": [
+    "Was sage ich, wenn Fremde mein Kind zu groß oder zu klein nennen?",
+    "Wie schütze ich mein Kind vor Kommentaren zum Aussehen?",
+    "Wie reagiere ich, wenn der Kinderarzt über das Gewicht meines Kindes spricht?",
+    "Wie stärke ich mein Kind, wenn es anders aussieht?",
+    "Mein Kind wird für älter gehalten, als es ist",
+    "Wie erkläre ich meinem Kind eine Behinderung?",
+    "Ab wann merken Kinder, dass sie anders sind?"
+   ],
+   "alter": [
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "gefuehle",
+    "entwicklung",
+    "eltern"
+   ],
+   "kurz": "Kommentare über Größe, Körper oder Wesen eines Kindes sind laut Kinderpsychologin Claudia Schwarzlmüller meist nicht böse gemeint, und es wird sie ein Leben lang geben. Sie rät, sie ruhig und knapp abzufedern, statt das Kind von allem abzuschirmen, und das Kind stattdessen mit Selbstwert, Selbstwirksamkeit und Problemlösefähigkeit auszustatten. Entscheidend ist, wie ihr reagiert: Kinder lesen eure Reaktion mehr als den Kommentar selbst. Fragt euer Kind selbst nach Unterschieden bei anderen, etwa nach einer Behinderung, rät sie, sachlich zu antworten, nichts zu tabuisieren und Gemeinsamkeiten zu betonen.",
+   "tipps": [
+    "Antwortet auf Kommentare ruhig und kurz, zum Beispiel „Ja, er ist groß“ oder „Menschen sind unterschiedlich groß“, ohne das Thema aufzublasen.",
+    "Sprecht mit Kindern über das, was sie tun, nicht darüber, wie sie aussehen.",
+    "Stärkt Selbstwirksamkeit: Fragt, was euer Kind alles kann und wie es sich groß fühlen kann.",
+    "Wird euer Kind für älter gehalten, reicht ein einfacher Hinweis („er ist erst vier“). Besprecht mit dem Kind: Wie machen wir das, wenn dich alle für größer halten? Das macht euch zum Team.",
+    "Beschreibt Verhalten statt Etikett: „Du möchtest erst mal zuschauen“ statt „Du bist schüchtern“. So bleibt das Kind offen für Veränderung.",
+    "Gelassenheit („ist doch egal“) wirkt oft stärker als viele Worte; Betroffenheit oder Drama spürt das Kind.",
+    "Bei Kommentaren in der Familie sagt freundlich und knapp, dass ihr das nicht wünscht, ohne eine Grundsatzdiskussion daraus zu machen.",
+    "Gebt dem Kind den Gedanken mit, dass nichts verletzt, woran man selbst nicht glaubt. Trifft ein Kommentar doch, zeigt er euch, woran ihr gemeinsam arbeiten könnt.",
+    "Fragt euer Kind nach einem Kind mit Behinderung, antwortet sachlich und ohne Mitleid (zum Beispiel: Es braucht für manches mehr Zeit, aber ihr könnt zusammen spielen) und betont, was euch verbindet."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller erklärt, Erwachsene kommentierten Kinder meist aus Unsicherheit: Viele wüssten nicht, worüber man mit Kindern spricht, und griffen das Offensichtliche auf. Dass das Gehirn Menschen nach äußeren Merkmalen einschätzt, sei ein Sicherheitsmechanismus. Sie will das Thema entdramatisieren und Kinder nicht in Watte packen: Das Ziel sei nicht, das Kind vor dem Fluss zu retten, sondern ihm das Schwimmen beizubringen. Wer die Welt so umbaut, dass nichts mehr an das Kind herankommt, nehme ihm Übung; sie vergleicht das mit einem Kind, das sich immer an einem festgehaltenen Baukran hochzieht und ungebremst fällt, wenn der Kran einmal nicht gesichert ist. Auch das Beschreiben kann zur Zuschreibung werden, sie warnt aber davor, jeden Satz zu kontrollieren, das mache nichts kaputt. Bei einem Arztbesuch, bei dem über den Körper einer Vierjährigen wertend gesprochen wurde, hielt sie das Verhalten des Arztes für nicht gut, betonte aber, dass die Reaktion der Eltern wichtiger sei. Jana Altmann bringt eigene Alltagsbeispiele und die Frage ein, ob Gelassenheit reicht, was Claudia Schwarzlmüller bestätigt. Ein Gefühl für „normal“ entstehe laut Claudia Schwarzlmüller erst nach und nach: Mit zwei bis drei Jahren beobachten Kinder Unterschiede noch wertfrei, ab drei bis fünf vergleichen sie sich, ab fünf bis sieben hängt der Selbstwert daran, ab sieben bis zehn vergleichen sie Leistungen. Das Durchschnittskind gebe es nicht, auch die Ränder der Normalverteilung seien normal."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "07:43",
+     "thema": "Warum Erwachsene Kinder und ihre Körper kommentieren"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "10:45",
+     "thema": "Selbstwert statt Schutz: Schwimmen beibringen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "15:23",
+     "thema": "Baukran-Bild: Die Welt nicht für das Kind umbauen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "12:10",
+     "thema": "Zuschreibungen vermeiden, Verhalten beschreiben"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "35:19",
+     "thema": "Konkrete Reaktionen: Deeskalieren"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "22:34",
+     "thema": "Ab welchem Alter Kinder sich vergleichen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 77,
+     "titel": "#70 Zu groß, zu klein, zu schüchtern, zu wild – wie wir Kinder im Anderssein bestärken",
+     "datum": "2026-10-31",
+     "minute": "44:40",
+     "thema": "Kind fragt nach einem Mädchen mit Down-Syndrom"
+    }
+   ],
+   "verwandt": [
+    "selbstwert-kind",
+    "aussehen-schoenheitsideale",
+    "schuechternheit",
+    "vergleich-erwartungen-eltern",
+    "erwartungen-zuschreibungen"
+   ],
+   "medizinisch": true,
+   "einleitung": "Viele Eltern kennen diese Situation: „Was sage ich, wenn Fremde mein Kind zu groß oder zu klein nennen?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "arztbesuch",
@@ -1011,7 +1136,11 @@ window.WISSEN = {
     "selbst anziehen lernen",
     "Kind trödelt morgens",
     "Zeitdruck morgens",
-    "langsamer werden"
+    "langsamer werden",
+    "Anziehstation",
+    "Kind will Jacke nicht anziehen",
+    "Jacke verweigern",
+    "friert lieber"
    ],
    "fragen": [
     "Mein Kind will sich nicht anziehen, was tun?",
@@ -1022,7 +1151,9 @@ window.WISSEN = {
     "Muss mein Kind einen Schlafanzug tragen?",
     "Ab wann kann sich mein Kind allein anziehen?",
     "Kind trödelt morgens, was tun?",
-    "Warum wird alles schlimmer, wenn ich mich beeile?"
+    "Warum wird alles schlimmer, wenn ich mich beeile?",
+    "Mein Kind zieht keine Jacke an und friert lieber, was tun?",
+    "Mein Fünfjähriger kann sich anziehen, will aber nicht"
    ],
    "alter": [
     "1-3",
@@ -1038,13 +1169,13 @@ window.WISSEN = {
    "tipps": [
     "Werdet bei Widerstand langsamer statt schneller: Sagt an, dass ihr zügig loswollt, und macht es gemeinsam, indem ihr Schritte benennt, das Kind beteiligt (etwa den Fuß entgegenstrecken lassen), kleine Erfolge feiert und immer dieselbe Reihenfolge nutzt; das gilt schon für Babys. Übt das, wenn ihr Ruhe habt.",
     "Sagt es einmal klar, macht dann selbst weiter und wartet ruhig an der Tür, statt hinterherzurennen.",
-    "Bietet angewärmte Kleidung an, etwa Socken, die kurz auf der Heizung lagen, denn morgens aus der warmen Decke in kalte Sachen zu müssen, ist unangenehm.",
-    "Spart euch das Umziehen am Morgen: Lasst das Kind in dem schlafen oder zieht ihm schon abends oder nachmittags an, was es am nächsten Tag braucht, und Kleidung darf auch zwei bis drei Tage getragen werden.",
+    "Bietet angewärmte Kleidung an, etwa Socken, die kurz auf der Heizung lagen, denn morgens aus der warmen Decke in kalte Sachen zu müssen, ist unangenehm. Alternativ spart euch das Umziehen am Morgen: Lasst das Kind in dem schlafen oder zieht ihm schon abends oder nachmittags an, was es am nächsten Tag braucht, und Kleidung darf auch zwei bis drei Tage getragen werden.",
     "Aktiviert nur kurz oder geht nonverbal vor: ein Shirt überstülpen, eine Socke anziehen, Hand nehmen, hinstellen, Oberteil über den Kopf ziehen. Danach machen Kinder oft allein weiter.",
     "Macht eine Anziehparty (Musik an, und wenn das Lied vorbei ist, soll das Kind angezogen sein) oder stellt einen Timer und lasst das Kind gegen euch antreten, aber nicht Geschwister gegeneinander, das befeuert Konkurrenz.",
     "Nehmt Schuhe und Jacke notfalls mit und zieht sie draußen oder im Auto an, solange es dem Kind nicht schadet Geht es um die Jacke, nehmt sie mit und sagt, dass das Kind sie anziehen kann, wenn ihm kalt wird; Kälte wird laut Susanne Mierau unterschiedlich empfunden, ein Machtkampf steckt meist nicht dahinter.",
     "Prüft bei plötzlichen Wutanfällen, ob die Kleidung nach einem Wachstumsschub zu eng ist. Sucht gemeinsam passende Sachen aus und probiert sie an.",
-    "Übt das Selbstanziehen schrittweise als Anziehstraße: Legt die Kleidung immer in derselben Reihenfolge hin, das Kind zieht zuerst ein Teil selbst an, jede Woche kommt ein Stück dazu, und ihr dürft den Erfolg feiern."
+    "Übt das Selbstanziehen schrittweise als Anziehstraße: Legt die Kleidung immer in derselben Reihenfolge hin, das Kind zieht zuerst ein Teil selbst an, jede Woche kommt ein Stück dazu, und ihr dürft den Erfolg feiern. Nach den Kinderdolmetscher-Hosts hilft dafür ein fester, reizarmer Ort ohne viel Spielzeug (etwa das Bad statt des Wohnzimmers) und nur eine zuständige Person, die den Fokus hält.",
+    "Lasst bei der Jacke nur zwischen zwei Jacken wählen, nicht zwischen Jacke und keiner Jacke, und sagt klar und ruhig, dass ihr das entscheidet."
    ],
    "sichtweisen": [
     {
@@ -1062,6 +1193,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In wunschkind kommt das Anziehen nur am Rand vor, mit zwei Blickwinkeln. Ein Gast zur Schulreife sieht das selbstständige Anziehen als Kompetenz, die dem Kind Selbstsicherheit und Körperwahrnehmung gibt; er schlägt eine Anziehstraße vor, bei der das Kind Stück für Stück mehr übernimmt, und sagt, dass es trotzdem normal ist, wenn Eltern mal müde sind und helfen. Er nennt außerdem eine Diskrepanz: Erzieherinnen sagen, mit drei Jahren sei es möglich, Eltern eher mit fünf; Katja Seide ergänzt, dass es auch bei ihnen in der Kita schneller ging als zu Hause. Susanne Mierau sieht beim Jackenstreit keinen Machtkampf: Kinder spürten Kälte oft einfach nicht, deshalb solle man die Jacke mitnehmen statt zu zwingen. Das ergänzt mutti und gfk, die mehr auf Übergänge und Bedürfnisse achten, um einen Hinweis auf Kompetenz und Körperwahrnehmung."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sehen bei älteren Kindern, die sich nicht anziehen, oft Ablenkbarkeit statt Unvermögen: Das Kind braucht jemanden, der den Fokus hält. Sie raten zu einem festen, reizarmen Ort (zum Beispiel Bad statt Wohnzimmer), einer zuständigen Person und spielerischer Begleitung, ohne die Aufgabe abzunehmen. Bittet ein Kind ständig um Hilfe, obwohl es kann, kann das eine Bindungsanfrage sein, und Nähe statt Übernehmen hilft. Bei der Jacke weicht ihre Einschätzung von artgerecht ab: Bei Dreijährigen könne das Bedürfnis nach Autonomie stärker sein als das Frieren, und Jacke oder nicht sei keine Entscheidung für ein Kleinkind. Die Wahl beschränkt sich auf zwei Jacken, und Eltern leiten ruhig, ohne zu diskutieren. Jana Altmann berichtet, dass die Anziehstation bei ihr nicht dauerhaft funktioniert habe."
     }
    ],
    "quellen": [
@@ -1090,14 +1225,6 @@ window.WISSEN = {
      "thema": "Jacken-Beispiel mit möglichen Ursachen"
     },
     {
-     "podcast": "mutti",
-     "nr": 39,
-     "titel": "Regeln durchsetzen ohne Schimpfen",
-     "datum": "2026-03-24",
-     "minute": "50:52",
-     "thema": "Rahmen, der vorübergehend nicht funktioniert: sich allein anziehen"
-    },
-    {
      "podcast": "artgerecht",
      "nr": 4,
      "titel": "Mein Kind lässt sich morgens nicht anziehen",
@@ -1115,19 +1242,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 9,
-     "titel": "Schulreife Teil 1 - Motorischer und kognitiver Bereich",
-     "datum": "2019-03-26",
-     "minute": "08:00",
-     "thema": "U8, Diskrepanz Eltern und Erzieherinnen, Anziehstraße"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 59,
      "titel": "Frei und unverbogen - mit Susanne Mierau",
      "datum": "2021-03-23",
      "minute": "23:26",
      "thema": "Warum Kinder die Kälte nicht empfinden und was Eltern tun können"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 42,
+     "titel": "#41 Alleine machen! Wie Kinder Selbstständigkeit lernen",
+     "datum": "2025-08-23",
+     "minute": "18:29",
+     "thema": "Reize reduzieren, eine Person, ein Ort"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 61,
+     "titel": "Nachgefragt #1: Machtkämpfe, Jacken & Entschuldigungen",
+     "datum": "2026-05-23",
+     "minute": "02:05",
+     "thema": "Frage zur Jacke, Körpergefühl und Autonomie"
     }
    ],
    "verwandt": [
@@ -1156,7 +1291,11 @@ window.WISSEN = {
     "Hausarbeit mit Kindern",
     "Ministerposten",
     "Küchenmeeting",
-    "Unordnung aushalten"
+    "Unordnung aushalten",
+    "Wäsche aufhängen mit Kind",
+    "Lernturm",
+    "Haushalt mit Kleinkind",
+    "Kochen mit Kleinkind"
    ],
    "fragen": [
     "Mein Kind lässt alles liegen, was tun?",
@@ -1164,7 +1303,9 @@ window.WISSEN = {
     "Ab wann können Kinder im Haushalt helfen?",
     "Kind rastet aus, wenn es etwas sauber machen soll",
     "Wie bringe ich mein Kind zum Aufräumen?",
-    "Warum ist Mithelfen im Haushalt wichtig für Kinder?"
+    "Warum ist Mithelfen im Haushalt wichtig für Kinder?",
+    "Wie beschäftige ich mein Kleinkind, während ich Haushalt mache?",
+    "Was ist ein Lernturm?"
    ],
    "alter": [
     "1-3",
@@ -1178,7 +1319,7 @@ window.WISSEN = {
    ],
    "kurz": "Kinder lernen Aufräumen und Mithelfen, wenn Aufgaben für sie sichtbar sind und sie früh mitmachen dürfen. Die Hosts von mutti setzen auf Starthilfe, Spiel und ruhiges Dranbleiben; Nicola Schmidt betont dagegen, dass Hausarbeit ein gemeinsames Tun als Familie ist, bei dem das Kind mitentscheidet. Beide wollen keinen Kampf und keine Belohnung als Hebel. Kathy Weber (gfk) geht weiter: Aufräumen ist für sie freiwillig, Ordnung eher eine Strategie als ein Bedürfnis, und das Kinderzimmer gehört dem Kind.",
    "tipps": [
-    "Sagt ja, wenn euer Kind helfen will, und gebt ihm eine kleine Aufgabe, auch schon mit ein bis zwei Jahren.",
+    "Sagt ja, wenn euer Kind helfen will, und gebt ihm eine kleine Aufgabe, auch schon mit ein bis zwei Jahren, zum Beispiel beim Wäscheaufhängen Socken reichen und Paare suchen. Ein Lernturm in der Küche lässt das Kind selbst entscheiden, wann es zuschaut.",
     "Sorgt für Voraussetzungen wie weniger Sachen, einen festen Platz für jeden Gegenstand, Fotos oder Bilder an Schubladen und Kisten und niedrige Haken für Jacken.",
     "Sagt statt „Hilf mir“ lieber, dass ihr das gemeinsam macht, weil ihr eine Familie seid; laut Nicola Schmidt klingt „Hilf mir“, als wäre der Haushalt die Aufgabe eines anderen.",
     "Lasst das Kind mitwählen, wo es hilft, und gebt ihm nicht nur Aufgaben, die sonst keiner will; die Aufgabe soll zu seinem Können passen und nicht überwältigen.",
@@ -1204,6 +1345,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide kommen mit mehreren Gästen zu einer ähnlich gelassenen Haltung: Unordnung sei kein Verbrechen und bei kleinen Kindern eine Lebensphase, wenn sie belastet, lohnt die Frage, wessen Ansprüche dahinterstehen. Zwei Gästinnen nennen Ordnung einen kognitiven Erwachsenenbegriff und das Stören der Unordnung ein Bedürfnis der Erwachsenen, für das diese selbst verantwortlich sind; das deckt sich mit der GfK-Sicht. Eine Gästin rät zu konkreten Ansagen (Legos in die Kiste) statt Räum bitte auf und zu Küchenmeeting, Arbeitspaketen und Eskalationsklammern für herumliegende Socken. Abweichend von Nicola Schmidt und mutti, die Mithelfen als Gemeinschaftssache betonen, nennen die Gäste auch Studien (als deren Aussage), nach denen früh eingebundene Kinder später profitieren. Bei Älteren raten mehrere zu geschlossener Tür, wobei Essensreste und Verderbliches regelmäßig geholt werden."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Kleinkinder unterschieden nicht zwischen Spielen und Arbeiten: Wäsche, Kochen und Haushalt seien für sie das Himmelreich, weil man dabei viel lernen kann. Das passt zur Mutti-Empfehlung, immer ja zu sagen, und zu Nicola Schmidts Teamgedanken. Sie weist darauf hin, dass Eltern den Haushalt oft ohne Kind erledigen und sich dann auf dem Teppich bei altersgerechten Spielen langweilen; das Kind einzubeziehen entlaste. Es dauere länger und sei chaotischer, aber das Kind lerne, ein tätiges Teammitglied statt Empfänger von Dienstleistungen zu sein. Bei praktischen Dingen sei es kompetenter als gedacht, beim Entscheiden und Kompromisse finden weniger. Lerntürme hält sie für hilfreich, weil Kinder nur etwa zwei Minuten zuschauen und dann wieder gehen und kommen. Sie spricht über Kleinkinder; zu Aufräumstreit mit älteren Kindern äußert sie sich in diesem Zusammenhang nicht."
     }
    ],
    "quellen": [
@@ -1248,14 +1393,6 @@ window.WISSEN = {
      "thema": "Ordnung im Haus und Kinderzimmer: Zuständigkeiten statt Dauer-Aufräumen"
     },
     {
-     "podcast": "gfk",
-     "nr": 173,
-     "titel": "Elternsein mit Leichtigkeit: So befreist du dich vom Funktionieren und findest zurück in Spiel und Spaß",
-     "datum": "2025-08-04",
-     "minute": "08:43",
-     "thema": "Der Haushalt hat keine Bedürfnisse"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 183,
      "titel": "Familie als Team - Aufgaben effizient und liebevoll managen",
@@ -1264,12 +1401,20 @@ window.WISSEN = {
      "thema": "Warum und wie Kinder im Haushalt helfen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 126,
-     "titel": "Gemeinsam aus dem Mamsterrad",
-     "datum": "2023-11-14",
-     "minute": "29:35",
-     "thema": "Kinder verstehen Ordnung nicht"
+     "podcast": "kinderdolmetscher",
+     "nr": 5,
+     "titel": "#5 Spielen, teilen, möglichst lange alleine beschäftigen... ;-)",
+     "datum": "2024-06-15",
+     "minute": "11:37",
+     "thema": "Wäsche aufhängen mit Kind, Spielen und Arbeiten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 5,
+     "titel": "#5 Spielen, teilen, möglichst lange alleine beschäftigen... ;-)",
+     "datum": "2024-06-15",
+     "minute": "16:51",
+     "thema": "Lerntürme in der Küche"
     }
    ],
    "verwandt": [
@@ -1465,8 +1610,8 @@ window.WISSEN = {
     "selbstwert-kind",
     "koerper-aufklaerung",
     "taschengeld",
-    "essstoerungen",
-    "geschlechtsidentitaet"
+    "anderssein-kommentare",
+    "essstoerungen"
    ],
    "medizinisch": true,
    "einleitung": "Deine Tochter will künstliche Nägel, Filter auf Fotos oder bestimmte Kleidung, weil alle anderen das auch haben. Früh lernen Mädchen, dass Aussehen Wert bringt, und das setzt sie unter Druck. Die Podcasts raten zu Gesprächen statt Verboten und dazu, den Blick darauf zu lenken, was ein Körper alles kann."
@@ -1580,7 +1725,11 @@ window.WISSEN = {
     "Schlaftagebuch",
     "Schlaffenster",
     "Baby schläft alleine ein",
-    "Babyfon"
+    "Babyfon",
+    "Schlaf-Wach-Rhythmus Baby",
+    "Neugeborenen Schlaf",
+    "feste Schlafenszeiten",
+    "Schlafumgebung Baby"
    ],
    "fragen": [
     "Ist eine Federwiege schlecht?",
@@ -1590,7 +1739,10 @@ window.WISSEN = {
     "Gibt es die 4-Monats-Schlafregression wirklich?",
     "Woran erkenne ich, dass mein Baby müde ist?",
     "Wie viel Schlaf braucht mein Baby?",
-    "Was ist das Schlaffenster?"
+    "Was ist das Schlaffenster?",
+    "Wie viel schläft ein Neugeborenes?",
+    "Muss mein Baby feste Schlafenszeiten haben?",
+    "Welche Schlafumgebung ist ideal für mein Baby?"
    ],
    "alter": [
     "0-1"
@@ -1604,7 +1756,7 @@ window.WISSEN = {
    "tipps": [
     "Leiht euch eine Federwiege zuerst aus, auch online, bevor ihr eine teure kauft, weil nicht jedes Baby sie mag.",
     "Wenn ihr allein mit dem Baby seid, könnt ihr einen Schlaf in der Trage machen und euch zu einem anderen Schlaf mit hinlegen.",
-    "Das Baby auf dem Rücken zu tragen kann gut funktionieren, um nebenbei etwas im Haushalt zu erledigen.",
+    "Schafft zuerst eine sichere Schlafumgebung (nicht zu weiche Matratze, wenige Decken und Kissen, bei kleinen Babys keine Kuscheltiere) und reduziert dann Reize, etwa statt mehrerer Spieluhren; das ist die Einschätzung der kinderdolmetscher-Hosts, bei Unsicherheit fragt Hebamme oder Kinderärztin.",
     "Bei Zahnen oder Krankheit kuschelt es bis kurz vor dem Einschlafen, legt es hin und streichelt sein Gesicht; beruhigt es sich nach kurzer Zeit, ist laut den mutti-Hosts alles gut, sonst nehmt es wieder hoch.",
     "Haltet einen immer gleichen Ablauf vor dem Schlafen ein, etwa Baden, Massieren oder Kuscheln im selben Sessel, und wechselt ihn nicht bei jedem vermeintlichen Entwicklungsschub.",
     "Wenn das Baby weint, haltet es nach Möglichkeit im Arm, denn laut Nicola Schmidt ist Weinen am Körper weniger stressig als allein. Wenn ihr selbst am Ende seid, legt das Baby sicher ab und holt Hilfe.",
@@ -1628,6 +1780,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide stimmen mit den anderen Podcasts darin überein, dass Babys Nähe zum Schlafen brauchen und Tragen und Bewegung in Ordnung sind; ihr eigenes Motto laut den Notizen: tragen, bis man selbst nicht mehr mag. Sie erklären das mit dem Mutterleib: Enge, Schaukeln, gleichförmiges Rauschen, Saugen und Bewegung beruhigen, und die fünf S (Pucken, Seitenlage, Schhh, Schuckeln, Saugen) halfen ihnen als persönliche Erfahrung. Eine Besonderheit ist der Blick auf Schlafzyklen: Wacht ein Baby an den Zyklusgrenzen auf, kann man dort die Einschlafbedingung wiederherstellen. Schreienlassen lehnen sie und mehrere Gästinnen deutlich ab. Anders als Nicola Schmidt nennt eine Gästin fünf Schlafregressionen in den ersten zwei Jahren, nach denen der Schlafbedarf nach einigen Wochen zurückkehrt, und rät zu Tagschlaf und Schlafplan als Orientierung; sie bewirbt ihr eigenes Angebot. Mehrere Gästinnen betonen, Durchschnittswerte sagten wenig über das eigene Kind."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Neugeborene hätten keinen Tag-Nacht-Rhythmus; ein Muster zeige sich frühestens im zweiten bis dritten Monat, der Schlafbedarf sei sehr individuell. Ihr Leitsatz: Schlaf sei kein Erziehungsziel, Eltern könnten das Kind nur begleiten und zeigen, dass Schlaf schön und sicher ist. Den Begriff Schlafregression hält sie für fraglich und mag das Wort Rückschritt nicht; belegt sei nur, dass sich Schlaf wellenförmig entwickelt, vielleicht weil das Kind viel Neues verarbeitet. Das liegt nah bei Nicola Schmidt, die feste Regressionszeitpunkte ebenfalls bezweifelt. Feste Schlafenszeiten müsse man nicht einführen, sie ergäben sich meist von allein, einige Kinder bräuchten sie aber streng. Claudia räumt ein, keine Schlafexpertin zu sein, und beide Hosts beschreiben, wie sehr sich Eltern beim Thema Schlaf unter Druck setzen. Aussagen zu Gesundheit und Sicherheit sind Einschätzungen der Hosts, kein ärztlicher Rat."
     }
    ],
    "quellen": [
@@ -1664,14 +1820,6 @@ window.WISSEN = {
      "thema": "Körperliche Folgen von Schreienlassen: Cortisol, Herz, Blutdruck"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 57,
-     "titel": "Was passiert im Baby, wenn es schreit?",
-     "datum": "2026-05-30",
-     "minute": "11:25",
-     "thema": "Fazit für die Praxis"
-    },
-    {
      "podcast": "gfk",
      "nr": 4,
      "titel": "003: P- wie Praxis: ab wann und wie kann ich die GfK mit meinem Baby praktizieren.",
@@ -1688,12 +1836,20 @@ window.WISSEN = {
      "thema": "Warum Babys Nähe brauchen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 167,
-     "titel": "Wie Kinder entspannt ein- und altersgerecht durchschlafen",
-     "datum": "2025-01-21",
-     "minute": "08:39",
-     "thema": "Schlafregressionen und Schlafbedarf"
+     "podcast": "kinderdolmetscher",
+     "nr": 23,
+     "titel": "#23 Babyschlaf",
+     "datum": "2025-02-22",
+     "minute": "03:30",
+     "thema": "Normaler Schlaf-Wach-Rhythmus in den ersten Monaten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 23,
+     "titel": "#23 Babyschlaf",
+     "datum": "2025-02-22",
+     "minute": "17:46",
+     "thema": "Schlaf ist kein Erziehungsziel"
     }
    ],
    "verwandt": [
@@ -2042,7 +2198,10 @@ window.WISSEN = {
     "Bedürfnisse nicht sofort erfüllen",
     "Doppelkern",
     "Mythos sanfte Erziehung",
-    "Konflikte trotz Bedürfnisorientierung"
+    "Konflikte trotz Bedürfnisorientierung",
+    "Mama entscheidet",
+    "Deal mit Kind",
+    "Eltern als Dienstleister"
    ],
    "fragen": [
     "Funktioniert bedürfnisorientierte Erziehung wirklich?",
@@ -2091,6 +2250,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide stehen klar hinter bedürfnis- und beziehungsorientierter Begleitung, die Katja Seide nach eigener Aussage selbst von Lob und Strafe weggeführt hat. Wie Mutti, Nicola Schmidt und Kathy Weber kritisieren sie aber Missverständnisse: Bedürfnisorientierung meine die Bedürfnisse aller in der Familie, auch der Eltern, sei keine Kindzentrierung, keine Grenzenlosigkeit und keine Konfliktfreiheit. Im Unterschied zu den mutti-Hosts sehen sie das Problem eher im verzerrten Verständnis und im Druck der Szene als im Ansatz selbst. Mehrere Gäste differenzieren: Herbert Renz-Polster beschreibt einen Doppelkern aus sichernder Beziehung und Freiheit, der heute zu stark auf Nähe zielt, und warnt vor absoluten Idealen wie immer kooperierenden Kindern oder Zwang-Verzicht. Nina Grimm sieht Bedürfnisorientierung manchmal als Ausrede, Konflikte nicht auszuhalten, und Danielle Graf ergänzt, dass dahinter oft eher Unsicherheit stehe. Die Autorin Nora Imlau nennt es einen Mythos, liebevoll erzogene Kinder seien engelsgleich; sie hätten oft ein starkes Nein. Das sind Einschätzungen der Gäste, keine belegten Tatsachen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, bedürfnisorientierte Erziehung sei derzeit in Verruf, weil viele denken, es gehe nur um die Bedürfnisse des Kindes; wer ständig über die eigenen Grenzen geht, halte das nicht durch. Sie sieht Bindungs- und Bedürfnisorientierung als kaum trennbar und grenzt beides ausdrücklich von autoritärer wie von permissiver Erziehung ab: Das wichtigste Bedürfnis des Kindes sei Sicherheit und Orientierung, und klare Leitung erfülle das. Jana Altmann räumt ein, dass falsch verstandene Bedürfnisorientierung Eltern zu Dienstleistern und Wunscherfüllern machen kann. Damit liegen die Hosts nah bei gfk und artgerecht und weniger bei der Abkehr der mutti-Hosts: Sie halten am Ansatz fest, kritisieren sein Missverständnis. Praktisch heißt das für sie: weniger erklären, bei müden Kindern entscheiden statt Wahl anbieten, „Mama entscheidet das“ sagen und Deals finden, die beide Seiten berücksichtigen. Ein Gast ergänzt, es gehe nicht um Autorität, sondern um innere Orientierung und Haltefähigkeit der Eltern; Gefühle ernst nehmen, ohne in allem mitzugehen."
     }
    ],
    "quellen": [
@@ -2101,14 +2264,6 @@ window.WISSEN = {
      "datum": "2025-04-15",
      "minute": "03:09",
      "thema": "Die Pflanzen- bzw. Energie-Metapher"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 39,
-     "titel": "Regeln durchsetzen ohne Schimpfen",
-     "datum": "2026-03-24",
-     "minute": "31:21",
-     "thema": "Gefühle begleiten ist für pädagogische Fachkräfte gedacht"
     },
     {
      "podcast": "artgerecht",
@@ -2144,19 +2299,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 141,
-     "titel": "Wie Erziehung heute gelingt mit Herbert Renz-Polster",
-     "datum": "2024-06-11",
-     "minute": "13:09",
-     "thema": "Der Doppelkern: Beziehung und Freiheit"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 151,
      "titel": "Selbstbewusst bedürfnisorientiert begleiten",
      "datum": "2024-10-01",
      "minute": "35:10",
      "thema": "Was oft fälschlich für bedürfnisorientiert gehalten wird"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 34,
+     "titel": "#33 Wie geht bindungs- und bedürfnisorientiert?",
+     "datum": "2025-05-31",
+     "minute": "03:12",
+     "thema": "Abgrenzung zu autoritär und permissiv, Leitung geben"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 67,
+     "titel": "#63 Schnuller, White Noise & die Angst vorm zweiten Kind",
+     "datum": "2026-07-11",
+     "minute": "07:14",
+     "thema": "Bedürfnisorientierung ohne Orientierung, Haltefähigkeit"
     }
    ],
    "verwandt": [
@@ -2334,7 +2497,8 @@ window.WISSEN = {
     "Reifezeichen Beikost",
     "Zungenstreckreflex",
     "Würgen beim Essen",
-    "Gläschen"
+    "Gläschen",
+    "Mischform Brei und Fingerfood"
    ],
    "fragen": [
     "Darf mein Baby mit Essen spielen?",
@@ -2373,6 +2537,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei wunschkind ist Beikost ein Hauptthema der frühen Folge 7. Danielle Graf und Katja Seide beschreiben Reifezeichen (Interesse am Essen, Greifen, nachlassender Zungenstreckreflex, Kaubewegungen) und sehen die Milch im ersten Jahr weiter als Hauptnahrung. Das starre deutsche Stufenschema halten sie für einen Fahrplan, nicht für etwas von der Natur Vorgesehenes; Brei aus dem Gläschen sei in Ordnung, nur einen Glaubenskrieg wollen sie nicht. Wie die mutti-Hosts lehnen sie keine Breipläne grundsätzlich ab, sind aber beim Baby-led Weaning (Fingerfood statt Brei) offener und erklären es als Möglichkeit, nicht als Pflicht, und sie mischen beide Wege. Anders als die mutti-Hosts, die vor Verschwendung warnen, geht es ihnen vor allem um Vertrauen in das Kind und um die Rollenteilung: Eltern entscheiden, was auf den Tisch kommt, das Kind, was und wie viel es isst. Zu Eisen, Honig, Nüssen, Wasser und Reiswaffeln geben die Hosts und Gästinnen eigene Einschätzungen ab, die kein ärztlicher Rat sind."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht die Wahl zwischen Brei und Baby-led Weaning als persönliche Entscheidung, die von Lebensstil, Zeit, Lust und der Persönlichkeit des Babys abhängt. Manche Babys lehnten Brei ab, andere Festes, viele machten eine Mischung. Das passt zu den wunschkind-Hosts, die Brei, Gläschen und Fingerfood als gleichwertig sehen, und zu mutti, die Lager in der Szene kritisieren. Jana Altmann berichtet von einer Mischform, die sie praktisch fand. Zu Details halten sich die Hosts zurück und verweisen auf eine Beikost-Expertin; das sind Erfahrungen, kein ärztlicher Rat."
     }
    ],
    "quellen": [
@@ -2433,12 +2601,12 @@ window.WISSEN = {
      "thema": "Würgereflex erklärt"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 165,
-     "titel": "Kindergesundheit heute - Schluss mit gefährlichem Halbwissen",
-     "datum": "2025-01-07",
-     "minute": "11:32",
-     "thema": "Reifezeichen für Beikost"
+     "podcast": "kinderdolmetscher",
+     "nr": 16,
+     "titel": "#16 Kindliches Verhalten rund ums Essen",
+     "datum": "2024-11-16",
+     "minute": "09:33",
+     "thema": "Brei oder Baby-led Weaning als persönliche Entscheidung"
     }
    ],
    "verwandt": [
@@ -2469,7 +2637,11 @@ window.WISSEN = {
     "Verstärkerplan",
     "Sonne-Wolken-Kalender",
     "Klassenampel",
-    "Belohnung fürs Alleineschlafen"
+    "Belohnung fürs Alleineschlafen",
+    "Motivationshilfe",
+    "Bestechung",
+    "Schokolade fürs Mitkommen",
+    "Erst das, dann Eis"
    ],
    "fragen": [
     "Sind Belohnungssysteme schlecht?",
@@ -2479,7 +2651,8 @@ window.WISSEN = {
     "Soll mein Kind Taschengeld oder Belohnung fürs Mithelfen bekommen?",
     "Mein Kind will für jede Mithilfe einen Stern, was tun?",
     "Sind Klassenampeln sinnvoll?",
-    "Soll ich das Alleinschlafen belohnen?"
+    "Soll ich das Alleinschlafen belohnen?",
+    "Ist es okay, mein Kind mit Schokolade zu locken?"
    ],
    "alter": [
     "1-3",
@@ -2495,9 +2668,9 @@ window.WISSEN = {
     "Belohnt nichts, was euer Kind ohnehin gern macht, zum Beispiel Malen, denn das kann die Motivation langfristig senken.",
     "Macht Erfolge mit Stickern, Sternchen oder Steinchen sichtbar, denn schon das Zählen wirkt belohnend.",
     "Setzt sehr kleine, sicher erreichbare Ziele, etwa eine Autofahrt von 20 Minuten ohne Ärger statt eines ganzen Nachmittags, und prüft, ob euer Kind die Voraussetzungen hat, das Ziel überhaupt zu erreichen.",
-    "Wählt eine Belohnung, die zur Tätigkeit passt, und verzichtet auf Süßigkeiten und Fastfood, damit Essen nicht mit Belohnung verknüpft wird.",
+    "Wählt eine Belohnung, die zur Tätigkeit passt, und verzichtet auf Süßigkeiten und Fastfood, damit Essen nicht mit Belohnung verknüpft wird. Nennt beim Übergang statt Süßem lieber das Gemeinsame danach (Buch lesen, backen) und tröstet bei Enttäuschung nicht mit Süßigkeiten.",
     "Trennt Pflichten von Zusatzaufgaben und belohnt nur Zusätzliches, das das Kind auch ablehnen darf; bei der Mithilfe im Haushalt setzt auf Zugehörigkeit und gemeinsames Feiern statt auf Fastfood oder Taschengeld als Gegenleistung.",
-    "Nehmt eine verdiente Belohnung niemals wieder weg, sonst verliert das System seinen Sinn.",
+    "Nehmt eine verdiente Belohnung niemals wieder weg, sonst verliert das System seinen Sinn; ein „Erst das, dann Eis“ als Motivationshilfe sieht Claudia Schwarzlmüller entspannt, solange nichts vorenthalten wird, wenn das Kind es nicht schafft.",
     "Beim Zähneputzen reicht ein Sticker nach dem Putzen, fünf Mal in Folge könnt ihr mit einem extra großen feiern, und wenn ihr am Limit seid, nehmt, was die Situation am leichtesten macht; Spiele, Lieder oder kurze Videos könnt ihr einfach ausprobieren.",
     "Beschreibt statt zu loben, was ihr seht, und sagt, was euch beeindruckt (\"Du bist allein das Klettergerüst hochgeklettert\"); fragt dann, ob das Kind stolz auf sich ist (Kathy Weber, gfk).",
     "Wünscht sich das Kind Sterne oder ein Spielzeug für Mithilfe, trennt Wunsch und Mithilfe, sammelt Wege zum Spielzeug ohne Gegenleistung (Geburtstag, sparen, Eltern kaufen es) und bittet höflich um Hilfe, ein Nein ist in Ordnung (Kathy Weber, gfk)."
@@ -2518,6 +2691,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei Danielle Graf und Katja Seide gibt es keine einheitliche Linie, die Stimmen reichen von skeptisch bis ablehnend. Ein Gast (Fachperson) hält Token- und Verstärkerpläne nur für wirksam, wenn sie sehr individuell zugeschnitten sind, und sieht gute Pläne vor allem als Mittel, Erfolge sichtbar zu machen (zum Beispiel einen Sonne-Wolken-Kalender); Klassenampeln lehnt er klar ab, und Tauschsysteme zu Hause gehen laut ihm um Macht. Er rät, sich als Coach des Kindes statt als Wächter zu verstehen. Eine andere Gästin sieht Lob und Belohnung wie Strafe als Konditionierung und meint, Belohnung zerstöre die innere Motivation; für den Familienalltag lehnt sie beides ab. Eine weitere Gästin hält Systeme sporadisch für vertretbar, warnt aber, sie dürften keine Kommunikation ersetzen und Sterne für soziales Verhalten oder Abzüge könnten die Bindung belasten. Damit liegen die Hosts nahe bei gfk und artgerecht und weiter weg vom pragmatischen Ansatz der mutti-Hosts; Katja Seide ergänzt als Lehrerin, Belohnungssysteme wirkten schnell, Beziehungsaufbau dauere."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller steht Belohnungen im Alltag eher skeptisch gegenüber: Bei Kleinkindern lägen Belohnung und Drohung zu weit in der Zukunft, und auf Dauer sei es eine Sackgasse, weil Eltern sich immer Neues einfallen lassen müssten; besser sei die Haltung, dass Familie ein Team ist. Ein „Wir machen das, danach gehen wir ein Eis essen“ hält sie als Motivationshilfe für unproblematisch, es werde erst zur Strafe, wenn man etwas vorenthält. Damit ist sie milder als Kathy Weber (gfk), die ganz verzichtet, und liegt näher an den mutti-Hosts, die Belohnungen nicht pauschal verteufeln. Beim Locken mit Süßem beim Abschied warnt sie, dass der Fokus vom Gefühl zur Belohnung wandert und Essen an Emotionen gekoppelt wird, was sich mit Nicola Schmidts Skepsis gegenüber Fastfood als Gegenleistung deckt. Stattdessen empfiehlt sie, ein verbindendes Erlebnis zu nennen, und Eltern sollen sich keine Vorwürfe machen, denn jeder locke irgendwann mit Belohnung."
     }
    ],
    "quellen": [
@@ -2555,14 +2732,6 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 3,
-     "titel": "002: B – wie Belohnung und Bestrafung und wie es auch ohne geht",
-     "datum": "2019-02-17",
-     "minute": "06:35",
-     "thema": "Extrinsische und intrinsische Motivation"
-    },
-    {
-     "podcast": "gfk",
      "nr": 126,
      "titel": "Belohnung und Bestrafung - Herzensmomente mit Kindern",
      "datum": "2024-09-09",
@@ -2578,12 +2747,20 @@ window.WISSEN = {
      "thema": "Token- und Verstärkerpläne: wann sie funktionieren"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 210,
-     "titel": "Kinder bindungsorientiert begleiten, ohne sich selbst zu verlieren",
-     "datum": "2025-11-18",
-     "minute": "41:53",
-     "thema": "Sind Belohnungssysteme okay?"
+     "podcast": "kinderdolmetscher",
+     "nr": 15,
+     "titel": "#15 Wie geht ein Leben ohne Strafen?",
+     "datum": "2024-11-02",
+     "minute": "24:45",
+     "thema": "Belohnungen okay? Motivationshilfe statt Drohung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 54,
+     "titel": "#53 Wie Übergänge leichter werden – und was Kinder dabei unterstützt",
+     "datum": "2026-02-21",
+     "minute": "20:24",
+     "thema": "Locken mit Schokolade oder Erlebnis"
     }
    ],
    "verwandt": [
@@ -2596,6 +2773,102 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "Viele Eltern überlegen, ob Sticker, Sternchen oder andere Belohnungen ihrem Kind beim Aufräumen oder Zähneputzen helfen. Sie sorgen sich, dass dadurch die Motivation des Kindes von innen heraus leiden könnte."
+  },
+  {
+   "id": "eltern-kind-freundschaft",
+   "titel": "Beste Freunde mit dem eigenen Kind?",
+   "synonyme": [
+    "Beste Freundin des Kindes",
+    "Freundschaftliche Beziehung Eltern Kind",
+    "Augenhöhe",
+    "Gleichwertig nicht gleichberechtigt",
+    "Elternrolle",
+    "Autoritativer Erziehungsstil",
+    "Kind passt nicht zu mir"
+   ],
+   "fragen": [
+    "Soll ich der beste Freund meines Kindes sein?",
+    "Kann ich mit meinem Kind befreundet sein und trotzdem Grenzen setzen?",
+    "Darf ich dem Kind meine Gefühle zeigen?",
+    "Mein Kind passt charakterlich nicht zu mir, ist das schlimm?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "eltern",
+    "grenzen",
+    "entwicklung"
+   ],
+   "kurz": "Freundschaftliche Nähe zum Kind ist laut Claudia Schwarzlmüller schön und hat Vorteile wie mehr Vertrauen, doch die Beziehung bleibt eine mit Hierarchie: Das Kind ist gleichwertig, aber nicht gleichberechtigt. Kinder brauchen Wärme und klare Leitplanken zugleich; Nähe ohne Struktur macht unsicher. Gefühle dürft ihr zeigen, solange euer Kind nicht für sie verantwortlich wird.",
+   "tipps": [
+    "Gebt dem Kind Herz und Halt: Wärme, klare Regeln und verlässliche Führung gehören zusammen.",
+    "Passt eure Erwartungen an den Entwicklungsstand an: Im ersten Lebensjahr heißt Freundschaft Kuscheln und Lachen, im Vorschulalter braucht das Kind trotz eigener Ideen Regeln, im Grundschulalter bleibt die Elternrolle (zum Beispiel bei den Hausaufgaben).",
+    "Zeigt eure Gefühle knapp und ohne das Kind verantwortlich zu machen, etwa: „Ich bin traurig wegen etwas auf der Arbeit, das hat nichts mit dir zu tun.“",
+    "Besprecht schwierige Gefühle mit anderen Erwachsenen und gebt dem Kind nur eine gefilterte Version weiter.",
+    "Bringt Leichtigkeit und Spaß in den Alltag; die Mischung aus Freundschaft und Elternrolle ergibt sich meist von selbst.",
+    "Ihr müsst nicht der beste Freund sein: Verlässliche, liebevolle Bezugsperson mit Respekt und Nähe zu sein reicht, auch wenn euer Kind charakterlich anders ist als ihr."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller begrüßt den Wunsch junger Eltern nach einer engen Beziehung, bindet ihn aber an klare Rollen. Sie nennt eine im Podcast zitierte Studie, nach der 72 Prozent der Eltern unter 30 beste Freunde ihres Kindes sein wollen, und erklärt es damit, dass viele es anders machen wollen als ihre autoritär erlebten Eltern, sich nach Nähe sehnen und mehr über Bindung wissen. Als wissenschaftlich am besten belegt beschreibt sie den autoritativen Stil mit Wärme und klaren Regeln, im Unterschied zu autoritär und laissez-faire. Jana Altmann zählt sich eher zu den 72 Prozent, erinnert sich aber, dass ihre Mutter klar sagte, sie sei die Mama und nicht die beste Freundin, und dass ihr das Sicherheit gab. In der Pubertät reicht Freundschaft allein laut Schwarzlmüller nicht, es braucht Klarheit; eine gleichberechtigte Freundschaft mit erwachsenen Kindern könne sich später ergeben, wenn die Elternrolle vorher klar war."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 45,
+     "titel": "#44 Eltern als Freunde: Wie Freundschaft mit deinem Kind gelingt",
+     "datum": "2025-10-04",
+     "minute": "08:14",
+     "thema": "Altersstufen: wann funktioniert Freundschaft, wann braucht es Rolle"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 45,
+     "titel": "#44 Eltern als Freunde: Wie Freundschaft mit deinem Kind gelingt",
+     "datum": "2025-10-04",
+     "minute": "04:38",
+     "thema": "Studie: 72 Prozent der jungen Eltern wollen beste Freunde ihres Kindes sein"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 45,
+     "titel": "#44 Eltern als Freunde: Wie Freundschaft mit deinem Kind gelingt",
+     "datum": "2025-10-04",
+     "minute": "11:36",
+     "thema": "Grenzen: Kind nicht für Gefühle verantwortlich machen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 45,
+     "titel": "#44 Eltern als Freunde: Wie Freundschaft mit deinem Kind gelingt",
+     "datum": "2025-10-04",
+     "minute": "18:02",
+     "thema": "Autoritativer Erziehungsstil und Studienlage"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 45,
+     "titel": "#44 Eltern als Freunde: Wie Freundschaft mit deinem Kind gelingt",
+     "datum": "2025-10-04",
+     "minute": "36:13",
+     "thema": "Kind passt charakterlich nicht"
+    }
+   ],
+   "verwandt": [
+    "erziehungsstile",
+    "bindung",
+    "grenzen-setzen",
+    "fuehrung-uebernehmen",
+    "eltern-selbstregulation"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Soll ich der beste Freund meines Kindes sein?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "bildschirmzeit",
@@ -2617,7 +2890,13 @@ window.WISSEN = {
     "erstes Handy",
     "Ausstiegspunkt",
     "Handyzeit",
-    "Medienzeit"
+    "Medienzeit",
+    "Hörspiele",
+    "Lern-Apps",
+    "Medienpause",
+    "Wochenbudget Bildschirmzeit",
+    "Mediennutzungsvertrag",
+    "Videotelefonie"
    ],
    "fragen": [
     "Wie viel Fernsehen ist okay?",
@@ -2628,26 +2907,30 @@ window.WISSEN = {
     "Mein Kind hängt zu viel am Bildschirm, was tun?",
     "Ab wann darf mein Kind ein Smartphone haben?",
     "Wie viel Handyzeit ist okay?",
-    "Wie viel Fernsehen darf mein Kind?"
+    "Wie viel Fernsehen darf mein Kind?",
+    "Welche Serien sind für Kleinkinder besser?",
+    "Sind Hörspiele auch Medien?",
+    "Darf mein Kind beim Essen ein Tablet schauen?"
    ],
    "alter": [
     "3-6",
-    "6-10"
+    "6-10",
+    "1-3"
    ],
    "bereiche": [
     "medien",
     "eltern"
    ],
-   "kurz": "Ganz selbstbestimmter Medienkonsum bei Kindern gilt den Hosts von mutti inzwischen als Fehler, deshalb sollten Eltern Grenzen setzen; Nicola Schmidt nennt als Faustregel: je jünger das Kind, desto weniger Bildschirmzeit. Kathy Weber (gfk) lehnt pauschale Minutenangaben ab, Eltern legen den Rahmen fest und begleiten den Protest, und auch Danielle Graf und Katja Seide mit ihren Gästen schauen eher auf Inhalt, Alter und einen klaren Ausstiegspunkt als auf die Uhr. Kritisch zu sehen sind überreizende, konfliktlastige Kinderserien, und auch die eigene Bildschirmzeit der Eltern ist ein Zeitfresser.",
+   "kurz": "Ganz selbstbestimmter Medienkonsum bei Kindern gilt den Hosts von mutti inzwischen als Fehler, deshalb sollten Eltern Grenzen setzen; Nicola Schmidt nennt als Faustregel: je jünger das Kind, desto weniger Bildschirmzeit. Kathy Weber (gfk) lehnt pauschale Minutenangaben ab, Eltern legen den Rahmen fest und begleiten den Protest, und auch Danielle Graf und Katja Seide mit ihren Gästen schauen eher auf Inhalt, Alter und einen klaren Ausstiegspunkt als auf die Uhr. Kritisch zu sehen sind überreizende, konfliktlastige Kinderserien, und auch die eigene Bildschirmzeit der Eltern ist ein Zeitfresser. Die Kinderpsychologin Claudia Schwarzlmüller empfiehlt unter zwei bis drei Jahren möglichst gar keine Medien und sieht in Bildschirmen vor allem verlorene Entwicklungszeit.",
    "tipps": [
     "Lasst Medienkonsum nicht komplett selbstbestimmt laufen, denn auch Erwachsenen tut eine äußere Grenze manchmal gut.",
     "Legt wenige klare Grundregeln fest, die nicht verhandelbar sind, zum Beispiel keine Handys am Tisch, keine eigenen Geräte im Kinderzimmer und keine Bildschirme vor der Schule oder vor dem Frühstück am Wochenende.",
     "Schaut euch eure eigene Bildschirmzeit an, probiert als Experiment eine Woche ohne Handy und Serien und gebt nicht jedem Piepen nach, denn Kinder lernen den Umgang von euch. Ladet Geräte nachts zentral statt neben dem Bett. Setzt euch beim Scrollen vorher ein Ziel, etwa drei Videos, und hört dann auf.",
-    "Löst die Gewohnheit auf, Ruhe nur durch Fernsehen zu bekommen, sonst fordert das Kind bei jedem Ruhewunsch den Bildschirm.",
+    "Löst die Gewohnheit auf, Ruhe nur durch Fernsehen zu bekommen, sonst fordert das Kind bei jedem Ruhewunsch den Bildschirm. Wenn das Ausschalten fast immer zu großem Geschrei führt, hilft laut Claudia Schwarzlmüller nur, die Medien zu reduzieren; eine mehrtägige Pause kann Kinder wieder ins kreative Spielen bringen.",
     "Achtet bei Serien darauf, wie viel Raum die Lösung bekommt, und probiert bei aggressivem Verhalten danach Sendungen mit mehr Lösungsfokus oder erzählt selbst Geschichten.",
     "Gebt kreativem Spielen den Vorzug vor Berieselung, damit Fernsehen nicht zur Strategie oder Gewohnheit wird, und koppelt Medienzeit an Bewegung, damit sich das Kind danach wieder abregt.",
     "Setzt Bildschirme nicht als Belohnung oder Babysitter ein, und übt mit dem Kind, Bildschirmaktivitäten bewusst zu beenden. Legt die Zeit vorher fest, geht zum Kind hin, würdigt, dass es Spaß macht, und begleitet den Protest, statt zu drohen, und vereinbart statt einer festen Minutenzahl lieber einen klaren Ausstiegspunkt wie Folge, Kapitel oder Level; lasst das Kind den Knopf möglichst selbst drücken.",
-    "Schaut nicht nur auf die Uhr, sondern darauf, was euer Kind tut (Konsum oder Kreatives) und was es sieht; kleine Kinder führt ihr am besten zuerst mit Bilderbüchern, Hörbüchern und Hörspielen heran.",
+    "Schaut nicht nur auf die Uhr, sondern darauf, was euer Kind tut (Konsum oder Kreatives) und was es sieht; kleine Kinder führt ihr am besten zuerst mit Bilderbüchern, Hörbüchern und Hörspielen heran. Für ältere Kinder empfiehlt Claudia Schwarzlmüller ein Wochenbudget, das das Kind selbst einteilt, und bei Sechsjährigen einen schriftlichen Mediennutzungsvertrag; Hörspiele sind für sie das kleinste Übel.",
     "Erlaubt euch bei hoher Belastung auch mal eine Folge ohne schlechtes Gewissen, und passt die Bildschirmzeit an die aktuelle Lage an, solange Bewegung, Natur und gemeinsames Spielen nicht zu kurz kommen."
    ],
    "sichtweisen": [
@@ -2666,6 +2949,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide argumentieren in frühen Folgen bedürfnisorientiert: Eine feste halbe Stunde führe oft zu Streit, besser seien Absprachen im Einzelfall, und sie raten von Timern und Kontroll-Apps ab, weil das Kind das Ausschalten selbst üben soll; laut den Hosts schläft die Impulskontrolle nach langem Konsum gewissermaßen ein, Wut beim Ausschalten sei daher normal. Wie mutti nennen sie Medien echte Zeitfresser, setzen aber eher auf Begleiten, Mitspielen und Interesse als auf Verbote. Gäste differenzieren später: Medienpädagoginnen raten, auf Inhalt, Alter und Ausstiegspunkt statt auf Minuten zu schauen und kleine Kinder erst über Bücher, Hörbücher und Hörspiele heranzuführen. Herbert Renz-Polster nennt die Idee, gute Bindung schütze vor Medienfolgen, Unsinn, und Nora Imlau sagt, ein moderater Platz für Bildschirme, auch zur Entlastung der Eltern, sei ohne schlechtes Gewissen in Ordnung. Aussagen zu Sucht, Gehirn und Studien sind Darstellungen der Hosts und Gäste, keine gesicherten Fakten. Für das erste Handy nennen Gästinnen keine feste Altersregel, entscheidend sei, ob Eltern bereit sind, es aktiv zu begleiten."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller nennt als offizielle Empfehlung, unter zwei bis drei Jahren gar keine Medien zu geben und bis zum Schuleintritt höchstens eine halbe bis eine Stunde. Eine Langzeitforschung gibt es ihr zufolge noch nicht, sicher sei nur, dass extrem viel Konsum schlecht ist. Ihr Hauptargument ist die Überreizung und verlorene Entwicklungszeit: Kleine Kinder lernen durch Beobachtung, Tun und direkten Kontakt, und Sprach-Apps ersetzen keinen Menschen. Sie sieht Hörspiele als kleinstes Übel und Videotelefonie mit Großeltern als zweitbeste Variante nach persönlichem Kontakt. Wie Kathy Weber (gfk) macht sie keine Vorschriften, bleibt aber bei der Linie, dass für kleine Kinder weniger mehr ist, und nennt ein Wochenbudget, das ältere Kinder selbst einteilen, als gangbaren Weg. Jana Altmann berichtet, dass sie die Medien nach diesen Folgen stark zurückfuhren und das Leben leichter wurde, weil ihr Kind zufriedener war. Medien als Hilfe beim Wickeln oder Nägelschneiden wertet Claudia nicht ab, wenn alles andere probiert wurde."
     }
    ],
    "quellen": [
@@ -2718,20 +3005,20 @@ window.WISSEN = {
      "thema": "Zeit als Richtlinie? Ausstiegspunkte statt Zeitlimit"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 180,
-     "titel": "Begleiten statt verbieten - kompetent und sicher durch die digitale Welt",
-     "datum": "2025-04-22",
-     "minute": "17:30",
-     "thema": "Medienzeit-Empfehlungen und was wirklich zählt"
+     "podcast": "kinderdolmetscher",
+     "nr": 27,
+     "titel": "#27 Mediennutzung bei Kindern",
+     "datum": "2025-04-05",
+     "minute": "13:28",
+     "thema": "Offizielle Empfehlung und Hörspiele"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 4,
-     "titel": "Digitale Medien - Teil 2: Aggressionen und Impulskontrolle",
-     "datum": "2019-01-15",
-     "minute": "11:15",
-     "thema": "Eltern-Kontroll-Apps und Timer"
+     "podcast": "kinderdolmetscher",
+     "nr": 28,
+     "titel": "#28 Mediennutzung Teil 2",
+     "datum": "2025-04-19",
+     "minute": "05:14",
+     "thema": "Wochenbudget, Mediennutzungsvertrag, Lern-Apps"
     }
    ],
    "verwandt": [
@@ -2853,7 +3140,8 @@ window.WISSEN = {
     "Bindungsnetz",
     "Bonding",
     "Haupt-Bezugsperson",
-    "Kind lehnt Papa ab"
+    "Kind lehnt Papa ab",
+    "Bindung durch Kita gefährdet"
    ],
    "fragen": [
     "Was ist eine sichere Bindung?",
@@ -2862,7 +3150,9 @@ window.WISSEN = {
     "Ist es schlimm, wenn mein Kind lieber bei Oma ist?",
     "Muss ich dem zweiten Kind genauso viel Bindung geben?",
     "Ist die Bindung zu meinem Kind kaputt, wenn ich Fehler mache?",
-    "Kann man Bonding nach der Geburt nachholen?"
+    "Kann man Bonding nach der Geburt nachholen?",
+    "Kann ich die Bindung zerstören, wenn mein Kind woanders ist?",
+    "Wie werde ich das schlechte Gewissen los?"
    ],
    "alter": [
     "0-1",
@@ -2877,15 +3167,15 @@ window.WISSEN = {
    ],
    "kurz": "Die mutti-Hosts sind nach ihrer Recherche sehr skeptisch gegenüber der Bindungstheorie: Die Bindungstypen stammen aus einem standardisierten Experiment und lassen sich nicht auf den Alltag übertragen. Nicola Schmidt hält Bindung dagegen für wichtig, versteht sie aber als etwas Organisches, das man nach Fehlern reparieren kann, und als Kontakt auch im Konflikt; in den Gesprächen von Danielle Graf und Katja Seide gilt Bindung als nachholbar und von einem Netz mehrerer Bezugspersonen getragen. Einig sind alle, dass einzelne Situationen die Beziehung nicht zerstören und ein liebevoller, gewaltfreier Umgang zählt.",
    "tipps": [
+    "Macht euch nicht zu viel Druck: Laut Claudia Schwarzlmüller reichen Interesse und liebevolle Zuwendung, ihr braucht kein schlechtes Gewissen beim Duschen oder kurzen Verlassen des Raums, und Bindung lässt sich jederzeit stärken.",
     "Schließt aus einzelnen Verhaltensweisen eures Kindes, etwa bei der Abgabe in der Kita, nicht auf einen Bindungstyp.",
-    "Konzentriert euch auf eine authentische Beziehung zum Kind statt auf Maßnahmen, die angeblich die Bindung sichern.",
-    "Tut nichts allein der Bindung zuliebe, was ihr eigentlich nicht wollt, denn das kann der Beziehung eher schaden.",
-    "Freut euch, wenn euer Kind sich bei Großeltern, Erzieherinnen oder anderen wohlfühlt, denn eine neue Beziehung nimmt euch nichts weg. Will euer Kind am Wochenende in die Kita, zeigt das, dass es dort gut aufgehoben ist, und nicht, dass es euch weniger mag.",
+    "Konzentriert euch auf eine authentische Beziehung zum Kind statt auf Maßnahmen, die angeblich die Bindung sichern, und tut nichts allein der Bindung zuliebe, was ihr eigentlich nicht wollt; das kann der Beziehung eher schaden.",
+    "Freut euch, wenn euer Kind sich bei Großeltern, Erzieherinnen oder anderen wohlfühlt, denn eine neue Beziehung nimmt euch nichts weg. Will euer Kind am Wochenende in die Kita, zeigt das, dass es dort gut aufgehoben ist, und nicht, dass es euch weniger mag. Laut Claudia Schwarzlmüller ist es gut, wenn Kinder mehrere Anker haben, etwa Kita, Freunde und andere Erwachsene.",
     "Entschuldigt euch nach Fehlern und zeigt echte Reue; sich nicht zu entschuldigen ist laut Nicola Schmidt schlimmer. Verurteilt wenn möglich die Situation, nicht die Person.",
     "Bleibt im Konflikt im Kontakt, etwa so: Ich trage dich nicht, aber ich lasse dich nicht allein.",
-    "Fragt euer Kind altersgerecht, wie sich seine Mama- oder Papa-Liebe gerade erfüllt, und hört ohne Erwartung zu; erfüllt dann bewusst, was es nennt.",
-    "Wenn euer Kind „Liebst du mich?“ fragt, fragt nach dem Gefühl dahinter (einsam, unsicher, traurig?) und schaut, ob gerade etwas Neues im Alltag passiert ist.",
-    "Bevorzugt euer Kind eine Bezugsperson, gebt als erste Bezugsperson bewusst Raum und Verantwortung ab, und die zweite Person sucht entspannte Momente mit Blickkontakt, Spiel und Alltag teilen."
+    "Fragt euer Kind altersgerecht, wie sich seine Mama- oder Papa-Liebe gerade erfüllt, und hört ohne Erwartung zu; erfüllt dann bewusst, was es nennt. Fragt euer Kind „Liebst du mich?“, fragt nach dem Gefühl dahinter (einsam, unsicher, traurig?) und schaut, ob gerade etwas Neues im Alltag passiert ist.",
+    "Bevorzugt euer Kind eine Bezugsperson, gebt als erste Bezugsperson bewusst Raum und Verantwortung ab, und die zweite Person sucht entspannte Momente mit Blickkontakt, Spiel und Alltag teilen.",
+    "Werdet mit einem Baby bewusst langsamer und seid auch mal einfach im Kontakt, ohne etwas zu tun oder zu googeln; für Wissen taugt der Kopf, für Verbundenheit der langsame Körperkanal, so ein Gast."
    ],
    "sichtweisen": [
     {
@@ -2903,6 +3193,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide nehmen Bindung in ihren Gesprächen ernster als die mutti-Hosts, stellen aber vor allem Entlastung in den Mittelpunkt. Eine Gästin (Martina Stotz) rät, Bindungstypen nicht selbst zu diagnostizieren; unsichere Bindung sei selten und gehöre zu Fachleuten. Bonding nach der Geburt lasse sich nachholen, und schon das spürbare Bemühen, das Baby zu verstehen, gelte als feinfühlig. Nora Imlau betont als Gästin ein Bindungsnetz aus mehreren Bezugspersonen, in dem familienergänzende Bindungen keine Bindungen zweiter Klasse sind, und eine Psychologin sagt, die Rangfolge der Bezugspersonen habe nichts mit Liebe zu tun. Neurobiologische Aussagen zu Oxytocin und die Bowlby-Bindungsmuster stammen von Gästinnen und werden dort teils selbst als hypothetisch eingeordnet. Gäste wie Dierssen nennen harte, unberechenbare Erziehung als Risiko für Ängste; mit Nicola Schmidt teilen sie, dass Kontakt auch im Konflikt zählt, und mit mutti, dass es nicht um Perfektion geht."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält Bindung für wichtig, aber robuster und flexibler als gedacht: Sie entstehe ganz natürlich, und Eltern, die sich für ihr Kind interessieren und es auf den Arm nehmen, hätten keine Bindungsprobleme. Echte Probleme sieht sie bei gravierender Vernachlässigung oder Kindeswohlgefährdung, was sie aus ihrer Arbeit beim Jugendamt kennt, nicht bei Kita oder einer Stunde bei jemand anderem; sie spricht dabei bewusst radikal als Gegengewicht zu verunsichernden Zuschriften. Damit steht sie nah bei den mutti-Hosts, kritisiert aber nicht die Theorie selbst, sondern ihre verunsichernde Verbreitung (Bowlby, Ainsworth). Bindung ist für sie ein Netz aus vielen Menschen statt eines Drahts, was zu den Wunschkind-Gästen passt, und sie bleibt das ganze Leben flexibel. Sie unterscheidet Bindung als Beziehung zu einer Person von Urvertrauen als allgemeinem Gefühl, dass die Welt in Ordnung ist, und sagt, es wachse über die Summe liebevoller Momente und weiter nach schlechten Tagen. Ein Gast ergänzt, Verbundenheit entstehe über den langsamen Körperkanal und nicht über den Kopf."
     }
    ],
    "quellen": [
@@ -2939,14 +3233,6 @@ window.WISSEN = {
      "thema": "Verhalten statt Person verurteilen, entschuldigen"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 40,
-     "titel": "5 Einsichten über bindungsorientierte Erziehung",
-     "datum": "2025-07-01",
-     "minute": "00:39",
-     "thema": "Emotionale Verbindung und Kontakt im Konflikt"
-    },
-    {
      "podcast": "gfk",
      "nr": 171,
      "titel": "Elterliche Liebe zeigen: Wie du bei dir und deinem Kind das Bedürfnis nach Liebe erfüllst",
@@ -2963,12 +3249,20 @@ window.WISSEN = {
      "thema": "Warum Eltern Bindungstypen nicht selbst bestimmen sollten"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 94,
-     "titel": "Bindung und Betreuung mit Nora Imlau",
-     "datum": "2022-08-23",
-     "minute": "03:33",
-     "thema": "Das Dorf und das Bindungsnetz"
+     "nr": 34,
+     "titel": "#33 Wie geht bindungs- und bedürfnisorientiert?",
+     "datum": "2025-05-31",
+     "minute": "04:11",
+     "thema": "Warum die ersten Jahre wichtig sind, aber Bindung kein Draht ist",
+     "podcast": "kinderdolmetscher"
+    },
+    {
+     "nr": 9,
+     "titel": "#9 Fremdbetreuung ja oder nein?",
+     "datum": "2024-08-10",
+     "minute": "15:15",
+     "thema": "Bindungsforschung und was wirklich gefährdet",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -2999,7 +3293,9 @@ window.WISSEN = {
     "Wochenplan Kinder",
     "Orientierung geben",
     "Rituale Kind",
-    "Ablaufkarten"
+    "Ablaufkarten",
+    "Routine ausprobieren",
+    "Struktur Kind"
    ],
    "fragen": [
     "Brauchen Kinder feste Routinen?",
@@ -3008,7 +3304,8 @@ window.WISSEN = {
     "Was ist der Unterschied zwischen Routine und Gewohnheit?",
     "Mein Kind ist nachmittags überdreht, was tun?",
     "Mein Kind fragt ständig, wer es abholt, was braucht es?",
-    "Mein Kind besteht auf seinem Ritual, ist das Trotz?"
+    "Mein Kind besteht auf seinem Ritual, ist das Trotz?",
+    "Wir streiten als Eltern über Zubettgehzeiten"
    ],
    "alter": [
     "1-3",
@@ -3048,6 +3345,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In einer Folge mit André Stern ist die Richtung eine andere als bei den mutti-Hosts: Kinder suchen Rhythmen und Rituale von sich aus, weil sie ihnen Sicherheit geben wie ein Gerüst. Wenn ein Kind hartnäckig an einem Ritual festhält (etwa am Heimweg oder am gewohnten Salat), sieht Stern darin Loyalität zu Strukturen und keinen Trotz; Eltern sollten das ernst nehmen. Er gibt ausdrücklich keine Ratschläge, nur Geschichten, und die Hosts Danielle Graf und Katja Seide stimmen weitgehend zu, ohne die Grenzen dieser Sicht zu hinterfragen. In einer anderen Folge nennt eine Gästin Struktur und Tagesabläufe als Sicherheit für gestresste, hochsensible Kinder, eine weitere Gästin zeigt Ablaufkarten mit Symbolen als Hilfe, die sie ausdrücklich kein Wundermittel nennt. Das deckt sich mit gfk und artgerecht und widerspricht der Skepsis der mutti-Hosts, Routinen entlasteten vor allem die Eltern. Gemeinsam ist allen die Frage, ob eine Routine dem Kind oder nur den Erwachsenen dient."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Bei den Kinderdolmetschern gibt es keine Einheitsmethode: Kinderpsychologin Claudia Schwarzlmüller sagt, manche Kinder würden von zu vielen Regeln und Routinen verrückt, andere bekämen dadurch Halt. Sie rät, eine Routine mehrere Wochen auszuprobieren und zu beobachten, ob sich Kind und Eltern damit wohlfühlen. Das liegt zwischen der Skepsis der mutti-Hosts und der Betonung von Sicherheit und Orientierung bei gfk und wunschkind. Routinen geben nach ihrer Darstellung Orientierung, aber nicht jede Minute muss perfekt geplant sein, und Kinder dürfen lernen, dass das Leben manchmal anders läuft; ein später Abendessenszeitpunkt kann in Ordnung sein, wenn dabei Verbindung entsteht. Bei Streit unter Eltern über Zeiten rät sie, nicht in richtig und falsch zu denken und zu prüfen, ob es um das Kind oder um das eigene Strukturbedürfnis geht. Jana Altmann überlässt ihrem Partner die Entscheidung über die Zubettgehzeit samt Folgen als Absprache unter Erwachsenen."
     }
    ],
    "quellen": [
@@ -3064,24 +3365,8 @@ window.WISSEN = {
      "nr": 19,
      "titel": "Brauchen Kinder Routinen?",
      "datum": "2025-04-29",
-     "minute": "03:28",
-     "thema": "Unterschied zwischen Routine und Gewohnheit"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 19,
-     "titel": "Brauchen Kinder Routinen?",
-     "datum": "2025-04-29",
      "minute": "17:19",
      "thema": "Souveränes Anführen statt Routinen, Vorteile und Nachteile"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 19,
-     "titel": "Brauchen Kinder Routinen?",
-     "datum": "2025-04-29",
-     "minute": "21:50",
-     "thema": "Stressroutinen"
     },
     {
      "podcast": "artgerecht",
@@ -3114,6 +3399,22 @@ window.WISSEN = {
      "datum": "2026-06-16",
      "minute": "10:14",
      "thema": "Ablaufkarten und Zeitplan, wo Worte allein nicht helfen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 22,
+     "titel": "#22 Gefühlsstarke Kinder",
+     "datum": "2025-02-08",
+     "minute": "38:26",
+     "thema": "Routinen und Rituale: Für welches Kind passen sie?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 64,
+     "titel": "#61 Wie ihr als Eltern aufhört, euch wegen der Kinder zu streiten",
+     "datum": "2026-06-13",
+     "minute": "15:47",
+     "thema": "Unterschiedliche Haltung zu Routinen und Zeiten"
     }
    ],
    "verwandt": [
@@ -3508,7 +3809,9 @@ window.WISSEN = {
     "Schlafprobleme",
     "Schlafbrücke",
     "Schlafzyklus",
-    "Nachtwachen normal"
+    "Nachtwachen normal",
+    "Durchschlafen ab wann",
+    "Kind schläft nicht durch"
    ],
    "fragen": [
     "Wie gewöhne ich mein Kind an das eigene Bett?",
@@ -3518,7 +3821,9 @@ window.WISSEN = {
     "Ist es schlimm, wenn mein Baby beim Umgewöhnen weint?",
     "Brauchen Babys nach sechs Monaten nachts keine Milch mehr?",
     "Mein Kind schreit nachts",
-    "Kind wacht nachts ständig auf"
+    "Kind wacht nachts ständig auf",
+    "Ab wann kann ein Baby durchschlafen?",
+    "Was ist eine Schlafbrücke?"
    ],
    "alter": [
     "0-1",
@@ -3530,12 +3835,12 @@ window.WISSEN = {
     "baby",
     "gefuehle"
    ],
-   "kurz": "Sanfte, schrittweise Gewöhnung hilft Kindern, im eigenen Bett einzuschlafen und weiterzuschlafen. Bei Babys liegt eine Ursache fürs häufige Aufwachen oft in Schlafassoziationen wie Brust, Flasche oder Schnuller, bei größeren Kindern häufig in der Gewohnheit. Das sind Erfahrungen von Eltern und kein ärztlicher Rat.",
+   "kurz": "Sanfte, schrittweise Gewöhnung hilft Kindern, im eigenen Bett einzuschlafen und weiterzuschlafen. Bei Babys liegt eine Ursache fürs häufige Aufwachen oft in Schlafassoziationen wie Brust, Flasche oder Schnuller, bei größeren Kindern häufig in der Gewohnheit. Das sind Erfahrungen von Eltern und kein ärztlicher Rat. Die Kinderpsychologin Claudia Schwarzlmüller betont, dass Eltern auf das Durchschlafen weniger Einfluss haben, als sie denken, und das Kind selbst lernen muss, Schlafphasen zu verbinden.",
    "tipps": [
     "Geht in kleinen Schritten vor, etwa erst Mittagsschlaf im eigenen Bett, später abends, zunächst noch mit Begleitung. Ein plötzlicher Sprung vom Elternbett ins eigene Zimmer wird schwer ohne Schreien.",
-    "Mit einem Baby: Legt euch daneben, Hand auf den Bauch, streicheln und summen, und bleibt bei dem Gedanken, dass das Baby traurig sein darf und ihr da seid.",
+    "Mit einem Baby: Legt euch daneben, Hand auf den Bauch, streicheln und summen, und bleibt bei dem Gedanken, dass das Baby traurig sein darf und ihr da seid. Wacht das Kind nachts auf, bietet laut Claudia Schwarzlmüller zuerst das Minimale an (da sein, atmen, Hand geben) und steigert nur langsam.",
     "Prüft vorher, ob Windel, Hunger und Körper in Ordnung sind. Meldet sich das Baby nach wenigen Minuten wieder, kann es Hunger haben, dann gebt ihr die Flasche.",
-    "Gebt nachts nicht bei jedem Aufwachen sofort die Flasche, denn damit ersetzt ihr die Schlafassoziation nur. Der Schnuller kann ebenfalls so eine Assoziation sein.",
+    "Gebt nachts nicht bei jedem Aufwachen sofort die Flasche, denn damit ersetzt ihr die Schlafassoziation nur. Der Schnuller kann ebenfalls so eine Assoziation sein. Variiert die Einschlafhilfe, etwa Streicheln, Singen oder Geschichte, und legt das Kind wach hin; plant dafür eine anstrengende Woche ein.",
     "Wird das Baby eher hysterisch oder panisch, begleitet es enger.",
     "Bei größeren Kindern: Bringt das Kind nach dem Aufwachen mit Streicheln oder Küsschen zurück in sein Bett, statt es im Elternbett zu lassen.",
     "Kleine Zumutungen wie kurz Wäsche anmachen oder zur Toilette gehen ließen Kinder oft schneller einschlafen als die dauernde Anwesenheit der Eltern.",
@@ -3554,6 +3859,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "„Das gewünschteste Wunschkind“ bringt mehrere Stimmen. Die Hosts sagen, Durchschlafen sei ein Prozess und Aufwachen normal; auch Erwachsene wachten mehrmals auf, ohne es zu merken, und sie raten, sich nicht mit anderen Eltern zu vergleichen. Nach einer im Podcast genannten Definition schlafen schon junge Babys „durch“, die Erwartungen der Eltern seien oft zu hoch, und die Aussage, Kinder bräuchten mit sechs Monaten nachts keine Milch mehr, nennt eine Gästin willkürlich. Nicola Schmidt rät als Gästin, Kindern zu sagen, dass sie nicht schlafen müssen, aber leise sein sollen. Eine andere Gästin sieht häufiges Aufwachen meist als Schlafassoziation (Brust, Flasche, Schnuller) und hält ein sanftes schrittweises Lösen tagsüber für möglich, ohne abzustillen; das liegt nah bei mutti und weicht von Kathy Weber ab, die die Einschlafhilfe nicht als das eigentliche Problem sieht. Mit der Familie als System als Maßstab sucht eine weitere Gästin Kompromisse, wenn die Erschöpfung der Eltern das Problem ist. Alles sind Erfahrungen der Gäste, kein ärztlicher Rat."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht sich als Gegenpol zu Patentrezepten: Eltern sind wie ein Coach an der Seitenlinie, das Kind muss das Weiterschlafen selbst entwickeln, und Schlafen sei kein Erziehungsziel. Durchschlafen heißt laut ihr wissenschaftlich fünf Stunden am Stück, und Eltern haben weniger Einfluss darauf, als sie denken; statistisch schlafen die allermeisten spätestens mit drei Jahren durch. Bei nächtlichem Aufwachen rät sie, zuerst nur das Minimale anzubieten und langsam zu steigern, und sie nennt Schlafbrücken wie Hand geben oder summen. Das liegt nah bei der Schlafassoziations-Sicht von mutti und wunschkind, ist aber zurückhaltender und betont den Blick auf das einzelne Kind; mit Kathy Weber (gfk) teilt sie, dass Aufwachen normal ist. Eine Gästin erklärt in einer weiteren Folge Schlafzyklen und Schlafassoziationen und beschreibt die Umstellung als anstrengende erste Woche."
     }
    ],
    "quellen": [
@@ -3564,14 +3873,6 @@ window.WISSEN = {
      "datum": "2026-10-28",
      "minute": "48:01",
      "thema": "Schlafzyklen und Schlafassoziationen"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 64,
-     "titel": "Abstillen - unsere Erfahrungen Q&A",
-     "datum": "2026-10-28",
-     "minute": "58:13",
-     "thema": "Weinen reduziert sich schnell, Kind schläft allein ein"
     },
     {
      "podcast": "mutti",
@@ -3614,12 +3915,20 @@ window.WISSEN = {
      "thema": "Warum wachen Kinder oft auf? Schlafassoziationen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 131,
-     "titel": "Kinder beim Ein- und Durchschlafen bedürfnisorientiert begleiten",
-     "datum": "2024-01-23",
-     "minute": "10:31",
-     "thema": "Mythos: mit sechs Monaten keine Milch mehr nachts"
+     "podcast": "kinderdolmetscher",
+     "nr": 24,
+     "titel": "#24 Babyschlaf Teil2",
+     "datum": "2025-03-08",
+     "minute": "23:06",
+     "thema": "Ab wann können Babys durchschlafen?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 24,
+     "titel": "#24 Babyschlaf Teil2",
+     "datum": "2025-03-08",
+     "minute": "35:23",
+     "thema": "Abwarten und sanft anbieten, wenn das Kind aufwacht"
     }
    ],
    "verwandt": [
@@ -3650,7 +3959,11 @@ window.WISSEN = {
     "Kind haut Geschwister",
     "Kind will Baby hauen",
     "Dauerkränkung Geschwister",
-    "SOS-Signal Kind"
+    "SOS-Signal Kind",
+    "Baby soll weg",
+    "vom Thron gestoßen",
+    "ich hasse das Baby",
+    "Exklusivzeit Geschwisterkind"
    ],
    "fragen": [
     "Mein Kind ist eifersüchtig auf das Baby, was tun?",
@@ -3660,7 +3973,9 @@ window.WISSEN = {
     "Mein großes Kind wird aggressiv, seit das Baby da ist",
     "Muss mein großes Kind sein Spielzeug dem Baby geben?",
     "Mein Kind sagt, es will das Baby hauen",
-    "Braucht mein Kind Aufmerksamkeit oder Zuwendung?"
+    "Braucht mein Kind Aufmerksamkeit oder Zuwendung?",
+    "Mein Kind sagt, das Baby soll weg. Was tun?",
+    "Ich werde beiden Kindern nicht gerecht, was kann ich tun?"
    ],
    "alter": [
     "0-1",
@@ -3674,13 +3989,13 @@ window.WISSEN = {
    ],
    "kurz": "Eine Krise des großen Kindes nach der Geburt gilt als normal und nicht als Zeichen von Versagen; sie zeigt sich als Wut, Aggression oder stiller Rückzug. Die Hosts von mutti setzen auf verlässliche Regeln, kleine freiwillige Aufgaben und zuerst die Beruhigung des großen Kindes, Nicola Schmidt erklärt Angriffe auf das Baby mit fehlender Impulskontrolle bei einem Kind aus der Balance. Sie rät, sofort zu stoppen und dem großen Kind eigene Dinge zu lassen.",
    "tipps": [
-    "Rechnet mit einer Krise, oft nach den ersten schönen Wochen, und nehmt sie nicht persönlich.",
+    "Rechnet mit einer Krise, oft nach den ersten schönen Wochen, und nehmt sie nicht persönlich. Äußerungen wie „Das Baby ist blöd“ dürfen laut Claudia Schwarzlmüller sein: Sagt etwa „Das verstehe ich, du darfst das fühlen, das Baby bleibt trotzdem“ und lenkt dann um.",
     "Haltet bestehende Regeln wie das Verbot zu hauen weiter ein, reagiert mit klarer Konsequenz statt mit langem Erklären und zeigt dem Kind danach, wie es mit dem Baby umgehen kann.",
     "Beruhigt bei einer eskalierten Lage zuerst das Kleinkind, legt das Baby sicher ab, bleibt in Hörweite und sprecht mit dem Baby.",
     "Schaut vorher, ob das große Kind im Gleichgewicht ist (hungrig, müde, wütend, frustriert), und lasst es dann nicht allein mit dem Baby; stoppt Angriffe sofort ohne lange Vorträge und lenkt um.",
     "Bringt dem Kind bei, sich Hilfe zu holen: Wenn du sauer bist, komm zu mir und ich stoppe dein Geschwisterchen.",
     "Sagt dem großen Kind, dass sein Spielzeug sein Spielzeug bleibt und es freiwillig abgeben darf; zieht dem Baby nicht gegen den Willen des Kindes dessen Kleidung an.",
-    "Gebt dem großen Kind kleine freiwillige Aufgaben wie eine Windel reichen oder trösten, wenn es mag, und akzeptiert, wenn es nicht mitmachen will.",
+    "Gebt dem großen Kind kleine freiwillige Aufgaben wie eine Windel reichen oder trösten, wenn es mag, und akzeptiert, wenn es nicht mitmachen will. Erzählt ihm, was ihr gerade tut („Ich muss noch stillen“), und holt es als Teammitglied dazu, statt es ständig bespielen zu wollen.",
     "Achtet auf stillen Rückzug, der pflegeleicht wirkt, aber oft mit großem Schmerz verbunden ist.",
     "Schiebt nicht jede Phase auf das Geschwisterkind, denn oft ist es ein normaler Entwicklungsschritt, und ständiges Erklären redet es dem Kind erst ein."
    ],
@@ -3700,6 +4015,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In „Das gewünschteste Wunschkind“ taucht das Thema in zwei Folgen auf. Die Hosts sehen einen großen Teil von Geschwisterstreit, Nörgeln und Ärgern in einer nicht verarbeiteten nachgeburtlichen Geschwisterkrise, und das erste Jahr nach der Geburt sei entscheidend; die Krise lasse sich aber auch Monate oder Jahre später noch auflösen. Das Verhalten des großen Kindes lesen sie als SOS-Signal und raten zu Aufmerksamkeit, Spielen (etwa Bindungsspiele) und aktivem Zuhören. Eine Gästin ergänzt, Kinder suchten nie nur Aufmerksamkeit, sondern Zuwendung, Kontakt und Beziehung, und ein Geschwisterkind könne eine Dauerkränkung sein; wer das Kind in dem Moment ausschimpfe oder ihm das Baby wegnehme, beruhige es nicht. Damit liegen sie näher bei Kathy Weber und dem Blick hinter das Verhalten als bei den Hosts von mutti, die stärker auf klare Konsequenz setzen. Die Hosts erlauben dem großen Kind ausdrücklich, das Baby auch mal doof zu finden."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält Eifersucht für unvermeidbar und völlig normal; sie vergleicht es mit einer neuen Partnerin, die plötzlich im selben Haus wohnt, und sagt, manche Kinder hätten sie von Natur aus kaum, das hänge mehr an der Persönlichkeit als am Verhalten der Eltern. Sätze wie „Das Baby ist blöd“ sieht sie als Zeichen eines guten Verhältnisses, weil das Kind ehrlich sein darf; Die Gefühle dürfen da sein, und das Kind erlebt, dass sich das Leben durch negative Gefühle nicht ändert. Sie rechnet mit mindestens sechs Monaten, bis alle neu sortiert sind, und sieht Provozieren und Schreien als Verbindungssuche statt Provokation: Strafen helfen nicht, Kontakt schon. Das ähnelt Kathy Weber (gfk) und Wunschkind, während mutti stärker auf klare Regeln setzt; Konsequenzen oder Regeln spielen in ihren Aussagen hier keine Rolle. Sie rät zu Exklusivzeit, zu der schon Blickkontakt zählt, und warnt, dass ein Mensch pro Kind zu wenig sei, mehrere Bezugspersonen wären ideal. Warten dürfe das große Kind lernen; Schuldgefühle mit zwei Kindern bremst sie, indem sie das große Kind als Teammitglied rahmt."
     }
    ],
    "quellen": [
@@ -3728,14 +4047,6 @@ window.WISSEN = {
      "thema": "Nicht 200 Prozent pro Kind geben, konsequent bei Hauen"
     },
     {
-     "podcast": "mutti",
-     "nr": 5,
-     "titel": "Geschwisterbindung stärken",
-     "datum": "2024-12-09",
-     "minute": "08:33",
-     "thema": "Geschwisterkrise und wie sie sich äußert"
-    },
-    {
      "podcast": "artgerecht",
      "nr": 25,
      "titel": "Mein Kleinkind attackiert das Baby – was tun?",
@@ -3760,12 +4071,20 @@ window.WISSEN = {
      "thema": "Die nachgeburtliche Geschwisterkrise"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 2,
-     "titel": "Erziehung ohne Strafen",
-     "datum": "2018-12-17",
-     "minute": "23:29",
-     "thema": "Geschwisterkind als Dauerkränkung, Zuwendung statt Aufmerksamkeit"
+     "podcast": "kinderdolmetscher",
+     "nr": 30,
+     "titel": "#30 Geschwister: Vorfreude, Eifersucht und das neue Wir",
+     "datum": "2025-05-03",
+     "minute": "11:22",
+     "thema": "Eifersucht nicht vermeidbar, Bild von der neuen Frau, Gefühle zulassen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "24:11",
+     "thema": "Älteres Kind provoziert: Verbindung statt Strafe, Exklusivzeit"
     }
    ],
    "verwandt": [
@@ -3797,7 +4116,11 @@ window.WISSEN = {
     "Wut auf das Baby",
     "ausrasten",
     "Kind anschreien",
-    "Ich schreie mein Kind an"
+    "Ich schreie mein Kind an",
+    "Pause nehmen",
+    "Reparatur nach dem Schimpfen",
+    "Baby überfordert",
+    "Machtlosigkeit Eltern"
    ],
    "fragen": [
     "Wie gehe ich mit meiner Wut auf mein Kind um?",
@@ -3808,7 +4131,9 @@ window.WISSEN = {
     "Darf ich als Elternteil schreien?",
     "Wie viel Wut darf ich vor meinem Kind zeigen?",
     "Ich schreie mein Kind an",
-    "Ich werde laut und ärgere mich danach"
+    "Ich werde laut und ärgere mich danach",
+    "Schadet es meinem Kind, wenn ich laut werde?",
+    "Was tun, wenn ich mit dem Baby überfordert bin?"
    ],
    "alter": [
     "1-3",
@@ -3825,8 +4150,8 @@ window.WISSEN = {
     "Bemerkt früh, dass ihr angespannt, ungeduldig oder genervt werdet, und schafft sofort einen Break: innehalten, weder sprechen noch handeln und die Wut wahrnehmen wie Wind oder Feuer, das durch euch hindurchzieht, statt sie mit weiteren Gedanken zu füttern.",
     "Atmet langsam und länger aus als ein, zählt bis zehn oder stur rückwärts, ballt und öffnet die Fäuste, entspannt Kiefer und Hände oder benennt fünf Dinge, die ihr seht, bis die Wut abklingt.",
     "Sagt, was los ist, bevor es überkocht („Es nervt mich gerade“, „Ich bin gerade wütend“ statt „Du machst mich wütend“). Das muss nicht nett sein, aber ehrlich und in Ich-Form, ohne das Kind abzuwerten.",
-    "Prüft danach eure Gedanken, etwa ob ihr müde oder hungrig seid, ob euer Kind euch wirklich ärgern will und ob wirklich etwas Schlimmes passiert, wenn es eine Minute länger dauert, und schaut, zu welchen Uhrzeiten und in welchen Situationen es immer wieder knallt.",
-    "Erwartet nur das Ziel (pünktlich losgehen), nicht jeden Teilschritt, und nehmt im Notfall die Schuhe in die Hand und geht.",
+    "Sagt klar, wenn ihr kurz rausgeht („Ich bin sauer, ich brauche fünf Minuten“), statt wortlos zu verschwinden oder das Kind zu ignorieren, und entschuldigt euch danach einfach, wie unter Erwachsenen. Seid ihr mit einem Baby überfordert, legt es laut der Psychologin an einen sicheren Ort, verlasst kurz den Raum und kommt liebevoll zurück.",
+    "Prüft danach eure Gedanken, etwa ob ihr müde oder hungrig seid, ob euer Kind euch wirklich ärgern will und ob wirklich etwas Schlimmes passiert, wenn es eine Minute länger dauert, und schaut, zu welchen Uhrzeiten und in welchen Situationen es immer wieder knallt. Erwartet nur das Ziel (pünktlich losgehen), nicht jeden Teilschritt, und nehmt im Notfall die Schuhe in die Hand und geht.",
     "Wenn ihr den Raum nicht verlassen könnt, helfen Zunge beißen, ein beruhigendes Mantra, ein paar Burpees oder das Kind kurz mit offener Tür im Kinderzimmer abzusetzen und selbst durchzuatmen, danach räumt ihr gemeinsam auf.",
     "Fragt euch, welches Gefühl und welches unerfüllte eigene Bedürfnis hinter der Wut steckt (zum Beispiel Ruhe, Unterstützung, Gesehenwerden oder Führung), und kümmert euch selbst darum, statt es vom Kind zu erwarten.",
     "Schaut, ob euch die Situation an eure Kindheit erinnert, etwa weil ihr funktionieren musstet oder nicht wütend sein durftet, und sagt eurem Kind, wenn die Wut nichts mit ihm zu tun hat.",
@@ -3844,6 +4169,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide beschreiben starke Wut auf das eigene Kind als überwältigend und tabubesetzt, und Katja Seide erkennt aus eigener Erfahrung, dass vor allem eigener Stress den Ausschlag gibt. In vielen Folgen erklären Gäste, dass das Kind die Wut nur auslöst und Erwachsene für ihre Gefühle zuständig sind; das deckt sich mit gfk und mutti. Mehrere Gäste sehen Wut außerdem als Hinweisgeber auf Überlastung, fehlende Pausen oder alte Kindheitserfahrungen und raten, sie nicht einfach wegzuatmen. Uneinig sind sich die Gäste, wie viel Wut vor dem Kind erlaubt ist: Eine Gästin hält Wut zeigen für in Ordnung, überbordende, getriggerte Wut aber nicht für authentisch; auch bei Atemübungen gehen die Meinungen auseinander (eine Gästin findet sie für sich weniger hilfreich, andere halten sie für wirksam, ein Gast lehnt reine Regulationstechniken als alleinige Lösung ab). Hohmann nennt wie gfk das Bedauern statt der Entschuldigung. Gegenüber mutti betonen die Gäste stärker den Blick auf die eigene Kindheit und die Frühwarnzeichen im Körper."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann halten Ärger und Genervtsein für menschlich und für das Urvertrauen unschädlich; entscheidend sei die Reparatur danach, nicht Perfektion, und das Klima in der Familie zähle mehr als das einzelne Wetter. Wer ausflippt, habe es gerade nicht im Griff, doch Gewalt oder Strafbares gehöre klar nicht dazu. Anders als bei mutti, wo Innehalten und Gefühl durchziehen lassen im Vordergrund stehen, raten sie, ehrlich zu sagen, dass man sauer oder am Limit ist, statt übertrieben ruhig zu sprechen, was Kinder als unecht merken. Eine echte, angekündigte Pause begreifen sie als menschlich, Ignorieren oder Kein-Wort-Reden als emotionale Strafe, die schadet. Wer sich lange machtlos fühlt, droht laut ihnen leicht unverhältnismäßig; sie nennen das menschlich und ordnen es weniger über eigene Bedürfnisse ein als Kathy Weber (gfk). Mit einem Baby raten sie, es bei Überforderung sicher abzulegen und kurz rauszugehen, was die Psychologin als Empfehlung von Beratungsstellen weitergibt."
     }
    ],
    "quellen": [
@@ -3854,14 +4183,6 @@ window.WISSEN = {
      "datum": "2025-07-22",
      "minute": "12:10",
      "thema": "Wut als Bewertung, Körper und Atmung"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 67,
-     "titel": "Was wenn uns unsere Kinder plötzlich wütend machen?",
-     "datum": "2026-11-18",
-     "minute": "44:21",
-     "thema": "Kognitive Umstrukturierung und Denkfehler"
     },
     {
      "podcast": "mutti",
@@ -3897,19 +4218,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 33,
-     "titel": "Gefühlskunde für Eltern",
-     "datum": "2020-03-10",
-     "minute": "11:24",
-     "thema": "Die ersten fünf Sekunden überbrücken, was im Gehirn passiert"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 88,
      "titel": "Mama-Wut: Gelassen durch die Autonomiephase mit Julia Eichelmann-Freise",
      "datum": "2022-05-31",
      "minute": "17:51",
      "thema": "Drei Schritte: Kindheit, Konflikte, Routine"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "28:54",
+     "thema": "Ehrlich sauer sein statt ruhig tun"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 52,
+     "titel": "#51 Wie Urvertrauen entsteht – und wie Kinder sich im Leben sicher fühlen",
+     "datum": "2026-01-24",
+     "minute": "28:22",
+     "thema": "Überfordert: Baby ablegen und rausgehen"
     }
    ],
    "verwandt": [
@@ -3938,13 +4267,17 @@ window.WISSEN = {
     "Hilfe annehmen",
     "um Hilfe bitten",
     "Leihoma",
-    "Mehrgenerationenhaus"
+    "Mehrgenerationenhaus",
+    "Mütterpflegerin",
+    "Krabbelgruppe",
+    "altersgemischte Gruppe"
    ],
    "fragen": [
     "Wie finde ich ein Dorf für mein Kind?",
     "Wo bekomme ich als Mama Unterstützung?",
     "Ich habe niemanden, der mir hilft, was tun?",
-    "Warum fällt es mir so schwer, um Hilfe zu bitten?"
+    "Warum fällt es mir so schwer, um Hilfe zu bitten?",
+    "Wer hilft mir im Wochenbett mit Kleinkind?"
    ],
    "alter": [
     "0-1",
@@ -3962,7 +4295,7 @@ window.WISSEN = {
     "Prüft, ob ihr gerade etwas zu geben habt oder erst eure Basis stabilisieren müsst.",
     "Reduziert euren Stress, damit ihr andere Menschen wieder besser einschätzen und euch abgrenzen könnt.",
     "Lernt, eure Grenzen zu setzen und auszubalancieren, wo ihr gebt und wo ihr nehmt, bevor ihr aktiv ein Dorf aufbaut.",
-    "Holt euch bei starker Überlastung zuerst Entlastung wie Kur oder Reha, Hilfe im Haushalt, mehr Kinderbetreuung oder mehr Schlaf.",
+    "Holt euch bei starker Überlastung zuerst Entlastung wie Kur oder Reha, Hilfe im Haushalt, mehr Kinderbetreuung oder mehr Schlaf; eine Hebamme erzählt, dass sich eine Mütterpflegerin bei Bedarf über die Krankenkasse bewilligen lassen kann und ein zweiter Antrag manchmal klappt (fragt bei eurer Kasse nach).",
     "Belastet das Dorf nicht dauernd, aber entlastet auch nicht ständig alle anderen, sonst brennt ihr aus.",
     "Bittet konkret um Hilfe und nehmt Angebote an, etwa mit dem Satz „Danke, da komme ich gern darauf zurück“; fragt später nach und bittet die helfende Person, es zu sagen, wenn es zu viel wird.",
     "Tut euch mit befreundeten Eltern zusammen und rotiert die Betreuung, zum Beispiel samstags reihum alle Kinder bei einer Familie.",
@@ -3976,6 +4309,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts und ihre Gäste rücken eine andere Seite in den Vordergrund: Nicht Eltern sind zu wenig bereit, sondern die isolierte Kleinfamilie sei historisch ein Sonderfall. Eine Autorin erklärt, Menschen zögen Kinder von jeher gemeinschaftlich auf, die heutige Isolation gebe es erst seit etwa 200 Jahren, und sie sieht in überlasteten Eltern ein Signal für die Gesellschaft. Darum sagen die Hosts, eine schwer empfundene Elternschaft sei oft kein persönliches Scheitern. Gäste betonen außerdem, dass es vielen schwerfällt, um Hilfe zu bitten, obwohl Helfen glücklich macht und die Beziehung vertieft; konkrete Bitten wirken besser als „Sag Bescheid“. Das ergänzt Nicola Schmidt (artgerecht), die zuerst die eigene Basis klären will, stellt aber deren Reihenfolge „erst geben, dann nehmen“ etwas in Frage: Hier steht das mutige Bitten am Anfang."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, es sei in der Menschheitsgeschichte nie vorgesehen gewesen, dass ein oder zwei Erwachsene allein mit Kindern in einer Wohnung sind. Wer sich ohne Dorf überfordert fühlt, solle das annehmen und sich nicht auch noch dafür verurteilen, die Hosts sehen darin kein persönliches Versagen, ähnlich wie die Gäste im Wunschkind-Podcast. Kinder zu haben nennen sie ein Gruppenprojekt: Regelmäßige Treffen mit anderen Familien, auch altersgemischt, entlasten laut ihnen mehr, als wenn Eltern halbherzig neben dem Kind spielen; eine früh aufgebaute Gruppe kann viele Jahre tragen. Anders als Nicola Schmidt (artgerecht), die zuerst die eigene Basis klären lässt, liegt der Fokus hier auf konkreter, praktischer Hilfe und darauf, offen zu sagen, wenn etwas zu viel wird. Ein breites Beziehungsnetz hilft auch dem Kind, weil es verschiedene Menschen kennenlernt und mehr Vertrauenspersonen hat; Angst machen wollen die Hosts damit nicht."
     }
    ],
    "quellen": [
@@ -4004,14 +4341,6 @@ window.WISSEN = {
      "thema": "Geben und Nehmen, Grenzen, Ausbrennen"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 6,
-     "titel": "Wie finde ich ein Dorf?",
-     "datum": "2024-01-23",
-     "minute": "00:43",
-     "thema": "Frage nach dem Dorf und warum es oft fehlt"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 211,
      "titel": "Gemeinsam statt einsam - die Weisheit der Urzeitmütter",
@@ -4034,6 +4363,22 @@ window.WISSEN = {
      "datum": "2022-06-14",
      "minute": "39:09",
      "thema": "Warum fällt es so schwer, um Hilfe zu bitten?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 13,
+     "titel": "#13 Alltags-Stress-Situationen mit Kind",
+     "datum": "2024-10-05",
+     "minute": "15:20",
+     "thema": "Allen gerecht werden, mehrere Bezugspersonen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 50,
+     "titel": "#49 Weihnachtszauber & Eltern-Learnings des Jahres: Was euch in der Erziehung wirklich hilft",
+     "datum": "2025-12-13",
+     "minute": "38:37",
+     "thema": "Hilfe annehmen, Kinder als Gruppenprojekt"
     }
    ],
    "verwandt": [
@@ -4044,7 +4389,7 @@ window.WISSEN = {
     "eltern-als-team",
     "eltern-psyche-hilfe"
    ],
-   "medizinisch": false,
+   "medizinisch": true,
    "einleitung": "Es heißt, man braucht ein ganzes Dorf, um ein Kind großzuziehen, und viele Eltern merken, dass ihres fehlt. Ein Dorf ist eine Gemeinschaft, in der man gibt und nimmt, und wer erschöpft ist, braucht oft zuerst Entlastung. Hier steht, wie du anfängst, ein Dorf aufzubauen, und warum es dabei hilft, ganz konkret um Hilfe zu bitten."
   },
   {
@@ -4061,7 +4406,11 @@ window.WISSEN = {
     "Partner im Wochenbett",
     "Elternzeit Väter",
     "Gatekeeping",
-    "Care-Gap"
+    "Care-Gap",
+    "Papa macht es anders",
+    "Baby will nur Mama",
+    "Papa als Praktikant",
+    "emotional verfügbar"
    ],
    "fragen": [
     "Was macht einen guten Vater aus?",
@@ -4069,7 +4418,9 @@ window.WISSEN = {
     "Was kann mein Partner im Wochenbett tun?",
     "Warum wacht mein Mann nachts nicht auf, wenn das Baby schreit?",
     "Wie verhindere ich, dass ich nur der Helfer bin?",
-    "Wie viel Elternzeit sollte ich als Vater nehmen?"
+    "Wie viel Elternzeit sollte ich als Vater nehmen?",
+    "Mein Baby will nur zu mir, wie kann mein Mann helfen?",
+    "Mein Mann macht es anders, ist das schlecht?"
    ],
    "alter": [
     "0-1",
@@ -4084,15 +4435,15 @@ window.WISSEN = {
    ],
    "kurz": "Die wichtigste Fähigkeit für Väter ist die Perspektivübernahme: sich bewusst hineinzuversetzen, wie es Partnerin und Kindern geht, und deren Glück als genauso wichtig zu sehen wie das eigene. Dass Mütter als die geeigneteren Eltern gelten, geht nicht auf einen Mutterinstinkt zurück, sondern auf Sozialisierung und historisch gewachsene Rollenbilder. Es geht um Präsenz und echte Verantwortung statt um den Sonntagspapa, der hilft und dafür gelobt wird.",
    "tipps": [
-    "Übt Perspektivübernahme gezielt, indem ihr zum Beispiel ab der Schwangerschaft jeden Abend fünf bis zehn Minuten eine Begegnung aus Sicht des anderen aufschreibt und überlegt, was er gefühlt hat.",
-    "Haltet im Alltag kurz inne und fragt euch: Was brauchen meine Partnerin und mein Kind gerade?",
+    "Übt Perspektivübernahme gezielt, indem ihr zum Beispiel ab der Schwangerschaft jeden Abend fünf bis zehn Minuten eine Begegnung aus Sicht des anderen aufschreibt und überlegt, was er gefühlt hat. Haltet auch im Alltag kurz inne und fragt euch: Was brauchen meine Partnerin und mein Kind gerade?",
     "Achtet auf die Stimmung in der Familie wie auf eine Ampel und unterstützt früh und ohne Aufforderung, sobald jemand gelb wird.",
-    "Versetzt euch im Wochenbett in die Lage der Mutter und überlegt, wie sich ihr Körper nach der Geburt anfühlt und ob sie nach langem Stillen etwas zu trinken oder zu essen braucht.",
+    "Versetzt euch im Wochenbett in die Lage der Mutter und überlegt, wie sich ihr Körper nach der Geburt anfühlt und ob sie nach langem Stillen etwas zu trinken oder zu essen braucht. Nach Erfahrung der Hosts von Die Kinderdolmetscher kann es helfen, direkt nach der Geburt Elternzeit zu nehmen und nachts Wickeln und Betreuung zu übernehmen, während die Mutter nur zum Stillen geweckt wird.",
     "Ruft nach der Arbeit an und fragt, wie der Tag war, statt gleich zu fragen, ob ihr zum Sport dürft, und setzt die Grenze selbst und kommt nach Hause, wenn die Partnerin einen harten Tag gemeldet hat.",
     "Nehmt eure Partnerin ernst, wenn sie wütend ist, statt sie vor den Kindern als hysterisch abzustempeln oder die Augen zu rollen.",
     "Macht regelmäßig kurze Check-ins mit geschlossenen Augen, um wahrzunehmen, wie ihr euch fühlt und was ihr denkt, denn wer Gefühle selbst regulieren kann, kann Kinder besser durch ihre begleiten.",
     "Setzt statt auf Dominanz und Gesichtswahren auf Kooperation und Mitgefühl, sonst landet ihr in Machtkämpfen mit den Kindern.",
-    "Schaut ehrlich hin, wer was macht, und nehmt euch dort, wo die Partnerin mehr Erfahrung hat, sie zum Vorbild."
+    "Schaut ehrlich hin, wer was macht, und nehmt euch dort, wo die Partnerin mehr Erfahrung hat, sie zum Vorbild.",
+    "Lasst den Vater von Anfang an machen und auch allein mit dem Kind sein, denn er macht es nicht falsch, sondern anders; Mütter sollten ihn nicht wie einen Praktikanten behandeln."
    ],
    "sichtweisen": [
     {
@@ -4102,6 +4453,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide teilen mit mutti die Grundlinie, dass aktive Vaterschaft echte Verantwortung und Präsenz heißt und nicht Helfen mit Lob. Ihre Gäste ergänzen mehrere Blickwinkel: Ein Autor und ein weiterer Vater betonen, den eigenen Vater zu reflektieren, also was man übernehmen und was man anders machen will, und offen mit der Partnerin über Wünsche und Aufgaben zu sprechen. Letzterer verweist zudem auf strukturelle Hintergründe wie Care-Gap und Pay-Gap und sagt, es helfe nicht, nur abends zu toben und am Wochenende Highlights zu bieten. Eine Gästin sieht laut Studien, die sie nennt, keine magische Mutter-Kind-Verbindung, sondern eine Eltern-Kind-Verbindung, die auch Väter, Adoptiv- und Co-Eltern entwickeln können; das deckt sich mit mutti beim Thema Mutterinstinkt. Sie räumt ein, dass die Väterforschung noch jung ist. Anders als mutti, das stark auf Perspektivübernahme in der Paarbeziehung setzt, geht es hier öfter um Prägung, Elternzeit und gesellschaftliche Strukturen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller und Jana Altmann sind sich mit mutti und wunschkind einig, dass Väter echte Verantwortung brauchen und nicht bloß Helfer sind. Ihr Akzent liegt darauf, dass Mütter Väter machen lassen sollen (anders ist nicht schlechter) und sie nicht wie Praktikanten behandeln. Ein Gast (Psychologe und Vater) berichtet, viele Männer bräuchten etwa zwei Jahre, um innerlich Vater zu werden, und lernten eher über Praxis als übers Lesen; wer von Müttern das Gefühl bekomme, falsch zu sein, starte ungünstig. Bei den Hosts selbst ist man sich nicht ganz einig: Jana sieht ein Problem darin, dass Mütter nicht einfordern, Claudia ist geduldiger und sieht Fortschritte. Ein weiterer Gast nennt moderne Vaterschaft emotional verfügbar zu sein, auch wenn man nicht Vollzeit da ist; eine Minute auf Augenhöhe reiche, um Verbindung zu spüren. Bevorzugt ein Baby die Mutter, sehen sie das als normale Phase und raten dem Vater, eigene Bereiche und Rituale zu übernehmen, statt die Mutter zu ersetzen."
     }
    ],
    "quellen": [
@@ -4126,24 +4481,8 @@ window.WISSEN = {
      "nr": 12,
      "titel": "Wie man ein wirklich guter Vater wird",
      "datum": "2025-03-04",
-     "minute": "10:09",
-     "thema": "Das Bild vom Sonntagspapa und die eigene Paargeschichte"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 12,
-     "titel": "Wie man ein wirklich guter Vater wird",
-     "datum": "2025-03-04",
      "minute": "40:49",
      "thema": "Präsenz, Stressampel und das Beispiel Sport nach der Arbeit"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 12,
-     "titel": "Wie man ein wirklich guter Vater wird",
-     "datum": "2025-03-04",
-     "minute": "51:52",
-     "thema": "Gefühle regulieren, Dominanz ablegen, nachts aufwachen"
     },
     {
      "podcast": "wunschkind",
@@ -4168,6 +4507,22 @@ window.WISSEN = {
      "datum": "2025-04-08",
      "minute": "27:58",
      "thema": "Eltern-Kind-Verbindung statt Mutter-Kind-Zauber"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 53,
+     "titel": "#52 Wie Väter Verantwortung übernehmen – Gast-Special mit Lukas Klaschinski",
+     "datum": "2026-02-07",
+     "minute": "32:00",
+     "thema": "Väter machen lassen, Hebammen-Satz"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 62,
+     "titel": "#60 Wie Elternschaft fairer wird – Gast-Special mit Jonas Kozi",
+     "datum": "2026-05-30",
+     "minute": "02:26",
+     "thema": "Was moderne Vaterschaft bedeutet"
     }
    ],
    "verwandt": [
@@ -4196,7 +4551,12 @@ window.WISSEN = {
     "Partner reinreden",
     "unterschiedliche Erziehungsvorstellungen",
     "Paarzeit",
-    "an einem Strang ziehen"
+    "an einem Strang ziehen",
+    "Beratung ohne Auftrag",
+    "Eltern uneinig",
+    "strenger und weicher Elternteil",
+    "Fair Play Karten",
+    "nur Mama nur Papa"
    ],
    "fragen": [
     "Wie werden wir als Eltern ein gutes Team?",
@@ -4204,7 +4564,9 @@ window.WISSEN = {
     "Wir streiten über die Erziehung, was hilft?",
     "Wie teilen wir Aufgaben in der Familie fair auf?",
     "Warum wacht mein Partner nachts nicht auf, wenn das Baby schreit?",
-    "Wer entscheidet in der Erziehung, wenn ein Elternteil kaum da ist?"
+    "Wer entscheidet in der Erziehung, wenn ein Elternteil kaum da ist?",
+    "Mein Partner ist strenger als ich, was tun?",
+    "Warum will mein Kleinkind nur Mama oder nur Papa?"
    ],
    "alter": [
     "0-1",
@@ -4218,7 +4580,7 @@ window.WISSEN = {
    ],
    "kurz": "Ob Eltern ein Team sind, entscheidet vor allem die Haltung: Beide fühlen sich verantwortlich und blicken wohlwollend auf den anderen. Wichtiger als eine 50-50-Aufteilung ist, dass nicht einer die Verantwortung trägt, während der andere nur hilft. Alle Podcasts raten, bei Ärger zuerst bei sich selbst zu schauen und dann ruhig zu sprechen, statt den Partner zu belehren. Kathy Weber (gfk) ergänzt, dass jeder seinen eigenen Weg gehen darf und der Partner Nein sagen kann, außer wenn ein Kind geschützt werden muss.",
    "tipps": [
-    "Klärt pro Situation, wer verantwortlich ist, zum Beispiel einer macht die Küche und der andere bringt die Kinder ins Bett, und lasst den anderen machen, ohne bei jeder Abweichung einzuspringen.",
+    "Klärt pro Situation, wer verantwortlich ist, zum Beispiel einer macht die Küche und der andere bringt die Kinder ins Bett, und lasst den anderen machen, ohne bei jeder Abweichung einzuspringen. Macht die Aufgaben sichtbar, etwa mit einer Liste, einem Kartenset oder einem Flipchart, damit auch der Partner sieht, was im Alltag alles anfällt.",
     "Greift nur ein, wenn es eskaliert, etwa wenn der andere das Kind anschreit oder selbst weint, und sagt dann klar „Stopp, ich übernehme“. Sonst fragt vorher, ob er Unterstützung möchte, und vereinbart ein Codewort für den Wechsel, das auch für ihn passt.",
     "Atmet aus und spürt nach, welches Gefühl aufkommt, bevor ihr den anderen unterbrecht oder korrigiert. Fragt euch auch, ob der andere gegen euch gehandelt hat oder gerade für die Familie etwas anderes getan hat.",
     "Sprecht Kritik später und ohne Kind an, in Ich-Form und mit Was- und Wie-Fragen statt Warum-Fragen. Fragt vorher, ob der andere etwas hören möchte, und nehmt ein Nein an.",
@@ -4226,7 +4588,7 @@ window.WISSEN = {
     "Bedenkt, dass meist die Person, die die meiste Zeit mit den Kindern verbringt, die Regeln prägt. Einigt euch nur auf Dinge, die ihr auch umsetzen könnt und hinter denen ihr steht.",
     "Gebt dem Partner Zeit zu lernen, wenn er bisher weniger gemacht hat, und lasst Fehler zu, weil ihr am Anfang selbst welche gemacht habt. Wechselt euch bei den Nächten mit dem Kind ab, wenn jemand getrennt schlafen möchte.",
     "Gönnt dem heimkommenden Partner kurz Zeit zum Ankommen und schafft danach auch dem Elternteil eine Pause, der zu Hause war.",
-    "Ladet den Partner ein, statt ihn zu überzeugen: Lebt euren Weg vor, legt Podcast-Folgen oder Bücher einfach hin und erwartet nicht, dass er mitmacht. Kümmert euch selbst um das Bedürfnis hinter eurem Wunsch (zum Beispiel Verbindung oder Austausch)."
+    "Ladet den Partner ein, statt ihn zu belehren, denn ungefragte Beratung kommt als Belehrung an: Lebt euren Weg vor, legt Podcast-Folgen oder Bücher einfach hin und erwartet nicht, dass er mitmacht. Kümmert euch selbst um das Bedürfnis hinter eurem Wunsch (zum Beispiel Verbindung oder Austausch)."
    ],
    "sichtweisen": [
     {
@@ -4244,6 +4606,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei Danielle Graf und Katja Seide ziehen sich Paarthemen durch viele Folgen mit Gästen. Übereinstimmung mit den anderen Podcasts: Eltern müssen nicht in allem einig sein, Kinder halten unterschiedliche Stile aus, und bei großen Werten sollte man an einem Strang ziehen (Yossi), bei kleinen Dingen nicht. Weiter gehen mehrere Gäste: Ein Gast hält die geschlossene Front sogar für anstrengend, und Stefanie Stahl hält Dauerstreit vor dem Kind für schlimmer als weichere und härtere Eltern. Neu sind der Blick auf Paarpflege und Konflikte (kurze tägliche Gespräche, geplante Paarabende, Pausenzeichen im Streit) und die Idee, Erziehungsstreit als Stellvertreter für alte Kindheitsthemen oder fehlende Wertschätzung zu lesen. Abweichend vom Ruf nach Gleichverteilung sagt Carsten Vonnoh, eine strikte 50-50-Aufteilung sei wenig realistisch; wichtiger sei, offen zu sagen, wenn es nicht mehr geht. Eine Gästin rät als Reihenfolge: erst man selbst, dann das Paar, dann die Kinder. Eine weitere Gästin (Autorin) verweist darauf, dass sich die Werte eines Kindes laut ihrer Recherche vor allem an der Bezugsperson Nummer eins orientieren; sexistische Sprüche eines Elternteils schaden demnach nicht zwangsläufig, wenn der andere gegensteuert. Je gewaltfreier und auf Augenhöhe die Erziehung sei, desto eher übernähmen Kinder gute Werte. Sie ordnet das aus feministischer Sicht ein: Weil Care-Arbeit überwiegend bei Müttern liegt, seien diese meist die Bezugsperson Nummer eins."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Uneinigkeit in der Erziehung sei normal, weil jeder eigene Kindheit, Ängste und Werte mitbringt; Kinder brauchen keine identischen Eltern und kommen gut damit klar, solange daraus kein Dauerkonflikt mit richtig und falsch wird. Häufig übernehme ein Elternteil die strengere, der andere die weichere Rolle wie in einem Tanz, und Kinder brauchen beides. Wer dem Partner Hilfestellung geben will, werde als belehrend erlebt; Beratung ohne Auftrag gehe meist schief. Für faire Aufteilung sprechen die Hosts mit einem Gast (Vater, Erzieher) darüber, dass Paare nach der Geburt wie von allein in klassische Rollen rutschen und Familienarbeit sichtbar gemacht werden muss; dass Väter Verantwortung selbst übernehmen müssen, betont der Gast, Schuldzuweisungen lehnen alle ab. Zusätzlich sieht sie die erste Elternschaft als normale Krise, bei der Paare sich als Team neu aufstellen müssen. Kleinkinder können sich laut ihr oft nur auf einen Erwachsenen einlassen, weshalb eine Person übernimmt und die andere wirklich Pause macht. Sie bleibt bei Zuschriften bewusst unparteiisch, weil sie nur eine Seite kennt."
     }
    ],
    "quellen": [
@@ -4280,14 +4646,6 @@ window.WISSEN = {
      "thema": "Selbstfürsorge und Gefühle dahinter wahrnehmen"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 9,
-     "titel": "Wie gehe ich mit unterschiedlichen Vorstellungen von Eltern um?",
-     "datum": "2024-03-05",
-     "minute": "04:06",
-     "thema": "Gespräch ohne Ergebnis, nur über sich selbst sprechen"
-    },
-    {
      "podcast": "gfk",
      "nr": 136,
      "titel": "Streit wegen der Kindererziehung: Wie du und dein Partner einen gemeinsamen Weg findet",
@@ -4304,12 +4662,20 @@ window.WISSEN = {
      "thema": "Wertesäulen und Alltagsdinge"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 204,
-     "titel": "Bindungsorientierte Erziehung als Team - gemeinsam Konflikte bewältigen und als Elternpaar gestärkt aus ihnen hervorgehen",
-     "datum": "2025-10-07",
-     "minute": "03:23",
-     "thema": "Stellvertreterthemen und alte Schmerzpunkte"
+     "podcast": "kinderdolmetscher",
+     "nr": 64,
+     "titel": "#61 Wie ihr als Eltern aufhört, euch wegen der Kinder zu streiten",
+     "datum": "2026-06-13",
+     "minute": "03:43",
+     "thema": "Kinder brauchen keine identischen Eltern"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 62,
+     "titel": "#60 Wie Elternschaft fairer wird – Gast-Special mit Jonas Kozi",
+     "datum": "2026-05-30",
+     "minute": "07:28",
+     "thema": "Von 50 zu 50 zu klassischen Rollen nach der Geburt"
     }
    ],
    "verwandt": [
@@ -4478,7 +4844,9 @@ window.WISSEN = {
     "sich beim Kind entschuldigen",
     "nach dem Schimpfen",
     "Codewort",
-    "Kind angeschrien"
+    "Kind angeschrien",
+    "Tut mir leid sagen",
+    "Entschuldigung vorleben"
    ],
    "fragen": [
     "Soll mein Kind sich entschuldigen müssen?",
@@ -4486,7 +4854,8 @@ window.WISSEN = {
     "Was ist falsch am Wort Entschuldigung?",
     "Andere Eltern wollen, dass sich mein Kind entschuldigt, was tun?",
     "Soll ich mich beim Kind entschuldigen, wenn ich gebrüllt habe?",
-    "Ich habe mein Kind angeschrien, was jetzt?"
+    "Ich habe mein Kind angeschrien, was jetzt?",
+    "Soll ich mein Kind zur Entschuldigung zwingen?"
    ],
    "alter": [
     "1-3",
@@ -4518,6 +4887,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide beschäftigen sich weniger mit dem Wort als mit dem Moment danach. Nicola Schmidt rät, sich zuerst selbst zu beruhigen und dem Kind dann zu sagen, dass es nicht schuld ist; Kinder nähmen laut ihr grundsätzlich alle Schuld auf sich. Sie schlägt ein Codewort vor, mit dem Kinder Eltern warnen dürfen, und hält dauerhafte Scham für schädlich. Eine Gästin ergänzt, dass eine Entschuldigung ohne Aber auskommen und die Verantwortung klar bei den Erwachsenen lassen sollte, und rät zu Milde mit sich selbst. Eine andere Autorin hält eine gute Entschuldigung für schlicht, ohne Rechtfertigung, und findet, dass manche Kinder sich zu oft entschuldigen. Anders als Kathy Weber sprechen sie unbefangen von Entschuldigung und Es-tut-mir-leid; in der Sache, nämlich Verantwortung ohne Schuldzuweisung ans Kind, stimmen sie weitgehend überein."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht das Entschuldigen als Vorbild: Wer sich beim Kind kurz und ehrlich entschuldigt, zeigt, dass Menschen Fehler machen und weitermachen, sie nennt das „Eltern sein für Fortgeschrittene“. Anders als Kathy Weber (gfk), die das Wort wegen der Schuldfrage meidet und lieber Bedauern formuliert, verwenden die Hosts ganz selbstverständlich Sätze wie „Tut mir leid, ich war gerade laut“. Mit gfk, wunschkind und artgerecht teilen sie die Haltung, dass Eltern sich beruhigen und die Verantwortung übernehmen sollen. Die Psychologin warnt allerdings davor, die Entschuldigung bei kleinen Kindern mit langen Erklärungen zu überladen; ein dreijähriges Kind verliert sich im Wortbrei. Erzwungene Entschuldigungen der Kinder lehnt sie klar ab, weil sie ohne echte Reue nichts bringen: Besser ist, die Gefühle des anderen Kindes zu benennen und selbst vorzumachen, wie es geht. Jana Altmann ergänzt, dass kein Elternteil nie negative Gefühle haben müsse."
     }
    ],
    "quellen": [
@@ -4546,14 +4919,6 @@ window.WISSEN = {
      "thema": "Bedauern statt Entschuldigen, Verantwortung vom Kind nehmen"
     },
     {
-     "podcast": "gfk",
-     "nr": 5,
-     "titel": "004: K-wie Konflikte unter Kindern und das Wort Entschuldigung",
-     "datum": "2019-03-17",
-     "minute": "39:12",
-     "thema": "Was ihr stattdessen sagen könnt"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 25,
      "titel": "Erziehen ohne Schimpfen -  mit Nicola Schmidt",
@@ -4576,6 +4941,22 @@ window.WISSEN = {
      "datum": "2022-05-17",
      "minute": "47:18",
      "thema": "Eine gute Entschuldigung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 61,
+     "titel": "Nachgefragt #1: Machtkämpfe, Jacken & Entschuldigungen",
+     "datum": "2026-05-23",
+     "minute": "00:34",
+     "thema": "Entschuldigung nach dem Laut-Werden: kurz halten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 41,
+     "titel": "#40 Mitfühlen lernen - wie Empathie bei Kindern entsteht",
+     "datum": "2025-08-09",
+     "minute": "24:11",
+     "thema": "Entschuldigung erzwingen oder vorleben?"
     }
    ],
    "verwandt": [
@@ -4605,7 +4986,10 @@ window.WISSEN = {
     "Mamsterrad",
     "Burnout Mutter",
     "Tagesklinik",
-    "Erschöpfung erkennen"
+    "Erschöpfung erkennen",
+    "Schlafneid",
+    "Pausen planen",
+    "nichts geschafft"
    ],
    "fragen": [
     "Ich bin als Mutter am Limit, was tun?",
@@ -4614,7 +4998,8 @@ window.WISSEN = {
     "Wie vereinfache ich den Haushalt mit Baby und Kleinkind?",
     "Abends Serie schauen statt schlafen, ist das schlimm?",
     "Darf ich auch mal nicht mit meinem Kind spielen?",
-    "Woran erkenne ich, dass ich in einen Burnout rutsche?"
+    "Woran erkenne ich, dass ich in einen Burnout rutsche?",
+    "Wir streiten, wer mehr macht, was hilft?"
    ],
    "alter": [
     "0-1",
@@ -4631,7 +5016,7 @@ window.WISSEN = {
     "Plant schon tagsüber Pausen für euch ein, damit der Abend nicht der Moment ist, an dem ihr erst durchatmen wollt. Nach Nicola Schmidt hilft auch, sich einmal am Tag fünf Minuten hinzulegen. Plant euren Alltag außerdem so, dass höchstens etwa 70 Prozent eurer Kraft draufgehen, damit für schwierige Phasen Luft bleibt.",
     "Macht einmal am Tag einen kurzen Bedürfnis-Check: Welches Bedürfnis ist heute am wichtigsten, und welche kleine Strategie passt in den Alltag? Schon 30 Sekunden bis eine Minute zählen, und wenn eine Strategie nicht klappt, sucht neugierig eine andere.",
     "Wenn ein belastender Gedanke immer wiederkommt („Ich schaffe es nicht“, „Ich bin eine schlechte Mutter“), verurteilt ihn nicht, sondern übersetzt ihn: Welche ein bis drei Gefühle stecken dahinter, und welches unerfüllte Bedürfnis zeigt sich?",
-    "Sprecht offen mit eurem Partner darüber, wie schlecht es euch geht, und plant gemeinsam, wann und wie ihr entlastet werdet.",
+    "Sprecht offen mit eurem Partner darüber, wie schlecht es euch geht, plant gemeinsam feste Pausen für beide und zählt abends auch Kleines als geschafft (Bett gemacht, Kind satt), statt nur auf den Berg Unerledigtes zu schauen.",
     "Vereinfacht den Haushalt, indem ihr Wäsche nicht faltet, sondern in Kartons sortiert, Spielzeug abends mit dem Besen in eine große Kiste kehrt und einfach kocht, etwa Nudeln mit Käse oder Butterbrot.",
     "Sagt zu Terminen öfter Nein und sagt anderen ehrlich, was ihr gerade nicht schafft, auch euren Kindern, etwa dass ihr heute nicht spielen wollt oder nur in den Wald geht statt zum Schwimmen.",
     "Nehmt, wenn möglich, Kita, Tagespflege, Babysitter, Haushaltshilfe oder einen festen Treff mit anderen Eltern ohne schlechtes Gewissen in Anspruch, und holt professionelle Hilfe, wenn es euch nicht gut geht.",
@@ -4653,6 +5038,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "„Das gewünschteste Wunschkind“ legt den Schwerpunkt stärker auf die Rahmenbedingungen und auf Warnzeichen. Gäste und Hosts sagen, mütterliche Erschöpfung werde gesellschaftlich oft als normal oder sogar schön verklärt und sei ein Tabu; die Ansprüche seien gestiegen, viele Rollen kämen zusammen und Unterstützung fehle. Eine Gästin sieht darin auch ein Missverständnis bedürfnisorientierter Erziehung: Wenn nur die Bedürfnisse des Kindes zählen, führe das schnell in Überforderung, und Mütter seien keine Superheldinnen. Übereinstimmend mit mutti, artgerecht und Kathy Weber raten sie, für sich zu sorgen (Schlaf, Essen, Pausen), Dinge abzugeben und öfter Nein zu sagen. Anders als diese betonen mehrere Gäste, Erschöpfung ernst zu nehmen und rechtzeitig fachliche Hilfe zu suchen, etwa bei Dauergereiztheit, innerer Leere oder körperlichen Warnzeichen, und schildern Wege wie die Tagesklinik. Eine Host sagt, der Satz „gelassene Eltern haben gelassene Kinder“ habe sie unter Druck gesetzt. Bei akuter Überlastung mit Gefahr für das Baby wird geraten, sofort Hilfe zu holen; das sind Erfahrungen der Gäste, kein ärztlicher Rat."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sehen Erschöpfung und Übermüdung als eigentliches Problem hinter vielen Streitigkeiten: Wer leer ist, rechnet innerlich auf (Schlafneid, wer durfte Pause machen) und kann nicht mehr großzügig sein. Sie raten, Pausen fest einzuplanen statt darum zu betteln, eine gemeinsame Aufgabenliste zu schreiben und Verständnis zu zeigen, statt mit „ich auch“ zu kontern. Ähnlich wie die Hosts von Mutti entlasten sie: Es sei normal, mit einem sehr fordernden Baby auch Ablehnung zu spüren und dass die Empathie aufgebraucht ist; solche Gefühle sagten nichts über die Liebe zum Kind aus. Bei aggressiven Impulsen legt man das Baby sicher ab und geht kurz raus, ein Baby darf nie geschüttelt werden, und früh Hilfe zu holen sei wichtig. Dazu bringen sie die Idee, kleine Erfolge sichtbar zu machen, weil Fürsorge wie Stillen kaum sichtbar ist und liegen gebliebene Dinge Schuldgefühle auslösen. Gäste ergänzen Humor, Gefühle herauslassen ohne die Kinder zu erschrecken und der Blick darauf, wie schnell die Zeit vergeht; fachlich vertieft wird das nicht."
     }
    ],
    "quellen": [
@@ -4689,14 +5078,6 @@ window.WISSEN = {
      "thema": "Grenzen setzen und offen sagen, was man nicht schafft"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 3,
-     "titel": "Abends einschlafen - wie wir besser für uns sorgen",
-     "datum": "2023-12-19",
-     "minute": "02:03",
-     "thema": "Tagsüber entlasten, Kinder brauchen abends Nähe"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 89,
      "titel": "Erschöpfte Eltern - was hilft und wie können wir vorbeugen? Mit Michéle Liussi und Katharina Spangler",
@@ -4713,12 +5094,20 @@ window.WISSEN = {
      "thema": "Erschöpfung erkennen und Energie schonen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 172,
-     "titel": "Bedürfnisse und Grenzen - wie wir Kraft im stressigen Mama-Alltag tanken",
-     "datum": "2025-02-25",
-     "minute": "02:37",
-     "thema": "Eigene Bedürfnisse im Elternalltag, Stress und Grundbedürfnisse"
+     "podcast": "kinderdolmetscher",
+     "nr": 64,
+     "titel": "#61 Wie ihr als Eltern aufhört, euch wegen der Kinder zu streiten",
+     "datum": "2026-06-13",
+     "minute": "21:23",
+     "thema": "Erschöpfung als Grundproblem, Pausen planen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 58,
+     "titel": "#57 Schuldgefühle als Eltern: Wie du die Balance zwischen Anspruch und Alltag schaffst",
+     "datum": "2026-04-18",
+     "minute": "27:19",
+     "thema": "Ich bin genug, unsichtbare Fürsorge, kleine Erfolge"
     }
    ],
    "verwandt": [
@@ -4858,7 +5247,12 @@ window.WISSEN = {
     "Zeitplan mit Baby",
     "GfK mit Baby",
     "Neugeborenes Bedürfnisse",
-    "Wickeln begleiten"
+    "Wickeln begleiten",
+    "Baby langweilt sich",
+    "Ankommen mit Baby",
+    "Stilldemenz",
+    "Mom-Brain",
+    "Baby weint beim Papa"
    ],
    "fragen": [
     "Muss ich mein Baby sofort hochnehmen, wenn es weint?",
@@ -4867,7 +5261,9 @@ window.WISSEN = {
     "Was hilft bei Bauchweh beim Baby?",
     "Wie kann ich mich auf das erste Baby vorbereiten?",
     "Warum sind Eltern beim dritten Kind entspannter?",
-    "Kann ich schon mit einem Neugeborenen gewaltfrei kommunizieren?"
+    "Kann ich schon mit einem Neugeborenen gewaltfrei kommunizieren?",
+    "Langweilt sich mein Neugeborenes?",
+    "Warum weint mein Baby bei Papa?"
    ],
    "alter": [
     "0-1"
@@ -4877,7 +5273,7 @@ window.WISSEN = {
     "eltern",
     "gefuehle"
    ],
-   "kurz": "Ihr müsst nicht bei jedem Meckern sofort reagieren, sondern könnt beobachten, kurze Tätigkeiten beenden und dem Baby sagen, was ihr tut; Schreien wie am Spieß nehmen die Hosts von mutti dagegen immer ernst. Nicola Schmidt ergänzt, dass Babys euren Zeitplan sprengen, weil sie sich an Tätigkeiten statt an der Uhr orientieren. Ihr Rat: nicht den ganzen Tag verplanen und zuerst die Bedürfnisse des Kindes erfüllen.",
+   "kurz": "Ihr müsst nicht bei jedem Meckern sofort reagieren, sondern könnt beobachten, kurze Tätigkeiten beenden und dem Baby sagen, was ihr tut; Schreien wie am Spieß nehmen die Hosts von mutti dagegen immer ernst. Nicola Schmidt ergänzt, dass Babys euren Zeitplan sprengen, weil sie sich an Tätigkeiten statt an der Uhr orientieren. Ihr Rat: nicht den ganzen Tag verplanen und zuerst die Bedürfnisse des Kindes erfüllen. Die Kinderpsychologin Claudia Schwarzlmüller ergänzt, dass sich ein Neugeborenes nicht langweilt und ihr euch Zeit und Freundlichkeit für die neue Rolle geben dürft.",
    "tipps": [
     "Beobachtet zuerst, was euer Baby braucht, und nehmt es hoch, wenn es sich nur auf dem Arm beruhigt, oder lasst es liegen, wenn es zufrieden liegt.",
     "Bei bloßem Meckern dürft ihr eine kurze Tätigkeit zu Ende bringen und dabei mit dem Baby sprechen oder es streicheln und sagen, was ihr gerade macht.",
@@ -4886,7 +5282,7 @@ window.WISSEN = {
     "Probiert, wenn nichts hilft, einmal einen Spielbogen aus und denkt daran, dass Babys ab etwa drei Wochen gucken wollen und überreizt sein können.",
     "Gegen Bauchweh helfen Tragen, Abhalten, Kümmel-Fenchel-Öl, Entschäumer-Tropfen und Bakterientropfen, doch sprecht das mit Hebamme oder Kinderarzt ab, denn Kümmel vertragen nicht alle Babys.",
     "Wollt ihr beim ersten Kind vorbereitet sein, bringt euch bei Babys im Umfeld ein, mit wickeln, baden, beruhigen und tragen, und zwar mit echter Verantwortung, nicht nur bei den schönen Momenten.",
-    "Verplant nicht den ganzen Nachmittag und lasst Raum für das Baby; rechnet damit, dass es euren Zeitplan komplett sprengen kann.",
+    "Verplant nicht den ganzen Nachmittag und lasst Raum für das Baby; rechnet damit, dass es euren Zeitplan komplett sprengen kann. Claudia Schwarzlmüller rät außerdem, das Tempo herauszunehmen und freundlich mit sich selbst zu sein, und abends fünf Minuten festzuhalten, was das Baby heute Neues konnte.",
     "Sagt beim Wickeln und Pflegen vorher, was ihr tut, und benennt einfühlsam, was das Baby vermutlich erlebt, statt mechanisch zu hantieren."
    ],
    "sichtweisen": [
@@ -4905,6 +5301,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei wunschkind steht weniger die Gelassenheit beim Weinen im Mittelpunkt als die Ehrlichkeit über die ersten Wochen. Die Hosts und Gästinnen sagen, abendliches Schreien sei normal, werde aber kaum erwähnt, und viele Eltern seien trotz viel Lesen überfordert. Eine Gästin nennt Müttergruppen und Stillcafés hilfreich, weil man merkt, dass andere das Problem auch kennen; bei Schmerzen beim Stillen rät sie, früh eine Stillberatung zu holen. Eine der Hosts schildert offen Überforderung und eine nachgeburtliche Depression, die sie lange nicht bemerkt habe und über die sie nach etwa acht Monaten mit ihrer Ärztin sprach. Das ergänzt die Haltung von mutti und artgerecht um den Aspekt, Hilfe zu holen, und widerspricht dem Bild der entspannten Erstlingseltern. Es sind persönliche Erfahrungen, keine Anleitung."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sehen die erste Zeit als Ankommen: Nicht nur das Baby, auch Mutter und Vater werden neu geboren und brauchen Geduld und Freundlichkeit mit sich selbst. Viele wollen nach der Geburt mit vollem Tempo weitermachen, Jana Altmann hätte im Rückblick die Anfangszeit lieber mehr zelebriert. Nach Claudia langweilt sich ein liegendes Neugeborenes nicht, sondern ordnet seine Sinne und seinen Körper, man muss ihm nichts bieten. Das passt zu artgerecht (Zeitplan loslassen) und mutti (Druck rausnehmen); sie ist weniger praktisch als mutti und geht nicht auf Meckern oder Schreien ein. Zum Weinen beim Papa erklärt sie, dass bei einem sieben Wochen alten Baby Geruch, Rhythmus und Vertrautheit wichtiger seien als Ablehnung. In einer weiteren Folge ordnet eine Expertin Stilldemenz als Veränderung des Fokus ein, nicht als Funktionsverlust, mit Vorsicht bei kleinen Studien."
     }
    ],
    "quellen": [
@@ -4941,14 +5341,6 @@ window.WISSEN = {
      "thema": "Zeitorientierte Kulturen und Babys als tätigkeitsorientierte Wesen"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 44,
-     "titel": "Zeitmanagement mit Baby – so wirst du nicht verrückt",
-     "datum": "2025-09-30",
-     "minute": "07:32",
-     "thema": "Beide Seiten vereinbaren und Kids first"
-    },
-    {
      "podcast": "gfk",
      "nr": 4,
      "titel": "003: P- wie Praxis: ab wann und wie kann ich die GfK mit meinem Baby praktizieren.",
@@ -4965,12 +5357,20 @@ window.WISSEN = {
      "thema": "Niemand spricht über die anstrengende Phase"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 36,
-     "titel": "Elternschaft: Anforderungen vs. Realität. Scheitern an den eigenen Ansprüchen",
-     "datum": "2020-04-21",
-     "minute": "10:22",
-     "thema": "Ich schaffe es nicht alleine"
+     "podcast": "kinderdolmetscher",
+     "nr": 1,
+     "titel": "#1 Aller Anfang ist leicht...",
+     "datum": "2024-04-29",
+     "minute": "16:16",
+     "thema": "Wie gelingt ein gutes Ankommen mit dem Baby?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 1,
+     "titel": "#1 Aller Anfang ist leicht...",
+     "datum": "2024-04-29",
+     "minute": "23:29",
+     "thema": "Das Baby langweilt sich nicht"
     }
    ],
    "verwandt": [
@@ -4998,13 +5398,17 @@ window.WISSEN = {
     "Schublade",
     "Selbstbild Kind",
     "Familiensätze",
-    "schüchtern"
+    "schüchtern",
+    "Diagnose als Landkarte",
+    "Diagnose Schublade",
+    "Kind nichts zutrauen"
    ],
    "fragen": [
     "Sehe ich nur noch das schlechte Verhalten meines Kindes?",
     "Wie kann ich mein Kind positiv beeinflussen, ohne es zu loben?",
     "Wirkt sich meine Erwartung auf das Verhalten meines Kindes aus?",
-    "Darf ich mein Kind schüchtern nennen?"
+    "Darf ich mein Kind schüchtern nennen?",
+    "Wie verhindere ich, dass mein Kind auf die Diagnose reduziert wird?"
    ],
    "alter": [
     "1-3",
@@ -5023,7 +5427,9 @@ window.WISSEN = {
     "Sprecht Wertschätzung zwischendurch aus, nicht mitten im Konflikt und nicht, um Leistung zu erzwingen.",
     "Beschreibt Verhalten und lasst Identität offen: „Du brauchst in neuen Situationen oft etwas mehr Zeit“ statt „Du bist schüchtern“.",
     "Dreht Zuschreibungen nicht ins Gegenteil („Du bist überhaupt nicht schüchtern“), das wäre die nächste Schublade; macht lieber Ausnahmen sichtbar: „Heute hast du ganz allein nachgefragt.“",
-    "Achtet auf Familiensätze wie „Bei uns kann keiner Mathe“ und öffnet sie: „Bei einigen von uns war Mathe nicht so einfach, finde für dich heraus, wie es dir damit geht.“"
+    "Achtet auf Familiensätze wie „Bei uns kann keiner Mathe“ und öffnet sie: „Bei einigen von uns war Mathe nicht so einfach, finde für dich heraus, wie es dir damit geht.“",
+    "Formuliert Schwierigkeiten bei einer Diagnose als momentane Voraussetzung („Lange Arbeitsphasen sind ihm gerade sehr schwer“) und fragt, was das Kind braucht, statt zu sagen „Das kann er wegen ADHS nicht“.",
+    "Traut dem Kind trotz Diagnose etwas zu und fordert klüger statt weniger: Lasst es Lösungen selbst finden und nehmt nicht zu schnell alles ab."
    ],
    "sichtweisen": [
     {
@@ -5033,6 +5439,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In wunschkind geht es um die andere Seite derselben Medaille: Corinna Weber erklärt, dass liebevoll gemeinte Zuschreibungen wie „schüchtern“ oder „sensibel“ irgendwann Teil des Selbstbildes werden, sodass aus Verhalten Identität wird. Auch positive Etiketten („die Schlaue“) können Druck machen und dazu führen, dass Kinder Herausforderungen meiden, um die Rolle zu halten. Das stützt die Sicht von mutti, dass Zuschreibungen das Kind prägen, und ergänzt sie um den Blick auf Familiengeschichten wie „bei uns kann niemand Mathe“, die auf kleine Kinder wie Fakten wirken. Die Gästin betont, dass alle Eltern Zuschreibungen benutzen und kein Grund für Schuldgefühle besteht; Danielle Graf stimmt zu, dass solche Sätze meist nicht böse gemeint sind. Im Unterschied zu mutti, wo es auch um bewusste Aufmerksamkeit für gute Momente geht, liegt der Schwerpunkt hier auf der Sprache und dem Selbstbild."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller und Jana Altmann übertragen den Gedanken auf Diagnosen: Eine Diagnose beschreibe Voraussetzungen, sie schreibe keine Zukunft vor, und sei eine Landkarte, die nie zur Mauer um das Kind werden dürfe. Sie raten, Sätze wie „er kann wegen ADHS nicht still sitzen“ umzuformulieren und zu fragen, was das Kind braucht. Kinder brauchen Unterstützung und zugleich Erwachsene, die ihnen etwas zutrauen; Eltern und Umfeld nehmen bei einer Einschränkung schnell zu viel ab. Das passt zu den wunschkind-Gästen, die vor Etiketten warnen, nur dass hier nicht das gut gemeinte Etikett, sondern die Diagnose als mögliche Grenze im Mittelpunkt steht. Die Hosts betonen zugleich, nichts zu verwässern und niemanden zu stigmatisieren; das sind Einschätzungen der Hosts und kein ärztlicher Rat."
     }
    ],
    "quellen": [
@@ -5075,6 +5485,22 @@ window.WISSEN = {
      "datum": "2026-11-17",
      "minute": "29:29",
      "thema": "Familienerzählungen verändern, Ausnahmen sichtbar machen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "49:08",
+     "thema": "Wie verhindert man, dass die Diagnose zur Grenze wird?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "52:42",
+     "thema": "Landkarte statt Mauer"
     }
    ],
    "verwandt": [
@@ -5085,7 +5511,7 @@ window.WISSEN = {
     "sprache-formulierungen",
     "selbstwert-kind"
    ],
-   "medizinisch": false,
+   "medizinisch": true,
    "einleitung": "„Er ist halt schwierig“ oder „sie ist die Schüchterne“ – solche Sätze fallen schnell und bleiben hängen. Was wir von unserem Kind erwarten, beeinflusst, wie es sich verhält, und auch liebevolle Zuschreibungen können Druck machen. Hier geht es darum, gute Momente bewusst zu sehen und Verhalten zu beschreiben, statt dein Kind festzulegen."
   },
   {
@@ -5339,14 +5765,17 @@ window.WISSEN = {
     "Zeit für jedes Kind",
     "Alleinzeit mit Elternteil",
     "Aufmerksamkeitstank füllen",
-    "Verbindungsinseln"
+    "Verbindungsinseln",
+    "Wochenende ohne Programm",
+    "präsent sein"
    ],
    "fragen": [
     "Wie viel Einzelzeit braucht mein Kind?",
     "Wie finde ich mit zwei Kindern Zeit für jedes?",
     "Muss Quality Time ein Ausflug sein?",
     "Mein Kind stört die Zeit mit dem Geschwister, was tun?",
-    "Reichen zehn Minuten am Tag?"
+    "Reichen zehn Minuten am Tag?",
+    "Muss ich am Wochenende jedes Mal etwas Besonderes unternehmen?"
    ],
    "alter": [
     "1-3",
@@ -5377,6 +5806,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide empfehlen Exklusivzeit nachdrücklich als einen der wichtigsten Tipps bei mehreren Kindern, weil sie das Bedürfnis nach Aufmerksamkeit und Gesehenwerden erfüllt und Streit, Neid und Eifersucht verringern kann. In einer Hostfamilie bekommt jedes Kind täglich mindestens eine halbe Stunde, in der es bestimmt, was gemacht wird, und die weder durch Handy noch durch Geschwister unterbrochen wird. Damit sind die Hosts strenger als die Sicht im Mutti-Podcast, die eine halbe Stunde am Stück für realitätsfern hält. Sie räumen aber ebenfalls ein, dass es schwer ist, und lassen zehn Minuten oder einmal pro Woche gelten, solange das Kind die Zeit als besonders erkennt. Außerdem betonen sie das Vorbereiten: Geschwister müssen Alleinspielen schrittweise lernen, und anfangs bleibt oft noch Eifersucht."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Auch in der Kinderdolmetscher-Folge mit einem Vater als Gast geht es darum, dass Beziehung über Zeit entsteht, auch wenn nichts Besonderes passiert. Der Gast erzählt, er habe lernen müssen, dass seine Präsenz reicht und er kein Erlebnis-Programm liefern muss; das habe mit eigenen Kindheitserfahrungen zu tun gehabt. Präsent sein heißt für ihn, gedanklich nicht schon beim nächsten Termin zu sein und das Handy wegzulegen. Das passt zur Mutti-Sicht, dass Exklusivzeit kein Ausflug sein muss; der Fokus liegt hier aber auf Eltern, die zu viel organisieren, nicht auf Geschwisterkindern. Claudia Schwarzlmüller kennt den Planungsdrang, wertet aber nicht."
     }
    ],
    "quellen": [
@@ -5411,6 +5844,14 @@ window.WISSEN = {
      "datum": "2026-05-05",
      "minute": "30:41",
      "thema": "Kleine Inseln für Verbindung im Alltag"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 53,
+     "titel": "#52 Wie Väter Verantwortung übernehmen – Gast-Special mit Lukas Klaschinski",
+     "datum": "2026-02-07",
+     "minute": "17:41",
+     "thema": "Zeit zu Hause statt Freizeitpark"
     }
    ],
    "verwandt": [
@@ -5418,8 +5859,8 @@ window.WISSEN = {
     "geschwister-vorbereiten",
     "zeit-fuer-sich",
     "spielen",
-    "eifersucht-baby",
-    "freizeitstress"
+    "eigene-kindheit-praegung",
+    "eifersucht-baby"
    ],
    "medizinisch": false,
    "einleitung": "Du hast mehrere Kinder, einen vollen Alltag, und jedes will deine ganze Aufmerksamkeit. Exklusivzeit ist Zeit, in der ein Kind die volle Aufmerksamkeit eines Erwachsenen hat, und sie muss kein Ausflug sein. Schon zehn Minuten oder ein fester Moment pro Woche können reichen, solange dein Kind spürt, dass diese Zeit nur ihm gehört."
@@ -5550,7 +5991,9 @@ window.WISSEN = {
     "Wanderschlaf",
     "Kind kommt nachts ins Bett",
     "Beistellbett",
-    "Geschwisterbett"
+    "Geschwisterbett",
+    "Bodenbett",
+    "Mischlösung Einschlafen"
    ],
    "fragen": [
     "Mein Kind weckt morgens alle sehr früh",
@@ -5558,7 +6001,8 @@ window.WISSEN = {
     "Wie schlafen wir im Familienbett alle genug?",
     "Sollen Geschwister im selben Zimmer schlafen?",
     "Wie lange darf mein Kind bei uns im Bett schlafen?",
-    "Ist Schlafen im Elternbett mit Baby sicher?"
+    "Ist Schlafen im Elternbett mit Baby sicher?",
+    "Wie mache ich dem Kind das eigene Bett schmackhaft?"
    ],
    "alter": [
     "3-6",
@@ -5574,7 +6018,7 @@ window.WISSEN = {
     "Stellt euch schlafend und reagiert nicht auf Geräusche, damit das Kind damit keinen Erfolg hat.",
     "Bietet dem Kind zwei Optionen: ruhig im Bett bleiben oder ruhig aufstehen.",
     "Fällt euer Kind nach einem Urlaub zurück, macht einfach konsequent weiter.",
-    "Probiert verschiedene Schlafarrangements aus und sprecht mit dem Kind darüber, was für alle passt.",
+    "Probiert verschiedene Schlafarrangements aus und sprecht mit dem Kind darüber, was für alle passt, zum Beispiel ein Bodenbett, aus dem das Kind selbst aussteigen kann, oder Einschlafen im großen Bett und nach etwa einer halben Stunde ins eigene Bett tragen (Mischlösung einer der Hosts).",
     "Betont im Alltag das Gemeinsame, zum Beispiel: Wir sind alle zusammen, keiner ist allein.",
     "Beim Baby im ersten Lebensjahr betonen Gästinnen die Regeln für sicheren Schlaf: Rückenlage, keine Kissen, keine schweren Decken, kein Wasserbett, Rausfallschutz, rauchfreie Umgebung. Frühgeborene oder vorerkrankte Babys sollen laut der Gästin besser im Beistellbett schlafen. Bei Unsicherheit fragt eine Ärztin oder einen Arzt.",
     "Wenn alle gut schlafen, müsst ihr nichts ändern; wenn nicht, passt die Schlafsituation ohne schlechtes Gewissen an. Auch ältere Kinder dürfen vorübergehend zurückkommen, ohne dass es heißt, na siehste.",
@@ -5593,6 +6037,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts Danielle Graf und Katja Seide sehen Kinder im Elternbett entspannt: Es sei normal und verbreitet, und wenn es für alle passt, müsse man nichts reparieren. Im Gespräch mit Nicola Schmidt als Gast beschreiben sie ein Wanderschlafarrangement, bei dem Kinder eigene Betten haben, aber jederzeit zu den Eltern kommen dürfen, auch noch mit sieben oder acht Jahren; die Gesellschaft habe hier ein anderes Bild. Das deckt sich mit Kathy Webers Haltung, dass es keine feste Regel gibt, und widerspricht dem Training der mutti-Hosts zum leisen Morgenverhalten nicht direkt, setzt aber einen anderen Schwerpunkt: Es geht um das Bindungsbedürfnis, nicht um Verhaltensregeln. Zur Sicherheit beim Baby äußern sich Gästinnen (laut eigener Aussage unter Verweis auf Studien): Im ersten Jahr sei das Elternzimmer empfohlen, ein Familienbett sei unter sicheren Bedingungen nicht riskanter, die Aussagen seien aber nicht einheitlich. Katja Seide findet auch das Geschwisterbett gut machbar, Danielle Graf traut es sich nach eigener Aussage nicht zu."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht ebenfalls keine allgemeine Altersangabe, ab der Kinder im eigenen Bett schlafen sollten; jede Familie müsse ausloten, was für Eltern und Kind funktioniert, und sie lehnt Schwarz-Weiß ab. Alleinsein habe für das Kind keinen Vorteil, denn es wisse instinktiv, dass es klein und auf Große in der Nähe angewiesen ist, das sei biologisch und nicht böse gemeint. Familienbett kann für viele schön sein und nachts sogar entlasten, wer es nicht aushält, muss es nicht tun. Für den Wechsel ins eigene Bett brauche man eine feste innere Haltung, weil es eine Gewohnheitsänderung mit Widerstand ist; wer es nicht durchzieht, sei auch völlig in Ordnung. Jana Altmann kritisiert Reels, die ohne Altersangabe verlangen, dass Kinder im eigenen Bett schlafen. Das liegt nah bei den Hosts von Wunschkind und weniger bei der Frage nach leisem Verhalten am Morgen; Fragen der Schlafsicherheit bei Babys werden an diesen Stellen nicht vertieft."
     }
    ],
    "quellen": [
@@ -5629,14 +6077,6 @@ window.WISSEN = {
      "thema": "Wie die Familie nachts verteilt schläft"
     },
     {
-     "podcast": "gfk",
-     "nr": 6,
-     "titel": "005: S-wie schlaflose Nächte: eine Elternberatung",
-     "datum": "2019-03-31",
-     "minute": "1:29:42",
-     "thema": "Mögliche Arrangements"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 13,
      "titel": "Wie Kinder schlafen - Familienbett, Einschlafbegleitung und Durchschlafen",
@@ -5659,6 +6099,14 @@ window.WISSEN = {
      "datum": "2025-01-07",
      "minute": "17:48",
      "thema": "Familienbett, plötzlicher Kindstod und Studien"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 26,
+     "titel": "#26 Kinderschlaf",
+     "datum": "2025-03-22",
+     "minute": "32:46",
+     "thema": "Familienbett, Altersangaben, eigenes Bett schmackhaft machen"
     }
    ],
    "verwandt": [
@@ -5820,7 +6268,12 @@ window.WISSEN = {
     "Bindungsperfektionismus",
     "Mom Guilt",
     "schlechtes Gewissen",
-    "Perfektionismus beim Kind"
+    "Perfektionismus beim Kind",
+    "Schuldgefühle als Mutter",
+    "Rabenmutter-Gefühl",
+    "Selbstvorwürfe",
+    "Wabi Sabi",
+    "Kindergeburtstag Perfektionismus"
    ],
    "fragen": [
     "Muss ich als Mutter oder Vater perfekt sein?",
@@ -5830,7 +6283,9 @@ window.WISSEN = {
     "Was ist schlimmer, Fernsehen oder gestresste Eltern?",
     "Wie entschuldige ich mich bei meinem Kind?",
     "Was tun, wenn mein Kind Perfektionist ist?",
-    "Wie werde ich das schlechte Gewissen los?"
+    "Wie werde ich das schlechte Gewissen los?",
+    "Ich habe ständig Schuldgefühle als Mama, was hilft?",
+    "Habe ich meinem Kind geschadet, weil ich laut wurde?"
    ],
    "alter": [
     "0-1",
@@ -5842,16 +6297,16 @@ window.WISSEN = {
     "eltern",
     "gefuehle"
    ],
-   "kurz": "Eltern müssen nicht perfekt sein, Fehler gehören dazu. Die Hosts von mutti sagen, problematisch werde es erst, wenn man Fehler nicht sehen will; Nicola Schmidt rät zu einem liebevollen Alltag und zum Blick auf die Ängste hinter dem Perfektionsdrang. Kathy Weber (gfk) schlägt vor, statt sich zu entschuldigen die eigene Handlung zu bedauern und das unerfüllte Bedürfnis dahinter anzuschauen, ohne sich zu verurteilen.",
+   "kurz": "Eltern müssen nicht perfekt sein, Fehler gehören dazu. Die Hosts von mutti sagen, problematisch werde es erst, wenn man Fehler nicht sehen will; Nicola Schmidt rät zu einem liebevollen Alltag und zum Blick auf die Ängste hinter dem Perfektionsdrang. Kathy Weber (gfk) schlägt vor, statt sich zu entschuldigen die eigene Handlung zu bedauern und das unerfüllte Bedürfnis dahinter anzuschauen, ohne sich zu verurteilen. Die Kinderpsychologin Claudia Schwarzlmüller (kinderdolmetscher) versteht Schuldgefühle als Kompass, hält überhöhte Ideale für das eigentliche Problem und sagt, dass perfekte Eltern für Kinder sogar das Schlimmste wären.",
    "tipps": [
     "Erinnert euch daran, dass ein liebevoller Alltag reicht und er nicht perfekt sein muss.",
-    "Versteht Erziehungstipps als Buffet: Nehmt, was zu euch passt, probiert aus und lasst weg, was nicht passt.",
+    "Versteht Erziehungstipps als Buffet: Nehmt, was zu euch passt, probiert aus und lasst weg, was nicht passt. Entfolgt Accounts, die euch unter Druck setzen, und denkt daran: Ein Kind kennt eure Ideale nicht.",
     "Ändert nur das, was euch in eurer Familie wirklich stört, denn ihr seid nicht schlechtere Eltern, wenn ihr etwas anders macht.",
     "Wägt ab, was mehr schadet, zum Beispiel 20 Minuten Fernsehen oder völlig überlastete Eltern, die nicht mehr liebevoll reagieren können.",
     "Schaut ehrlich hin, was nicht funktioniert, statt es mit Temperament oder Phase wegzuerklären.",
-    "Fragt euch, was euch antreibt und welche Angst dahintersteckt, und prüft ehrlich, ob das Befürchtete wirklich passiert; oft geht es den Kindern gut, auch wenn ihr mal laut seid.",
+    "Fragt euch, was euch antreibt und welche Angst dahintersteckt, und prüft ehrlich, ob das Befürchtete wirklich passiert; oft geht es den Kindern gut, auch wenn ihr mal laut seid. Schuldgefühle sind laut Claudia Schwarzlmüller zunächst ein Kompass und erst dann ein Problem, wenn sie euch nachts wachhalten.",
     "Entschuldigt euch bei eurem Kind mit dem Gedanken, dass das Verhalten nicht in Ordnung war, ihr selbst aber kein schlechter Mensch seid, und ändert, was euch dazu gebracht hat. Kathy Weber (gfk) empfiehlt statt der Entschuldigung ein Bedauern: Ihr sagt, was ihr getan habt und welches Bedürfnis dabei offen blieb, und betont, dass das Kind nicht schuld ist.",
-    "Ruft nach einem schlechten Tag einen lieben Menschen an, tauscht euch mit anderen Eltern aus und erinnert euch, dass morgen ein neuer Tag kommt und Bindung sich neu aufbauen lässt; das Gefühl, nicht allein zu sein, entlastet enorm.",
+    "Ruft nach einem schlechten Tag einen lieben Menschen an, tauscht euch mit anderen Eltern aus und erinnert euch, dass morgen ein neuer Tag kommt und Bindung sich neu aufbauen lässt; das Gefühl, nicht allein zu sein, entlastet enorm. Hilfreich sind laut den Hosts der Satz „Es wird Gründe gegeben haben“ und ein Blick am Abend darauf, was ihr heute geschafft habt, statt auf den Berg des Unerledigten.",
     "Fragt euch bei jedem To-do, ob es ein Muss oder nur ein Anspruch ist, und lockert in einer einzelnen belastenden Situation etwas; macht das Loslassen aber nicht zum nächsten To-do."
    ],
    "sichtweisen": [
@@ -5870,6 +6325,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide kommen in vielen Folgen auf Perfektionismus zurück, oft aus eigener Erfahrung: Katja Seide erzählt, dass sie sich auch deshalb alles richtig machen wollte, weil das Kind lange gewünscht war. Mehrere Gästinnen und Gäste sehen den Druck weniger als persönliches Versagen, sondern als Folge von Social-Media-Bildern, gesellschaftlichen Ansprüchen, Kontrollbedürfnis und alten Mustern aus der eigenen Kindheit. Sie betonen übereinstimmend mit mutti und artgerecht, dass gut genug reicht und sich Brüche reparieren lassen. Neu gegenüber den anderen Podcasts ist der Blick auf den Perfektionismus bedürfnisorientierter Eltern: Mehrere Gäste warnen davor, Bindungsorientierung zum Hochleistungsprojekt zu machen, und raten, Loslassen nicht zum nächsten To-do zu machen. Auch Kinder können Perfektionisten werden, und beim Umgang damit sind Hosts und Gästin nicht ganz einig: Katja Seide würde Fehler eher aktiv üben, die Gästin hält das für zu weit weg von dem, was solche Kinder aushalten."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann gehen das Thema vor allem über Schuldgefühle an. Schuld sei ursprünglich ein sozialer Kompass, der auf eine Abweichung vom eigenen Anspruch hinweist; problematisch werde es, wenn man nachts nicht schlafen kann, weil das Ideal überhöht ist. Laut Claudia sind perfekte Eltern für ein Kind sogar das Schlimmste, denn Kinder wollen einen echten Menschen, und ein einzelner lauter Moment schadet nicht nachhaltig. Angstmachende Social-Media-Sätze, die ein Kind angeblich traumatisieren, sehen die Hosts als Geschäftsmodell, nicht als Realität. Das deckt sich mit mutti und artgerecht (gut genug, Fehler gehören dazu) und mit der Kritik am Perfektionsdruck bei wunschkind. Anders als Kathy Weber (gfk) bejaht Claudia das Entschuldigen ausdrücklich als wertvoll, weil Kinder so lernen, dass Menschen Fehler machen und es weitergeht, nimmt aber den Schuldgedanken als etwas, das man auch weglassen kann. Als Alltagshilfen nennen die Hosts den Satz „Es wird Gründe gegeben haben“, den Abendblick auf das Geschaffte und Gelassenheit bei Festen, etwa einem schlichten Kindergeburtstag."
     }
    ],
    "quellen": [
@@ -5880,14 +6339,6 @@ window.WISSEN = {
      "datum": "2025-09-17",
      "minute": "07:56",
      "thema": "Fehler sind okay, nicht alles kommt aus der Kindheit"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 37,
-     "titel": "Welche Fehler machen wir?",
-     "datum": "2026-03-10",
-     "minute": "36:42",
-     "thema": "Aufopferungsvolle Fehler eingestehen"
     },
     {
      "podcast": "artgerecht",
@@ -5915,14 +6366,6 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 113,
-     "titel": "Wie wir mit Schuldgefühlen und schlechtem Gewissen umgehen",
-     "datum": "2023-05-16",
-     "minute": "03:43",
-     "thema": "Wie Schuldgefühle entstehen und wozu sie dienen"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 153,
      "titel": "Bindung ohne Burnout - mit Nora Imlau",
      "datum": "2024-10-15",
@@ -5936,6 +6379,22 @@ window.WISSEN = {
      "datum": "2025-11-11",
      "minute": "01:19",
      "thema": "Perfektionismus bei Kindern vs. Ehrgeiz"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 58,
+     "titel": "#57 Schuldgefühle als Eltern: Wie du die Balance zwischen Anspruch und Alltag schaffst",
+     "datum": "2026-04-18",
+     "minute": "02:57",
+     "thema": "Schuldgefühl als Kompass und überhöhte Ideale"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 2,
+     "titel": "#2 Kleine Kinder - große Gefühle",
+     "datum": "2024-05-04",
+     "minute": "36:35",
+     "thema": "Keine Wenn-Dann-Bedingungen, Überlastung als Zeichen"
     }
    ],
    "verwandt": [
@@ -6206,7 +6665,8 @@ window.WISSEN = {
     "Sarkasmus",
     "Etiketten",
     "innere Stimme",
-    "Wenn-dann-Sätze"
+    "Wenn-dann-Sätze",
+    "Worthülsen"
    ],
    "fragen": [
     "Wie spreche ich mit meinem Kind, damit es mitmacht?",
@@ -6214,7 +6674,8 @@ window.WISSEN = {
     "Wie formuliere ich Aufforderungen ohne „bitte“ und „müssen“?",
     "Was sage ich statt „immer“ und „nie“?",
     "Wie sage ich Nein, ohne die Gefühle meines Kindes abzutun?",
-    "Welche Sätze schaden dem Selbstbild meines Kindes?"
+    "Welche Sätze schaden dem Selbstbild meines Kindes?",
+    "Was, wenn mir „Ich sehe dich“ komisch vorkommt?"
    ],
    "alter": [
     "1-3",
@@ -6245,6 +6706,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In wunschkind geht es weniger um einzelne Wörter als um die Wirkung von Sprache auf das Selbstbild: Mehrere Gästinnen erklären, dass Kinder die Sätze ihrer Eltern übernehmen und sie zur inneren Stimme wird, vor allem bei oft wiederholten Etiketten, abgewerteten Gefühlen („Stell dich nicht so an“) und Wenn-dann-Drohungen. Das deckt sich mit gfk im Rat, zu beschreiben statt zu bewerten, in Ich-Botschaften zu sprechen und „immer“ und „du bist“ wegzulassen. Neu sind Hinweise zur Entwicklung: Eine Gästin sagt, Sarkasmus, Subtext und Verneinungen verstehen kleine Kinder schlecht, und Aufträge sollten klein und positiv formuliert sein. Gästinnen betonen Präsenz statt Perfektion, und Danielle Graf gibt zu, selbst in Muster zu verfallen. Katja Seide merkt als Lehrerin an, dass es im Schulalltag eine Lücke zwischen Theorie und Praxis gibt, was die Gästin als Kritik am System sieht."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann halten Listen mit Sätzen aus sozialen Medien für verunsichernd. Entscheidend sei die Haltung dahinter: Ein Satz wie „Ich sehe dich“ wirke nur, wenn er aus echter Verbindung kommt, sonst werde er zur Worthülse, und Kinder merken, ob man präsent ist. Das ergänzt Kathy Weber, die zum Austausch einzelner Wörter einlädt, aber ebenfalls betont, dass es Einladungen sind. Ihr Rat: Sagt, was zu euch passt; Jana Altmann benutzt „Ich sehe dich“ selbst nicht."
     }
    ],
    "quellen": [
@@ -6298,19 +6763,19 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 107,
-     "titel": "Liebevolle Kommunikation – miteinander sprechen, miteinander wachsen.",
-     "datum": "2023-02-21",
-     "minute": "25:32",
-     "thema": "Raum heller oder dunkler?"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 133,
      "titel": "Kinderleicht mit Kindern ins Gespräch kommen",
      "datum": "2024-02-20",
      "minute": "15:25",
      "thema": "Was Kinder sehr spät verstehen: Sarkasmus, Subtext, Verneinungen"
+    },
+    {
+     "nr": 34,
+     "titel": "#33 Wie geht bindungs- und bedürfnisorientiert?",
+     "datum": "2025-05-31",
+     "minute": "34:15",
+     "thema": "Sätze aus Social Media vs. Haltung",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -6319,7 +6784,7 @@ window.WISSEN = {
     "gfk-grundannahmen",
     "grenzen-setzen",
     "erwartungen-zuschreibungen",
-    "kommunikation-mit-kindern"
+    "kommunikation-lieb-sein"
    ],
    "medizinisch": false,
    "einleitung": "Manchmal reicht ein einzelnes Wort, und aus einer Bitte wird ein Machtkampf. Kathy Weber lädt Eltern ein, einige Wörter bewusst zu ersetzen, zum Beispiel „aber“, „man“, „müssen“, „immer“ und „nie“. Hier steht, wie du stattdessen deine Bedürfnisse benennst und konkret beschreibst, was du beobachtest. Es sind Einladungen und keine Regeln."
@@ -6335,12 +6800,16 @@ window.WISSEN = {
     "zu viel Programm",
     "Kind will nichts unternehmen",
     "Babykurse",
-    "Langeweile aushalten"
+    "Langeweile aushalten",
+    "Hobby wechseln",
+    "zu viele Verabredungen",
+    "Förderwahn"
    ],
    "fragen": [
     "Mein Kind will am Wochenende nichts unternehmen, was tun?",
     "Wie viel Programm ist für Kinder zu viel?",
-    "Warum ist mein Kind nach der Schulwoche so unleidig?"
+    "Warum ist mein Kind nach der Schulwoche so unleidig?",
+    "Braucht mein Kind Hobbys und Kurse?"
    ],
    "alter": [
     "3-6",
@@ -6358,7 +6827,9 @@ window.WISSEN = {
     "Gebt nach, wenn euer Kind keine Lust auf Zoo oder Besuch hat, und bleibt zu Hause, etwa mit Kakao im Bett, Vorlesen, Kitzeln, Aus-dem-Fenster-Schauen oder Seifenblasen.",
     "Seht das Hören auf eure Kinder als Selbstfürsorge, weil es auch euch Überlastung erspart.",
     "Lasst Kinder auch mal im Schlafanzug den ganzen Tag frei spielen; freie Zeit hilft laut der Gästin der Konzentration und der inneren Motivation.",
-    "Wählt Angebote, die euch guttun, und lasst euch nicht in alles hineindrängen; im Urlaub reicht, was der Familie gefällt, etwa Karten spielen oder spazieren."
+    "Wählt Angebote, die euch guttun, und lasst euch nicht in alles hineindrängen; im Urlaub reicht, was der Familie gefällt, etwa Karten spielen oder spazieren.",
+    "Fragt euch bei Verabredungen und Hobbys ehrlich, wessen Bedürfnis dahintersteckt: das des Kindes oder euer Wunsch nach Image und Förderung.",
+    "Leiht Ausrüstung für ein neues Hobby zunächst aus und schaut, ob das Kind nach Wochen oder Monaten noch Lust hat; Wechseln ist am Schulanfang in Ordnung."
    ],
    "sichtweisen": [
     {
@@ -6368,6 +6839,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Mit einer Gästin (Dr. Bianca Kellner-Zotz) sprechen Danielle Graf und Katja Seide über volle Familienkalender. Sie nennt eine Befragung, nach der Menschen 2020 im Schnitt etwa zehn regelmäßige Freizeitaktivitäten hatten. Baby- und Kleinkindkurse seien eher für die Mutter da als fürs Kind; Struktur, Tagesrhythmus und Austausch mit anderen Eltern könnten aber gut tun, problematisch werde es erst bei Stress. Wie bei Nicola Schmidt gilt: Es kommt darauf an, was der Familie guttut. Zusätzlich betont die Gästin, dass Kinder mit viel freier Zeit sich aus ihrer Beobachtung besser konzentrieren und Begeisterung von innen entwickeln. Danielle Graf und Katja Seide erzählen, dass sie selbst viele Kurse gemacht haben und bei Wochenendabenteuern anderer ein schlechtes Gewissen bekommen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sehen den Druck, Kindern ständig Ausflüge, Hobbys und Verabredungen zu bieten, kritisch; er kommt laut Schwarzlmüller aus Wettbewerb und Social Media, und Kinder brauchen tatsächlich eher weniger. Wie Nicola Schmidt (artgerecht) und die Gästin bei wunschkind nennt sie freie Zeit zu Hause als wertvoll und rät, auf Signale wie häufige Wutanfälle zu achten. Sie ergänzt eine Selbstprüfung der Eltern: Wessen Bedürfnis steht hinter dem Programm, etwa Image oder Statussymbol Beliebtheit? Bei Hobbys differenziert sie: Zum Schulstart ist Ausprobieren und Wechseln legitim, Ausrüstung kann man leihen, und man sollte fragen, ob der Stress den Nutzen aufwiegt. Jana Altmann erzählt, dass sie selbst zum Vollpacken des Wochenendes neigt und sich nun öfter für weniger entscheidet."
     }
    ],
    "quellen": [
@@ -6410,6 +6885,30 @@ window.WISSEN = {
      "datum": "2022-10-04",
      "minute": "26:30",
      "thema": "Wochenenden ohne Programm und das schlechte Gewissen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 46,
+     "titel": "#45 Warum Langeweile für dein Kind wichtig ist – und wie Kinder davon profitieren",
+     "datum": "2025-10-18",
+     "minute": "16:30",
+     "thema": "Druck, dem Kind etwas bieten zu müssen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 38,
+     "titel": "#37 Wie Kinder Freundschaften schließen",
+     "datum": "2025-07-12",
+     "minute": "37:01",
+     "thema": "Braucht das Kind feste Verabredungen und Kurse?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 8,
+     "titel": "#8 Einschulung & Hobbies",
+     "datum": "2024-07-27",
+     "minute": "45:17",
+     "thema": "Druck rund um Hobbys und Förderung"
     }
    ],
    "verwandt": [
@@ -6417,7 +6916,8 @@ window.WISSEN = {
     "familien-rituale",
     "exklusivzeit",
     "erschoepfte-eltern",
-    "kind-wechselt-meinung-hobbys"
+    "kind-wechselt-meinung-hobbys",
+    "langeweile"
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind will am Wochenende nichts unternehmen, und du hast doch Ausflug, Geburtstag und Verabredung geplant. Was in den Kalender passt, ist noch lange nicht machbar, sagt Nicola Schmidt. Hier geht es darum, warum Sträuben und Bockigkeit oft ein Zeichen für „zu viel“ sind und wie ein ruhiger Tag zu Hause allen guttut."
@@ -6517,18 +7017,25 @@ window.WISSEN = {
     "Clique",
     "schlechter Umgang",
     "introvertiertes Kind",
-    "Liebeskummer Teenager"
+    "Liebeskummer Teenager",
+    "Kinderfreundschaft",
+    "bester Freund",
+    "nicht mehr mein Freund",
+    "Zusammenspielen"
    ],
    "fragen": [
     "Mein Kind sagt, es hat keine Freunde, was kann ich tun?",
     "Wie helfe ich einem schüchternen Kind, Freunde zu finden?",
     "Ein anderes Kind kommandiert mein Kind herum, was tun?",
     "Darf ich Freundschaften verbieten?",
-    "Was tun, wenn mir die Freunde meines Teenagers nicht gefallen?"
+    "Was tun, wenn mir die Freunde meines Teenagers nicht gefallen?",
+    "Ab wann können Kinder richtige Freundschaften schließen?",
+    "Kind sagt, du bist nicht mehr mein Freund, was tun?"
    ],
    "alter": [
     "3-6",
-    "6-10"
+    "6-10",
+    "1-3"
    ],
    "bereiche": [
     "gefuehle",
@@ -6551,6 +7058,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Ein Psychologe als Gast sagt, manche Menschen täten sich mit Beziehungen schwer, und introvertierte Kinder bräuchten oft Hilfe beim ersten Kontakt; danach werde es leichter. Eine andere Gästin rät bei einer Freundschaft, in der das eigene Kind kommandiert wird, zu Einsicht statt Verbot: Das Kind erzählt, wie es ihm geht, und die Eltern fördern andere Kontakte. Im Kindergartenalter lasse sich die Verabredung einfach nicht mehr anbieten, bei Schulkindern und Teenagern habe man weniger Zugriff. Für Jugendliche raten zwei Gästinnen zu Offenheit, Einladungen und Nachfragen statt Abwertung, sonst traue sich das Kind später nicht mehr, ehrlich zu sein. Danielle Graf beschreibt das Hilflosigkeitsgefühl der Eltern als schwer auszuhalten, eine Hostin nennt schlechten Umgang als eine ihrer größten Ängste. Die Teenager-Tipps sind hier ergänzend gemeint."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller ordnet Freundschaften entwicklungspsychologisch ein: Kinder spielen erst allein, dann nebeneinander und erst um etwa drei Jahre gemeinsam, bis anderthalb muss ein Kind noch nicht mit anderen spielen. Freundschaft braucht laut ihr Empathie, eigene Wünsche ausdrücken, Zuhören und etwas Konfliktlösung, und das übe sich über Jahre. Sie rät, dem Kind beim Lesen von Gesichtern und Gefühlen zu helfen, statt Loyalität zu erklären. Beim Satz „dann bist du nicht mehr mein Freund“ rät sie zu Gelassenheit und dazu, sich nicht einzumischen, weil sich Kinder meist nach Minuten vertragen. Anders als die Gäste im Wunschkind-Podcast beschreibt sie vor allem die normale Entwicklung und weniger den Umgang mit Kindern ohne Freunde oder mit schwierigen Freundschaften. Altersgemischte Freundschaften sieht sie als Gewinn, und Kinder, die sich anfangs nicht vertragen, solle man nicht vorschnell trennen."
     }
    ],
    "quellen": [
@@ -6585,6 +7096,30 @@ window.WISSEN = {
      "datum": "2026-09-08",
      "minute": "37:25",
      "thema": "Ernst nehmen, interessiert bleiben"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 38,
+     "titel": "#37 Wie Kinder Freundschaften schließen",
+     "datum": "2025-07-12",
+     "minute": "01:25",
+     "thema": "Spielphasen und ab wann echte Freundschaften"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 38,
+     "titel": "#37 Wie Kinder Freundschaften schließen",
+     "datum": "2025-07-12",
+     "minute": "08:42",
+     "thema": "Freundschaft im Kleinkind- und Vorschulalter"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 15,
+     "titel": "#15 Wie geht ein Leben ohne Strafen?",
+     "datum": "2024-11-02",
+     "minute": "31:22",
+     "thema": "Drohungen unter Kindern: nicht mehr mein Freund"
     }
    ],
    "verwandt": [
@@ -6593,7 +7128,7 @@ window.WISSEN = {
     "mobbing",
     "ausschliessen-mitspielen",
     "pubertaet-teenager",
-    "social-media-kinder"
+    "streit-unter-kindern"
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind erzählt traurig, dass es keine Freunde hat, oder du siehst, wie es am Rand steht. Besonders introvertierte Kinder brauchen oft etwas Anschub, sagen die Gäste. Hier geht es darum, wie du deine eigene Sorge bremst, dein Kind erzählen lässt und gezielt andere Kontakte förderst, statt zu verbieten oder zu kritisieren."
@@ -6615,7 +7150,9 @@ window.WISSEN = {
     "Frust begleiten",
     "Scheitern aushalten",
     "kurz abwarten",
-    "Weinen beobachten"
+    "Weinen beobachten",
+    "schlechter Verlierer",
+    "wütend beim Verlieren"
    ],
    "fragen": [
     "Mein Kind rastet aus, wenn ich nicht sofort komme, was tun?",
@@ -6623,7 +7160,9 @@ window.WISSEN = {
     "Wie lernt mein Kind, Langeweile auszuhalten?",
     "Was ist der Unterschied zwischen Wut und Frust?",
     "Wie lerne ich selbst, Frust besser auszuhalten?",
-    "Mein Kind rastet beim nächsten Nein aus, woran liegt das?"
+    "Mein Kind rastet beim nächsten Nein aus, woran liegt das?",
+    "Mein Vierjähriger wird wütend, wenn er verliert, ist das normal?",
+    "Darf ich beim Turmbauen eingreifen?"
    ],
    "alter": [
     "1-3",
@@ -6638,12 +7177,12 @@ window.WISSEN = {
    "kurz": "Frustrationstoleranz heißt, mit Enttäuschung, Warten und Langeweile zurechtzukommen. Sie ist großteils erlernt: Kinder üben sie in kleinen Alltagszumutungen, die Eltern aushalten und liebevoll begleiten. Wer dem Kind jede Frustration abnimmt, macht es ihm später schwerer.",
    "tipps": [
     "Entscheidet als Eltern klar, lasst das Weinen danach zu, ohne die Entscheidung zurückzunehmen, und wendet euch dem Kind liebevoll zu, sobald es sich beruhigt hat.",
-    "Haltet im ersten Moment kurz inne und beobachtet, was passiert; laut den mutti-Hosts beruhigen sich Kinder oft innerhalb von etwa 20 bis 30 Sekunden. Macht kleine Dinge erst zu Ende, sagt dem Kind, dass es kurz warten kann, und sprecht auch mit Babys aus dem Raum.",
+    "Haltet im ersten Moment kurz inne und beobachtet; laut den mutti-Hosts beruhigen sich Kinder oft innerhalb von etwa 20 bis 30 Sekunden. Macht kleine Dinge erst zu Ende und begleitet das Warten mit Worten („Ich sehe, du hast Hunger, gleich gibt es etwas zu essen“), ruhig statt hektisch; auch Babys hören euch aus dem Raum.",
+    "Lasst das Kind im Alltag selbst ausprobieren, auch wenn ihr seht, dass der Turm umfällt; Korrigieren und schnell selbst machen bremst eher und erzeugt mehr Frust.",
     "Bespaßt euer Kind im Alltag nicht bei jeder Langeweile, mutet ihm Wartezeiten zu, etwa bei Familienfeiern oder im Restaurant, und gebt nach einem schlechten Mal nicht auf.",
-    "Übt Regeln und Verlieren mit Brett- und Kartenspielen und lasst das Kind nicht grundsätzlich gewinnen.",
+    "Übt Regeln und Verlieren mit Brett-, Karten- und Würfelspielen, lasst das Kind nicht grundsätzlich gewinnen und gebt ihm trotzdem eine faire Chance; bei einem Wutausbruch beendet das Spiel für heute und probiert es morgen wieder.",
     "Bringt bei Frustausbrüchen in Sicherheit, was kaputtgehen könnte, und kommentiert den Frust nicht groß. Oft findet das Kind dann selbst eine Lösung.",
     "Lernt mit dem Kind, schnell wieder runterzukommen, etwa mit Atemstrategien, statt das Gefühl zu unterdrücken.",
-    "Begleitet das Warten mit Worten, die zeigen, dass ihr das Kind hört („Ich höre dich, gleich gibt es etwas zu essen“), und bleibt dabei ruhig statt hektisch.",
     "Sagt dem Kind möglichst oft Ja oder ermöglicht Dinge, damit ein einzelnes Nein ausgehalten werden kann, und erklärt, dass es diesmal eine Ausnahme ist.",
     "Schickt das Kind mit seinem Frust nicht allein aufs Zimmer, sondern bleibt in Begleitung, und fragt nach einem Scheitern gemeinsam, was man anders machen könnte."
    ],
@@ -6659,6 +7198,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen mit Gästen vor allem über Begleiten statt Vermeiden und teilen damit die Haltung von Mutti und Kathy Weber, dass Frust zugemutet werden darf. Mehrere Gäste betonen dabei, dass Frust aushalten ausdrücklich nicht Alleinlassen heißt, und sehen ständiges Abwenden von Frust kritisch: Ein Gast beschreibt, dass Kinder umso mehr ausrasten, je mehr Eltern Frust vermeiden wollen. Abweichend sieht André Stern die Ursache selten in zu wenig Training, sondern in einem Übergewicht an Neins, einem Ozean des Nein, in dem schon das nächste Nein den Ausbruch auslöst. Er rät deshalb zu viel Zufriedenheit und vielen Jas statt früher Konfrontation mit Frust. Eine Gästin empfiehlt bei Kindern mit ADHS, die oft schlecht verlieren können, Vorbilder zu nutzen, wie diese mit Misserfolg umgehen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Frustrationstoleranz entwickle sich über mehrere Jahre und brauche sehr viel Übung. Frust fernzuhalten sei weder pauschal gut noch schlecht, schön wäre aber, wenn das Kind ihn in Ruhe ausprobieren kann; Alltagsmomente wie ein unpassender Schuh sind dafür Übungsfeld. Ihr Leitsatz: Das Kind lernt mehr, wenn Eltern weniger machen. Sie nimmt Eltern dabei ernst, weil eigene Gefühle wie Stress und Ungeduld das Aushalten schwer machen, und vermeidet moralischen Druck, was milder klingt als die Kritik der mutti-Hosts an übermäßig sofort springenden Eltern. Beim Warten lehrt sie, dass kleine Kinder Bedürfnisse zuerst schnell erfüllt bekommen müssen und erst ab etwa zwei Jahren langsam über Jahre aufschieben lernen, was Kathy Webers Altersunterscheidung entspricht. Beim Verlieren hält sie Wut für normal, weil es sich mit vier bis sechs wie ein Angriff auf den Selbstwert anfühle."
     }
    ],
    "quellen": [
@@ -6677,14 +7220,6 @@ window.WISSEN = {
      "datum": "2026-11-04",
      "minute": "07:35",
      "thema": "Schadet eine Minute Warten dem Baby?"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 68,
-     "titel": "Dein Kind im eigenen Bett? - So klappt es",
-     "datum": "2026-11-25",
-     "minute": "14:06",
-     "thema": "Das Missverständnis: jedes Weinen ohne Aktion sei Schreienlassen"
     },
     {
      "podcast": "gfk",
@@ -6719,12 +7254,20 @@ window.WISSEN = {
      "thema": "Frust aushalten lassen oder unterstützen? Das Keks-Beispiel"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 254,
-     "titel": "Selbstsicher durchs Leben - was Kinder wirklich brauchen",
-     "datum": "2026-09-22",
-     "minute": "14:19",
-     "thema": "Frust und Scheitern gehören dazu"
+     "nr": 2,
+     "titel": "#2 Kleine Kinder - große Gefühle",
+     "datum": "2024-05-04",
+     "minute": "10:38",
+     "thema": "Soll man Frust fernhalten? Frustrationstoleranz braucht Jahre",
+     "podcast": "kinderdolmetscher"
+    },
+    {
+     "nr": 55,
+     "titel": "#54 Warum Kinder sich vergleichen – und was hinter Wettbewerben steckt",
+     "datum": "2026-03-07",
+     "minute": "28:16",
+     "thema": "Wut beim Verlieren, Spiele wählen",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -6857,7 +7400,10 @@ window.WISSEN = {
     "Doula",
     "Geburt verarbeiten",
     "Geburtstrauma",
-    "1-zu-1-Betreuung"
+    "1-zu-1-Betreuung",
+    "zweite Geburt",
+    "Kaiserschnitt danach vaginal",
+    "Geburt aufarbeiten"
    ],
    "fragen": [
     "Wie bereite ich mich auf die Geburt vor?",
@@ -6865,7 +7411,9 @@ window.WISSEN = {
     "Wie finde ich den richtigen Kreißsaal?",
     "Was kann der Partner unter der Geburt tun?",
     "Was hilft gegen Wehenschmerzen ohne PDA?",
-    "Wie verarbeite ich eine schwere Geburt?"
+    "Wie verarbeite ich eine schwere Geburt?",
+    "Kann ich unter der Geburt noch klar entscheiden?",
+    "Wie verarbeite ich eine schwierige erste Geburt?"
    ],
    "alter": [
     "0-1"
@@ -6879,12 +7427,12 @@ window.WISSEN = {
     "Wählt den Geburtsort bewusst aus, schaut ihn euch vorher an und nehmt negative Bewertungen ernst. Ein hebammengeleiteter Kreißsaal mit Voranmeldung und Aufnahmegespräch kann sich auf Wünsche und Ängste einstellen.",
     "Sagt im Aufnahmegespräch, was ihr braucht, etwa eine besonders feinfühlige Hebamme, und bedenkt die Entfernung zur Klinik, weil Autofahren mit Wehen unangenehm ist.",
     "Wisst, dass ihr eine andere Hebamme verlangen dürft und nichts mitmachen müsst, womit ihr euch nicht wohlfühlt.",
-    "Begleitperson: Informiert euch vorher über die Rechte der Gebärenden und steht ruhig und klar für sie ein, etwa bei abwertenden Kommentaren.",
+    "Begleitperson: Informiert euch vorher über die Rechte der Gebärenden und steht ruhig und klar für sie ein, etwa bei abwertenden Kommentaren. Besprecht den Geburtsmodus schon vorher, damit unter Wehen wenig zu entscheiden ist; die Begleitperson kann laut einer Expertin um ein paar Minuten bitten, um Zeit zu verschaffen.",
     "Lasst euch Aufklärungsbögen, etwa für eine PDA, vorher geben und lest sie in Ruhe zu Hause.",
     "Probiert unter den Wehen aus, mit offenem Mund zu tönen, zum Beispiel ein tiefes U; viele erleben, dass das Druck löst, ablenkt und den Kiefer lockert.",
     "Begleitperson: Lernt den Wehenrhythmus kennen, kündigt die nächste Wehe an und bietet eine Hand zum Festhalten an. Packt auch Essen und Trinken für euch ein.",
     "Bei Kreislaufschwäche haben ein paar Schlucke Cola und kalte Waschlappen geholfen; klärt solche Dinge am besten mit eurer Hebamme.",
-    "Lasst euch nach einer problematischen Geburt das Geburtsprotokoll aushändigen und notiert Auffälligkeiten."
+    "Lasst euch nach einer problematischen Geburt das Geburtsprotokoll aushändigen und notiert Auffälligkeiten. Sprecht nach einer schwierigen Geburt früh darüber, auch mit Ärztin oder Arzt, und holt euch Hilfe zur Aufarbeitung."
    ],
    "sichtweisen": [
     {
@@ -6894,6 +7442,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide stimmen mit den mutti-Hosts darin überein, dass sich die Gebärende sicher aufgehoben fühlen soll und dass Begleitpersonen und eine gute Hebamme viel ausmachen. Ihre Gästin, eine Autorin und vierfache Mutter, betont zusätzlich, dass viele Frauen die erste Geburt trotz Vorbereitung als schockierend erleben und der Satz Hauptsache gesund wenig Raum für schwierige Gefühle lässt; sie rät, eine Geburt gut zu verarbeiten, bevor man in die nächste geht, zum Beispiel über den Geburtsbericht, Aufschreiben und Gespräche. Sie nennt Studien, nach denen eine durchgehende 1-zu-1-Betreuung durch eine Hebamme sehr viel bringt, und beschreibt, wie eine Kaiserschnittgeburt möglichst achtsam gestaltet werden kann. Anders als bei mutti, wo der Geburtsort im Mittelpunkt steht, geht es hier mehr um Verarbeitung und Strukturen, wobei die Gästin ausdrücklich keine Ideologie aufmachen will und Ärztinnen und Ärzten gute Absichten zuschreibt. Die Aussagen sind persönliche Einschätzungen der Gäste und keine ärztliche Empfehlung."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann kommen aus einer anderen Richtung als die Geburtsberichte von mutti: Eine Expertin sagt, dass sich unter der Geburt das analytische Denken verändert, das sei aber kein Funktionsverlust, und Entscheidungen können überfordern. Hilfreich ist laut ihr, den Geburtsmodus im Vorfeld zu besprechen und dass die Begleitperson Zeit verschafft; einen Kaiserschnitt nennt sie bei Nutzen-Risiko-Abwägung völlig in Ordnung. Eine Hebamme in einer weiteren Folge betont, dass Geburt viel mit Sicherheitsgefühl zu tun hat und deshalb nicht egal ist, wer dabei ist, auch bei einer Bauchgeburt. Nach einer schwierigen Geburt solle man früh darüber sprechen. Das deckt sich mit mutti und wunschkind (gut aufgehoben fühlen, Geburt verarbeiten); die Hebamme sagt ausdrücklich, es gebe kein Richtig oder Falsch. Jana Altmann berichtet, bei der Kaiserschnitt-Entscheidung überfordert gewesen zu sein und inzwischen ihren Frieden damit gemacht zu haben."
     }
    ],
    "quellen": [
@@ -6930,22 +7482,6 @@ window.WISSEN = {
      "thema": "Tönen gegen Wehenschmerz, Wehe als Intervalltraining"
     },
     {
-     "podcast": "mutti",
-     "nr": 36,
-     "titel": "Unser Baby ist da - Wie war die Geburt?",
-     "datum": "2026-03-03",
-     "minute": "29:05",
-     "thema": "Kreislaufprobleme, niedriger Blutdruck, Cola als Rettung"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 32,
-     "titel": "Das zweite Mal Eltern werden – mit Nora Imlau",
-     "datum": "2020-02-25",
-     "minute": "10:18",
-     "thema": "Geburtsschmerz und gute Geburtsbedingungen"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 32,
      "titel": "Das zweite Mal Eltern werden – mit Nora Imlau",
@@ -6960,6 +7496,22 @@ window.WISSEN = {
      "datum": "2020-02-25",
      "minute": "33:34",
      "thema": "Kaisergeburt: achtsamer Kaiserschnitt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 73,
+     "titel": "#67 Das zweite Baby – was diesmal alles anders ist mit Hebamme Sissi Rasche",
+     "datum": "2026-09-19",
+     "minute": "33:22",
+     "thema": "Geburt braucht Sicherheit und Psyche, Bauchgeburt mit Hebamme"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 73,
+     "titel": "#67 Das zweite Baby – was diesmal alles anders ist mit Hebamme Sissi Rasche",
+     "datum": "2026-09-19",
+     "minute": "36:24",
+     "thema": "Schwierige erste Geburt aufarbeiten"
     }
    ],
    "verwandt": [
@@ -6988,7 +7540,10 @@ window.WISSEN = {
     "Emotionsregulation Kind",
     "Wie kann ich sein",
     "Gefühlssturm",
-    "Selbstregulation Kind"
+    "Selbstregulation Kind",
+    "Ablenkung bei Wut",
+    "Gefühle wie Wolken",
+    "Kind spielt Theater"
    ],
    "fragen": [
     "Was bedeutet Gefühle begleiten konkret?",
@@ -6997,7 +7552,9 @@ window.WISSEN = {
     "Wann ist Alleinlassen bei Wut gewaltvoll?",
     "Muss ich mein Baby immer beruhigen?",
     "Was tun, wenn ich selbst gestresst bin und mein Kind schreit?",
-    "Mein Kind hört im Wutanfall nicht zu, wie erreiche ich es?"
+    "Mein Kind hört im Wutanfall nicht zu, wie erreiche ich es?",
+    "Ist Ablenkung bei Wut okay?",
+    "Schauspielert mein Kind nur?"
    ],
    "alter": [
     "0-1",
@@ -7011,15 +7568,15 @@ window.WISSEN = {
    ],
    "kurz": "Gefühle begleiten heißt vor allem, innerlich ruhig und liebevoll bei eurem Kind zu sein, ohne selbst in den Gefühlssturm einzusteigen. Alle drei Podcasts sagen: Es geht nicht darum, das Gefühl wegzumachen oder das Kind schnell still zu bekommen, sondern um Dasein statt Aktionismus; Kathy Weber (gfk) nennt das Trösten statt Beruhigen und verbindet es mit dem Benennen von Gefühl und Bedürfnis. Wie viel Begleitung ein Kind braucht, ist individuell und hängt auch vom Alter ab.",
    "tipps": [
-    "Fragt euch statt „Was muss ich tun?“ lieber „Wie kann ich sein?“: Atmet durch, ruft eure Liebe zum Kind bewusst ab und schaut es liebevoll an, statt nach den richtigen Worten zu suchen.",
-    "Seid für euer Kind da und geht mit ihm durch das Gefühl, statt es wegmachen zu wollen. Es lernt dabei, dass die Welt nach dem Weinen noch da ist.",
+    "Fragt euch statt „Was muss ich tun?“ lieber „Wie kann ich sein?“: Atmet durch, ruft eure Liebe zum Kind bewusst ab und schaut es liebevoll an, statt nach den richtigen Worten zu suchen, und geht mit ihm durch das Gefühl, statt es wegmachen zu wollen; es lernt dabei, dass die Welt nach dem Weinen noch da ist.",
     "Sagt es offen, wenn ihr gerade selbst gestresst seid, statt Ruhe zu spielen, und sorgt für euch, damit ihr stark genug bleibt. Legt ein Baby sicher ab, geht kurz raus, atmet durch und kommt zurück, wenn ihr kurz vorm Explodieren seid.",
-    "Greift sofort ein, wenn sich das Kind verletzen könnte, zum Beispiel den Kopf gegen die Wand schlägt.",
     "Redet im Ausbruch wenig oder gar nicht, denn das Kind kann Sprache dann kaum verarbeiten. Sagt einmal klar, was ihr wollt, haltet das Gefühl gemeinsam aus und gebt wichtige Infos wie ein Nein erst, wenn sich das Kind beruhigt hat.",
-    "Übt das Benennen von Gefühlen und das Sprechen darüber besser in ruhigen Momenten, ohne dem Kind Gründe für sein Gefühl vorzugeben. Spielerisch geht das zum Beispiel mit einem Rate-mal-Spiel, bei dem ihr Gefühle pantomimisch darstellt.",
-    "Gebt Gefühlen Raum, setzt aber den Rahmen, dass niemand verletzt wird; wütende Kinder können zum Beispiel auf den Boden stampfen. Bietet Berührung an, drängt sie aber nicht auf, denn im Ausbruch kann sie zusätzlicher Stress sein.",
+    "Übt das Benennen von Gefühlen und das Sprechen darüber besser in ruhigen Momenten, ohne dem Kind Gründe für sein Gefühl vorzugeben. Spielerisch geht das zum Beispiel mit einem Rate-mal-Spiel, bei dem ihr Gefühle pantomimisch darstellt; auch Bücher und Figuren helfen dabei, im Wutanfall selbst braucht das Kind aber euch.",
+    "Greift sofort ein, wenn sich das Kind verletzen könnte, etwa den Kopf gegen die Wand schlägt. Sonst gebt Gefühlen Raum und setzt den Rahmen, dass niemand verletzt wird; wütende Kinder können zum Beispiel auf den Boden stampfen. Bietet Berührung an, drängt sie aber nicht auf, denn im Ausbruch kann sie zusätzlicher Stress sein.",
     "Lebt vor, wie ihr mit euren Gefühlen umgeht, und erlaubt euch selbst, wütend, müde oder ungeduldig zu sein; wer sich selbst annimmt, hält Gefühle des Kindes leichter aus.",
-    "Achtet bei gefühlsstarken Kindern besonders auf Hunger, Schlaf, Bewegung und einen niedrigen Stresspegel; diese Einordnung erklärt Ausbrüche, entschuldigt sie aber nicht, das Kind braucht viel Begleitung."
+    "Achtet bei gefühlsstarken Kindern besonders auf Hunger, Schlaf, Bewegung und einen niedrigen Stresspegel; diese Einordnung erklärt Ausbrüche, entschuldigt sie aber nicht, das Kind braucht viel Begleitung.",
+    "Nehmt die Dramatik raus: Gefühle ziehen laut Claudia Schwarzlmüller wie Wolken vorbei, und ihr müsst nicht unbegrenzt begleiten. Ablenkung oder ein ruhiger Wechsel (Buch, weniger Reize) ist okay, wenn das Kind einen Impuls zeigt, wieder offen zu sein.",
+    "Bietet beruhigende Sinnesreize und Handtätigkeiten an (Decke, Kneten, Fingerreime) oder einen Rückzugsort, den das Kind selbst wählt und nicht als Strafe erlebt; beim Weglaufen aus Wut erst beruhigen, dann sprechen."
    ],
    "sichtweisen": [
     {
@@ -7037,6 +7594,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In den Folgen von Danielle Graf und Katja Seide kommen Gäste und Gästinnen überwiegend positiv zum Begleiten und zur Co-Regulation, und die Hosts stimmen meist zu. Eine Gästin sagt, im Gefühlssturm sei Reden und Erklären zwecklos, das Kind brauche Raum und einen sicheren Rahmen, und nonverbal komme am meisten an (Augenhöhe, offene Arme, höchstens ein ich bin da). Nora Imlau empfiehlt, selbst ruhig zu werden und Berührung anzubieten, aber nicht aufzudrängen; manche Kinder mögen verbales Spiegeln, andere reagieren allergisch darauf, was Katja Seide aus ihrer Familie bestätigt. Eine weitere Gästin erklärt Regulation als etwas, das Babys mit Erwachsenen erst entwickeln, und warnt zugleich, dass manche Eltern es zu gut meinen und zu wenig zumuten. Anders als die mutti-Hosts, die Co-Regulation und Gefühle begleiten für irreführend halten, benutzen diese Gäste die Begriffe ohne Vorbehalt, ähnlich wie Nicola Schmidt (artgerecht) und Kathy Weber (gfk). Gemeinsam ist allen, dass Eltern erst ihre eigenen Gefühle annehmen sollen, und dass niemand es perfekt machen muss. Nicola Schmidt hält in Zeitnot sogar Ablenken für legitim. In einer weiteren Folge geht es speziell um Söhne: Eine Gästin (Autorin) sagt, Jungen seien gesellschaftlich in engere Rollen gedrängt, und ihnen fehlten häufiger die Worte für Gefühle, weil sie sie seltener vorgelebt bekämen. Sie fragt bei ihrem Sohn bewusst tiefer nach als bei ihrer Tochter und bietet Gefühlsworte an; dass ihm das manchmal zu therapeutisch ist, nimmt sie in Kauf. Die Beispiele betreffen einen älteren Sohn, ihre Aussagen zur Wissenschaft belegt sie nicht."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Gefühle bei Babys und Kleinkindern als Zwei-Personen-Aufgabe: Das Kind drückt sie aus, der Erwachsene reguliert mit. Weinen ist für sie kein Alarmzeichen, das sofort weg muss, es geht ums Begleiten statt Wegmachen, und das gelinge oft intuitiv mit Nähe und passenden Lauten. Damit steht sie näher bei Nicola Schmidt und Kathy Weber und nutzt den Begriff Begleiten ohne die Vorbehalte der mutti-Hosts. Entspannter als manche Ratgeber ist sie beim Benennen: sinnvoll, aber ohne Drama, Ablenkung sei zu Unrecht verpönt, und Eltern müssen nicht endlos begleiten. Gefühle sind für sie echt und keine Manipulation, ein Kleinkind kann sie noch nicht bremsen, und Eltern beeinflussen eher die Häufigkeit als die Intensität; ein emotionales Kind sei nicht Schuld der Eltern. Bücher ergänzen die Begleitung in ruhigen Momenten, ersetzen sie aber nicht."
     }
    ],
    "quellen": [
@@ -7089,20 +7650,20 @@ window.WISSEN = {
      "thema": "Was Kinder stattdessen brauchen: Raum und Rahmen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 221,
-     "titel": "Nervenstark verbunden - Selbstregulation von Kindern stärken",
-     "datum": "2026-02-03",
-     "minute": "12:55",
-     "thema": "Co-Regulation und Selbstregulation"
+     "nr": 22,
+     "titel": "#22 Gefühlsstarke Kinder",
+     "datum": "2025-02-08",
+     "minute": "23:18",
+     "thema": "Gefühle benennen, aber Drama rausnehmen, Ablenkung, Ansteckung",
+     "podcast": "kinderdolmetscher"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 23,
-     "titel": "Gefühlsstarke Kinder mit Nora Imlau",
-     "datum": "2019-10-08",
-     "minute": "15:40",
-     "thema": "Kampf-oder-Flucht, Berührung, Gehirnbrücke"
+     "nr": 2,
+     "titel": "#2 Kleine Kinder - große Gefühle",
+     "datum": "2024-05-04",
+     "minute": "02:50",
+     "thema": "Weinen begleiten statt wegmachen, Gefühle auf zwei Personen verteilt",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -7129,7 +7690,9 @@ window.WISSEN = {
     "Wahrnehmung Sinne",
     "Überempfindlichkeit",
     "Kleidung kratzt",
-    "Kind rastet zu Hause aus"
+    "Kind rastet zu Hause aus",
+    "Gefühlsstark Etikett",
+    "Trotzkopf"
    ],
    "fragen": [
     "Mein Kind hat so starke Gefühle, ist das normal?",
@@ -7137,7 +7700,8 @@ window.WISSEN = {
     "Mein Kind ist laut und wild, Temperament oder Hilferuf?",
     "Warum rastet mein Kind nach der Schule zu Hause aus?",
     "Mein Kind findet Kleidung oder bestimmte Konsistenzen unerträglich, woran liegt das?",
-    "Wird es mit dem Alter leichter?"
+    "Wird es mit dem Alter leichter?",
+    "Ist es normal, dass mein Kind so heftig reagiert?"
    ],
    "alter": [
     "1-3",
@@ -7157,13 +7721,17 @@ window.WISSEN = {
     "Reduziert Termine und Reize, entzerrt den Alltag und sorgt für 1:1-Zeit ohne Zeitdruck, gern auch mit einer anderen Bezugsperson.",
     "Helft beim Entspannen so viel wie nötig und so wenig wie möglich. Dockt an dem an, was das Kind schon selbst beruhigt, etwa Kauen oder kaltes Wasser, und geht bei heftiger Gegenwehr einen Schritt zurück.",
     "Übernehmt in den ersten Jahren die Co-Regulation, also das Beruhigen gemeinsam mit dem Kind, und arbeitet vorbeugend, statt nur in Krisen zu reagieren. Hilfreich kann ein Wochentagebuch sein, das zeigt, wie viel Anpassung euer Kind täglich leistet.",
-    "Erklärt Schulkindern, dass sie anders und gut sind, und übt gemeinsam Selbstregulation.",
+    "Erklärt Schulkindern, dass sie anders und gut sind, und übt gemeinsam Selbstregulation. Sprecht mit dem Kind statt über das Kind und benutzt das Wort „gefühlsstark“ möglichst nicht als Etikett vor ihm.",
     "Holt euch Rückhalt: Klärt Großeltern und Umfeld auf und zieht euch bei dauerhaftem Druck von Kommentaren zurück."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Die Autorin Nora Imlau beschreibt gefühlsstarke Kinder als solche, die von Geburt an mehr von allem sind: stärkere Gefühle, Bedürfnisse und Impulse, oft viel Bewegungsdrang und wenig Schlaf. Laut ihr wird es mit der Zeit nicht unbedingt leichter, aber mit Hirnreife und guter Begleitung können diese Kinder ihre Energie später bewusster steuern. Die Beraterin Kathrin Borghoff nennt als Zeichen von Hochsensibilität unter anderem Reizempfindlichkeit, tiefes Verarbeiten und Überforderung in Gruppen. Sie rät zu Verständnis statt Etikett und testet Babys nicht, weil sich Merkmale so früh nicht sicher feststellen lassen. Inke Hummel unterscheidet wilde Kinder (laut, mutig, impulsiv) von gefühlsstarken, die noch intensiver aufnehmen und instabiler sind, und sagt, nicht jedes laute Kind müsse verändert werden, oft könne sich auch das Umfeld anpassen. Zur Wahrnehmung betont sie, dass sie Annäherung bietet und keine Diagnose ist und dass auch belastende Erfahrungen Kinder auffällig machen können. Die Hosts weisen ausdrücklich darauf hin, dass es zu diesen Begriffen keine Studie gibt, viele Eltern sich aber wiedererkennen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht „gefühlsstark“ als Begriff von Nora Imlau, der abwertende Wörter wie Trotzkopf oder Heulsuse durch ein positives ersetzt, aber keine Diagnose und keine Studie ist. Sie ist damit skeptischer gegenüber dem Etikett als der wunschkind-Zugang und warnt vor Tests und Heilsversprechen im Netz. Intensität von Gefühlen lasse sich kaum beeinflussen, die Häufigkeit aber schon, wenn man das Kind gut begleitet. Die Diagnosebrille lenke Eltern weg vom echten Kind, und sie bittet, das Wort nicht vor dem Kind zu benutzen, damit es keine selbsterfüllende Prophezeiung wird. Gefühls- und willensstarke Kinder brauchen laut ihr viel Sicherheit und klare Führung. Gegen echte Diagnosen hat sie nichts, wenn sie sinnvoll sind; und viele Kinder, die in der Autonomiephase so wirken, wüchsen daraus heraus."
     }
    ],
    "quellen": [
@@ -7214,6 +7782,22 @@ window.WISSEN = {
      "datum": "2022-07-26",
      "minute": "35:34",
      "thema": "Wilde Kinder in der Pubertät"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 22,
+     "titel": "#22 Gefühlsstarke Kinder",
+     "datum": "2025-02-08",
+     "minute": "02:18",
+     "thema": "Was heißt gefühlsstark? Begriff ohne Studie"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 22,
+     "titel": "#22 Gefühlsstarke Kinder",
+     "datum": "2025-02-08",
+     "minute": "33:50",
+     "thema": "Willensstarke Kinder brauchen Sicherheit und Leitung"
     }
    ],
    "verwandt": [
@@ -7228,6 +7812,100 @@ window.WISSEN = {
    "einleitung": "Dein Kind erlebt alles intensiver: Es ist schnell überwältigt, tobt oder ist beim kleinsten Reiz außer sich. Gefühlsstarke, hochsensible und wilde Kinder sind kein Erziehungsfehler, sondern haben ein angeborenes Temperament. Wie gut es ihnen damit geht, hängt von Verständnis, Bindung und Begleitung ab, und hier steht, wie du sie dabei unterstützt."
   },
   {
+   "id": "geheimnisse",
+   "titel": "Geheimnisse bei Kindern",
+   "synonyme": [
+    "Geheimnis",
+    "Kind verrät nichts",
+    "Sag ich nicht",
+    "Theory of Mind",
+    "Rückzugsraum",
+    "Heimlichkeiten",
+    "Kind erzählt nur dem Papa"
+   ],
+   "fragen": [
+    "Ab wann können Kinder Geheimnisse haben?",
+    "Mein Kind sagt „ich habe ein Geheimnis, aber ich sage es dir nicht“",
+    "Muss mein Kind mir alles erzählen?",
+    "Mein Kind erzählt alles nur dem Papa"
+   ],
+   "alter": [
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "gefuehle",
+    "familie"
+   ],
+   "kurz": "Ein echtes Geheimnis setzt laut Claudia Schwarzlmüller voraus, dass das Kind versteht, dass andere etwas anderes wissen als es selbst. Das gelingt meist erst mit etwa vier bis fünf Jahren. Geheimnisse sind ein Reifeschritt, stärken Freundschaften unter Kindern und gehören zu gesunden Rückzugsräumen.",
+   "tipps": [
+    "Bleibt freundlich-gelassen, wenn das Kind sagt, es dürfe etwas nicht erzählen („ach so, das ist nur euer Spiel“), und drängt nicht; oft erfahrt ihr später doch mehr.",
+    "Seht ein Geheimnis als Beziehungsaufbau zu Gleichaltrigen. Triggert es euch, fragt euch, woher das kommt, und lasst es bei euch.",
+    "Lasst Kinder auch einmal unbeobachtet spielen, solange keine belastenden Gefühle im Spiel sind.",
+    "Verlangt das Kind ein Versprechen, nichts weiterzuerzählen, würde Claudia Schwarzlmüller es halten, solange nichts Schlimmes passiert ist. Versprecht künftig nur, was ihr halten könnt („wenn es jemandem schadet, muss ich helfen, dann überlegen wir gemeinsam“).",
+    "Erzählt das Kind nur einem Elternteil alles, vermeidet Konkurrenz und seht euch als Team: Elementares besprecht ihr unter Erwachsenen, kleine Alltagsgeheimnisse bleiben beim anderen Elternteil gut aufgehoben."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller sieht Geheimnisse klar als Entwicklungsschritt, der gefeiert werden darf. Kleinere Kinder kennten das Wort oft schon, spielten es aber nur nach, etwa durch Flüstern ins Ohr. Dieselbe Fähigkeit mache später auch Schwindeln und Lügen möglich. Ein „Sag ich nicht“ bei einem Dreijährigen könne ein kluger Abwehrzug sein, weil Warum-Fragen Kinder erst ab etwa fünf wirklich beantworten können. Ob ein Kind lieber dem einen oder dem anderen Elternteil alles erzählt, sei unproblematisch, solange es überhaupt einer erwachsenen Person vertraut. Beim Weitererzählen eines Geheimnisses sei das eine moralische Entscheidung, die jede Familie anders treffe. Jana Altmann berichtet, sie habe bei Geburtstagen bewusst von Überraschung statt Geheimnis gesprochen, ihr Kind habe dennoch bald ein Geheimnis aus der Kita mitgebracht."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 43,
+     "titel": "#42 Wie Kinder Geheimnisse entwickeln – und was Eltern darüber wissen sollten",
+     "datum": "2025-09-06",
+     "minute": "11:50",
+     "thema": "Was ist ein Geheimnis im kindlichen Denken, ab wann?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 43,
+     "titel": "#42 Wie Kinder Geheimnisse entwickeln – und was Eltern darüber wissen sollten",
+     "datum": "2025-09-06",
+     "minute": "30:03",
+     "thema": "Spielgeheimnisse und Geheimnisse als sozialer Klebstoff"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 43,
+     "titel": "#42 Wie Kinder Geheimnisse entwickeln – und was Eltern darüber wissen sollten",
+     "datum": "2025-09-06",
+     "minute": "32:17",
+     "thema": "„Ich habe ein Geheimnis, sage es aber nicht“"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 43,
+     "titel": "#42 Wie Kinder Geheimnisse entwickeln – und was Eltern darüber wissen sollten",
+     "datum": "2025-09-06",
+     "minute": "35:28",
+     "thema": "Versprechen halten oder weitererzählen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 43,
+     "titel": "#42 Wie Kinder Geheimnisse entwickeln – und was Eltern darüber wissen sollten",
+     "datum": "2025-09-06",
+     "minute": "37:31",
+     "thema": "Kind erzählt alles nur dem Papa; Rückzugsräume"
+    }
+   ],
+   "verwandt": [
+    "luegen",
+    "freundschaften",
+    "selbststaendigkeit",
+    "uebergriffe-schutz",
+    "eltern-als-team"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Ab wann können Kinder Geheimnisse haben?“. Hier steht, was dahinter stecken kann und was helfen kann."
+  },
+  {
    "id": "gerechtigkeit-geschwister",
    "titel": "Gerechtigkeit statt Gleichbehandlung bei Geschwistern",
    "synonyme": [
@@ -7240,7 +7918,9 @@ window.WISSEN = {
     "Rangfolge Geschwister",
     "Familienhierarchie",
     "älteres und jüngeres Kind",
-    "Das ist so unfair"
+    "Das ist so unfair",
+    "Gleich ist nicht gerecht",
+    "Das ist nicht fair"
    ],
    "fragen": [
     "Muss ich meine Kinder gleich behandeln?",
@@ -7264,7 +7944,7 @@ window.WISSEN = {
     "Fragt euch statt „Wie behandle ich alle gleich?“, was jedes Kind jetzt braucht und welche Lösung für alle in Ordnung ist.",
     "Wählt den Aspekt der Gerechtigkeit, der zur Situation passt: Geburtenrangfolge, wer zuerst gefragt hat, wem etwas gehört oder wessen Bedürfnis gerade am dringendsten ist. Kathy Weber setzt nicht immer die Geburtenrangfolge durch.",
     "Beim Essen stellt Töpfe in die Tischmitte statt fertige Teller nach Rangfolge zu verteilen, und gebt zuerst dem, der zuerst meldet, dass er möchte. Prüft auch, ob wirklich alle gleichzeitig am Tisch sitzen.",
-    "Beantwortet Fragen in der Reihenfolge, in der sie gestellt wurden.",
+    "Führt für kleine Privilegien wie Tür öffnen oder Hörbuch wählen feste Wechsel ein: heute darf das eine Kind, morgen das andere. Sagt dem Kind, das gerade zurücksteht, dass ihr es seht und morgen wieder bei ihm seid.",
     "Entscheidet als Eltern bei Wünschen wie „Mama soll ins Bett bringen“ selbst, wer für welches Kind zuständig ist, und teilt es mit. Die Kinder müssen nicht zustimmen, dürfen aber ihren Wunsch äußern.",
     "Begleitet Frust und Wut mit Empathie, etwa: „Ich höre dich, du vermisst Mama, ich bin da, wir schaffen das.“ Das kann sich mehrfach wiederholen.",
     "Passt Aufteilungen an, wenn sich etwas ändert, zum Beispiel eine höhere Bedürftigkeit nachlässt, und gestaltet Veränderungen in Ritualen bewusst als Übergang.",
@@ -7279,6 +7959,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "„Das gewünschteste Wunschkind“ deckt sich mit Kathy Weber darin, dass Gerechtigkeit nicht Gleichheit heißt: Die Hosts erklären es mit dem Bild von Kisten an einer Mauer, bei dem jedes Kind das braucht, um dasselbe zu sehen. Ein Gast (Autor) beschreibt Geschwister als Rivalen, die sich ein Grundstück teilen: Das älteste Kind habe mehr Ansprüche und Möglichkeiten, aber auch mehr Pflichten, und Rechte und Pflichten müssten in Balance bleiben. Er rät, von älterem und jüngerem statt von großem und kleinem Kind zu sprechen. Anders als Kathy Weber, die feste Rangfolgen differenziert, rät er, im Hier und Jetzt zu bleiben und jedes Mal neu zu schauen; fragt man sich, wozu ein Kind etwas tut, finde man oft Aufmerksamkeitsbedürfnisse. Eine Gästin sagt, perfekte Fairness sei unrealistisch und der Satz „unfair“ verberge oft den Wunsch, verstanden zu werden. Die Hosts räumen ein, Fairness bleibe „dehnbar“, und eine Host fragt, ob Vorrang für ein Kind Provokation belohnt; der Gast widerspricht."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt klar: Gleich ist nicht gerecht. Kinder sind verschieden alt und brauchen Unterschiedliches, deshalb sind auch unterschiedliche Regeln wie eine spätere Bettzeit für das ältere Kind in Ordnung. Das deckt sich mit gfk und wunschkind. Sie legt den Schwerpunkt darauf, dass sich Kinder gesehen statt verglichen fühlen („heute braucht dein Bruder mehr Hilfe, morgen bin ich wieder bei dir“), und auf Wechsel bei Alltagsprivilegien. Das große Kind soll nicht ständig die Rolle des Größeren tragen, und jedes Kind bekommt ein eigenes Ohr. Sie entlastet Eltern: Unterschiedliche Gefühle für die Kinder seien normal, und allein mit mehreren Kindern für alle zuständig zu sein, sei evolutionär nicht vorgesehen. Eine feste Rangordnung wie bei Kathy Weber nennt sie nicht."
     }
    ],
    "quellen": [
@@ -7297,14 +7981,6 @@ window.WISSEN = {
      "datum": "2024-09-16",
      "minute": "10:15",
      "thema": "Konkrete Änderung: Nudeln in die Mitte"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 142,
-     "titel": "Abstillen und Geschwister-Streit: So sorgst du bei Veränderungen für Fairness unter deinen Kindern",
-     "datum": "2024-12-30",
-     "minute": "18:34",
-     "thema": "Die Abende aufteilen: sechs Abende, zwei und vier oder drei und drei"
     },
     {
      "podcast": "gfk",
@@ -7339,12 +8015,20 @@ window.WISSEN = {
      "thema": "Gerecht statt gleich: Mauer-Beispiel"
     },
     {
-     "podcast": "wunschkind",
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "37:03",
+     "thema": "Gleich ist nicht gerecht"
+    },
+    {
+     "podcast": "kinderdolmetscher",
      "nr": 76,
-     "titel": "\"Geschwister - eine ganz besondere Liebe\" mit Jan-Uwe Rogge, Alu Kitzerow und Konstantin Manthey",
-     "datum": "2021-11-30",
-     "minute": "19:36",
-     "thema": "Rechte und Pflichten älterer und jüngerer Geschwister"
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "30:15",
+     "thema": "Gerechtigkeit im Alltag: im Wechsel"
     }
    ],
    "verwandt": [
@@ -7357,6 +8041,108 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "„Das ist ungerecht!“ – kaum ein Satz fällt unter Geschwistern so oft. Viele Eltern versuchen dann, alles ganz genau gleich zu verteilen, und merken, dass der Streit trotzdem nicht aufhört. Hier geht es darum, warum gerecht nicht dasselbe ist wie gleich, und wie du mit einer klaren Reihenfolge für mehr Ruhe sorgst."
+  },
+  {
+   "id": "erziehung-geschichte",
+   "titel": "Geschichte der Erziehung",
+   "synonyme": [
+    "Erziehung früher",
+    "Erziehungsgeschichte",
+    "Gehorsam Geschichte",
+    "Behaviorismus",
+    "Johanna Haarer",
+    "soziale Isolation als Strafe",
+    "Aufs Zimmer schicken",
+    "Hat uns auch nicht geschadet",
+    "Tyrannenkinder",
+    "wie wir erzogen wurden",
+    "Großeltern Erziehung"
+   ],
+   "fragen": [
+    "Warum erziehen wir heute noch mit Gehorsam?",
+    "Woher kommt die Idee, Kinder müssten gehorchen?",
+    "Ist Aufs-Zimmer-Schicken schädlich?",
+    "Was antworte ich, wenn Großeltern sagen, das hat uns auch nicht geschadet?",
+    "Stimmt es, dass Kinder zu Tyrannen werden?",
+    "Warum erziehe ich wie meine Eltern?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "grenzen"
+   ],
+   "kurz": "Die Hosts skizzieren, wie Gehorsam im Lauf der Geschichte zum Erziehungsideal wurde, von Wildbeutern ohne starke Hierarchien bis zur NS-Zeit. Ihrer Meinung nach ist Gehorsamserziehung tief in der Gesellschaft verankert und war in weniger als 100 Jahren nicht abzulegen. Psychische Gewalt wie soziale Isolation halten sie für mindestens so schädlich wie körperliche. Claudia Schwarzlmüller und Jana Altmann (Kinderdolmetscher) sehen alte Methoden klar kritisch, zeigen aber Verständnis für die damaligen Umstände.",
+   "tipps": [
+    "Fragt Großeltern oder andere, die sagen „Das hat uns auch nicht geschadet“, interessiert nach (etwa: Hast du deinen Eltern alles erzählt oder auch mal Dinge versteckt?), damit der andere selbst ins Nachdenken kommt.",
+    "Zeigt Verständnis für die Umstände früherer Generationen, in denen Mütter oft allein und stark eingespannt waren, ohne die Methoden von damals gutzuheißen."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "mutti",
+     "text": "Laut den Hosts lebten Wildbeuter eher ohne starke Hierarchien, bezogen Kinder in alles ein und lernten durch Nachahmung, wobei es kulturelle Unterschiede gab. Mit Sesshaftigkeit, Hochkulturen und Schule kam stärkeres Gehorsamsdenken auf, etwa in Griechenland und Rom, dort aber nur in wohlhabenden Familien. Das Christentum habe Kinder als von Natur aus sündhaft gesehen, was Züchtigung rechtfertigte, Rousseau später das Kind als unfertig und rein. Montessori, Freud, Bowlby und der Behaviorismus prägten das moderne Bild, körperliche Züchtigung ging zurück. In der NS-Zeit sei extremer Gehorsam das Ziel gewesen, ein einflussreiches Buch von Johanna Haarer habe auf psychische Härte wie Isolation, Schreienlassen und emotionale Kälte gesetzt, deren Spuren sich bis heute zeigten. Soziale Isolation, auch in Form von Aufs-Zimmer-Schicken, löse laut den Hosts tief verankerte Verlassenheitsängste aus. Sie räumen ein, dass einige Aussagen über die Frühzeit Vermutungen sind."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sehen in heutigen Erziehungsvorstellungen noch viel von älteren Ansätzen nachwirken, die laut ihnen bis in die NS-Zeit zurückgehen, etwa über einen bekannten Erziehungsratgeber mit Fokus auf Ordnung und Hygiene. Das deckt sich mit mutti, die dieselbe Zeit als Ursprung psychischer Härte beschreiben. Claudia zeigt Verständnis für Mütter von damals, die oft allein und beschäftigt waren, nennt die Methoden aus heutiger Sicht aber schlimm. Die Angst, ein Kind werde zum Tyrannen, wenn man schlimmes Verhalten nicht verhindert, sei noch in vielen Köpfen. Laut den Hosts ist Schlagen in der Erziehung seit dem Jahr 2000 verboten; der Satz „Das hat uns auch nicht geschadet“ sei ein hilfloser Satz. Jana Altmann will zunächst Verständnis aufbringen, Social Media sehen beide zwiespältig: neue Ideen, aber auch Druck."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "mutti",
+     "nr": 3,
+     "titel": "So schaffst du es, dass dein Kind kooperiert",
+     "datum": "2024-12-03",
+     "minute": "08:32",
+     "thema": "Wildbeuter, Hierarchien und Gehorsam"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 3,
+     "titel": "So schaffst du es, dass dein Kind kooperiert",
+     "datum": "2024-12-03",
+     "minute": "13:13",
+     "thema": "Antike, Christentum, Rousseau, Montessori, Freud, Bowlby, Behaviorismus"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 3,
+     "titel": "So schaffst du es, dass dein Kind kooperiert",
+     "datum": "2024-12-03",
+     "minute": "20:37",
+     "thema": "NS-Zeit, psychische Gewalt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 2,
+     "titel": "#2 Kleine Kinder - große Gefühle",
+     "datum": "2024-05-04",
+     "minute": "22:54",
+     "thema": "Erziehung früher, NS-Zeit, Tyrannenkinder, Social Media"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 14,
+     "titel": "#14 Strafen und Konsequenzen",
+     "datum": "2024-10-19",
+     "minute": "03:41",
+     "thema": "Seit wann ist Schlagen verboten? Hat uns auch nicht geschadet"
+    }
+   ],
+   "verwandt": [
+    "kooperation-zuhoeren",
+    "erziehungsstile",
+    "strafe-konsequenz",
+    "beduerfnisorientierte-erziehung",
+    "grosseltern",
+    "eigene-kindheit-praegung"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Warum erziehen wir heute noch mit Gehorsam?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "geschichten-buecher",
@@ -7376,7 +8162,10 @@ window.WISSEN = {
     "Vorlesen",
     "Märchen",
     "Lesenlernen",
-    "Kind zappelt beim Vorlesen"
+    "Kind zappelt beim Vorlesen",
+    "Vorlesen Baby",
+    "Kind sitzt beim Vorlesen nicht still",
+    "Acht für die Nacht"
    ],
    "fragen": [
     "Wie kann ich meinem Kind etwas durch eine Geschichte beibringen?",
@@ -7386,7 +8175,9 @@ window.WISSEN = {
     "Wie spreche ich Fehlverhalten an, ohne zu belehren?",
     "Welche Kinderbücher passen zu gewaltfreier Kommunikation?",
     "Wie wichtig ist Vorlesen für mein Kind?",
-    "Wie bringe ich mein Kind zum Lesen, ohne zu zwingen?"
+    "Wie bringe ich mein Kind zum Lesen, ohne zu zwingen?",
+    "Soll ich beim Vorlesen Fragen stellen?",
+    "Soll ich Kinderbücher vorher lesen und aussortieren?"
    ],
    "alter": [
     "1-3",
@@ -7406,9 +8197,9 @@ window.WISSEN = {
     "Zeigt die Perspektiven der Figuren und stellt die Lösung in den Mittelpunkt statt den Konflikt, damit das Kind die Moral selbst ableitet.",
     "Nutzt Metaphern für Gefühle und Körper, etwa einen kleinen Wutteufel, der nicht zu groß gefüttert werden darf, oder Zahnbakterien als kleine Wesen, die Löcher machen.",
     "Erzählt älteren Kindern lieber echte Geschichten aus eurer Kindheit, weil Tiergeschichten irgendwann albern wirken.",
-    "Haltet beim Vorlesen inne und fragt, wie sich die Figur fühlt und was sie braucht, und lasst Unterbrechungen und Fragen zu.",
-    "Formuliert Sätze um, die Belohnung und Bestrafung enthalten, oder legt solche Bücher beiseite Prüft auch Märchen und Bilderbücher vorab auf die Rollenbilder, die sie vermitteln.",
-    "Macht Vorlesen zum festen Ritual, zum Beispiel abends mit langsamem Tempo, Pausen und verstellten Stimmen; Wiederholungen derselben Geschichte sind normal, und lieber schlecht vorgelesen als gar nicht."
+    "Haltet beim Vorlesen inne und fragt, wie sich die Figur fühlt und was sie braucht, und lasst Unterbrechungen und Fragen zu (Claudia Schwarzlmüller rät dagegen, Fragen beim Vorlesen möglichst zu lassen, weil schnell eine Prüfungssituation entsteht).",
+    "Formuliert Sätze um, die Belohnung und Bestrafung enthalten, oder legt solche Bücher beiseite Prüft auch Märchen und Bilderbücher vorab auf die Rollenbilder, die sie vermitteln Alternativ besprecht überholte Stellen gemeinsam mit dem Kind, statt sie zu streichen.",
+    "Macht Vorlesen zum kurzen, festen Ritual, etwa abends mit acht Seiten, langsamem Tempo, Pausen und verstellten Stimmen; Wiederholungen sind normal, das Kind darf herumlaufen und aus einer Vorauswahl mitentscheiden."
    ],
    "sichtweisen": [
     {
@@ -7422,6 +8213,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen mit Gästinnen weniger über erfundene Erziehungsgeschichten als über Vorlesen und Bücher. Laut den Gästinnen schafft Vorlesen Kontakt und Einblick in die Kinderwelt, fördert Empathie und lässt Kinder Handlungsmodelle für eigene Probleme durchspielen. Katja Seide verweist auf Hirnforschung, wonach Kinder beim Vorlesen Gefühle stellvertretend miterleben, und hält auch zunächst gruselige Märchen im sicheren Schoß für vertretbar; die Studien nennt sie nicht im Detail. Eine Märchen-Autorin rät, Märchen bewusst auszuwählen oder umzuerzählen, weil Geschichten das Familienbild prägen; das sind ihre persönlichen Deutungen, und die Hosts fragen an einzelnen Stellen nach. Beim Lesenlernen sind sich Hosts und Gästinnen einig: verführen statt zwingen, Comics und Sachbücher sind vollwertig, und zappelnde oder unterbrechende Kinder hören trotzdem zu. Damit ergänzen sie mutti und gfk eher um den Alltag mit Büchern als um gezielte Konfliktgeschichten."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller spricht in ihrer Vorlesefolge weniger über Geschichten als Erziehungswerkzeug als über das Vorlesen selbst. Es soll kein Förderprogramm und keine Pflicht werden: kurz, entspannt, zugewandt, auch schon bei Babys und mit Kleinkindern, die zwischendurch aufstehen. Anders als Kathy Weber, die beim Vorlesen nach Gefühlen und Bedürfnissen der Figuren fragt, rät sie ausdrücklich, Fragen möglichst zu lassen, weil sie Prüfungssituationen schaffen; Gespräche über Bilder sollen vom Kind kommen. Geschichten dürfen laut ihr albern und spannend sein, ohne etwas beizubringen. Bei Büchern mit überholten Rollenbildern findet sie Streichen und Vorablesen eher zu pädagogisch und plädiert dafür, gemeinsam darüber zu staunen, wie es früher war, und räumt ein, dass andere Eltern hier strenger sind."
     }
    ],
    "quellen": [
@@ -7466,14 +8261,6 @@ window.WISSEN = {
      "thema": "Lesen mit GfK und Bücherauswahl"
     },
     {
-     "podcast": "gfk",
-     "nr": 7,
-     "titel": "006: R-wie Rituale mit der GfK im Familienleben",
-     "datum": "2019-04-14",
-     "minute": "38:54",
-     "thema": "Handpuppen und Pantomime"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 27,
      "titel": "Warum Kindern vorlesen so wichtig ist",
@@ -7482,12 +8269,20 @@ window.WISSEN = {
      "thema": "Studien: Lesenlernen, Wortschatz, Empathie, Handlungsmodelle"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 199,
-     "titel": "Märchen - Familienbilder von gestern im Kinderzimmer von heute",
-     "datum": "2025-09-02",
-     "minute": "02:28",
-     "thema": "Wie Märchen das Familienbild prägen"
+     "nr": 79,
+     "titel": "#71 Kleine Geschichten, große Wirkung: Was Vorlesen für Kinder so wertvoll macht",
+     "datum": "2026-11-14",
+     "minute": "16:39",
+     "thema": "Keine Fragen beim Vorlesen",
+     "podcast": "kinderdolmetscher"
+    },
+    {
+     "nr": 79,
+     "titel": "#71 Kleine Geschichten, große Wirkung: Was Vorlesen für Kinder so wertvoll macht",
+     "datum": "2026-11-14",
+     "minute": "31:18",
+     "thema": "Buchinhalte und Rollenbilder",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -7625,7 +8420,10 @@ window.WISSEN = {
     "Petzen",
     "Geschenk für beide Kinder",
     "Geschwisterliebe",
-    "Körperkontakt Baby Geschwister"
+    "Körperkontakt Baby Geschwister",
+    "Geschwister-Revival",
+    "eigenes Zimmer",
+    "Kinderzimmer teilen"
    ],
    "fragen": [
     "Wie stärke ich die Bindung zwischen meinen Kindern?",
@@ -7634,7 +8432,9 @@ window.WISSEN = {
     "Mein Kleinkind haut ständig das Baby",
     "Wie reagiere ich, wenn mein Kind petzt?",
     "Soll ich mein ältestes Kind das große Kind nennen?",
-    "Müssen sich Geschwister später gut verstehen?"
+    "Müssen sich Geschwister später gut verstehen?",
+    "Brauchen Geschwister ein eigenes Zimmer?",
+    "Mögen sich Geschwister später?"
    ],
    "alter": [
     "1-3",
@@ -7648,11 +8448,11 @@ window.WISSEN = {
    "kurz": "Die Bindung zwischen Geschwistern wächst, wenn Eltern sie als Team erziehen, in dem jedes so viel Verantwortung füreinander trägt, wie es kann. Wettkämpfe, Vergleiche und erzwungene Gleichbehandlung fördern dagegen Konkurrenz. Gleich ist nicht gerecht, und ob sich Geschwister später gut verstehen, können Eltern nicht erzwingen, nur die Kindheit dafür gestalten.",
    "tipps": [
     "Gebt dem Kleinkind Aufgaben rund ums Baby, etwa Flasche holen, Brei geben, Windel reichen oder beim Trösten helfen.",
-    "Schafft Situationen, in denen Geschwister zusammenarbeiten und sich gegenseitig helfen, auch vom Kleinen zum Großen.",
+    "Schafft Situationen, in denen Geschwister zusammenarbeiten und sich gegenseitig helfen, auch vom Kleinen zum Großen. Ein eigenes Zimmer brauchen Kleinkinder laut Claudia Schwarzlmüller eigentlich nicht; eine eigene Ecke kann helfen, wenn ein Kind ständig frustriert ist, weil das andere zerstört.",
     "Lasst Geschwister nicht gegeneinander antreten, etwa im Wettrennen beim Anziehen; setzt lieber die Kinder gemeinsam gegen die Eltern, zum Beispiel wer schneller fertig ist.",
     "Vergleicht eure Kinder nicht; vergleicht sich ein Kind selbst ständig, hilft der Hinweis, dass beide verschieden sind.",
     "Kauft, was ein Kind gerade braucht, ohne dem anderen zwanghaft etwas mitzubringen, und begleitet den Frust liebevoll.",
-    "Geht selbst gelassen davon aus, dass Ungleichheit kein Problem ist; das überträgt sich auf die Kinder.",
+    "Geht selbst gelassen davon aus, dass Ungleichheit kein Problem ist; das überträgt sich auf die Kinder. Wenn Kinder mit kleinem Abstand nicht viel miteinander spielen, habt ihr nichts falsch gemacht, denn Miteinander muss jahrelang geübt werden.",
     "Wenn ein Kind petzt, bleibt neutral, fragt, wie es reagieren würde, und haltet das andere Kind nicht in Hörweite zur Standpauke.",
     "Haltet euch heraus, wenn Geschwister sich gegenseitig etwas beibringen.",
     "Arbeitet möglichst ohne Etiketten wie großes Kind und Nesthäkchen und gebt allen Kindern altersgemäß gleich viel Verantwortung."
@@ -7665,6 +8465,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sehen das ähnlich wie die Hosts von mutti: Ein Baby baut laut ihnen auch zum älteren Geschwisterkind Bindung auf, und Körperkontakt, den Eltern oft bremsen, gehört dazu. Auch sie warnen vor Wettbewerben wie wer zuerst angezogen ist, die sich zu dauernder Konkurrenz verfestigen können, und davor, den Großen zwangsweise Verantwortung für die Kleinen zu übertragen; Katja Seide räumt ein, das selbst zuerst so gemacht und später geändert zu haben. Etwas differenzierter ist ihr Blick auf das Ziel: Eine Gästin, die erwachsene Geschwister befragt hat, und die Hosts halten die Erwartung lebenslanger inniger Geschwisterliebe für zu hoch, da Eltern nicht beeinflussen können, ob die Chemie stimmt. Eltern können nur die Kindheit als Chance für eine gute Beziehung und für Teamgefühl gestalten. Bei Mitgeschenken zum Geburtstag sind die beiden Hosts selbst nicht einig: Danielle Graf verzichtet konsequent darauf, Katja Seide war in der ersten Zeit pragmatischer."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Eltern hätten wenig Einfluss darauf, ob sich Geschwister mögen: Die Familienatmosphäre wirke, den Rest bestimmten Persönlichkeit und gemeinsame Interessen. Das deckt sich mit der Einschätzung bei Wunschkind, die Erwartung lebenslanger inniger Geschwisterliebe sei zu hoch. Sie nennt die Geschwisterbeziehung die längste Beziehung im Leben, die in der Pubertät eng oder schwierig werden kann und manchmal später ein „Revival“ erlebt. Eltern sollen möglichst keine Erwartungen haben und sich nicht die Verantwortung für die spätere Beziehung aufbürden; es gebe keine perfekte Mutter. Praktisch rät sie zu wenig Vergleichen, viel Gemeinsamem, Ritualen, Lachen und Spielen und dazu, zu beobachten, was die Kinder selbst wollen, etwa weiter gemeinsam in einem Zimmer zu schlafen. Anders als mutti geht sie weniger auf Rollen oder erzwungene Gleichbehandlung ein, sondern auf Entlastung der Eltern."
     }
    ],
    "quellen": [
@@ -7718,19 +8522,19 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 39,
-     "titel": "Teil 2: Schwierigkeiten aufgrund des Altersunterschiedes",
-     "datum": "2020-06-02",
-     "minute": "07:31",
-     "thema": "Verantwortung beim großen Kind abgeben und Nein heißt Nein"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 219,
      "titel": "Geschwister begleiten: Liebe, Streit, Fairness und Zusammenhalt",
      "datum": "2026-01-20",
      "minute": "28:21",
      "thema": "Was Eltern tun können, damit Geschwister später füreinander da sind"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "43:44",
+     "thema": "Bindung der Geschwister unterstützen, keine Erwartungen, eigenes Zimmer"
     }
    ],
    "verwandt": [
@@ -7753,13 +8557,18 @@ window.WISSEN = {
     "Geschwisterrivalität",
     "Konkurrenz Geschwister",
     "Wettspiel",
-    "Gewinnen wollen"
+    "Gewinnen wollen",
+    "Wettbewerb Kinder",
+    "Kind will immer gewinnen",
+    "Ampel drücken Streit"
    ],
    "fragen": [
     "Mein Kind will immer Erster sein, was tun?",
     "Geschwister streiten, wer zuerst fertig ist",
     "Wie gehe ich mit Rivalität zwischen Geschwistern um?",
-    "Mein Kind weint, wenn das Geschwister Erster ist"
+    "Mein Kind weint, wenn das Geschwister Erster ist",
+    "Mein Kind will immer gewinnen, machen wir etwas falsch?",
+    "Wie reagiere ich, wenn zwei Kinder um die Ampel streiten?"
    ],
    "alter": [
     "1-3",
@@ -7777,14 +8586,19 @@ window.WISSEN = {
     "Fragt das schnellere Kind, ob es sich auf das Tempo des Geschwisters einlassen mag, und akzeptiert ein Nein.",
     "Manipuliert nicht, damit keine Frustration entsteht; entscheidet selbst, wann ihr euch zum Beispiel die Schuhe anzieht.",
     "Gebt Orientierung, wie weit andere sind, damit das Kind sich um sich kümmern kann.",
-    "Macht ein Wettspiel daraus und fragt die Kinder, wie alle Spaß haben können; vielleicht wechseln sie sich ab.",
-    "Feiert den, der gewonnen hat, und bedauert den, der verloren hat, wie bei einem Brettspiel.",
-    "Holt das Kind aus dem Vergleich: \"Fokus auf dich, was brauchst du, um dahin zu kommen?\""
+    "Macht ein Wettspiel daraus und fragt die Kinder, wie alle Spaß haben können; vielleicht wechseln sie sich ab. Feiert dabei den, der gewonnen hat, und bedauert den, der verloren hat, wie bei einem Brettspiel.",
+    "Holt das Kind aus dem Vergleich: \"Fokus auf dich, was brauchst du, um dahin zu kommen?\"",
+    "Legt bei Streit um das Gleiche fest, wer heute zuerst dran ist und wer morgen, bleibt dabei, spiegelt das Gefühl (ihr wollt beide) und begleitet die Enttäuschung.",
+    "Nutzt Wettbewerb nicht als Dauermethode, etwa beim Weg ins Bad, sondern fördert kooperative Spiele, und stellt Prozess und Beziehung über das Ergebnis."
    ],
    "sichtweisen": [
     {
      "podcast": "gfk",
      "text": "Kathy Weber vertritt klar, dass Wettkampf ein normaler, positiver Entwicklungsimpuls ist, und räumt ein, dass das für viele Eltern ein Trigger ist, weil sie selbst nicht konkurrieren durften. Sie führt Wettkampf auch auf eine Gesellschaft mit Belohnung und Bestrafung zurück. Maßregeln wie Hab dich nicht so lehnt sie ab, ebenso Manipulation und Gegeneinander, etwa wenn der Vater immer Letzter ist; sie setzt auf Wettspiel statt Wettkampf. Ziel sei nicht, dass Frustrationen aufhören. Die Mutter berichtet später, dass das Anfeuern am nächsten Tag geklappt habe."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller ordnet Erstsein-Wollen ähnlich wie Kathy Weber als normale Entwicklungsphase ein, die mit fünf Jahren am stärksten ist: Zwischen zwei und drei geht es eher um Autonomie (ich will am Ruder sein), bewusstes Besser-oder-schlechter-Vergleichen entsteht erst ab etwa viereinhalb bis sechs Jahren. Das Problem sei nicht das Wetteifern, sondern dass das Nervensystem das Nicht-Gewinnen noch nicht regulieren kann. Sie widerspricht der Idee, Wettbewerb ganz zu vermeiden oder Alle sind Sieger zu spielen, und plädiert für einen Mittelweg. Anders als gfk betont sie klare Absprachen (wer heute zuerst dran ist) und warnt davor, dass Eltern selbst Wettbewerb als Trick nutzen. Bei Geschwistern gehe es meist um Bindung und Aufmerksamkeit; auch sie rät, mitzufreuen und Enttäuschung zu begleiten."
     }
    ],
    "quellen": [
@@ -7827,13 +8641,38 @@ window.WISSEN = {
      "datum": "2025-02-24",
      "minute": "35:23",
      "thema": "Rückmeldung der Mutter"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 55,
+     "titel": "#54 Warum Kinder sich vergleichen – und was hinter Wettbewerben steckt",
+     "datum": "2026-03-07",
+     "minute": "01:19",
+     "thema": "Ab welchem Alter beginnt das Vergleichen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 55,
+     "titel": "#54 Warum Kinder sich vergleichen – und was hinter Wettbewerben steckt",
+     "datum": "2026-03-07",
+     "minute": "09:43",
+     "thema": "Ist Wettbewerb wichtig? Verlieren lernen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "28:37",
+     "thema": "Wettbewerbskind"
     }
    ],
    "verwandt": [
     "geschwisterstreit",
     "gerechtigkeit-geschwister",
     "frustrationstoleranz",
-    "eifersucht-baby"
+    "eifersucht-baby",
+    "vergleich-erwartungen-eltern"
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind will beim Anziehen, an der Tür und am Tisch immer Erster sein, und das andere Kind heult. Kathy Weber sieht Wettkampf nicht negativ: Er erfüllt vor allem das Bedürfnis nach Autonomie und hilft Kindern, groß und stark zu werden. Hier steht, wie du das Kind beim Erstsein-Wollen unterstützt und das andere bei seinem Frust begleitest."
@@ -7851,7 +8690,10 @@ window.WISSEN = {
     "Petzen",
     "großes Kind ärgert kleines",
     "Gerechtigkeit Geschwister",
-    "Geschwisterrivalität"
+    "Geschwisterrivalität",
+    "wer hat angefangen",
+    "Schiedsrichter",
+    "Streit schlichten Richter"
    ],
    "fragen": [
     "Meine Kinder streiten ständig, was tun?",
@@ -7859,7 +8701,9 @@ window.WISSEN = {
     "Mein großes Kind ärgert das kleine ständig",
     "Kind petzt ständig über das Geschwisterkind",
     "Das Baby nimmt dem großen Kind die Spielsachen weg",
-    "Mein Kind sagt zum Geschwisterkind dumm, was steckt dahinter?"
+    "Mein Kind sagt zum Geschwisterkind dumm, was steckt dahinter?",
+    "Soll ich klären, wer angefangen hat?",
+    "Das kleine Geschwister macht das Gebaute vom großen kaputt"
    ],
    "alter": [
     "1-3",
@@ -7873,9 +8717,9 @@ window.WISSEN = {
    ],
    "kurz": "Die mutti-Hosts raten, sich bei Geschwisterstreit weitgehend herauszuhalten, sobald das jüngere Kind sich wehren kann, und Konfliktlösung nach dem Streit zu üben. Kathy Weber (gfk) hält Geschwisterkonflikte ebenfalls für normal, sieht die Eltern aber bei kleinen Kindern und kleinem Altersabstand in der Verantwortung, zu führen, Schutz zu geben und für Gerechtigkeit (nicht Gleichbehandlung) zu sorgen. Einig sind sich alle beim Eingreifen, wenn jemand verletzt werden könnte.",
    "tipps": [
-    "Wartet erst ein paar Minuten ab und beobachtet, ob die Kinder selbst eine Lösung finden. Bei kleinen Kindern und kleinem Altersabstand greift ihr früher ein, bevor es knallt. Fragt euch vorher, ob ihr gerade die Kraft zum Begleiten habt; wenn nicht, sorgt für euch, ohne die Kinder dauerhaft allein zu lassen.",
+    "Wartet erst ein paar Minuten ab und beobachtet, ob die Kinder selbst eine Lösung finden. Bei kleinen Kindern und kleinem Altersabstand greift ihr früher ein, bevor es knallt. Fragt euch vorher, ob ihr gerade die Kraft zum Begleiten habt; wenn nicht, sorgt für euch, ohne die Kinder dauerhaft allein zu lassen. Schaut dazu in beide Gesichter: Wirken die Kinder nur sauer, greift nicht ein; wirken sie gelähmt, hilflos oder überfordert, dann schon.",
     "Greift ein, wenn jemand verletzt werden könnte, gehauen wird oder ein Kind das andere gezielt angreift: Stopp, auseinander, alle bleiben heil, erst handeln, dann reden. Einen gefährlichen Gegenstand wegzunehmen ist Schutz und keine Strafe. Bei Eskalation hilft laut einer Gästin, „Ich helfe euch“ statt „Hört auf“ zu sagen, die Kinder körperlich zu trennen und selbst ruhig zu bleiben.",
-    "Tröstet ein Kind, das weinend zu euch kommt, ohne das andere gleich auszuschimpfen, sonst wird Petzen zur Waffe. Erklärt den Unterschied: Bescheid sagen, wenn einem Unrecht geschieht, ist okay, petzen heißt, das andere in Schwierigkeiten bringen zu wollen.",
+    "Tröstet ein Kind, das weinend zu euch kommt, ohne das andere gleich auszuschimpfen, sonst wird Petzen zur Waffe. Erklärt den Unterschied: Bescheid sagen, wenn einem Unrecht geschieht, ist okay, petzen heißt, das andere in Schwierigkeiten bringen zu wollen. Verzichtet darauf, den Schuldigen zu finden; ein kurzes „Das ist doof“ reicht oft.",
     "Fragt bei Streit um einen Gegenstand nach Lösungsideen, zum Beispiel abwechselnd zwei Minuten. Gehört das Spielzeug einem Kind, entscheidet es; gehört es beiden, hat der das Sagen, der es zuerst in der Hand hatte.",
     "Übt Konfliktlösung in ruhigen Momenten, etwa mit einer Geschichte über zwei Tierkinder oder indem ihr die Situation nachspielt.",
     "Fragt streitende Kinder, ob sie Hilfe brauchen. Bei einem Ja trennt ihr sie kurz und klärt, worum es geht, bei einem Nein bleibt ihr in der Nähe und atmet, und bei echter Gefahr geht ihr ohne Nachfrage dazwischen.",
@@ -7895,6 +8739,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide haben ein Fließdiagramm für die Entscheidung entwickelt, ob man bei Streit eingreift: Zuerst fragen sie, ob man gerade die Kraft zum Begleiten hat, dann, ob eine Familienregel gebrochen wird oder jemand blutet. Sie unterscheiden Streitarten und finden, manche solle man nicht begleiten, weil Kinder daran wachsen; zu langes Alleinlassen kann laut ihnen aber zu Geschwistermobbing führen. Das liegt zwischen den mutti-Hosts, die sich weitgehend heraushalten, und Kathy Webers Betonung der Führung. In einer Gästin-Folge nennen sie Rivalität normal, Streit sei kein Beziehungsabbruch; bei Eskalation hilft laut ihr, Kinder körperlich zu trennen und selbst ruhig zu bleiben. Gäste wie Jan-Uwe Rogge halten Gegnerschaft nicht für Feindschaft, raten aber bei sehr feindseligem Verhalten zu Abstand. Wie gfk sehen sie Gerechtigkeit nicht als Gleichbehandlung, sondern als Vorrang des dringendsten Bedürfnisses."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller lehnt es ab, Richterin oder Schiedsrichterin zu sein: Man könne nie wissen, wer angefangen hat, und bei Vorschulkindern sei Realität, was sie fühlen, weshalb beide sagen, sie waren nicht die Ersten. Streit ist für sie Lernraum fürs Verhandeln und Abgrenzen, und es geht dabei meist ums Gefühl, ungerecht behandelt zu werden, und um Aufmerksamkeit, nicht um die Sache. Damit liegt sie nahe bei mutti, rät aber nicht pauschal zum Heraushalten: Eingreifen soll man laut ihr nach den Gesichtern der Kinder entscheiden, und sie rät, Gefühle in Worte zu fassen. Bei großen Kindern mit starkem Gerechtigkeitssinn empfiehlt sie, die Verantwortung schrittweise zurückzugeben, zum Beispiel jeweils fünf Prozent weniger zu übernehmen, und bei Unfällen weiter zuständig zu bleiben. Bei kleinen Kindern müsse man genauer hinsehen, und das Jüngere, das dasselbe will wie das Ältere, braucht klare Grenzen. Das Bauwerk des Großen, das das Kleine zerstört, nimmt sie ernst und warnt davor, es herunterzuspielen."
     }
    ],
    "quellen": [
@@ -7939,28 +8787,28 @@ window.WISSEN = {
      "thema": "Gerechtigkeit ist ein Bedürfnis, Gleichheit nicht"
     },
     {
-     "podcast": "gfk",
-     "nr": 145,
-     "titel": "Erziehen ohne Strafen: Wie wir lernen, auch in stressigen Situationen auf die Bestrafung von Kindern zu verzichten",
-     "datum": "2025-01-20",
-     "minute": "23:55",
-     "thema": "Erst fragen, ob die Kinder Hilfe brauchen, dann direkt eingreifen"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 44,
-     "titel": "Das neue Geschwisterbuch und das Bilderbuch für Geschwister",
-     "datum": "2020-08-11",
-     "minute": "25:28",
-     "thema": "Fließdiagramm: eingreifen oder nicht"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 219,
      "titel": "Geschwister begleiten: Liebe, Streit, Fairness und Zusammenhalt",
      "datum": "2026-01-20",
      "minute": "23:22",
      "thema": "Wenn es richtig eskaliert"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "07:51",
+     "thema": "Streit bei ähnlich starken Kindern: eingreifen oder nicht, kein Richter"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 29,
+     "titel": "#29 Promi-Special: Annika Lau",
+     "datum": "2025-04-26",
+     "minute": "54:20",
+     "thema": "Rolle der Mutter: Verantwortung zurückgeben"
     }
    ],
    "verwandt": [
@@ -7983,12 +8831,15 @@ window.WISSEN = {
     "Schulalltag besprechen",
     "Gespräch nach der Schule",
     "sicherer Hafen",
-    "Ritual Schulweg"
+    "Ritual Schulweg",
+    "Wie war es in der Schule",
+    "Hoch und Tief"
    ],
    "fragen": [
     "Mein Kind antwortet auf \"Wie war dein Tag?\" nur mit gut, was kann ich fragen?",
     "Wie bleibe ich mit meinem Schulkind im Gespräch?",
-    "Wie schaffe ich einen sicheren Raum zum Erzählen?"
+    "Wie schaffe ich einen sicheren Raum zum Erzählen?",
+    "Wie frage ich mein Kind konkret nach seinem Tag?"
    ],
    "alter": [
     "6-10"
@@ -8003,12 +8854,18 @@ window.WISSEN = {
     "Nutzt einen festen, ruhigen Rahmen wie die Autofahrt für das Erzählen.",
     "Fragt: \"Gibt es etwas, was du mir von deinem Schultag erzählen möchtest?\"",
     "Setzt eine Grenze, wenn ihr erst ankommen müsst, etwa: Sobald wir im Auto sitzen, fangen wir an.",
-    "Gebt auch eigenen Bedürfnissen Raum, zum Beispiel Musik; das Kind kann dann selbst sagen, wenn es etwas besprechen will."
+    "Gebt auch eigenen Bedürfnissen Raum, zum Beispiel Musik; das Kind kann dann selbst sagen, wenn es etwas besprechen will.",
+    "Stellt konkrete, kleine Fragen wie „Worüber hast du heute gelacht?“ und verschiebt das Gespräch auf das Abendessen oder das Zubettgehen.",
+    "Sammelt Hochs des Tages, etwa mit Kieselsteinen, die bei einem guten Moment von einer Tasche in die andere wandern."
    ],
    "sichtweisen": [
     {
      "podcast": "gfk",
      "text": "Kathy Weber findet, die Schule bringe viele zwischenmenschliche Prozesse mit, die in der Gesellschaft wenig und schlecht begleitet würden. Sie sieht sich als wichtigste Ansprechpartnerin ihrer Tochter und feiert das, räumt aber ein, dass es auch zu viel sein kann, wenn Kinder ständig alles erzählen. Erzählt ein Kind wenig, wie ihr Sohn, ist das für sie ebenfalls in Ordnung."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält die Frage nach dem Schultag für zu groß: Kinder wüssten nicht, was gemeint ist, und antworteten mit gut. Besser seien konkrete Fragen, etwa worüber das Kind heute gelacht hat oder was es spannend fand, und zwar nicht direkt nach Schulschluss, sondern später beim Abendessen oder vor dem Schlafen. Das ergänzt Kathy Weber, die den sicheren Raum im Auto betont: Beide setzen auf einen guten Rahmen und darauf, dass Kinder von selbst erzählen. Zusätzlich empfehlen die Hosts ein Hoch-und-Tief-Ritual oder das Sammeln guter Momente, weil das Gehirn laut Schwarzlmüller Negatives besser erinnere. Sie sehen darin ein Angebot, keine Pflicht."
     }
    ],
    "quellen": [
@@ -8035,6 +8892,22 @@ window.WISSEN = {
      "datum": "2024-08-12",
      "minute": "16:28",
      "thema": "Sicherer Hafen für Kinder"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 68,
+     "titel": "#64 Einschulung – wie der Übergang zum Schulstart gelingt",
+     "datum": "2026-07-25",
+     "minute": "25:27",
+     "thema": "Bessere Fragen nach dem Schultag"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 68,
+     "titel": "#64 Einschulung – wie der Übergang zum Schulstart gelingt",
+     "datum": "2026-07-25",
+     "minute": "27:35",
+     "thema": "Rituale: Hoch und Tief"
     }
    ],
    "verwandt": [
@@ -8042,8 +8915,8 @@ window.WISSEN = {
     "schule-lehrkraft-kontakt",
     "bindung",
     "routinen",
-    "gefuehlsstarke-hochsensible-kinder",
-    "kommunikation-mit-kindern"
+    "familien-rituale",
+    "gefuehlsstarke-hochsensible-kinder"
    ],
    "medizinisch": false,
    "einleitung": "„Wie war dein Tag?“ – „Gut.“ Und dann ist das Gespräch schon vorbei. Viele Eltern möchten wissen, was in der Schule los war, und stoßen auf eine Wand. Hier steht, wie Kathy Weber mit ihrer Tochter einen Moment gefunden hat, in dem das Erzählen ganz von selbst kommt."
@@ -8187,6 +9060,111 @@ window.WISSEN = {
    "einleitung": "Dein Kind kommt vom anderen Elternteil zurück, ist aufgedreht oder wütend, und der Abend endet im Wutanfall. Die Hosts halten das für normal, weil das Kind Wechsel und Trennung verarbeiten muss und oft aus viel Action kommt. Hier stehen verschiedene Sichtweisen, welche Struktur Kindern jetzt hilft und wie das passende Modell von Alter und Bedürfnissen abhängt."
   },
   {
+   "id": "kita-gewalt-verdacht-kinderschutz",
+   "titel": "Gewalt in der Kita: Verdacht und Kinderschutz",
+   "synonyme": [
+    "Gewalt in der Kita",
+    "Kindeswohlgefährdung",
+    "Kinderschutz Kita",
+    "Insoweit erfahrene Fachkraft",
+    "Schutzkonzept",
+    "Gewalt durch Erzieher",
+    "Kind schlägt Erzieherin",
+    "Beschämen",
+    "Aufsichtspflicht"
+   ],
+   "fragen": [
+    "Wo beginnt Gewalt gegenüber Kindern in der Kita?",
+    "Woran erkenne ich, dass in der Kita etwas nicht stimmt?",
+    "Mein Kind erzählt etwas Beunruhigendes über eine Erzieherin, was tun?",
+    "Was macht die Kita bei Verdacht auf Gewalt zu Hause?",
+    "Was dürfen Erzieher tun, wenn ein Kind sie schlägt?"
+   ],
+   "alter": [
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "kita",
+    "gefuehle"
+   ],
+   "kurz": "Gewalt beginnt laut Claudia Schwarzlmüller nicht erst bei Schlägen, auch Beschämen, Ignorieren, Isolieren und Angstmachen können dazuzählen. Gewalt durch Fachkräfte hält sie für einen absoluten Ausnahmefall; bei einem Verdacht rät sie, das Kind genau zu beobachten, ihm Sicherheit zu geben und nicht auszufragen. Das ist die Einschätzung einer Kinderpsychologin und keine Rechtsberatung: Bei Verdacht wendet euch an Kita-Leitung, Fachstellen oder Fachleute.",
+   "tipps": [
+    "Beobachtet euer Kind und achtet auf Veränderungen wie extreme Ängstlichkeit, Rückzug, Schlafstörungen, Bauchweh, auffällige Wut, erneutes Einnässen oder Daumenlutschen. Fragt dann eine Fachperson um Rat.",
+    "Fragt kleine Kinder nicht suggestiv aus; beobachtet stattdessen Verhalten und Spiel und bleibt aufmerksam, wenn immer die gleichen seltsamen Spiele auftauchen.",
+    "Gebt dem Kind Sicherheit und Verlässlichkeit und nehmt es ernst, auch wenn ihr seine Aussagen nicht wörtlich als Fakten nehmt.",
+    "Bei einem Verdacht sollte das Kind laut Claudia Schwarzlmüller höchstens einmal von einer Fachperson befragt werden.",
+    "Sprecht bei Beunruhigendem Leitung und weitere Erwachsene an; die Psychologin hält das für richtig.",
+    "Kein Grund zur Panik: Nicht in die Kita zu wollen ist bei Kindern oft normal und kein Hinweis auf Gewalt."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller betont, dass ihre Aussagen nicht für alle Kitas gelten, und äußert große Hochachtung vor Fachkräften; bei diesen sei das Problem eher Erschöpfung und Aufopferung. Dass in den Medien der Eindruck entstehe, Gewalt durch Erzieher komme ständig vor, sehe sie kritisch, eine Statistik dazu gebe es nicht. Die Hosts argumentieren, dafür müsste ein ganzes System aus mehreren Fachkräften, Leitung und Regionalleitung versagen. Kindern solle man glauben im Sinne von ernst nehmen, ihre Aussagen im Kleinkindalter aber nicht als verlässliche Fakten werten, da Erinnerung durch Wiederholen verfälscht werden könne; belastbarer werde es eher im Schulalter. Zum Schutz in der Kita beschreibt sie: Bei Verdacht auf Gewalt in der Familie bespricht das Team zuerst mit der Leitung, dann kommt eine insoweit erfahrene Fachkraft von außen, danach folgt ein festgelegter Weg; wegen Datenschutz darf die Kita Eltern nicht sagen, mit welchen Familien sie im Gespräch ist. Auch Gewalt gegen Fachkräfte spricht sie an: Diese dürften ein Kind nach ihrer Darstellung nur bei Gefahr festhalten, nach einem Vorfall würden Leitung und Träger eingeschaltet, jede Kita habe ein verpflichtendes Schutzkonzept. Jana Altmann findet es krass, dass Erzieherinnen ein Kind nicht einfach festhalten dürfen, was Eltern legitim fänden."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 56,
+     "titel": "#55 Gewalt in der Kita: Wie Eltern und Fachkräfte richtig reagieren",
+     "datum": "2026-03-21",
+     "minute": "23:34",
+     "thema": "Wo beginnt Gewalt, Beschämen, Ausgrenzen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 56,
+     "titel": "#55 Gewalt in der Kita: Wie Eltern und Fachkräfte richtig reagieren",
+     "datum": "2026-03-21",
+     "minute": "27:43",
+     "thema": "Was tun, worauf achten, Verhaltensänderungen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 56,
+     "titel": "#55 Gewalt in der Kita: Wie Eltern und Fachkräfte richtig reagieren",
+     "datum": "2026-03-21",
+     "minute": "30:00",
+     "thema": "Nicht ausfragen, Aussagen von Kleinkindern"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 56,
+     "titel": "#55 Gewalt in der Kita: Wie Eltern und Fachkräfte richtig reagieren",
+     "datum": "2026-03-21",
+     "minute": "12:13",
+     "thema": "Verdacht auf Gewalt in Familien, insoweit erfahrene Fachkraft"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 56,
+     "titel": "#55 Gewalt in der Kita: Wie Eltern und Fachkräfte richtig reagieren",
+     "datum": "2026-03-21",
+     "minute": "06:05",
+     "thema": "Was dürfen Fachkräfte, Dokumentation, Leitung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 56,
+     "titel": "#55 Gewalt in der Kita: Wie Eltern und Fachkräfte richtig reagieren",
+     "datum": "2026-03-21",
+     "minute": "10:07",
+     "thema": "Rolle des Trägers, Schutzkonzept"
+    }
+   ],
+   "verwandt": [
+    "kita-allgemein",
+    "mobbing",
+    "uebergriffe-schutz",
+    "aggression-kinder",
+    "schock-trauma-begleiten"
+   ],
+   "medizinisch": true,
+   "einleitung": "Viele Eltern kennen diese Situation: „Wo beginnt Gewalt gegenüber Kindern in der Kita?“. Hier steht, was dahinter stecken kann und was helfen kann."
+  },
+  {
    "id": "mutterinstinkt",
    "titel": "Gibt es einen Mutterinstinkt?",
    "synonyme": [
@@ -8318,7 +9296,10 @@ window.WISSEN = {
     "Konsequenz",
     "permissive Erziehung",
     "Konflikte aushalten",
-    "Orientierung geben"
+    "Orientierung geben",
+    "Laufrad wegnehmen",
+    "eigene Grenze Selbstaufgabe",
+    "Kleinkind wirft Sachen"
    ],
    "fragen": [
     "Wie setze ich Grenzen bei meinem Vierjährigen?",
@@ -8326,7 +9307,8 @@ window.WISSEN = {
     "Darf ich mein Kind gegen seinen Willen tragen?",
     "Sind wirklich alle Gefühle und jedes Verhalten erlaubt?",
     "Ab wann versteht ein Baby ein Nein?",
-    "Wie setze ich Regeln durch, ohne autoritär zu sein?"
+    "Wie setze ich Regeln durch, ohne autoritär zu sein?",
+    "Darf ich das Laufrad wegnehmen, wenn mein Kind nicht anhält?"
    ],
    "alter": [
     "1-3",
@@ -8365,6 +9347,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide kommen bei diesem Thema in vielen Folgen vor und verstehen sich ausdrücklich nicht als grenzenlos: Der Eindruck, bedürfnisorientiert heiße ohne Grenzen, sei ein Missverständnis; es gehe ums Wie. Mit Nicola Schmidt als Gast sagen sie, es gebe keine allgemeingültigen Grenzen, sondern jede Familie müsse klären, wo ihre eigene Grenze liegt und was sie aushält. Ein Nein soll laut ihr ein Ja zum Impuls und eine klare Grenze enthalten („Ja-Grenze“); Ich-Sätze wirkten besser als „Man macht das nicht“. Sie stimmen damit weitgehend mit mutti, artgerecht und gfk überein, weichen aber in Nuancen ab: Eine Gästin hält nur Sicherheitsregeln für sinnvoll, die Hosts selbst eher so wenige Regeln wie möglich, so viele wie nötig. Mit Herbert Renz-Polster und anderen Gästen sprechen sie lieber von Orientierung als von Grenzen, halten Zwang im Alltag für unvermeidbar (es komme aufs Wie an) und betonen Vorhersehbarkeit: Wer lange nett ist und dann explodiert, erzeugt Unsicherheit. Strafen lehnen sie wie die Gäste ab."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann halten Grenzen für einen Teil von Bedürfnisorientierung und kritisieren Eltern, die aus Scheu vor dem Wort autoritär Gefahren in Kauf nehmen: Das Laufrad bei Gefahr wegzunehmen sei keine Strafe, sondern Verantwortung, und Schwitzen und Hoffen schlechter als Handeln. Sie halten Halbwissen aus Kurzvideos für mitverantwortlich für das Missverständnis. Zum Nein bei Kleinkindern erklären sie, dass ein bloßes Nein abstrakt ist und kleine Kinder den Impuls noch nicht bremsen können, deshalb wirken Umlenken und Handeln besser als Worte. Mit etwa drei Jahren sehen sie eine zweite Autonomiewelle und bleiben bei: Nein heißt Nein, und Eltern sollen den Widerstand aushalten, ohne ihn persönlich zu nehmen. Auch die eigenen Grenzen der Eltern zählen: Wer sich aus Liebe auflöst und über die Schmerzgrenze hinaus trägt, soll sich abgrenzen, denn Weinen des Kindes sei kein Grund, die Grenze aufzugeben. Dass Mama und Papa unterschiedliche Grenzen haben, muss laut den Hosts kaum erklärt werden, solange niemand den anderen vor dem Kind abwertet."
     }
    ],
    "quellen": [
@@ -8383,14 +9369,6 @@ window.WISSEN = {
      "datum": "2019-02-17",
      "minute": "07:11",
      "thema": "GfK ist nicht antiautoritär, Grenzen als Stein"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 17,
-     "titel": "Deshalb erziehen wir nicht mehr Bedürfnisorientiert",
-     "datum": "2025-04-15",
-     "minute": "49:06",
-     "thema": "Permissive Erziehung und rücksichtslose Kinder"
     },
     {
      "podcast": "artgerecht",
@@ -8418,19 +9396,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 79,
-     "titel": "Grenzen setzen in der bedürfnisorientierten Erziehung",
-     "datum": "2022-01-28",
-     "minute": "07:28",
-     "thema": "Ja-Grenze und Ich-Botschaft"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 250,
      "titel": "Wir wissen so viel über Erziehung - warum ist Elternsein trotzdem so anstrengend?",
      "datum": "2026-08-25",
      "minute": "21:31",
      "thema": "Strafe, Konsequenz und Orientierung (Bergführer)"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 35,
+     "titel": "#34 Mein Kind hört nicht auf mich",
+     "datum": "2025-06-14",
+     "minute": "05:36",
+     "thema": "Nein-Satz, Kleinkinder werfen, zweite Autonomiewelle"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 14,
+     "titel": "#14 Strafen und Konsequenzen",
+     "datum": "2024-10-19",
+     "minute": "29:41",
+     "thema": "Bedürfnisorientierung, Angst vor Autorität, Gefahr"
     }
    ],
    "verwandt": [
@@ -8460,7 +9446,9 @@ window.WISSEN = {
     "Kontaktabbruch Großeltern",
     "Umgangsrecht Großeltern",
     "Oma wird Oma",
-    "Hindsight-Bias"
+    "Hindsight-Bias",
+    "Oma gibt Süßigkeiten",
+    "Opa korrigiert Kind ständig"
    ],
    "fragen": [
     "Die Großeltern erziehen anders, was tun?",
@@ -8469,7 +9457,8 @@ window.WISSEN = {
     "Wie sage ich den Großeltern, was ich nicht möchte?",
     "Mein Kind soll bei Oma und Opa übernachten",
     "Oma und Opa loben und belohnen, wie reagiere ich?",
-    "Soll ich den Kontakt zu den Großeltern einschränken?"
+    "Soll ich den Kontakt zu den Großeltern einschränken?",
+    "Oma gibt meinem Kind ständig Süßigkeiten, was tun?"
    ],
    "alter": [
     "0-1",
@@ -8506,6 +9495,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts und ihre Gäste sehen es ähnlich wie Kathy Weber (gfk): Großeltern meinten es meist gut und hätten nach dem damaligen Stand ihr Bestes getan, deshalb helfe Anerkennung mehr als Vorwurf. Sie betonen, dass solche Spannungen normal sind und bei Stillen, Schlaf und Essen besonders entstehen, weil Eltern dort selbst unsicher sind und Kritik schnell als Angriff erleben; dahinter stecke oft auch Sorge. Anders als die Mutti-Hosts widmen sie den Großeltern selbst Raum: Gästinnen sagen, Großeltern hätten keinen Erziehungsauftrag, und die Eltern hätten bei den Regeln das letzte Wort. Zugleich zählen die Bedürfnisse der Großeltern, etwa wie viel Betreuung sie leisten wollen. Weiter als die anderen Podcasts gehen Gäste beim Thema Kontaktbeschränkung: Vor einem Abbruch gebe es Zwischenlösungen, Süßigkeiten seien kein Grund; bei Gewalt aber müssten Eltern konsequent handeln. Zum gesetzlichen Umgangsrecht äußern sie sich nur kurz, das ist eine Aussage der Gäste und keine Rechtsauskunft."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller wirbt für Toleranz, Nachsicht und einen Vertrauensvorschuss gegenüber Großeltern und sagt selbst, dass sie damit gegen den Zeitgeist argumentiert. Ein Dorf bedeute nicht, alle auf den eigenen Erziehungsplan zu trimmen: Kinder brauchen unterschiedliche Einflüsse und dürfen an nicht perfekten Menschen üben. Gelegentliche Süßigkeiten oder andere Regeln bei Oma und Opa schaden laut ihr nicht, bei häufigen Fällen braucht es ein Gespräch, und ständiges Korrigieren des Kindes sehen die Hosts kritisch. Sie betont, dass Eltern nur echte Grenzen des Kindes konsequent schützen sollten (körperlich und emotional, bei Gewalt, Missbrauch oder Vernachlässigung ohne Kompromiss), alles andere seien persönliche Ansichten, die man dem Kind nachträglich erklären kann. Zu Kontaktabbruch rät sie zu großer Sensibilität; ein Kind brauche nicht zwingend zwei Großelternpaare, und wer Streit beenden will, kann selbst als Erster aussteigen. Sätze von Oma lassen sich übersetzen, denn ältere Generationen haben laut ihr oft keine Worte für Gefühle."
     }
    ],
    "quellen": [
@@ -8550,28 +9543,28 @@ window.WISSEN = {
      "thema": "Geschenke und Absprachen"
     },
     {
-     "podcast": "gfk",
-     "nr": 80,
-     "titel": "101 E - wie Enkel: Was tun, wenn die Großeltern sich anders verhalten, als du es willst",
-     "datum": "2023-04-16",
-     "minute": "06:41",
-     "thema": "Eigene Erwartungen an Großeltern erkennen"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 241,
-     "titel": "Endgegner Großeltern? Konflikte verstehen und besser damit umgehen",
-     "datum": "2026-06-23",
-     "minute": "03:49",
-     "thema": "Enttäuschte Erwartungen an Unterstützung"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 241,
      "titel": "Endgegner Großeltern? Konflikte verstehen und besser damit umgehen",
      "datum": "2026-06-23",
      "minute": "10:18",
      "thema": "Rückschaufehler und Gespräch statt Streit"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 18,
+     "titel": "#18 Streit mit Oma...",
+     "datum": "2024-12-14",
+     "minute": "08:49",
+     "thema": "Man braucht ein Dorf, aber nicht nach eigenem Erziehungsplan; Süßigkeiten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 19,
+     "titel": "#19 Konflikte im Familienumfeld",
+     "datum": "2024-12-28",
+     "minute": "31:01",
+     "thema": "Wie führe ich ein Problemgespräch mit Großeltern?"
     }
    ],
    "verwandt": [
@@ -8714,7 +9707,11 @@ window.WISSEN = {
     "Vier-Ohren-Modell",
     "Visualisierung",
     "Sketchnotes",
-    "schwierige Gespräche"
+    "schwierige Gespräche",
+    "mit dem Baby sprechen",
+    "Kinder haben Ohren",
+    "Kind hört in der Öffentlichkeit nicht",
+    "Kind hält sich die Ohren zu"
    ],
    "fragen": [
     "Mein Kind erzählt nichts aus der Kita, was tun?",
@@ -8722,9 +9719,12 @@ window.WISSEN = {
     "Wann ist der beste Moment für ein Gespräch mit dem Kind?",
     "Wie höre ich meinem Kind richtig zu?",
     "Was ist das Gordon-Modell?",
-    "Wie bringe ich mein Kind dazu, mir Probleme zu erzählen?"
+    "Wie bringe ich mein Kind dazu, mir Probleme zu erzählen?",
+    "Soll ich mit meinem Baby schon sprechen?",
+    "Darf ich vor meinem Kind über seine Probleme reden?"
    ],
    "alter": [
+    "0-1",
     "1-3",
     "3-6",
     "6-10"
@@ -8736,20 +9736,24 @@ window.WISSEN = {
    ],
    "kurz": "Die Gäste des Podcasts sehen gute Kommunikation weniger als Technik, sondern als Haltung: zuwenden, geduldig zuhören, nicht vorschnell werten oder Lösungen liefern. Für Gespräche zählt der Moment (abends, nebenbei, im Auto) mehr als die perfekte Formulierung. Hilfreich sind außerdem Ich-Botschaften, aktives Zuhören und einfache Bilder oder Symbole für den Alltag.",
    "tipps": [
-    "Legt Handy oder Tätigkeit kurz weg, wenn euer Kind Kontakt sucht, und hört zu, ohne die Sätze zu Ende zu bringen.",
-    "Fragt nach der Kita oder Schule nicht gleich aus: Lasst das Kind erst ankommen und erzählt zuerst von eurem eigenen Tag, dann fragt es oft selbst.",
+    "Legt Handy oder Tätigkeit kurz weg, wenn euer Kind Kontakt sucht, und hört zu, ohne die Sätze zu Ende zu bringen. Fragt nach der Kita oder Schule nicht gleich aus, sondern lasst das Kind ankommen und erzählt zuerst von eurem eigenen Tag.",
     "Nutzt Momente, in denen Kinder von allein reden, etwa abends beim Zubettgehen, beim Kochen, Basteln oder Autofahren; mitten im Wutanfall bringt Reden nichts.",
     "Beim aktiven Zuhören gebt ihr das Gehörte samt Gefühl in eigenen Worten wieder und fragt nach, ob es stimmt, statt gleich Lösungen anzubieten.",
-    "Beschreibt Situationen zuerst wertfrei (Die Jacke liegt auf dem Boden) und teilt mit Ich-Botschaften mit, was ihr selbst braucht.",
-    "Fragt euch bei Konflikten, wem das Problem gehört, dem Kind, euch oder beiden, denn danach richtet sich das Vorgehen im Gordon-Modell.",
+    "Beschreibt Situationen zuerst wertfrei (Die Jacke liegt auf dem Boden), teilt mit Ich-Botschaften mit, was ihr selbst braucht, und fragt euch bei Konflikten, wem das Problem gehört, denn danach richtet sich das Vorgehen im Gordon-Modell.",
     "Lockert Übergänge und Unangenehmes mit Quatsch und Humor auf, ohne es zur Dauerstrategie bei großen Gefühlen zu machen.",
     "Macht schon bei der Handyübergabe klar, dass das Kind mit allem zu euch kommen darf, auch spät, und vermeidet Handyentzug als Reaktion, wenn es sich öffnet.",
-    "Bei kleinen Kindern helfen konkrete Symbole oder Fotos für Routinen; es muss nicht schön gezeichnet sein, nur verständlich."
+    "Bei kleinen Kindern helfen konkrete Symbole oder Fotos für Routinen; es muss nicht schön gezeichnet sein, nur verständlich.",
+    "Besprecht Probleme eures Kindes möglichst nicht in seinem Beisein, sondern später oder abends; schon kleine Kinder lauschen und verstehen früh, wo es um sie geht.",
+    "Sagt schon dem Baby in kurzen Sätzen und mit immer gleichen Schlüsselwörtern, was ihr gleich tut, etwa beim Wickeln, aber nur so, dass es sich für euch natürlich anfühlt."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Mehrere Gäste setzen dieselbe Grundrichtung: Beziehung, Timing und Haltung wichtiger als Formulierungen. Eine Gästin nennt Aufmerksamkeit, Geduld, Toleranz und Respekt als Haltung und betont, Eltern müssten kein schlechtes Gewissen haben, wenn sie nicht immer geduldig sind. Eine andere Gästin nimmt den Perfektionsdruck raus: Gute Gespräche beginnen mit Zuhören, man darf später wieder anknüpfen. Zum Gordon-Modell erklärt eine Gästin, hinter jedem Verhalten stehe ein unerfülltes Bedürfnis, schon ein Drittel der Zeit in dieser Haltung sei viel gewonnen, und sie falle selbst manchmal heraus. Zum Vier-Ohren-Modell sagen die Gästinnen, es sei nur ein Modell und müsse zur Familie passen. Für Visualisierung wirbt eine Gästin, räumt aber ein, es sei kein Muss; die Hosts nennen sich selbst eher unbegabt im Zeichnen, aber begeistert. Die Hosts stimmen weitgehend zu und finden Gordon entlastend."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann setzen wie die Gäste bei wunschkind auf Haltung und Alltag statt auf Methoden: Sie raten schon beim Baby, in kleinen Details zu sagen, was man tut, weil Babys laut Claudia einzelne Schlüsselwörter früh mit Situationen verbinden; das soll ohne Druck und natürlich bleiben. Kinder hören laut ihnen früh mit, deshalb sollten Probleme möglichst besprochen werden, wenn das Kind nicht da ist, wobei sie das nur einen Reminder nennen. Für Kinder zählen Haltung, Ton und Grundstimmung mehr als einzelne Wörter, etwa wenn jemand liebevoll Dummerchen sagt; wird ein Kind aber immer wieder Lügner genannt, kann das mit der Zeit zur Wahrheit für das Kind werden. Hört ein Kind in der Öffentlichkeit nicht, hilft erst atmen und der Gedanke, dass es nicht schwierig ist, sondern es gerade schwer hat. Auf die Frage, warum andere Regeln brechen, reicht bei Kleinen eine kurze Antwort, ausführlicher erst, wenn das Kind mit vier bis fünf Jahren nachfragt."
     }
    ],
    "quellen": [
@@ -8760,14 +9764,6 @@ window.WISSEN = {
      "datum": "2024-02-20",
      "minute": "26:40",
      "thema": "Haltung: Aufmerksamkeit, Geduld, Toleranz, Respekt"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 177,
-     "titel": "Mit Kindern über schwierige Themen sprechen",
-     "datum": "2025-04-01",
-     "minute": "01:17",
-     "thema": "Wo und wann Gespräche gut klappen, je nach Alter"
     },
     {
      "podcast": "wunschkind",
@@ -8787,19 +9783,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 240,
-     "titel": "Mit Bildern schreiben - wie kleine Symbole den Familienalltag erleichtern",
-     "datum": "2026-06-16",
-     "minute": "05:23",
-     "thema": "Wie niedrigschwellig Visualisierung ist, auch ohne Zeichentalent"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 259,
      "titel": "Cybermobbing - wie Du Dein Kind schützt und stärkst",
      "datum": "2026-10-27",
      "minute": "18:31",
      "thema": "Was Eltern im Vorfeld tun können, damit Kinder erzählen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 1,
+     "titel": "#1 Aller Anfang ist leicht...",
+     "datum": "2024-04-29",
+     "minute": "28:10",
+     "thema": "Warum es wichtig ist, mit dem Baby zu reden"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 20,
+     "titel": "#20 Selbstwert und Selbstbewusstsein deines Kindes",
+     "datum": "2025-01-11",
+     "minute": "20:47",
+     "thema": "Kinder haben Ohren"
     }
    ],
    "verwandt": [
@@ -8826,14 +9830,17 @@ window.WISSEN = {
     "Handy weglegen",
     "Handysucht",
     "Smartphone Eltern",
-    "Digital Detox"
+    "Digital Detox",
+    "Handy am Esstisch",
+    "Handy Vorbild Kind"
    ],
    "fragen": [
     "Darf ich beim Stillen aufs Handy schauen?",
     "Schadet es meinem Baby, wenn ich am Handy bin?",
     "Stört das blaue Licht den Schlaf meines Babys?",
     "Wie nutze ich das Handy, ohne dass mein Baby gestresst ist?",
-    "Wie lege ich das Handy weg, wenn mein Kind da ist?"
+    "Wie lege ich das Handy weg, wenn mein Kind da ist?",
+    "Schadet es meinem Kind, wenn ich am Handy bin?"
    ],
    "alter": [
     "0-1",
@@ -8854,7 +9861,8 @@ window.WISSEN = {
     "Achtet besonders auf Momente, in denen ihr mitten in einer Interaktion nach dem Handy greift, etwa nach einer Push-Nachricht.",
     "Legt das Handy bei der Heimkehr an einen Ort, an dem ihr nicht danach greift, etwa in eine Schublade.",
     "Beobachtet zuerst, wann und wie ihr zum Handy greift; erst dann könnt ihr etwas ändern.",
-    "Legt das Handy bewusst weg, wenn ihr mit dem Kind zusammen seid, und nutzt es beim Stillen oder Fläschchengeben nicht dauernd."
+    "Legt das Handy bewusst weg, wenn ihr mit dem Kind zusammen seid, und nutzt es beim Stillen oder Fläschchengeben nicht dauernd.",
+    "Legt das Handy nach der Kita oder im Wohnzimmer weg, zum Beispiel ins Bad oder in ein anderes Zimmer, damit die kurze gemeinsame Zeit dem Kind gehört."
    ],
    "sichtweisen": [
     {
@@ -8868,6 +9876,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei wunschkind kommt das Thema in einer Folge über Kindergesundheit und Stress zu Hause vor. Die Gästin sagt, ständiger Handygebrauch wirke ähnlich wie fehlende Mimik: Auch wenn der Körper da ist, spüre das Kind, dass die Aufmerksamkeit fehlt. Sie verweist auf das Still-Face-Experiment, bei dem ein Baby ohne Mimik der Bezugsperson Stress zeigt, und auf Studien, ohne Details zu nennen. Das ähnelt Nicola Schmidts Hinweis auf den Kontaktabbruch, ist aber deutlich kritischer und enthält keine entlastenden Aussagen etwa zum blauen Licht. Gleichzeitig betont die Gästin, dass es kein Vorwurf sei, etwa beim stundenlangen Stillen, und die Hosts sprechen über das Schuldgefühl, das solche Hinweise auslösen kann. Es ist nur eine Passage; die Aussagen sind die der Gästin, keine gesicherten Fakten."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sprechen in einer Medienfolge über das Handy der Eltern als Vorbild. Kinder beobachten, wie Eltern damit umgehen, und wenn am Esstisch das Handy läuft, wirkt es aus Kindersicht, als seien Medien wichtiger als sie; auch größere Kinder finden es kränkend. Sehr kleine Kinder lernen, Gesichter zu lesen: Schaut man neutral aufs Handy, bezieht ein ein- bis eineinhalbjähriges Kind das fehlende Echo laut Claudia möglicherweise auf sich. Das liegt nahe an der Sicht von wunschkind und am Kontaktabbruch bei artgerecht, ist aber ohne die entlastenden Aussagen zum blauen Licht und eher eine Beobachtung aus der Praxis. Beide Hosts schildern ehrlich ihr eigenes Verhalten und berichten, das Handy bewusst wegzulegen."
     }
    ],
    "quellen": [
@@ -8926,6 +9938,14 @@ window.WISSEN = {
      "datum": "2024-03-19",
      "minute": "27:58",
      "thema": "Leichte Formen von Vernachlässigung: Stress, Still-Face, Handy"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 28,
+     "titel": "#28 Mediennutzung Teil 2",
+     "datum": "2025-04-19",
+     "minute": "29:46",
+     "thema": "Warum das Gesicht der Eltern für kleine Kinder wichtig ist"
     }
    ],
    "verwandt": [
@@ -8950,7 +9970,9 @@ window.WISSEN = {
     "Überforderung Mutter",
     "People Pleasing",
     "Alkohol Mutter",
-    "Regretting Motherhood"
+    "Regretting Motherhood",
+    "Babyblues",
+    "Trauerangebote für Kinder"
    ],
    "fragen": [
     "Ist das noch Erschöpfung oder schon eine Depression?",
@@ -8958,7 +9980,8 @@ window.WISSEN = {
     "Rufen die das Jugendamt an, wenn ich ehrlich bin?",
     "Wie beantrage ich eine Eltern-Kind-Kur?",
     "Trinke ich als Mutter zu viel Wein?",
-    "Ist es normal, Mutterschaft zu bereuen?"
+    "Ist es normal, Mutterschaft zu bereuen?",
+    "Wann ist es Babyblues und wann Depression?"
    ],
    "alter": [
     "0-1",
@@ -8987,6 +10010,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide ermutigen in vielen Folgen, offen über psychische Belastung zu sprechen und früh Hilfe zu suchen. Meist hören sie Gästen mit eigener Erfahrung zu: einem Vater mit Depression, einer Mutter mit postpartaler Störung, einer Mutter, die ihren Alkoholkonsum beendete, und einer Autorin, die ihre Mutterschaft bereut. Sie betonen, dass Hilfe kein Scheitern ist, sondern ein weiteres Puzzlestück in der Begleitung eines Kindes oder der eigenen Familie. Mehrere Gäste sagen, dass Symptome sich bei jedem anders zeigen und dass sie nur für sich sprechen. Uneinig ist man nicht, aber die Wege unterscheiden sich: Eine Gästin lehnt kontrolliertes Trinken für sich ab, eine andere wirbt für Kuren, eine dritte dafür, Reue und Liebe zum Kind zugleich auszuhalten. Auch die Kritik daran, Reue offen zu äußern, kommt zur Sprache, Kinder könnten darunter leiden."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Hosts und ihre Gäste im Kinderdolmetscher-Podcast sagen ähnlich wie die anderen Folgen, dass professionelle Hilfe heute nichts ist, wofür man sich schämen muss. Zum Wochenbett erklärt eine Expertin, Babyblues mit plötzlichem Weinen sei häufig und meist nach wenigen Tagen vorbei; hält die Unsicherheit oder das Weinen an, sei das ein Hinweis auf eine postpartale Depression, typisch sei das Gefühl, es nicht hinzubekommen. Aufmunternde Sätze wie „du machst das doch toll“ könnten dann eher schaden, und Offenheit unter Müttern entlaste. Zur Trauer nennt Kinderpsychologin Claudia Schwarzlmüller Vereine und Trauerangebote, auch für Kinder, als schnelle erste Anlaufstelle, wenn Therapieplätze lange auf sich warten lassen. Eltern tragen laut einer Gästin auch in tiefer Trauer Verantwortung für sich selbst; dauerhafter Alarmzustand und Schlafmangel seien ungesund, Schlafprobleme gehörten fachlich besprochen. Austausch mit Menschen, die Ähnliches erlebt haben, kann entlasten. Alles ist Erfahrung und keine ärztliche Beratung."
     }
    ],
    "quellen": [
@@ -9037,6 +10064,22 @@ window.WISSEN = {
      "datum": "2025-05-06",
      "minute": "22:21",
      "thema": "Freundlich Nein sagen, Inga-Formel"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 44,
+     "titel": "#43 Stilldemenz & After-Baby-BRAIN – was im Kopf von Müttern wirklich passiert",
+     "datum": "2025-09-20",
+     "minute": "33:36",
+     "thema": "Babyblues oder postpartale Depression: wann Hilfe?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 39,
+     "titel": "#38 Wenn Papa nicht mehr wiederkommt – Verena Wriedt über Tod, Trauer und Weiterleben mit Kind",
+     "datum": "2025-07-19",
+     "minute": "11:31",
+     "thema": "Professionelle Hilfe, Trauerangebote auch für Kinder"
     }
    ],
    "verwandt": [
@@ -9167,9 +10210,9 @@ window.WISSEN = {
     "trocken-werden",
     "frustrationstoleranz",
     "erwartungen-zuschreibungen",
+    "erziehung-geschichte",
     "babyschlaf",
-    "erste-zeit-mit-baby",
-    "natur-draussen"
+    "erste-zeit-mit-baby"
    ],
    "medizinisch": false,
    "einleitung": "Viele Eltern hören, dass ein Kind etwas wegen der Hirnreife noch nicht kann, und fragen sich, ob sie abwarten oder üben sollen."
@@ -9375,6 +10418,115 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "Viele Eltern fühlen sich verpflichtet, ihr Kind ständig zu fördern, mit ihm zu spielen und jedem Kind Exklusivzeit zu widmen. Zusammen mit dem Druck durch soziale Medien führt das zu Erschöpfung und dem Gefühl, nie genug zu tun."
+  },
+  {
+   "id": "diagnostik-kinder",
+   "titel": "Ist das noch normal? Wann ein Kind abgeklärt werden sollte",
+   "synonyme": [
+    "Diagnose",
+    "Diagnostik",
+    "Abklärung",
+    "Kinderarzt Überweisung",
+    "SPZ",
+    "Sozialpädiatrisches Zentrum",
+    "Ist das noch normal",
+    "Masking",
+    "Fehldiagnose",
+    "Selbstdiagnose",
+    "Hochsensibel"
+   ],
+   "fragen": [
+    "Ist das noch normal bei meinem Kind?",
+    "Wann sollte ich mein Kind abklären lassen?",
+    "Wo bekomme ich eine ADHS- oder Autismus-Diagnostik?",
+    "Ab welchem Alter kann man ein Kind testen lassen?",
+    "Kann eine Diagnose falsch sein oder sich wieder ändern?",
+    "Wie erkläre ich meinem Kind den Verdacht oder die Diagnose?"
+   ],
+   "alter": [
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "eltern"
+   ],
+   "kurz": "Genauer hinschauen lohnt laut Kinderpsychologin Claudia Schwarzlmüller, wenn ein Muster lange stabil bleibt, deutlich stärker ist als bei Gleichaltrigen, in mehreren Situationen auftritt und echten Leidensdruck erzeugt. Eltern können beobachten und aufschreiben, aber nicht selbst diagnostizieren; der Weg führt über Kinderarzt und gegebenenfalls ein sozialpädiatrisches Zentrum (SPZ). Das ist die Einschätzung der Hosts und ersetzt keine ärztliche oder psychologische Beratung: Bei Sorgen wendet euch an Fachleute.",
+   "tipps": [
+    "Prüft vier Punkte: lange Dauer, deutlich stärker als bei Gleichaltrigen, mehrere Situationen, echter Leidensdruck.",
+    "Beobachtet euer Kind und schreibt auf, was ihr seht; das hilft bei der Abklärung.",
+    "Holt euch Einordnung auch außerhalb eures engen Umfelds, zum Beispiel in größeren Elterngruppen, um zu sehen, wie vieles völlig normal ist.",
+    "Geht bei Sorgen zuerst zum Kinderarzt und lasst euch dort oder über eine (Inklusions-)Kita Anlaufstellen nennen. Am besten ist es, wenn auch andere (Kinderarzt, Kita, Schule) etwas sehen, nicht nur ihr.",
+    "Bei unklarem, breitem Bild kann ein SPZ gut passen, weil dort zunächst breit geschaut wird; spezialisierte Fachleute passen eher, wenn klar ist, wonach gesucht wird.",
+    "Achtet darauf, dass die Diagnostik mehrere Termine, mehrere Informationsquellen und Beobachtungen umfasst, und seid skeptisch bei einer Einschätzung nach einem einzigen Termin.",
+    "Geht offen in die Diagnostik und fragt nach, statt mit einer im Netz gelesenen Diagnose hinzugehen.",
+    "Nutzt die Wartezeit auf einen SPZ-Termin, um mit der Lehrkraft zu überlegen, wie sich der Alltag des Kindes erleichtern lässt.",
+    "Sprecht mit dem Kind erst ab etwa vier bis fünf Jahren darüber, ohne Etikett und ohne Drama („Wir schauen gemeinsam, was dir helfen kann“); Sorgen besprecht ohne das Kind, Gutes darf es hören."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller versteht sich in diesen Folgen ausdrücklich als Anwältin des Kindes: Zuschreibungen sollen solide und vorsichtig geschehen. Sie beschreibt einen Dreischritt aus beobachten, Erklärungen suchen und erst dann Diagnostik, und warnt, dass Begriffe aus dem Netz (etwa verdeckter oder weiblicher Autismus) schnell durcheinandergehen. Diagnosen entstünden über Jahrzehnte aus Forschung und Fachgremien; selbst Listen, Videos oder KI könnten sie nicht ersetzen, weil Eltern ihr Kind immer durch die eigene Brille sähen. Als frühesten Zeitpunkt nennt sie etwa vier Jahre, da viele Vierjährige sehr aktiv seien. Eine ADHS-Diagnose könne sich im Lauf des Lebens ändern, bei Autismus gehe man eher von einer lebenslangen Besonderheit aus; Masking gebe es auf jeden Fall, die Einordnung im Einzelfall gehöre aber in Fachhände. Beide Hosts betonen, dass es beide Seiten gibt: Kinder, die dringend eine Diagnose brauchen, und Kinder, bei denen sie nicht nötig ist. Dass Social Media Listen mit wenigen Anzeichen verbreitet und Begriffe wie ADHS beiläufig benutzt werden, verwässere Diagnosen und tue Familien mit schwerer Ausprägung weh."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "01:38",
+     "thema": "Wann wird aus „mein Kind ist eben so“ etwas, das man abklären sollte?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "11:19",
+     "thema": "Wohin geht man seriös: Kinderarzt, SPZ, Fachärzte"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "14:14",
+     "thema": "Wie läuft eine Diagnostik ab?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "07:51",
+     "thema": "Social-Media-Listen und Selbstdiagnose"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 75,
+     "titel": "Nachgefragt #6: Masking, mögliche Fehldiagnosen & morgen",
+     "datum": "2026-10-10",
+     "minute": "02:19",
+     "thema": "Wann Diagnostik anstreben: Leidensdruck, beobachten, Erklärungen suchen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 74,
+     "titel": "#68 Ist das noch normal? Über Diagnosen bei Kindern",
+     "datum": "2026-10-03",
+     "minute": "44:42",
+     "thema": "Wie spricht man mit dem Kind über Verdacht oder Diagnose?"
+    }
+   ],
+   "verwandt": [
+    "adhs-kind",
+    "neurodivergenz",
+    "gefuehlsstarke-hochsensible-kinder",
+    "psychische-gesundheit-kind"
+   ],
+   "medizinisch": true,
+   "einleitung": "Viele Eltern kennen diese Situation: „Ist das noch normal bei meinem Kind?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "ja-umgebung-baby",
@@ -9713,7 +10865,9 @@ window.WISSEN = {
     "Schwangerschaft verkünden",
     "Gerechtigkeit unter Geschwistern",
     "Stillkiste",
-    "Geschwisterkurs"
+    "Geschwisterkurs",
+    "keine großen Veränderungen vor der Geburt",
+    "Kind bei der Geburt dabei"
    ],
    "fragen": [
     "Wie bereite ich mein Kind auf ein Geschwisterchen vor?",
@@ -9721,7 +10875,8 @@ window.WISSEN = {
     "Wer betreut mein Kind während der Geburt?",
     "Ist ein Geschwisterkind eine Krise für das erste Kind?",
     "Was kann ich schon in der Schwangerschaft für das große Kind tun?",
-    "Wie sage ich meinem Kind, dass ein Geschwisterchen kommt?"
+    "Wie sage ich meinem Kind, dass ein Geschwisterchen kommt?",
+    "Soll ich vor der Geburt noch Bett oder Schnuller umstellen?"
    ],
    "alter": [
     "1-3",
@@ -9760,6 +10915,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide berichten, dass bei ihnen die Vorbereitung entspannt war und die Krisen erst kamen, als das Baby da war. Hilfreich waren ein Geschwisterkurs bei der Hebamme, das Abwechseln beim Abnehmen der Kinder, Gespräche und das Ernstnehmen von Frust und Wut auf das Geschwister. Das deckt sich mit Mutti darin, dass die Vorbereitung nur begrenzt trägt, und ergänzt den Blick auf die Zeit danach. Eine Gästin, die Wochenbett-Expertin ist, sagt, Mütter hätten fast immer ein schlechtes Gewissen dem großen Kind gegenüber, und rät zu einer Stillkiste mit neuen Dingen nur für das Stillen, festen Zeiten mit der Mutter und Aufgaben beim Baby, in Anlehnung an Mutti, die Mithelfen ebenfalls nicht für schädlich hält. Sie plädiert für wenige, einfache Rituale statt viel Programm."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller vergleicht die Vorbereitung mit der Speisekarte im Restaurant: Sie gibt einen Eindruck, aber das echte Essen ist etwas anderes, deshalb könne man entspannt bleiben. Sie rät, nicht sofort große Liebe beim Kennenlernen zu erwarten, dem großen Kind das Baby zu übersetzen und ehrlich zu sagen, warum man gerade nicht kann, statt drumherum zu reden. Rollen wie eine Windel holen sind für sie in Ordnung, aber nur, wenn das Kind mag. Eine Hebamme in einer anderen Folge rät, kurz vor und nach der Geburt keine großen Neuerungen beim älteren Kind einzuführen, etwa eigenes Bett oder Schnullerentwöhnung, und Rituale beizubehalten. Das weicht vom Rat anderer Podcasts ab, Veränderungen schon vor der Geburt einzuüben. Zur Geburt mit älteren Kindern erzählt sie von guten Erfahrungen bei Hausgeburten, wenn das Kind vorbereitet ist und eine eigene Betreuungsperson hat; eine der Hosts kann sich das für ihr Kind nicht vorstellen, beide Haltungen stehen nebeneinander."
     }
    ],
    "quellen": [
@@ -9788,14 +10947,6 @@ window.WISSEN = {
      "thema": "Geschwisterkrise relativieren"
     },
     {
-     "podcast": "mutti",
-     "nr": 40,
-     "titel": "Eifersucht aufs Baby? So klappt’s mit Geschwistern",
-     "datum": "2026-03-31",
-     "minute": "15:31",
-     "thema": "Geschwister am Baby mithelfen lassen"
-    },
-    {
      "podcast": "artgerecht",
      "nr": 13,
      "titel": "Geschwister richtig ankündigen",
@@ -9820,12 +10971,20 @@ window.WISSEN = {
      "thema": "Stillkiste, feste Zeiten, Aufgaben für das große Kind"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 76,
-     "titel": "\"Geschwister - eine ganz besondere Liebe\" mit Jan-Uwe Rogge, Alu Kitzerow und Konstantin Manthey",
-     "datum": "2021-11-30",
-     "minute": "06:00",
-     "thema": "Vorbereitung auf das Geschwisterkind"
+     "podcast": "kinderdolmetscher",
+     "nr": 30,
+     "titel": "#30 Geschwister: Vorfreude, Eifersucht und das neue Wir",
+     "datum": "2025-05-03",
+     "minute": "03:54",
+     "thema": "Das ältere Kind vorbereiten, Speisekarte-Vergleich"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 73,
+     "titel": "#67 Das zweite Baby – was diesmal alles anders ist mit Hebamme Sissi Rasche",
+     "datum": "2026-09-19",
+     "minute": "1:02:29",
+     "thema": "Keine Veränderungen für das Geschwisterkind kurz vor und nach der Geburt"
     }
    ],
    "verwandt": [
@@ -9861,7 +11020,12 @@ window.WISSEN = {
     "Schlafassoziation",
     "Kind knibbelt beim Einschlafen",
     "Kind im eigenen Bett schlafen",
-    "Kind steht abends wieder auf"
+    "Kind steht abends wieder auf",
+    "weißes Rauschen",
+    "Baby zwickt beim Einschlafen",
+    "Einschlafhilfe",
+    "Me-Time beim Einschlafen",
+    "Papa bringt ins Bett"
    ],
    "fragen": [
     "Kind braucht abends ewig zum Einschlafen",
@@ -9873,7 +11037,9 @@ window.WISSEN = {
     "Wie lösen wir das Einschlaftragen ab?",
     "Mein Kind will nicht schlafen",
     "Kind will abends nicht ins Bett",
-    "Wie höre ich mit der Einschlafbegleitung auf?"
+    "Wie höre ich mit der Einschlafbegleitung auf?",
+    "Ab wann kann der Partner das Baby ins Bett bringen?",
+    "Verziehe ich mein Baby, wenn ich es in den Schlaf trage?"
    ],
    "alter": [
     "0-1",
@@ -9892,10 +11058,10 @@ window.WISSEN = {
     "Wenn ihr unsicher seid, ob euer Kind früher oder später ins Bett muss, probiert aus, es eine halbe bis eine Stunde später hinzulegen.",
     "Sorgt dafür, dass euer Kind schon früher am Tag Verbindung bekommt, und bietet abends Verbindungsspiele wie Tanzen, Kuscheln oder Lesen an. Sagt klar Stopp, wenn das Toben gefährlich wird.",
     "Löst die Begleitung in kleinen Schritten ab: Kündigt an, dass ihr kurz aufsteht, und kommt wieder. Dann rückt ihr schrittweise ab, erst daneben liegen, dann an der Bettkante oder auf einem Stuhl, später zwischendurch rausgehen, mit angelehnter Tür und Hörspiel oder gedimmtem Licht. Plant dafür laut den Hosts von mutti Monate ein.",
-    "Steht das Kind wieder auf, bleibt unaufgeregt, bringt es ruhig zurück und sagt klar, dass jetzt Erwachsenenzeit ist; das müsst ihr durchhalten, auch wenn es das Kind anfangs schwer findet. Lasst Fernsehen als Einschlafhilfe weg, es entspannt nur scheinbar.",
+    "Steht das Kind wieder auf, bleibt unaufgeregt, bringt es ruhig zurück und sagt klar, dass jetzt Erwachsenenzeit ist; das müsst ihr durchhalten, auch wenn es das Kind anfangs schwer findet. Bei Hunger im Bett reichen eine schlichte Banane oder ein Brot und eine Wasserflasche am Bett. Lasst Fernsehen als Einschlafhilfe weg, es entspannt nur scheinbar.",
     "Behaltet beim Einschlafen eine feste Reihenfolge von Schlafsignalen bei (Ausziehen, Zähneputzen, Schlafanzug, Lied); neue Signale brauchen ein paar Wochen, und wehtuende wie Tragen löst ihr sanft ab, indem ihr das Kind kurz vor dem Einschlafen hinsetzt oder Ersatz anbietet.",
-    "Bietet bei Hunger im Bett eine schlichte Banane oder ein Brot an und stellt eine Wasserflasche ans Bett; Kinder, die nochmal aufstehen, bringt ihr ohne viele Worte mit einem Kuss zurück.",
-    "Soll jemand anderes das Kind ins Bett bringen, übt das tagsüber oder beim Mittagsschlaf, wenn die Person fit und das Kind nicht sehr müde ist, und zwingt das Kind nicht in Phasen, in denen es besonders an euch hängt."
+    "Soll jemand anderes das Kind ins Bett bringen, übt das tagsüber oder beim Mittagsschlaf, wenn die Person fit und das Kind nicht sehr müde ist, und zwingt das Kind nicht in Phasen, in denen es besonders an euch hängt.",
+    "Prüft ehrlich, ob ihr beim Einschlafbegleiten innerlich nur wegwollt: Das Kind spürt es laut Claudia Schwarzlmüller. Macht das Müdewerden vor, indem ihr beschreibt, wie sich Müdigkeit anfühlt, euch gemütlich hinlegt und das Kind anerkennt, wenn es sich dazukuschelt. Ist es abends unruhig, schaut auch, ob das Kind tagsüber genug Bewegung hatte."
    ],
    "sichtweisen": [
     {
@@ -9913,6 +11079,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts von „Das gewünschteste Wunschkind“ denken das Einschlafen über Schlafsignale: wiederkehrende Abläufe und Gegenstände wie Schlafanzug, Lied oder Kuscheltier, an die sich das Gehirn gewöhnt. Babys und Kleinkinder könnten dabei nicht verwöhnt werden, wehrten sich aber heftig, wenn ein Signal fehlt, weil ihr Gehirn dann unruhig wird. Wehtuende Signale wie Knibbeln oder Einschlaftragen lösen sie sanft ab (zum Beispiel kurz vor dem Einschlafen hinsetzen oder Ersatz anbieten); den radikalen Weg halten sie für legitim, wenn der Leidensdruck groß ist. Das passt zur Linie von Nicola Schmidt (artgerecht), Bedürfnisse zu erfüllen, statt Konsequenz zu üben. Auch Kathy Weber (gfk) lehnt Druck beim Alleineinschlafen ab, aber die Hosts zeigen auch konkrete Wege wie sanftes Ablösen, Verhandeln ab vier bis fünf Jahren oder mehrere Kinder nacheinander begleiten. Methoden, bei denen Kinder allein schreien, lehnen sie deutlich ab. Sie räumen aber ein, dass es für erschöpfte Eltern eine echte Notlage gibt und manche Kinder sehr lange Begleitung brauchen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht Einschlafen als Bindungsthema: Für das Kind ist es eine Trennungssituation, Rituale zeigen dem Körper, dass der Tag vorbei ist, und Loslassen muss man üben, auch als Erwachsener. Wie mutti plädiert sie für Gelassenheit und dafür, dass die Begleitung euch guttun darf; Musik, Podcast oder Kopfhörer findet sie in Ordnung, was Jana Altmann zunächst unangenehm findet, weil das Kind denken könnte, sie sei nicht da. Ihr Leitsatz „Liebe ist nicht Selbstaufgabe“ deckt sich mit der Linie, Bedürfnisse aller zu beachten. Sie erklärt, Gewohnheiten ließen sich in etwa drei bis 14 Tagen ändern, aber nur, wenn der Wunsch wirklich von den Eltern kommt; das sei ihre Beobachtung aus Babygruppen, keine Studie. Anders als bei Wunschkind zählt für sie weniger die Technik der Schlafsignale als Haltung, Detektivarbeit und Ausprobieren. Einschlafhilfen wie weißes Rauschen hält sie für legitim, aber sparsam einzusetzen, und Weinen bei einer Änderung dürfen Eltern begleiten und aushalten."
     }
    ],
    "quellen": [
@@ -9942,14 +11112,6 @@ window.WISSEN = {
     },
     {
      "podcast": "artgerecht",
-     "nr": 64,
-     "titel": "Mein Kind dreht abends durch",
-     "datum": "2026-10-27",
-     "minute": "04:12",
-     "thema": "Verhalten als Botschaft: Kontakt, Bewegung"
-    },
-    {
-     "podcast": "artgerecht",
      "nr": 21,
      "titel": "Wie kann jemand anders das Kind ins Bett bringen?",
      "datum": "2024-08-20",
@@ -9973,12 +11135,20 @@ window.WISSEN = {
      "thema": "Was sind Schlafsignale?"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 38,
-     "titel": "Teil 1: Mehrere Kinder in den Schlaf begleiten",
-     "datum": "2020-05-19",
-     "minute": "10:13",
-     "thema": "Mehrere Kinder in den Schlaf begleiten: Möglichkeiten"
+     "podcast": "kinderdolmetscher",
+     "nr": 26,
+     "titel": "#26 Kinderschlaf",
+     "datum": "2025-03-22",
+     "minute": "10:21",
+     "thema": "Einschlafrituale, Trennungssituation, Müdigkeit vormachen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 24,
+     "titel": "#24 Babyschlaf Teil2",
+     "datum": "2025-03-08",
+     "minute": "05:03",
+     "thema": "Liebe ist nicht Selbstaufgabe, Gewohnheiten ändern"
     }
    ],
    "verwandt": [
@@ -10092,7 +11262,10 @@ window.WISSEN = {
     "Kind ignoriert mich",
     "Durchzug",
     "Kind kooperiert nicht immer",
-    "Nein als Rückmeldung"
+    "Nein als Rückmeldung",
+    "Kind hört nicht auf Papa",
+    "Mama und Papa ausspielen",
+    "Bewegungsdrang"
    ],
    "fragen": [
     "Warum hört mein Kind nicht auf mich?",
@@ -10101,7 +11274,8 @@ window.WISSEN = {
     "Mein Kind rennt weg, wenn ich es fertig machen will",
     "Mein Kind kommt nicht mit, was tun?",
     "Mein Kleinkind reagiert nicht auf Nein",
-    "Kooperieren Kinder wirklich immer?"
+    "Kooperieren Kinder wirklich immer?",
+    "Warum hört mein Kind auf Papa besser als auf mich?"
    ],
    "alter": [
     "1-3",
@@ -10140,6 +11314,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen in mehreren Folgen Gäste, die den Kooperationsgedanken stützen und auch hinterfragen. Herbert Renz-Polster hält den Satz, Kinder wollten immer kooperieren, für eine verbreitete Formel in bedürfnisorientierten Ratgebern, die Eltern unter Druck setzt: Kleine Kinder überblicken Folgen und Perspektive anderer noch nicht, und in der Autonomiephase heißt Nichtmitmachen oft schlicht, das eigene Ziel weiterzuverfolgen. Das widerspricht der Grundannahme von gfk und Teilen von mutti nicht ganz, setzt aber einen anderen Ton. Nora Imlau liest ein Nein dagegen als Rückmeldung, etwa Überforderung oder Wunsch nach Selbstbestimmung, und bittet zu bedenken, wie oft das Kind an diesem Tag schon mitgemacht hat. Nicola Schmidt nennt Forschung, nach der Kinder eher kooperieren, wenn sie vorher kooperativ gespielt haben, und sieht Druck als Auslöser von Gegendruck. Weitere Gäste empfehlen, zuerst das Gefühl zu benennen, statt zu erklären, und bei sehr anforderungsempfindlichen Kindern die Situation zu beschreiben statt zu befehlen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht Nichthören eher als Informations- und Strukturproblem denn als Ungehorsam: Oft hat das Kind schlicht nicht die Chance zu hören, weil Eltern lange nicht leiten und dann plötzlich ohne Vorwarnung etwas verlangen. Sie rät, erst zu prüfen, ob das Kind gerade überhaupt kooperieren kann, denn Hunger, Müdigkeit und Bewegungsmangel machen nach ihrer Erfahrung den größten Teil der Probleme aus; wer etwas schon tausendmal gesagt hat, trifft meist ein starkes Bedürfnis. Damit deckt sich ihre Sicht mit der Kooperationsannahme von mutti und gfk, bleibt aber alltagsnäher: Aufmerksamkeit sichern, kurz und klar ansagen, verlässlich bleiben („Sei wie die Schwerkraft“). Anders als die Mutti-Hosts betont sie, dass Haltung und Ausstrahlung wichtiger sind als die Wortwahl und dass zu freundlich verpackte Bitten Kinder verwirren. Bei starken Gefühlen hilft laut ihr nicht Erklären, sondern ein Dreiwortsatz. Jana Altmann ergänzt, dass sie in kippeligen Momenten selbst oft zu viel redet. Das Ausspielen von Mama gegen Papa deutet die Psychologin bei Sechsjährigen als normales Ausprobieren, nicht als Manipulation."
     }
    ],
    "quellen": [
@@ -10169,14 +11347,6 @@ window.WISSEN = {
     },
     {
      "podcast": "artgerecht",
-     "nr": 46,
-     "titel": "Folgen vor Führen – wie Kinder dir folgen",
-     "datum": "2025-11-18",
-     "minute": "01:21",
-     "thema": "Prinzip Folgen vor Führen und Kontakt"
-    },
-    {
-     "podcast": "artgerecht",
      "nr": 63,
      "titel": "Mein Schulkind hört nicht! Wie setze ich Verbote durch?",
      "datum": "2026-10-13",
@@ -10200,12 +11370,20 @@ window.WISSEN = {
      "thema": "Mythos des immer kooperierenden Kindes"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 48,
-     "titel": "Der Familienkompass mit Nora Imlau",
-     "datum": "2020-10-06",
-     "minute": "19:46",
-     "thema": "Kooperation als Kommunikation"
+     "podcast": "kinderdolmetscher",
+     "nr": 35,
+     "titel": "#34 Mein Kind hört nicht auf mich",
+     "datum": "2025-06-14",
+     "minute": "03:27",
+     "thema": "Aufmerksamkeit, Blickkontakt und eigene Haltung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 14,
+     "titel": "#14 Strafen und Konsequenzen",
+     "datum": "2024-10-19",
+     "minute": "16:59",
+     "thema": "Kann das Kind überhaupt kooperieren? Grundbedürfnisse prüfen"
     }
    ],
    "verwandt": [
@@ -10327,14 +11505,18 @@ window.WISSEN = {
     "Angst nach Unfall",
     "Erlebtes nachspielen",
     "Nervensystem beruhigen",
-    "Angst vor dem Auto"
+    "Angst vor dem Auto",
+    "Ist Anschreien ein Trauma",
+    "Nicht alles ist Trauma",
+    "Geburtstrauma"
    ],
    "fragen": [
     "Wie begleite ich mein Kind nach einem Unfall oder Schock?",
     "Wie verhindere ich ein Trauma bei meinem Kind?",
     "Soll ich das Erlebte mit meinem Kind nachspielen?",
     "Mein Kind hat nach dem Unfall Angst vor dem Auto",
-    "Wie gehe ich mit späteren Auslösern um?"
+    "Wie gehe ich mit späteren Auslösern um?",
+    "Ist Anschreien oder ein kurzer Schreck ein Trauma für mein Kind?"
    ],
    "alter": [
     "3-6",
@@ -10345,7 +11527,7 @@ window.WISSEN = {
     "entwicklung",
     "eltern"
    ],
-   "kurz": "Kathy Weber schildert aus eigener Erfahrung: Im Moment des Schocks geben klare Ansagen und Nähe Sicherheit, danach braucht das Kind Bewegung für das Nervensystem, einen geschützten Raum für Gefühle und Raum, das Erlebte zu verstehen, etwa durch Nachspielen. Sie ist überzeugt, dass Empathie ein Trauma verhindern oder auch Jahre später heilen kann. Das ist ihre persönliche Einschätzung, kein ärztlicher oder therapeutischer Rat.",
+   "kurz": "Kathy Weber schildert aus eigener Erfahrung: Im Moment des Schocks geben klare Ansagen und Nähe Sicherheit, danach braucht das Kind Bewegung für das Nervensystem, einen geschützten Raum für Gefühle und Raum, das Erlebte zu verstehen, etwa durch Nachspielen. Sie ist überzeugt, dass Empathie ein Trauma verhindern oder auch Jahre später heilen kann. Kinderpsychologin Claudia Schwarzlmüller mahnt dagegen, nicht alles Trauma zu nennen: Dafür brauche es eine lebensbedrohliche Situation, die man selbst nicht bewältigen kann. Das sind persönliche Einschätzungen, kein ärztlicher oder therapeutischer Rat.",
    "tipps": [
     "Gebt in der akuten Situation klare Anweisungen, was das Kind jetzt tun soll, und sagt, dass ihr euch gleich kümmert.",
     "Verbindet euch danach: Ich bin da, ich sehe dich, wir sind in Sicherheit; haltet das Kind an der Hand.",
@@ -10354,13 +11536,17 @@ window.WISSEN = {
     "Schafft später einen geschützten Raum mit Nähe und passender Musik; kann das Kind nicht weinen, haltet es, bis sich die Gefühle sicher fühlen.",
     "Stellt das Erlebte mit Spielzeug nach, so oft das Kind will, und fragt, wie es ihm damit geht.",
     "Feiert, dass alle heil sind, etwa mit einem gemeinsamen Erinnerungsstück oder einem Lieblingsessen.",
-    "Begleitet spätere Auslöser mit Atmen, Reden und kleinen Schritten, statt Ängste zu übergehen.",
-    "Wiederholt die Verarbeitung in den Tagen und Wochen danach."
+    "Begleitet spätere Auslöser mit Atmen, Reden und kleinen Schritten, statt Ängste zu übergehen, und wiederholt die Verarbeitung in den Tagen und Wochen danach.",
+    "Schaut auch auf das Gelingende (Blickkontakt, Fähigkeiten von Kind und Eltern) und verzeiht euch, wenn nicht alles klappt; nicht jeder Schreck ist ein Trauma."
    ],
    "sichtweisen": [
     {
      "podcast": "gfk",
      "text": "Kathy Weber erzählt von einem Unfall mit einem Pferdeanhänger auf dem Weg zu einem Turnier, bei dem ihre Tochter im Auto blieb, bis sie nach dem Pony gesehen hatte. Sie sagt, in der akuten Phase gehe es um Handeln und klare Ansagen, die Tränen kämen später. Laut ihr helfen Gehen, Atmen, Schütteln, Stampfen und Schreien, das Nervensystem zu regulieren, und auch Würgereiz sei ein Zeichen, dass es sich beruhigt. Das Nachspielen mit Spielzeug verschlimmere nichts, sondern sei Verarbeitung. Sie ist überzeugt, dass Empathie Trauma im Moment und Jahre später heilen kann; das Ereignis bleibe im Körper, das Kind habe aber Strategien. Sie betont, dass es ihr persönliches Beispiel ist, keine Verallgemeinerung. Eltern mit eigenen unbearbeiteten Traumata aus der Kindheit reagieren ihrer Aussage nach in manchen Situationen anders als gewünscht."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält den Begriff Trauma für inflationär: Dafür brauche es eine lebensbedrohliche Situation, die man selbst nicht bewältigen kann, und einmal Anschreien oder ein kurzer Schreck seien keines. Das relativiert Kathy Webers (gfk) Sicht, dass Empathie ein Trauma verhindern kann, ohne ihr zu widersprechen: Die Begleitung nach einem Schreck bleibt wichtig, nur nicht jedes Erlebnis ist ein Trauma. In einer weiteren Folge sagt ein Gast, die Suche nach dem einen Urtrauma sei eine Vereinfachung, viele Eltern erlebten nach belastenden Geburten eher verunsicherten Boden und Schuldgefühle. Er lenkt in der Begleitung den Blick bewusst auf das Gelingende statt auf die Vergangenheit. Das sind Einschätzungen der Hosts und eines Gastes, kein therapeutischer oder ärztlicher Rat; bei anhaltenden Belastungen kann professionelle Hilfe sinnvoll sein."
     }
    ],
    "quellen": [
@@ -10403,6 +11589,22 @@ window.WISSEN = {
      "datum": "2023-12-11",
      "minute": "21:48",
      "thema": "Empathie heilt Trauma"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 69,
+     "titel": "#65 „STOPP!“ – Warum dein Kind trotzdem wegrennt",
+     "datum": "2026-08-22",
+     "minute": "14:36",
+     "thema": "Wann man von Trauma spricht"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 66,
+     "titel": "#62 High Need Babys & Trauma-Schreien: Was dein Baby dir mit seinem Weinen sagen will",
+     "datum": "2026-06-27",
+     "minute": "48:23",
+     "thema": "Nicht alles ist Trauma"
     }
    ],
    "verwandt": [
@@ -10410,8 +11612,8 @@ window.WISSEN = {
     "angst-kind",
     "eltern-selbstregulation",
     "adoption-pflegekind",
-    "krise-krankheit-familie",
-    "uebergriffe-schutz"
+    "kita-gewalt-verdacht-kinderschutz",
+    "krise-krankheit-familie"
    ],
    "medizinisch": true,
    "einleitung": "Dein Kind hat einen Unfall oder einen Schreck erlebt, und du willst alles richtig machen. Kathy Weber schildert aus eigener Erfahrung, was geholfen hat: im Moment klare Ansagen und Nähe, danach Bewegung für das Nervensystem und ein geschützter Raum für Gefühle. Das ist ihre persönliche Einschätzung und kein ärztlicher oder therapeutischer Rat."
@@ -10427,12 +11629,15 @@ window.WISSEN = {
     "Freundschaft unter Kindern",
     "du darfst nicht mitspielen",
     "Kind will nicht mit allen spielen",
-    "Keiner spielt mit mir"
+    "Keiner spielt mit mir",
+    "fiese Kinder",
+    "nicht eingeladen"
    ],
    "fragen": [
     "Mein Kind lässt andere nicht mitspielen",
     "Was tun, wenn mein Kind ausgeschlossen wird?",
-    "Mein Kind macht beim Ausgrenzen mit"
+    "Mein Kind macht beim Ausgrenzen mit",
+    "Mein Kind wird immer wieder ausgeschlossen, was kann ich tun?"
    ],
    "alter": [
     "3-6",
@@ -10449,9 +11654,10 @@ window.WISSEN = {
     "Spiegelt dem Kind, wie es sich anfühlt, ausgeschlossen zu werden.",
     "Schlagt bei Spielen für zwei Alternativen vor, zum Beispiel abwechseln, im Team spielen oder ein Spiel für mehr Kinder suchen.",
     "Schließt euer Kind andere ohne Grund aus oder macht es beim Ausgrenzen mit, beendet die Spielsituation, etwa indem ihr gemeinsam hineingeht oder nach Hause geht.",
-    "Hört dem Kind zuerst zu und spiegelt Gefühle und Körperempfindungen, bevor ihr Lösungen vorschlagt.",
+    "Hört dem Kind zuerst zu und spiegelt Gefühle und Körperempfindungen, bevor ihr Lösungen vorschlagt; sammelt gemeinsam Strategien wie „Das mag ich nicht“.",
     "Nehmt früh Kontakt zur Kita oder Schule auf und bittet darum, ein Auge auf das Kind zu haben; sagt dem Kind, dass ihr das tut.",
-    "Wenn ein Kind andere vom Spiel ausschließt, fragt die Kinder, ob sie Hilfe brauchen, sammelt die Wünsche aller und lasst sie selbst nach Lösungen suchen."
+    "Wenn ein Kind andere vom Spiel ausschließt, fragt die Kinder, ob sie Hilfe brauchen, sammelt die Wünsche aller und lasst sie selbst nach Lösungen suchen.",
+    "Wird euer Kind selbst ausgegrenzt, stärkt es und fördert andere Spielkontakte, etwa im Verein; mischt euch vor anderen Kindern nicht ein, sondern sprecht danach darüber."
    ],
    "sichtweisen": [
     {
@@ -10461,6 +11667,10 @@ window.WISSEN = {
     {
      "podcast": "gfk",
      "text": "Kathy Weber warnt davor, vorschnell von Ausgrenzung oder Mobbing zu sprechen, weil solche Begriffe einen Beteiligten verurteilen. Niemand muss mit jedem spielen; entscheidend ist, dass das Kind Hilfe bekommt, damit umzugehen. Ein Kind, das bestimmt, wer mitspielt, kümmert sich in ihrer Deutung um sich, etwa um Mitbestimmung oder Überblick, und lernt gerade, sozial zu werden; sie ruft es nicht zur Ordnung. Wer ausgeschlossen wird, braucht zuerst Empathie: Gefühl und Körperempfinden spiegeln, ohne sofort Lösungen oder „such dir andere Kinder“ anzubieten. Danach entwickelt ihr Ideen, übt im Rollenspiel und bezieht früh Kita oder Schule ein, auch mit einem Plan, wann wer mit wem spielt. Bei älteren Kindern bleibt sie bei der Traurigkeit und dem Bedürfnis nach Zugehörigkeit und lässt eigene Erfahrungen zu. Das unterscheidet sich von mutti, wo das Ausschließen klar als nicht akzeptabel benannt wird und Eltern Haltung zeigen; Kathy Weber setzt stärker auf Verstehen als auf Verbot."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller betrachtet die andere Seite: Euer Kind wird ausgegrenzt oder ist anderen gegenüber gemein. Das werde im Leben vorkommen; Eltern stehen an der Seitenlinie und können nur punktuell coachen. Sie rät, Gefühle ernst zu nehmen und Konflikte nicht für das Kind zu lösen (Bild: das Kind nicht aus den Stromschnellen retten, sondern ihm das Schwimmen beibringen). Bei Ein- und Zweijährigen seid ihr noch Vorbild und regelt mit, ab etwa vier, fünf Jahren ist Eingreifen vor anderen Kindern peinlich; besser danach darüber sprechen. Sie sagt, Kinderkonflikte seien anders als die von Erwachsenen, oft vertrage man sich am nächsten Tag; bei unerträglicher Lage kann ein Wechsel von Kita oder Schule nötig sein. Wie Kathy Weber setzt sie zuerst auf Trost und Gefühle; anders als bei den Mutti-Hosts, die früh Kita oder Schule einbeziehen, rät sie, vor den anderen Kindern nicht einzugreifen."
     }
    ],
    "quellen": [
@@ -10519,6 +11729,14 @@ window.WISSEN = {
      "datum": "2024-12-09",
      "minute": "19:36",
      "thema": "Dem Kind beim Nachdenken helfen, Schule einbeziehen"
+    },
+    {
+     "nr": 38,
+     "titel": "#37 Wie Kinder Freundschaften schließen",
+     "datum": "2025-07-12",
+     "minute": "23:32",
+     "thema": "Wie unterstützen, wenn andere Kinder fies sind",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -10755,7 +11973,9 @@ window.WISSEN = {
     "Kind bevorzugt Mama",
     "Kind lehnt mich ab",
     "Mama-Phase",
-    "Geschwisterbaby Papa abgelehnt"
+    "Geschwisterbaby Papa abgelehnt",
+    "Kind sagt ich hasse dich",
+    "Kind tritt Papa"
    ],
    "fragen": [
     "Mein Kind will nur zur Mama, was tun?",
@@ -10766,7 +11986,8 @@ window.WISSEN = {
     "Mein Kind lehnt den Papa ab, seit das Baby da ist, was tun?",
     "Mein Kleinkind will nur die Mama, wie kann der Papa helfen?",
     "Verliert der Papa die Bindung zum Kind, wenn es ihn ablehnt?",
-    "Mein Kind lehnt mich ab, ist das normal?"
+    "Mein Kind lehnt mich ab, ist das normal?",
+    "Mein Kind sagt, es hasst Papa, was steckt dahinter?"
    ],
    "alter": [
     "0-1",
@@ -10787,8 +12008,8 @@ window.WISSEN = {
     "Wechselt euch so ab, wie es für euch passt, und bleibt bei der Entscheidung, auch wenn das Kind protestiert. Rechnet mit Drama beim ersten Mal, etwas weniger beim zweiten und oft schon gutem Klappen beim dritten, so wie es bei einer Mutter war.",
     "Gibt der Partner immer nach, sprecht das als Paar offen an. Möchte die Familie bewusst den leichteren Weg gehen, kann die Mutter in kritischen Situationen übernehmen und der Vater andere Dinge, etwa Vorlesen oder Baden.",
     "Ist ein Baby da, prüft, ob der Papa statt des großen Kindes das Baby übernimmt, denn das Große braucht in dieser Zeit oft die Mama. Das kleine Kind ist flexibler und lässt sich leichter abgeben. Kommt dem großen Kind so weit entgegen, wie es möglich ist.",
-    "Übernehmt als zweite Bezugsperson feste Rituale wie Wickeln, Abendroutine oder Vorlesen und sorgt weiter für eine gute Bindung; mit dem Alter wird diese Rolle wichtiger.",
-    "Habt Zuversicht: Kinder schaffen diese Zeit, solange eine Bindungsperson den Frust mit ihnen durchsteht.",
+    "Übernehmt als zweite Bezugsperson feste Rituale wie Wickeln, Abendroutine oder Vorlesen und sorgt weiter für eine gute Bindung; mit dem Alter wird diese Rolle wichtiger. Kündigt die Rolle des anderen Elternteils positiv an („Papa liest heute die Geschichte, das wird schön“).",
+    "Stellt das Einschlafritual schrittweise um, etwa liest zuerst nur der andere Elternteil vor und Mama sagt Gute Nacht, und zieht es konsequent durch. Bei „Ich will, dass Papa das macht“ könnt ihr Wahlmöglichkeiten geben: jetzt mit mir oder warten.",
     "Wenn der Schmerz der Zurückweisung aufkommt, wendet euch zuerst euch selbst zu, mit Selbstmitgefühl oder Hilfe einer anderen erwachsenen Person, statt das Kind ändern zu wollen."
    ],
    "sichtweisen": [
@@ -10803,6 +12024,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts Danielle Graf und Katja Seide behandeln das Thema allgemeiner: Ein Kind bevorzugt ein Elternteil, und das andere wird abgelehnt, nicht nur nach der Geburt eines Geschwisterchens. Sie erklären es mit einer Bindungshierarchie nach Bowlby: Die Bindungsperson Nummer eins werde in Stress und Not bevorzugt, weil sich das Kind bei ihr am schnellsten beruhige, Nummer zwei tröste langsamer. Das ist keine bewusste Ablehnung, sondern eine Überlebensstrategie, was zu Nicola Schmidts Deutung passt, das Kind wolle seine wichtigste Bezugsperson. Die Hosts betonen stärker, dass Nummer zwei dranbleiben und feste Rituale übernehmen soll, und dass Protest bei der Übergabe kein Grund zum sofortigen Zurückgeben ist. Zusätzlich thematisieren sie den Schmerz der Zurückweisung: Ein Gast (Psychologe) rät, sich zuerst um diesen Schmerz selbst zu kümmern, statt das Kind ändern zu wollen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht die Bevorzugung eines Elternteils als normale, bewegliche Phase: Kinder entwickeln sich in Wellen, und Kleinkinder können sich nur auf eine Person konzentrieren, ohne dass es gegen die andere geht. Wie mutti und artgerecht rät sie, es nicht persönlich zu nehmen und Frust und Protest zu begleiten. Sie erklärt es damit, dass das Kind den Weg wählt, der am schnellsten Sicherheit und Regulation bringt, und dass abends das vertrauteste Muster gefragt ist. Ein dreijähriges Gehirn denke konkret und egozentrisch, daher seien Sätze wie „ich hasse dich“ keine überlegte Ablehnung; ab etwa viereinhalb Jahren werde es seltener. Anders als bei mutti nennt sie auch Auslöser wie ein Geschwisterkind oder einen Umzug. Der abgelehnte Elternteil soll bei völliger Überforderung zurücktreten, in ruhigen Momenten aber dranbleiben, und bei Tritten oder Schlägen körperlich stoppen und das Gefühl benennen."
     }
    ],
    "quellen": [
@@ -10813,22 +12038,6 @@ window.WISSEN = {
      "datum": "2026-09-30",
      "minute": "20:52",
      "thema": "Vater muss sich trotzdem kümmern, Bindung aufbauen"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 60,
-     "titel": "Q&A Mama-Phase, Jungen zu Verantwortung erziehen, sind Federwiegen okay?",
-     "datum": "2026-09-30",
-     "minute": "25:18",
-     "thema": "Warum das Kind Option A bevorzugt, Diskussion über Ursachen"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 21,
-     "titel": "Kann mein Kind das schon? - Mythen über kindliche Hirnentwicklung",
-     "datum": "2025-05-13",
-     "minute": "1:01:02",
-     "thema": "Klar bleiben und abwechseln"
     },
     {
      "podcast": "artgerecht",
@@ -10869,6 +12078,22 @@ window.WISSEN = {
      "datum": "2022-10-18",
      "minute": "38:48",
      "thema": "Warum der Schmerz so heftig sein kann, und was hilft"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 49,
+     "titel": "#48 Warum dein Kind dich ablehnt – und wie du richtig damit umgehst",
+     "datum": "2025-11-29",
+     "minute": "07:58",
+     "thema": "Kind will nur einen Elternteil; Jogging-Freundin-Beispiel"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 49,
+     "titel": "#48 Warum dein Kind dich ablehnt – und wie du richtig damit umgehst",
+     "datum": "2025-11-29",
+     "minute": "14:52",
+     "thema": "Zurückziehen oder dranbleiben"
     }
    ],
    "verwandt": [
@@ -10899,7 +12124,15 @@ window.WISSEN = {
     "Forscherdrang",
     "Kind schimpft bei Nein",
     "Kind spuckt",
-    "Zunge rausstrecken"
+    "Zunge rausstrecken",
+    "Kind beschimpft Eltern",
+    "Ich hasse dich",
+    "Schimpfwörter",
+    "Kackawörter",
+    "Kind sagt doofer Papa",
+    "Kind lacht beim Wegrennen",
+    "Kind lacht andere aus",
+    "Beschwerdetelefon"
    ],
    "fragen": [
     "Mein Kind provoziert mich ständig, was tun?",
@@ -10907,7 +12140,10 @@ window.WISSEN = {
     "Kind hüpft auf dem Sofa, obwohl ich es verboten habe",
     "Mein Kind ärgert in der Kita andere Kinder",
     "Soll ich Ärgern auf dem Spielplatz auch ignorieren?",
-    "Mein Baby zieht mich an den Haaren und lacht, ist es aggressiv?"
+    "Mein Baby zieht mich an den Haaren und lacht, ist es aggressiv?",
+    "Mein Dreijähriger sagt hau ab oder verpiss dich, was tun?",
+    "Mein Kind sagt Ich hasse dich, was bedeutet das?",
+    "Mein Kind lacht beim Weglaufen, will es mich ärgern?"
    ],
    "alter": [
     "1-3",
@@ -10919,7 +12155,7 @@ window.WISSEN = {
     "gefuehle",
     "eltern"
    ],
-   "kurz": "Nach den Hosts von mutti ärgern Kinder oft aus Langeweile, wegen Aufmerksamkeit oder zum Testen, und jede große Reaktion wirkt für sie belohnend; deshalb gebt dem Verhalten keine Energie, ohne das Kind selbst zu ignorieren. Bei Babys und Kleinkindern sieht Nicola Schmidt dagegen Forscherdrang statt Absicht und setzt auf eine angepasste Umgebung statt auf Ermahnungen. Sobald jemand verletzt oder gefährdet wird, greift ihr ein.",
+   "kurz": "Nach den Hosts von mutti ärgern Kinder oft aus Langeweile, wegen Aufmerksamkeit oder zum Testen, und jede große Reaktion wirkt für sie belohnend; deshalb gebt dem Verhalten keine Energie, ohne das Kind selbst zu ignorieren. Bei Babys und Kleinkindern sieht Nicola Schmidt dagegen Forscherdrang statt Absicht und setzt auf eine angepasste Umgebung statt auf Ermahnungen. Die Kinderpsychologin Claudia Schwarzlmüller sieht hinter frechem Verhalten und Beschimpfungen meist Überforderung und rät zu klarer Grenze plus Trost. Sobald jemand verletzt oder gefährdet wird, greift ihr ein.",
    "tipps": [
     "Bleibt ruhig und kommentiert das Verhalten nicht, und sagt im Zweifel gar nichts, bis ihr wisst, wie ihr den Konflikt löst. Ignoriert das Verhalten, nicht das Kind: bleibt freundlich, redet über andere Dinge und macht weiter, was ihr vorhattet.",
     "Wenn ihr es nicht aushaltet, verlasst den Raum oder setzt Kopfhörer auf, statt noch eine Grenze nachzulegen.",
@@ -10927,9 +12163,9 @@ window.WISSEN = {
     "Bei Babys und Kleinkindern löst ihr Gefahren organisatorisch: Steckdosen sichern, Blumentöpfe außer Reichweite stellen und dem Kind einen Ort geben, wo es graben darf. Beim Haareziehen sagt ihr sanft, dass das nicht geht, und gebt etwas anderes zum Greifen.",
     "Gebt nach einer Aufforderung ein bis zwei Minuten Zeit, damit sich das Kind vom Spiel lösen kann.",
     "Besprecht das Verhalten später, wenn alle ruhig sind, durch Geschichten, spielerisches Durchgehen oder die klare Aussage, dass es blöd war, denn mitten im Konflikt wird nicht erzogen.",
-    "Bemerkt und benennt zwischendurch, wenn das Kind sich so verhält, wie ihr es euch wünscht.",
-    "Gebt der Wut ein Bild, etwa einen Wutteufel, der verhungert, wenn man ihn nicht füttert, und übt schwierige Situationen mit Nachspielen und Geschichten.",
-    "Kündigt bei Kindern ab etwa drei Jahren keine Konsequenzen an, sondern nutzt nur ganz unmittelbare Maßnahmen wie das Wegräumen von geworfenem Spielzeug."
+    "Bemerkt und benennt zwischendurch, wenn das Kind sich so verhält, wie ihr es euch wünscht. Gebt der Wut ein Bild, etwa einen Wutteufel, der verhungert, wenn man ihn nicht füttert, und übt schwierige Situationen mit Nachspielen und Geschichten.",
+    "Kündigt bei Kindern ab etwa drei Jahren keine Konsequenzen an, sondern nutzt nur ganz unmittelbare Maßnahmen wie das Wegräumen von geworfenem Spielzeug.",
+    "Bei Beschimpfungen wie \"Hau ab\", \"Ich hasse dich\" oder aufgeschnappten Schimpfwörtern nehmt ihr das Gefühl auf (du bist richtig wütend, du willst allein sein) und sagt klar, dass die Beleidigung nicht geht. Wenn es passt, reagiert mit Quatschwörtern oder Humor, etwa mit einem imaginären Beschwerdetelefon."
    ],
    "sichtweisen": [
     {
@@ -10947,6 +12183,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Eine Beraterin (Alberti) hört nach eigener Aussage oft, das Kind provoziere oder tanze den Eltern auf der Nase herum, und sieht das ähnlich wie Kathy Weber: Das Kind will nicht ärgern, sondern sucht meist Unterstützung oder Verbindung. Sie rät, zu schauen, was dem Kind fehlen könnte und was vorher passiert ist. Damit steht sie näher bei gfk und artgerecht als bei den mutti-Hosts, die oft kein tieferes Bedürfnis sehen und dem Verhalten die Reaktion entziehen. Neu ist der Vorschlag, mit Humor und Spiel zu antworten, etwa mit einem Fangspiel. In den Notizen kommt keine Gegenstimme vor; es ist eine eher kurze Passage."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sagen, den Begriff frech gebe es psychologisch nicht; dahinter stecke meist Überforderung, noch nicht regulierbarer Frust oder der Wunsch, gesehen zu werden. Dass Kinder das gerade bei den engsten Menschen zeigen, nennen sie einen Vertrauensbeweis, und Beschimpfungen wie Schimpfwörter oder Ich hasse dich seien emotionale Ventile, kein Zeichen mangelnder Liebe. Damit stimmen sie mit gfk und wunschkind überein, dass dahinter ein Bedürfnis steckt; anders als mutti betonen sie aber zusätzlich, dass Grenze und Trost zusammengehören und man nicht nur sanft reagieren soll, sondern klar sagen muss, was geht und was nicht. Bei aufgeschnappten Wörtern raten sie wie mutti, nicht zu stark zu reagieren, damit das Wort nicht interessant wird. Ironie, Beschämung und Machtkämpfe verschärfen laut ihnen die Lage. Lachen beim Wegrennen deuten sie als Spannungsabbau oder Fangspiel, und beim Auslachen anderer gehen Eltern dazwischen und sprechen später ohne Publikum darüber."
     }
    ],
    "quellen": [
@@ -10968,14 +12208,6 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 55,
-     "titel": "Konsequenzen, Intensive Parenting, Grenzen setzen Q&A",
-     "datum": "2026-07-15",
-     "minute": "14:37",
-     "thema": "Spielzeug wegräumen, Kind festhalten, nicht dramatisieren"
-    },
-    {
-     "podcast": "mutti",
      "nr": 17,
      "titel": "Deshalb erziehen wir nicht mehr Bedürfnisorientiert",
      "datum": "2025-04-15",
@@ -10989,14 +12221,6 @@ window.WISSEN = {
      "datum": "2024-02-20",
      "minute": "03:23",
      "thema": "Warum das Kind grinst: Beschwichtigungsgeste"
-    },
-    {
-     "podcast": "artgerecht",
-     "nr": 8,
-     "titel": "Mein Baby ist aggressiv und grinst mich an",
-     "datum": "2024-02-20",
-     "minute": "04:49",
-     "thema": "Organisatorische Lösung: Steckdosensicherung, Grabmöglichkeit"
     },
     {
      "podcast": "gfk",
@@ -11013,6 +12237,22 @@ window.WISSEN = {
      "datum": "2026-05-05",
      "minute": "24:15",
      "thema": "Provozieren und erster Schritt zu Verbindung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 57,
+     "titel": "#56 Beschimpfungen & provokantes Verhalten: Was dein Kind dann von dir braucht",
+     "datum": "2026-04-04",
+     "minute": "02:50",
+     "thema": "Was steckt hinter frech"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 57,
+     "titel": "#56 Beschimpfungen & provokantes Verhalten: Was dein Kind dann von dir braucht",
+     "datum": "2026-04-04",
+     "minute": "06:41",
+     "thema": "Funktion von Schimpfwörtern, aufgeschnappte Wörter"
     }
    ],
    "verwandt": [
@@ -11045,7 +12285,10 @@ window.WISSEN = {
     "Mitfreuen",
     "Anstrengung loben",
     "Du schaffst das",
-    "statisches Selbstbild"
+    "statisches Selbstbild",
+    "Lob über Bande",
+    "nuanciertes Lob",
+    "zu viel loben"
    ],
    "fragen": [
     "Wie lobe ich mein Kind richtig?",
@@ -11053,7 +12296,8 @@ window.WISSEN = {
     "Muss ich jedes Kinderbild aufhängen?",
     "Was kann ich statt toll gemacht sagen?",
     "Ist Beschreiben auch eine Bewertung?",
-    "Was tun, wenn Lob bei meinem Kind abperlt?"
+    "Was tun, wenn Lob bei meinem Kind abperlt?",
+    "Ist zu viel Lob schlecht?"
    ],
    "alter": [
     "1-3",
@@ -11070,8 +12314,8 @@ window.WISSEN = {
     "Fragt euch vor dem Sprechen, ob ihr bewertet (toll, super, nicht so gut) oder beobachtet; habt ihr ein Urteil im Kopf, stoppt euch. Beginnt klein, einmal am Tag reicht.",
     "Wenn euch nichts einfällt, sagt: Ich sehe dich, zum Beispiel wenn das Kind „Mama, guck mal“ ruft.",
     "Bei gewünschtem Verhalten benennt es konkret und teilt eure Freude, etwa: Du hast gewartet, bis du dran warst, ich freue mich.",
-    "Seid ehrlich, denn nicht jedes schnell hingekritzelte Bild muss an den Kühlschrank; hängt Bilder auf, weil ihr sie wirklich schön findet, nicht als Belohnung.",
-    "Lobt Kinder nicht in den Himmel, denn das gilt als ungesund.",
+    "Seid ehrlich, denn nicht jedes schnell hingekritzelte Bild muss an den Kühlschrank; hängt Bilder auf, weil ihr sie wirklich schön findet, nicht als Belohnung. Echte Freude dürft ihr zeigen, ohne jeden Satz zu kontrollieren.",
+    "Erzählt dem Partner, dem Kuscheltier oder einer anderen Person in Hörweite des Kindes, was es Gutes getan hat; das Kind kann es genießen, ohne im Fokus zu stehen.",
     "Eselsbrücke von Nicola Schmidt: nicht beurteilen, bewerten, benoten, sondern beobachten, benennen, begleiten.",
     "Beschreibt, was ihr gesehen habt, sagt, was es in euch auslöst, und nennt das Bedürfnis, etwa: Du hast dich beschäftigt, während ich geduscht habe, ich bin glücklich, weil ich Zeit für mich hatte (Kathy Weber).",
     "Fragt bei Erfolg nach dem eigenen Anteil, etwa: Wie hast du das geschafft?, statt Begabung zu bestätigen oder Du schaffst das zu sagen."
@@ -11092,6 +12336,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sehen Lob ähnlich kritisch wie Mutti und Nicola Schmidt, wenn es den Wert des Kindes an Leistung koppelt, und verweisen auf ihre Beschäftigung mit dem Thema. Gäste empfehlen, Anstrengung, Dranbleiben und Lösungswege zu würdigen statt Ergebnis oder Eigenschaften; laut den Hosts und Gästen scheuen Kinder, die für Klugheit gelobt werden, eher schwierige Aufgaben. Mehrere Gäste unterscheiden Lob als Wertung von Mitfreuen und Anerkennung (Ich sehe dich), eine Gästin lehnt das Aufhängen bestimmter Bilder als Botschaft ab. Differenzierter als Kathy Weber: Ein Gast hält Loben nicht für grundsätzlich schlecht, sondern für eine Frage von Dosis und Inhalt, und ein anderer erlaubt begründetes Lob bei echten Entwicklungsschritten. Auch gut gemeintes Aufmuntern wie Du schaffst das kann bei perfektionistischen Kindern Druck erzeugen, räumen die Hosts ein, das selbst oft zu sagen. Bei Kindern, bei denen Lob abperlt, geht es laut einem Gast um Beziehungsarbeit über Jahre, nicht um mehr Lob."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält die Lob-Verunsicherung für übertrieben. Sie führt sie auf Studien mit Schulkindern von etwa zehn Jahren zurück, die nie als Anleitung fürs Kinderzimmer gedacht gewesen seien und sich nicht auf Kleinkinder ausweiten ließen. Loben sei natürlich, und wer über jedes Wort grübelt, wirke unecht; kleine Kinder achten ohnehin eher auf Mimik und Ton als auf Worte. Damit steht sie näher bei der mutti-Sicht als bei Kathy Weber, die ganz auf Lob verzichtet, und sie ist gelassener als Nicola Schmidt. Anerkennung ist für sie nicht das Problem; sehr viel unrealistisches Lob kann Kinder aber zum Gegensteuern bringen, und ältere Kinder brauchen realistisches Feedback. Ihr Rat zu nuanciertem Lob: konkret benennen, was geschafft oder erprobt wurde, statt pauschal toll zu sagen. Ein eigener Tipp ist das Loben über Bande."
     }
    ],
    "quellen": [
@@ -11137,14 +12385,6 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 10,
-     "titel": "Schul(hof)reife Teil 2 - Emotioner und sozialer Bereich",
-     "datum": "2019-04-09",
-     "minute": "13:29",
-     "thema": "Angemessenes Loben und Resilienz"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 83,
      "titel": "Kreatives Gestalten sinnvoll fördern mit Sina Schwarma",
      "datum": "2022-03-22",
@@ -11158,6 +12398,14 @@ window.WISSEN = {
      "datum": "2026-09-22",
      "minute": "20:06",
      "thema": "Mitfreuen statt bewerten"
+    },
+    {
+     "nr": 7,
+     "titel": "#7 Darf ich mein Kind loben?",
+     "datum": "2024-07-13",
+     "minute": "02:41",
+     "thema": "Die Stanford-Studien und was sie wirklich zeigen",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -11166,7 +12414,7 @@ window.WISSEN = {
     "selbststaendigkeit",
     "schlechte-gewohnheiten",
     "erwartungen-zuschreibungen",
-    "schule-lernen"
+    "kommunikation-lieb-sein"
    ],
    "medizinisch": false,
    "einleitung": "Eltern möchten ihr Kind ermutigen, wissen aber nicht, wie viel und welches Lob gut ist. Sie fragen sich, ob zu viel Lob schadet und ob sie wirklich jedes Bild aufhängen müssen."
@@ -11188,7 +12436,8 @@ window.WISSEN = {
     "sexualisierte Gewalt",
     "gute und schlechte Geheimnisse",
     "Kind vertraut sich an",
-    "Nein heißt Nein"
+    "Nein heißt Nein",
+    "mit Fremden mitgehen"
    ],
    "fragen": [
     "Wie schütze ich mein Kind vor Missbrauch?",
@@ -11231,6 +12480,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen sich mehrere Gäste und Gästinnen zum Thema und stimmen mit artgerecht darin überein, dass Eltern ein Nein des Kindes im Alltag ernst nehmen sollen und sich kein hundertprozentiger Schutz erreichen lässt; die Gästinnen betonen ausdrücklich, dass bei Übergriffen nie das Kind oder die Eltern Schuld tragen. Neu ist der Blick auf die Täter: Laut einer Gästin geschieht sexualisierte Gewalt meist im sozialen Nahraum und das Bild vom fremden Täter sei ein Mythos, der Kinder falsch vorbereite. Eine andere Gästin rät, früh über gute und schlechte Geheimnisse zu sprechen und Körperteile richtig zu benennen, und nennt den Einstieg ohne Sexualthemen. Einig sind sie sich auch im Ton, Kinder vorzubereiten, ohne ihnen Angst zu machen. Anders als bei gfk geht es nicht um schützende Gewalt, sondern um Selbstbehauptung und darum, wie Eltern reagieren, wenn sich ein Kind anvertraut; die Gäste raten dann zu Ruhe, offenen Fragen und fachlicher Hilfe, bei Verdacht nicht den möglichen Täter direkt zu konfrontieren. Einzelne Zahlen und Studien sind Aussagen der Gäste."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann bleiben sachlich und wollen keine Angst machen: Früh und altersgerecht über den Körper zu sprechen, zum Beispiel spielerisch mit einem Lied oder Büchern, und dem Kind das Neinsagen auch bei Küsschen und Umarmungen von Verwandten zu erlauben, schützt, ist aber keine Garantie. Eine Gästin einer Aufklärungskampagne nennt, dass Übergriffe meist im Umfeld passieren, und betont: hinsehen, zuhören und dem Kind glauben. Die Psychologin hält die Einteilung in gute und schlechte Geheimnisse für hilfreich, aber nicht für sicher, weil Täter raffiniert vorgehen und oft freundlich wirken; sie findet eine einfache Regel (mit niemandem mitgehen, immer Bescheid sagen) leichter als die Unterscheidung zwischen Fremden und Bekannten. Wie Nicola Schmidt (artgerecht) entlastet sie Eltern: Wenn ein Kind eine geübte Regel in der Situation nicht umsetzen kann, sind Vorwürfe tabu. Anders als bei gfk geht es hier weniger um Eingreifen in Gefahr als um Gespräch und Aufmerksamkeit ohne Generalverdacht."
     }
    ],
    "quellen": [
@@ -11247,24 +12500,8 @@ window.WISSEN = {
      "nr": 42,
      "titel": "Wie mache ich mein Kind stark gegen Übergriffe?",
      "datum": "2025-08-26",
-     "minute": "00:42",
-     "thema": "Selbstbewusstsein als Schutz"
-    },
-    {
-     "podcast": "artgerecht",
-     "nr": 42,
-     "titel": "Wie mache ich mein Kind stark gegen Übergriffe?",
-     "datum": "2025-08-26",
      "minute": "02:25",
      "thema": "Praxistipps: Bitte und Danke, Körperteile benennen, Hygiene"
-    },
-    {
-     "podcast": "artgerecht",
-     "nr": 42,
-     "titel": "Wie mache ich mein Kind stark gegen Übergriffe?",
-     "datum": "2025-08-26",
-     "minute": "00:00",
-     "thema": "Frage nach Prävention und wichtigste Information"
     },
     {
      "podcast": "gfk",
@@ -11297,6 +12534,22 @@ window.WISSEN = {
      "datum": "2020-11-03",
      "minute": "16:43",
      "thema": "Sexualisierte Gewalt: Täter sind oft aus dem Umfeld"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 59,
+     "titel": "#58 „Nein“ sagen als Schutz – Rebecca Mir über Grenzen, Schutz vor Missbrauch und eine prägende Erfahrung",
+     "datum": "2026-05-02",
+     "minute": "31:52",
+     "thema": "Hinsehen, zuhören, dem Kind glauben; Nein zu Küsschen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 43,
+     "titel": "#42 Wie Kinder Geheimnisse entwickeln – und was Eltern darüber wissen sollten",
+     "datum": "2025-09-06",
+     "minute": "22:05",
+     "thema": "Gute und schlechte Geheimnisse, Grenzen dieser Unterscheidung"
     }
    ],
    "verwandt": [
@@ -11325,7 +12578,10 @@ window.WISSEN = {
     "Trennungsangst",
     "Verlustangst",
     "Wasserangst",
-    "Angstkiste"
+    "Angstkiste",
+    "Albträume",
+    "Angst vor Krieg",
+    "magische Phase"
    ],
    "fragen": [
     "Wie nehme ich meinem Kind die Angst vor etwas Unangenehmem?",
@@ -11335,7 +12591,9 @@ window.WISSEN = {
     "Wann ist Angst bei meinem Kind mehr als normal?",
     "Mein Kind hat Angst, sich zu übergeben, ist das normal?",
     "Mein Kind hat Angst im Dunkeln",
-    "Mein Kind hat Angst vor Monstern"
+    "Mein Kind hat Angst vor Monstern",
+    "Wie reagiere ich auf Albträume?",
+    "Wie spreche ich mit meinem Kind über Krieg?"
    ],
    "alter": [
     "1-3",
@@ -11347,15 +12605,15 @@ window.WISSEN = {
    ],
    "kurz": "Bei Angst arbeitet ihr an der Angst des Kindes, nicht an der Situation selbst. Rollenspiele, Geschichten und Fantasie helfen, die Situation vorher im Kopf durchzuspielen, sodass das Kind sich ihr eher stellt, auch wenn noch Angst da ist. Von einem Dreijährigen dürft ihr nicht erwarten, dass es die Angst allein überwindet. Wenn die Angst den Alltag deutlich einschränkt, sollte ärztlicher oder fachlicher Rat eingeholt werden.",
    "tipps": [
-    "Spielt Situationen nach und beobachtet, wie euer Kind reagiert, denn so erfahrt ihr, was es schon gehört hat.",
-    "Tauscht die Rollen, sodass das Kind die Ärztin oder der Arzt ist oder ihr das ängstliche Kind spielt.",
+    "Spielt Situationen nach und tauscht die Rollen, sodass das Kind die Ärztin oder der Arzt ist; so erfahrt ihr, was es schon gehört hat.",
     "Erklärt Unangenehmes über die Interessen eures Kindes, zum Beispiel mit Einhörnern, die im Körper Bakterien bekämpfen, und verbindet es mit einem lustigen Ritual wie einem Einhorn-Lied als Wecker.",
     "Nutzt Bücher und Geschichten, auch selbst erfundene, oder erzählt aus eurer Kindheit.",
-    "Fragt das Kind, was es braucht, um sich sicher zu fühlen, und nehmt seine Angst ernst, statt sie wegzureden oder abzulenken.",
-    "Fragt nach der Angst im Körper (Farbe, Größe, Ort), legt die Hand auf die Stelle und nehmt das Kind in den Arm.",
+    "Fragt das Kind, was es braucht, um sich sicher zu fühlen, und nehmt seine Angst ernst, statt sie wegzureden oder abzulenken. Fragt auch nach der Angst im Körper (Farbe, Größe, Ort), legt die Hand auf die Stelle und nehmt das Kind in den Arm.",
     "Zeigt dem Kind Selbsthilfe-Strategien wie Mut rufen, Hand aufs Herz oder Klopfen und übt sie gemeinsam.",
     "Lenkt nicht nur ab und vermeidet nicht dauerhaft, denn das hilft laut den Gästen nur kurzfristig; schaut die Auslöser an und geht in kleinen Schritten damit um.",
-    "Wenn die Angst Schlafen, Essen, Schule oder soziale Kontakte deutlich einschränkt, holt euch Hilfe bei Kinderarzt, Kinderärztin oder einer Beratung."
+    "Wenn die Angst Schlafen, Essen, Schule oder soziale Kontakte deutlich einschränkt, holt euch Hilfe bei Kinderarzt, Kinderärztin oder einer Beratung.",
+    "Antwortet auf Monster- und Dunkelangst magisch statt logisch, zum Beispiel mit Monsterspray unter dem Bett, einem Gespensternetz am Fenster oder dem Staubsauger als Gespenstersauger.",
+    "Fragt bei schlimmen Nachrichten wie Krieg zuerst nach, was euer Kind gehört hat, und antwortet ehrlich, aber mit Maß; etwas Tätiges wie ein Friedensbild hilft gegen das Ohnmachtsgefühl."
    ],
    "sichtweisen": [
     {
@@ -11369,6 +12627,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen mehrere Gäste, die Angst ernst nehmen, ohne sie zu dramatisieren. Wie bei Kathy Weber gilt: nicht wegreden, nicht kleinreden, zuhören und Sicherheit geben; eine Gästin ergänzt, dass hinter Stille oder Wut oft Angst steckt und dass Kinder bis etwa acht Jahre noch Regulationshilfe brauchen. Abweichend betonen mehrere Gäste, dass Ablenken und Vermeiden nur kurz helfen und Angst durch kleine Schritte auf sie zu besser wird; ein Gast (Dr. Oliver Dierssen) sieht Eltern, die jahrelang alles möglichst angenehm machen, als unbeabsichtigte Verlängerer des Leids und rät bei starker Einschränkung zu professioneller Hilfe. Zugleich warnen die Hosts davor, normale Verhaltensweisen zu psychiatrisieren, und beschreiben viele Phasen als vorübergehend. Im Gegensatz zum Mutti-Ansatz mit Rollenspiel steht hier weniger das Durchspielen einer Situation als das Begleiten und gestufte Angehen im Mittelpunkt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller ordnet Ängste vor allem nach Alter ein: In der magischen Phase von etwa zwei bis sechs Jahren tauchten viele Ängste auf, erst Trennungs- und Alleinsein-Angst, dann Dunkelheit und böse Tiere, ab etwa drei Jahren Fantasiegestalten. Weil Logik bei Monstern nichts ausrichte, rät sie, die Angst ernst zu nehmen und magisch zu antworten, etwa mit Monsterspray oder dem Staubsauger als Gespenstersauger; das sei kein Hereinlegen, sondern Mitgehen mit dem, was für das Kind funktioniert. Albträume helfen laut ihr beim Verarbeiten und gingen von allein wieder weg; ob ein Kind darüber reden will, dürfe es selbst entscheiden. Anders als Kathy Weber, die hinter Angst ein unerfülltes Bedürfnis nach Sicherheit sieht, betont sie auch Persönlichkeit: Ängstlichkeit lasse sich nicht wegsagen, wohl aber durch kleine Erfolgserlebnisse stärken, und Eltern könnten sie nicht vollständig vermeiden weiterzugeben. Bei Fragen zu Krieg und Nachrichten rät sie, erst nachzufragen, was das Kind gehört hat, ehrlich aber mit Maß zu antworten und etwas Tätiges vorzuschlagen."
     }
    ],
    "quellen": [
@@ -11379,14 +12641,6 @@ window.WISSEN = {
      "datum": "2022-05-29",
      "minute": "16:35",
      "thema": "Oberbedürfnis Sicherheit und die drei Kreise"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 63,
-     "titel": "Mein Kind hat Angst vor Arztbesuchen?",
-     "datum": "2026-10-21",
-     "minute": "41:31",
-     "thema": "Rollenspiele und Rollentausch"
     },
     {
      "podcast": "mutti",
@@ -11429,12 +12683,20 @@ window.WISSEN = {
      "thema": "Kriterien: Leid und Warnzeichen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 231,
-     "titel": "Jugend unter Druck – wie Eltern bei Überforderung, Ängsten und Belastungen unterstützen können",
-     "datum": "2026-04-14",
-     "minute": "25:06",
-     "thema": "Ängste bei Kindern, erster Schritt für Eltern"
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "25:19",
+     "thema": "Monster unter dem Bett und magische Lösungen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 26,
+     "titel": "#26 Kinderschlaf",
+     "datum": "2025-03-22",
+     "minute": "24:26",
+     "thema": "Ängste und magische Phase, Dunkelheit, Albträume"
     }
    ],
    "verwandt": [
@@ -11443,7 +12705,7 @@ window.WISSEN = {
     "geschichten-buecher",
     "kita-eingewoehnung",
     "schulstart",
-    "abenteuer-mut"
+    "magisches-denken-fantasie"
    ],
    "medizinisch": true,
    "einleitung": "Manche Situationen, etwa Arztbesuche oder Medizin, machen Kindern große Angst. Eltern wissen dann oft nicht, wie sie ihr Kind darauf vorbereiten können."
@@ -11465,7 +12727,11 @@ window.WISSEN = {
     "familienergänzende Betreuung",
     "psychische Gewalt Kita",
     "Kita-Reife",
-    "Tagespflege auswählen"
+    "Tagespflege auswählen",
+    "Kita Wechsel",
+    "nach der Kita quengelig",
+    "Erziehungspartnerschaft Kita",
+    "Kita-Phasen"
    ],
    "fragen": [
     "Schadet Kita meinem Kind?",
@@ -11475,7 +12741,8 @@ window.WISSEN = {
     "Tagesmutter oder Krippe?",
     "Mein Kind haut in der Kita, was tun?",
     "Wie finde ich eine gute Kita oder Tagespflege?",
-    "Mein Kind erzählt von Strafen in der Kita, was tun?"
+    "Mein Kind erzählt von Strafen in der Kita, was tun?",
+    "Mein Kind ist nach der Kita total quengelig, was tun?"
    ],
    "alter": [
     "0-1",
@@ -11491,13 +12758,13 @@ window.WISSEN = {
    "tipps": [
     "Schaut euch Einrichtungen genau an: wie dort mit den Kindern umgegangen wird, wie gut der Betreuungsschlüssel ist und ob die Betreuenden nicht überfordert wirken.",
     "Beurteilt die Kita nicht danach, ob euer Kind beim Abgeben weint, sondern danach, wie es beim Abholen wirkt.",
-    "Fragt euer Kind und die Erzieher, wenn es länger nicht hinwill. Meist haben beide Seiten dasselbe Interesse.",
-    "Nehmt es ernst, wenn ein Kind mehrfach wirklich verstört nicht hingehen will, und sprecht auch mit anderen Eltern.",
+    "Hat euer Kind länger keine Lust, fragt es und die Erzieher, denn meist haben beide Seiten dasselbe Interesse. Nehmt es ernst, wenn es mehrfach verstört nicht hinwill oder dauerhafte körperliche Symptome, starke Ängste oder eine Wesensveränderung nach der Eingewöhnung zeigt, und sprecht dann mit der Leitung und auch mit anderen Eltern.",
     "Findet das Kind keinen Anschluss, organisiert Verabredungen mit anderen Kindern und deren Eltern.",
     "Bei Tagesmüttern oder Tagesvätern behaltet im Blick, dass es weniger Kontrolle von außen gibt als in einer Kita.",
     "Wenn ihr am Limit seid und eine gute Kita findet, nutzt den Platz auch nur an einzelnen Tagen und ohne schlechtes Gewissen.",
     "Haut euer Kind in der Kita, tauscht euch mit den Fachkräften aus und übt zu Hause, etwa mit Geschichten, in denen Figuren Alternativen zum Hauen finden.",
-    "Gebt eurem Kind Nähe von zu Hause mit, etwa ein getragenes T-Shirt, ein Kuscheltier am Gürtel oder ein aufgemaltes Herz am Arm. Plant nach dem Abholen Zeit zum Auftanken, wenn es dann alles herauslässt."
+    "Gebt eurem Kind Nähe von zu Hause mit, etwa ein getragenes T-Shirt, ein Kuscheltier am Gürtel oder ein aufgemaltes Herz am Arm.",
+    "Geht nach dem Abholen am besten direkt nach Hause und lasst das Kind ohne Programm seinen Impulsen folgen, zum Beispiel ruhig mit den Händen bauen; Medien bringen es laut Claudia Schwarzlmüller nicht runter."
    ],
    "sichtweisen": [
     {
@@ -11511,6 +12778,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "„Das gewünschteste Wunschkind“ ordnet Kita eher nüchtern ein und betont Qualität statt Lagerkampf. Eine Gästin (Autorin) kritisiert, der Begriff Fremdbetreuung sei ein Kampfbegriff, und meint, die Bindungsforschung verlange den Blick auf den Einzelfall: Einrichtung, Betreuungsschlüssel, Wesen des Kindes und Familiensituation. Das deckt sich mit mutti. Eine Gästin der Eingewöhnungsbegleitung warnt davor, U3-Betreuung zu verteufeln, weil schlechtes Gewissen den Prozess belaste, räumt aber ein, dass die Qualität oft zu wünschen übrig lasse. Anders als bei mutti und Kathy Weber geht es hier stark darum, Kitas und Tagespflege konkret zu prüfen (nach Situationen fragen, Warnzeichen wie Wesensveränderung beim Kind) und bei psychischer Gewalt wie Beschämen, stillem Stuhl oder Liebesentzug früh und sachlich das Gespräch zu suchen. Eine Gästin aus der Hirnforschung sagt, sichere Bindungen außerhalb der Familie seien möglich, bei den heutigen Betreuungsschlüsseln aber oft nicht umsetzbar. Die Hosts sehen auch den Personalmangel und sagen, viele Eltern müssten Abstriche machen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht die Kita nüchtern wie mutti und wunschkind: Die Studienlage sei unübersichtlich, weil Alter, Persönlichkeit, Eingewöhnung und Qualität von Kita und Zuhause mitspielen, und Lager zitierten gern nur ihre Studien. Sie hält die meisten Fachkräfte für gut geschult und erkennt eine gute Kita eher an der Haltung der Erzieherinnen als an der Ausstattung; Checklisten helfen laut ihr wenig. Zu Hause bleiben ist für sie genauso legitim. Schlechte Laune nach dem Abholen erklärt sie mit Vertrauen und einem Tag ohne Pause, was sich mit Kathy Webers Deutung als Zeichen von Bindung deckt, aber weniger auf Bedürfnisse zielt: Kinder brauchen danach Ruhe statt Programm. Phasen von Kita-Unlust seien normal; ernst nehmen sollte man dauerhafte körperliche Symptome, starke Ängste oder eine Wesensveränderung, und ein Wechsel kann eine Wohltat sein, wenn es gar nicht passt."
     }
    ],
    "quellen": [
@@ -11531,22 +12802,6 @@ window.WISSEN = {
      "thema": "Cortisol-Studien und was sie über Kinder aussagen"
     },
     {
-     "podcast": "mutti",
-     "nr": 43,
-     "titel": "Ist Kita schlecht für mein Kind?",
-     "datum": "2026-04-21",
-     "minute": "39:09",
-     "thema": "Schlechte Einrichtungen, auf das Kind hören"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 15,
-     "titel": "Hauen, beißen, schubsen - was können Eltern tun?",
-     "datum": "2025-04-02",
-     "minute": "51:14",
-     "thema": "Wo das Verhalten herkommt und Austausch mit Kita"
-    },
-    {
      "podcast": "gfk",
      "nr": 75,
      "titel": "96 A - wie Abholen vom Kindergarten: Was tun, wenn dein Kind nach der Kita weint",
@@ -11564,19 +12819,35 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 192,
-     "titel": "Auf ins Kita-Abenteuer: Wie du dein Kind sicher und entspannt durch die Eingewöhnung begleitest",
-     "datum": "2025-07-15",
-     "minute": "03:37",
-     "thema": "Kita-Reife und Zeitpunkt, Kita oder Tagespflege"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 258,
      "titel": "Psychische Gewalt in Kita und Schule - wo sie beginnt und was Eltern tun können",
      "datum": "2026-10-20",
      "minute": "05:51",
      "thema": "Was als psychische Gewalt zählt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 9,
+     "titel": "#9 Fremdbetreuung ja oder nein?",
+     "datum": "2024-08-10",
+     "minute": "06:08",
+     "thema": "Unübersichtliche Studienlage zur Fremdbetreuung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 3,
+     "titel": "#3 Wutanfälle, Autonomiephase und Co: Kleine Kinder - große Gefühle Part 2",
+     "datum": "2024-05-18",
+     "minute": "12:45",
+     "thema": "Stimmung kippt nach der Kita"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 10,
+     "titel": "#10 Fremdbetreuung Part 2",
+     "datum": "2024-08-24",
+     "minute": "20:12",
+     "thema": "Anzeichen, dass Betreuung nicht guttut"
     }
    ],
    "verwandt": [
@@ -11607,7 +12878,12 @@ window.WISSEN = {
     "Eingewöhnung bedürfnisorientiert",
     "Berliner Modell",
     "Münchner Modell",
-    "Eingewöhnung schüchternes Kind"
+    "Eingewöhnung schüchternes Kind",
+    "Eingewöhnung Mama oder Papa",
+    "Kuckuck-Spiel",
+    "Kind weint bei Abgabe",
+    "Tagesmutter Eingewöhnung",
+    "Übergangsobjekt"
    ],
    "fragen": [
     "Mein Kind weint beim Abgeben in der Kita, was tun?",
@@ -11617,7 +12893,9 @@ window.WISSEN = {
     "Mein Kind will nach dem Urlaub nicht mehr in die Kita, was tun?",
     "Brauche ich nach dem Urlaub eine neue Eingewöhnung?",
     "Wie bereite ich mein Kind auf die Kita vor?",
-    "Was ist der Unterschied zwischen Berliner und Münchner Modell?"
+    "Was ist der Unterschied zwischen Berliner und Münchner Modell?",
+    "Soll Mama oder Papa die Eingewöhnung machen?",
+    "Ist Eingewöhnung bei jüngeren Kindern leichter?"
    ],
    "alter": [
     "1-3",
@@ -11632,7 +12910,7 @@ window.WISSEN = {
     "Macht die Eingewöhnung so lang, wie euer Kind sie braucht, damit es Einrichtung und Erzieher kennenlernt, bevor ihr das erste Mal geht.",
     "Verabschiedet euch kurz mit einmal trösten, kuscheln, einem Kuss und dann gehen, denn ständiges Hin und Her hält das Kind im Abschied fest.",
     "Schaut, was euer Kind braucht: Kinder, die Zeit zum Ankommen brauchen, profitieren davon, dass ihr jeden Schritt erklärt; andere brauchen einen klaren Anfang, ein kurzes Ritual und ein klares Signal, ohne dass ihr zurückkommt.",
-    "Strahlt aus, dass die Trennung sicher und gut ist.",
+    "Klärt, wer die Eingewöhnung macht: Am besten die Person, die für das Kind sicherer Hafen ist, leicht Vertrauen zur Kita aufbauen und loslassen kann und Zeit und Ruhe mitbringt.",
     "Bleibt nach den Ferien gelassen und wartet ein paar Tage ab; oft ist es nach zwei, drei Tagen vorbei.",
     "Sprecht mit dem Personal über Veränderungen, die ihr von außen nicht seht (fehlendes Personal, Umbau, neue Kinder, ein Freund, der gewechselt hat), und prüft, ob euer Kind krank ist oder wird.",
     "Wechselt wenn möglich die Bringperson und plant bei Bedarf eine Mini-Eingewöhnung ein: Jemand bleibt morgens ein paar Tage etwas länger, und die Betreuungsperson übernimmt das Kind direkt und bringt es ins Spielen, bevor ihr geht.",
@@ -11655,6 +12933,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In den Folgen von Danielle Graf und Katja Seide stehen Beziehung und Zeit im Vordergrund. Eine Gästin, die sich auf Eingewöhnung spezialisiert hat, nennt sie keinen Selbstläufer: Sie plant vier bis acht Wochen aktive Eingewöhnung ein (zwei Wochen sind meist zu wenig), die Eltern bleiben anwesend und bauen eine Brücke zur Fachkraft, und erste Trennungen sollten möglichst ohne viele Tränen laufen, damit sich eine gute Erfahrung festigt. Nora Imlau sieht Tränen dagegen nicht automatisch als schlimm; entscheidend sei, ob die neue Bezugsperson das Kind trösten kann, sonst wird der Versuch abgebrochen. Beide halten starr durchgezogene Pläne für ein Risiko. Damit stehen sie näher bei gfk und artgerecht als bei der mutti-Host, die schnelle Eingewöhnungen bevorzugt und lange Modelle für übergriffig hält. Eine ältere Folge ergänzt, dass die Eingewöhnung manchmal besser mit einer anderen Bindungsperson als der wichtigsten klappt, als Versuch und nicht als Regel. Für schüchterne oder hochsensible Kinder raten Gästinnen zu mehr Zeit, Schnuppern und einem Gespräch mit der Kita vorab."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller betont in mehreren Folgen, dass Eingewöhnung ein individueller Prozess ist und sich Konzepte nicht auf jedes Kind überstülpen lassen; zwei bis vier Wochen sind für sie normal, manche Kinder brauchen aber auch Monate. Sie hält es für fast wichtiger, dass die Eltern eingewöhnt werden und Vertrauen zu den Fachkräften aufbauen, auch durch Nachfragen und Hospitieren, denn Kinder spürten, wie es den Eltern geht. Damit liegt sie bei Kathy Weber, Wunschkind und Artgerecht und weit weg von der Mutti-Host, die schnelle Eingewöhnungen bevorzugt. Weinen beim Abschied ist für sie normal und kein Zeichen von Bindungsverlust; ein Ende des Weinens kurz nach dem Abschied sei ein gutes Zeichen. Zur Vorbereitung nennt sie Bücher und Spiele wie Kuckuck, Verstecken und Fangen, in der Eingewöhnung sollen Eltern passiver Hafen sein und nicht Animateur. Bei der Frage, wer sie macht, gebe es kein Richtig oder Falsch, entscheidend sei, wer Ruhe und Vertrauen mitbringt. Ein Gast erlebt das Klischee, bei jüngeren Kindern gehe es leichter, nicht bestätigt. Beide Hosts betonen: Die Eingewöhnung ist kein Maßstab für die Bindung oder die Qualität der Elternschaft."
     }
    ],
    "quellen": [
@@ -11683,14 +12965,6 @@ window.WISSEN = {
      "thema": "Eingewöhnungsdauer, kurze und lange Modelle"
     },
     {
-     "podcast": "mutti",
-     "nr": 43,
-     "titel": "Ist Kita schlecht für mein Kind?",
-     "datum": "2026-04-21",
-     "minute": "26:08",
-     "thema": "Eltern-Unsicherheit überträgt sich, Abschied nicht in die Länge ziehen"
-    },
-    {
      "podcast": "artgerecht",
      "nr": 60,
      "titel": "Mein Kind will nach den Ferien nicht mehr in die Kita!",
@@ -11708,19 +12982,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 94,
-     "titel": "Bindung und Betreuung mit Nora Imlau",
-     "datum": "2022-08-23",
-     "minute": "34:51",
-     "thema": "Ist Weinen in der Eingewöhnung schlimm?"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 110,
      "titel": "Wie gelingt beziehungsstarke Kitaeingewöhnung? - Mit Stefanie von Brück",
      "datum": "2023-04-04",
      "minute": "14:03",
      "thema": "Bindungsanker und positive erste Trennung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 62,
+     "titel": "#60 Wie Elternschaft fairer wird – Gast-Special mit Jonas Kozi",
+     "datum": "2026-05-30",
+     "minute": "43:43",
+     "thema": "Was Kinder und Eltern brauchen: Sicherheit"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 9,
+     "titel": "#9 Fremdbetreuung ja oder nein?",
+     "datum": "2024-08-10",
+     "minute": "31:13",
+     "thema": "Eltern vorbereiten, Vertrauen, Fragen stellen"
     }
    ],
    "verwandt": [
@@ -11747,7 +13029,10 @@ window.WISSEN = {
     "magische Schwelle",
     "Theorie des Geistes",
     "Freunde werden wichtiger",
-    "schlechter Umgang"
+    "schlechter Umgang",
+    "Einzelkind",
+    "Außenseiter",
+    "Kind verstellt sich"
    ],
    "fragen": [
     "Mein Kind verhält sich auf dem Spielplatz egoistisch, ist das normal?",
@@ -11755,7 +13040,8 @@ window.WISSEN = {
     "Wie bringe ich meinem Kind Teilen bei?",
     "Muss ich mein Kind zum Sozialverhalten zwingen?",
     "Mein Kind orientiert sich mehr an Freunden, ist das normal?",
-    "Ab wann versteht mein Kind, was andere denken?"
+    "Ab wann versteht mein Kind, was andere denken?",
+    "Schade ich meinem Kind, wenn es ein Einzelkind bleibt?"
    ],
    "alter": [
     "1-3",
@@ -11774,7 +13060,9 @@ window.WISSEN = {
     "Entscheidet euch in jeder Situation neu für friedvolle Elternschaft und hinterfragt eure Erwartungen.",
     "Habt Geduld beim Lernen der GfK; Kathy Weber sagt, es sei ein lebenslanger Prozess.",
     "Handelt bei kleinen Kindern klar und mit wenigen Worten, statt alles zu erklären und auszudiskutieren; erst nach der Schwelle um das vierte Jahr nehmen sie die Sicht anderer besser auf.",
-    "Bleibt bei Grundschulkindern an den Freundschaften interessiert, lasst Fehler wie eine späte Heimkehr ohne große Strafe zu und lernt die Freunde zu Hause kennen."
+    "Bleibt bei Grundschulkindern an den Freundschaften interessiert, lasst Fehler wie eine späte Heimkehr ohne große Strafe zu und lernt die Freunde zu Hause kennen.",
+    "Findet ein Kind keinen Anschluss, sprecht nachmittags mit ihm über Lösungen und holt die Erzieherinnen mit ins Boot.",
+    "Seht Anpassen bei Vorschulkindern gelassen als Üben des Dazugehörens und lasst das Kind seinen Weg im eigenen Tempo gehen."
    ],
    "sichtweisen": [
     {
@@ -11784,6 +13072,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "„Das gewünschteste Wunschkind“ verteilt das Thema auf mehrere Folgen und geht dabei über die frühe Kindheit hinaus. Ein Gast erklärt, Kinder könnten sich in den ersten drei, vier Jahren noch nicht in die Köpfe anderer hineinversetzen; danach öffne sich die „magische Schwelle“ (Theorie des Geistes), die er von Empathie unterscheidet, die schon früher da sei. Wer kleine Kinder behandle, als wären sie schon darüber, und alles ausdiskutiere, dem gehe es schief. Das passt zu Kathy Webers Sicht, dass Soziales mit der Reife kommt. Für Grundschulkinder sprechen Gäste und Hosts davon, dass Freundschaften wichtiger werden und Eltern Gesprächspartner bleiben und Fehler zulassen sollten statt zu moralisieren. Ein Gast zum Thema Aggression meint, der Umgang mit bestimmten Kindern könne das eigene Kind aggressiver machen; bei Gefährdung müsse man handeln und den Umgang notfalls verbieten, solle aber hinter dem Kind stehen. Das ist stärker eingreifend, als es bei Kathy Weber anklingt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht soziales Lernen als langen Prozess, in dem Eltern nur begrenzt eingreifen können. Findet ein Kind in der Kita keinen Anschluss oder wird gehänselt, könnten Eltern nur von der Seitenlinie coachen, mit dem Kind nachmittags Lösungen überlegen und Erzieherinnen einbeziehen; das Aushalten dieser Grenze benennt sie ehrlich. Dass eine Fünfjährige sich anpasst, um dazuzugehören, hält sie für normal und sogar für ihre Aufgabe; die Frage nach dem Anderssein stelle sich stärker erst in der Pubertät. Anders als Kathy Weber, die das Soziale aus Freiwilligkeit und Reife herleitet, betont sie damit das Üben in der Gruppe. Eltern eines Einzelkinds entlastet sie: Geschwister seien nicht der einzige Weg zu sozialen Fähigkeiten, Kita und Schule böten genug Kontakt."
     }
    ],
    "quellen": [
@@ -11842,6 +13134,14 @@ window.WISSEN = {
      "datum": "2024-09-17",
      "minute": "38:51",
      "thema": "Machen Freunde mein Kind aggressiver?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 78,
+     "titel": "Nachgefragt #7: Anderssein, Anpassen, Abgrenzen",
+     "datum": "2026-11-07",
+     "minute": "05:43",
+     "thema": "Dazugehören ist in dem Alter die Aufgabe"
     }
    ],
    "verwandt": [
@@ -11868,14 +13168,18 @@ window.WISSEN = {
     "Kind hört nicht",
     "Pauseknopf",
     "Wutkerzen",
-    "Batman-Effekt"
+    "Batman-Effekt",
+    "Stopp rufen",
+    "Kind rennt weg",
+    "Kind hört nicht auf Nein"
    ],
    "fragen": [
     "Mein Kleinkind grinst, wenn es etwas Verbotenes tut, ist es böse?",
     "Warum macht mein Kind das immer wieder, obwohl es weiß, dass es nicht darf?",
     "Wie lernt mein Kleinkind Impulskontrolle?",
     "Ab wann können Kinder ihre Impulse kontrollieren?",
-    "Was sind Wutkerzen?"
+    "Was sind Wutkerzen?",
+    "Warum hört mein Kind nicht auf Stopp?"
    ],
    "alter": [
     "0-1",
@@ -11893,7 +13197,9 @@ window.WISSEN = {
     "Sagt bei Dreijährigen Stopp, benennt den Impuls (zum Beispiel Spielzeug werfen oder hauen) und zeigt, wie es anders geht.",
     "Rechnet bei Müdigkeit und Hunger mit weniger Impulskontrolle und gebt dem Kind Zeit, sie über Jahre aufzubauen.",
     "Übt in ruhigen Momenten Alternativen für Anspannung, etwa den Pauseknopf, Wutkerzen (Finger nacheinander auspusten) oder eine Ersatzhandlung, die ihr gemeinsam wählt.",
-    "Gebt Kindern mit viel Anspannung Bewegung wie Rennen, Hopsen oder Fahrradfahren (Inke Hummel)."
+    "Gebt Kindern mit viel Anspannung Bewegung wie Rennen, Hopsen oder Fahrradfahren (Inke Hummel).",
+    "Reserviert Stopp für echte Notfälle und nutzt im Alltag andere Wörter wie Halt, damit es seine Wirkung behält.",
+    "Übt spielerisch ohne Erwartungsdruck: Stopp-Rennen, Rotes Licht grünes Licht, gemeinsam warten, bis ein Ball ankommt, oder beim Seifenblasen erst warten und dann pusten."
    ],
    "sichtweisen": [
     {
@@ -11903,6 +13209,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide erklären Impulskontrolle über das Gehirn: Aggressive Impulse laufen laut ihnen durch eine Kontrollschleife im Stirnhirn, die bei Kleinkindern noch nicht trainiert sei und etwa ab zwei Jahren aufgebaut werde. Das deckt sich mit Nicola Schmidt, dass Nichthören Entwicklung und keine Bosheit ist. Neu ist die Einordnung des Zeitraums: Mit etwa sechs seien Kinder schulreif, weil sie Impulse relativ gut zügeln können, es müsse aber nicht jedes Kind schon können, und auch Erstklässler, die aufstampfen, seien normal. Bei Müdigkeit und Hunger funktioniere die Schleife schlechter. In einer weiteren Folge empfiehlt die Gästin Inke Hummel für Vorschulkinder Bilder wie den Pauseknopf und Rituale wie Wutkerzen, außerdem Bewegungsangebote bei viel Anspannung. Es handelt sich um Einschätzungen der Hosts und der Gästin, nicht um belegte Altersgrenzen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller trennt zwei Schritte: Ein Kind muss erst verstehen, dass eine Regel immer gilt, und dann den Impuls auch anhalten können; der zweite Schritt ist deutlich schwerer und dauert viel länger. Dass ein Kind mit 20 Monaten kein Nein beachtet, sei normal und nicht gegen die Eltern gerichtet. Wie Nicola Schmidt rät sie, umzulenken und zu sagen, was das Kind stattdessen darf; das Gefühl, damit nicht klar genug zu sein, nennt sie ein altes Erziehungsmuster. Anders als bei Wunschkind und Artgerecht betont sie das Temperament: Wie gut ein Kind stehen bleibt, hänge stark von Bewegungsdrang und Vorsicht ab, Kinder, bei denen es problemlos klappt, seien kein Maßstab. Erklären helfe in aufgeregten Momenten kaum, weil Verstehen und Handeln zwei Dinge sind; im Gefahrenfall brauche das Kind die Führung der Erwachsenen. Stopp solle deshalb als Notfallwort reserviert bleiben, und sie warnt davor, beim Üben Erwartungsdruck aufzubauen."
     }
    ],
    "quellen": [
@@ -11953,6 +13263,22 @@ window.WISSEN = {
      "datum": "2022-07-26",
      "minute": "13:07",
      "thema": "Impulskontrolle und Pauseknopf"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 69,
+     "titel": "#65 „STOPP!“ – Warum dein Kind trotzdem wegrennt",
+     "datum": "2026-08-22",
+     "minute": "10:27",
+     "thema": "Welche Fähigkeiten im Gehirn reifen müssen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 70,
+     "titel": "Nachgefragt #4: Stoppen, sichern & Selbstkontrolle",
+     "datum": "2026-08-29",
+     "minute": "02:54",
+     "thema": "Spiele zum Warten und Stoppen"
     }
    ],
    "verwandt": [
@@ -11960,6 +13286,7 @@ window.WISSEN = {
     "frustrationstoleranz",
     "aergern-provozieren",
     "ja-umgebung-baby",
+    "temperament-erziehung",
     "aggression-kinder"
    ],
    "medizinisch": false,
@@ -11979,14 +13306,18 @@ window.WISSEN = {
     "Kind traut sich nichts",
     "allein zur Schule",
     "Schulweg allein",
-    "Erfahrungsangst"
+    "Erfahrungsangst",
+    "übervorsichtig",
+    "Kind hinfallen lassen",
+    "Realitätscheck Angst"
    ],
    "fragen": [
     "Wie gefährlich darf Klettern für Kinder sein?",
     "Soll ich meinem Kind „Pass auf!“ zurufen?",
     "Mein Kind klettert zu hoch, was tun?",
     "Wie übertrage ich meine Angst nicht aufs Kind?",
-    "Ab wann darf mein Kind allein zur Schule gehen?"
+    "Ab wann darf mein Kind allein zur Schule gehen?",
+    "Soll ich mein Kind vor jedem Sturz bewahren?"
    ],
    "alter": [
     "1-3",
@@ -12001,14 +13332,14 @@ window.WISSEN = {
    "kurz": "Mehr Risiko und Freiraum tun Kindern gut, denn Klettern trainiert Körpergefühl, Risikoeinschätzung und Selbstbewusstsein. Ein erschrockenes „Pass auf!“ kann Kinder eher verunsichern, besser sind ruhige, konkrete Hinweise oder stilles Absichern. Angst um die Kinder ist normal, entscheidend ist, wann sie das Kind in seiner Entwicklung einschränkt.",
    "tipps": [
     "Stellt euch bei riskanten Kletterstellen kommentarlos unter das Kind, um es auffangen zu können, statt hineinzurufen.",
-    "Sagt ruhig und konkret, was das Kind tun soll („halt dich fest“, „komm ein Stück runter“), statt Angst zu zeigen, und lasst euch eure Nervosität möglichst nicht anmerken.",
-    "Bittet auch Großeltern, auf „Pass auf!“ zu verzichten und stattdessen konkrete Hinweise zu geben.",
+    "Sagt ruhig und konkret, was das Kind tun soll („halt dich fest“, „komm ein Stück runter“), statt Angst zu zeigen, und lasst euch eure Nervosität möglichst nicht anmerken. Bittet auch Großeltern, auf „Pass auf!“ zu verzichten.",
     "Gebt ängstlicheren Kindern Schritt-für-Schritt-Hilfe (wo der Fuß hin soll, wo man sich festhält), lasst sie den Weg aber selbst schaffen.",
     "Schätzt jedes Kind einzeln ein, denn Draufgänger brauchen eher Bremsen und ängstliche Kinder eher Ermutigung.",
-    "Fragt euch, wie wahrscheinlich eine Gefahr wirklich ist, denn bei geringer Fallhöhe darf ein Kind auch mal fallen; nehmt ernst, wenn euer Kind sagt, dass ihr es gerade stört, und gesteht euch ein, wenn ihr es unterschätzt habt.",
+    "Fragt euch, wie wahrscheinlich eine Gefahr wirklich ist und ob sie gefährlich oder nur unangenehm auszuhalten ist, etwa mit dem Realitätscheck: Hätte ich auch Angst, wenn es nicht mein Kind wäre? Bei geringer Fallhöhe darf ein Kind auch mal fallen; nehmt ernst, wenn euer Kind sagt, dass ihr es gerade stört, und gesteht euch ein, wenn ihr es unterschätzt habt.",
     "Wenn eigene Ängste einen ernsten Hintergrund haben und sich stark aufs Kind übertragen, kann eine Therapie helfen, sie aufzuarbeiten.",
     "Hebt kleine Kinder nicht auf Geräte, die sie nicht allein erreichen, und überredet sie nicht zum Rutschen oder Klettern; laut einer Hostin überschreibt das die Erfahrungsangst des Kindes.",
-    "Wollt ihr das Kind allein zur Schule oder zum Spielplatz gehen lassen, fangt mit Teilstrecken an, übt Alternativrouten und richtet Anlaufstellen wie eine bekannte Bäckerei ein."
+    "Wollt ihr das Kind allein zur Schule oder zum Spielplatz gehen lassen, fangt mit Teilstrecken an, übt Alternativrouten und richtet Anlaufstellen wie eine bekannte Bäckerei ein.",
+    "Bei echter Gefahr wie an der Straße geht Sicherheit vor Einsicht: stoppt klar, und nutzt Rituale wie immer dieselbe Stelle und Hand geben. Kleine Kinder können in der Küche in kleinen Schritten mithelfen, wenn ihr immer in Reichweite bleibt."
    ],
    "sichtweisen": [
     {
@@ -12022,6 +13353,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide stimmen mit mutti überein, dass Kinder Freiraum und echte Herausforderungen brauchen und Elternangst ernst zu nehmen ist, aber nicht überwiegen soll. Sie ergänzen, dass Kinder ein eigenes Sicherheitssystem haben, die Erfahrungsangst: Wer sie überredet oder hochhebt, überschreibt dieses Signal. Dazu kommen Beispiele fürs Alleinsein (Schulweg, Spielplatz) mit Teilstrecken, Alternativrouten und Safe Spaces, wobei Katja Seide offen sagt, dass es auf Umgebung, Kind und das Gefühl der Eltern ankommt, und sie ihre eigene Grenze bei einer langen Strecke mit Umstiegen zieht. Danielle Graf verweist auf Forschung aus den USA, nach der fehlende Selbstwirksamkeit zu mehr Ängstlichkeit führe; das gibt er als Aussage der Forschenden wieder. Ein Gast wünscht sich außerdem mehr unbeaufsichtigtes Spiel, auch mit älteren Kindern, während bei Jugendlichen eine Gästin eher auf Vorbereitung, Gespräche und begründete Verbote setzt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller rät grundsätzlich, Kindern mehr zuzutrauen, und betont, wozu sie fähig sind; Sicherheit hat für sie aber oberste Priorität. Kleinen Kindern kann man unter Aufsicht kleine Gefahren zumuten, etwa beim Kochen erst zuschauen, dann rühren, die Hand immer an der Pfanne; wer Kinder von allem fernhält, nehme ihnen die Chance, damit umzugehen. Natürliche Gefahren wie Höhe oder Hitze schätzten Kinder früher ein als Autos, deren Geschwindigkeit sie erst bis zum Schulalter einschätzen könnten. Bei der Elternangst bleibt sie normalisierend: Aufpassen sei der Job der Eltern, Panik übertrage sich aber, und Gäste ihrer Folge sagen, Nachrichten zu dosieren helfe beim Loslassen. Wenn ein Elternteil ängstlicher ist als der andere, sieht sie beide Sichtweisen als wertvoll, mit der Frage, ob es gefährlich oder nur unangenehm ist. Ähnlich wie mutti betont sie den Lerneffekt kleiner Stürze, differenzierter ist sie bei echten Gefahren: dort klar handeln statt diskutieren."
     }
    ],
    "quellen": [
@@ -12074,20 +13409,20 @@ window.WISSEN = {
      "thema": "Erfahrungsangst und warum man nicht überreden sollte"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 12,
-     "titel": "Kinder alleine zur Schule und zu Freunden schicken",
-     "datum": "2019-05-07",
-     "minute": "02:00",
-     "thema": "Gibt es ein Alter für allein zur Schule?"
+     "nr": 64,
+     "titel": "#61 Wie ihr als Eltern aufhört, euch wegen der Kinder zu streiten",
+     "datum": "2026-06-13",
+     "minute": "05:45",
+     "thema": "Ängstlicher und entspannter Elternteil beim Klettern, Umfallen als Lernerfahrung",
+     "podcast": "kinderdolmetscher"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 109,
-     "titel": "Wackelzahnpubertät mit Kiran Deuretzbacher",
-     "datum": "2023-03-21",
-     "minute": "07:08",
-     "thema": "Balanceakt zwischen Führung und Freiraum"
+     "nr": 36,
+     "titel": "#35 Promi-Special: Sasha & Julia",
+     "datum": "2025-06-21",
+     "minute": "14:56",
+     "thema": "Panik überträgt sich, Freiheiten geben",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -12221,14 +13556,18 @@ window.WISSEN = {
     "Eltern streiten ständig",
     "Streit eskaliert",
     "Ohnmacht Eltern",
-    "Dauerstreit"
+    "Dauerstreit",
+    "Streit zwischen Papa und Kind",
+    "sich einmischen",
+    "Konflikt reparieren"
    ],
    "fragen": [
     "Ist es schlimm, wenn es bei uns oft Konflikte gibt?",
     "Wie löse ich Streit mit meinem Kind, ohne zu eskalieren?",
     "Ich fühle mich hilflos, wenn mein Kind nicht hört, was tun?",
     "Wie spreche ich nach einem Streit mit dem Kind?",
-    "Wo bekomme ich Hilfe, wenn wir als Eltern ständig streiten?"
+    "Wo bekomme ich Hilfe, wenn wir als Eltern ständig streiten?",
+    "Soll ich mich einmischen, wenn mein Partner mit dem Kind streitet?"
    ],
    "alter": [
     "1-3",
@@ -12244,18 +13583,22 @@ window.WISSEN = {
    "tipps": [
     "Seht Konflikte nicht als Scheitern. Eine Gästin vergleicht sie mit der Spitze eines Eisbergs: Darunter liegen Bedürfnisse und Anliegen von euch und vom Kind.",
     "Geht von einer verstehenden Haltung aus: Kinder geben laut den Gästen ihr Bestes, hinter dem Verhalten liegt ein Grund, oft großer Stress, und es richtet sich meist nicht gegen euch.",
-    "Kommt zuerst selbst zur Ruhe, zum Beispiel durch Durchatmen, eine Runde ums Haus oder eine Umarmung. Besprecht Lösungen und Absprachen erst, wenn das Kind wieder erreichbar ist; die Lösung steht laut einer Gästin am Ende, nicht am Anfang.",
-    "Wenn ihr gerade keine Kapazität habt, sagt das ehrlich und verabredet eine Zeit, zu der ihr das Gespräch wieder aufnehmt.",
+    "Kommt zuerst selbst zur Ruhe, zum Beispiel durch Durchatmen, eine Runde ums Haus oder eine Umarmung. Besprecht Lösungen und Absprachen erst, wenn das Kind wieder erreichbar ist; die Lösung steht laut einer Gästin am Ende, nicht am Anfang. Wenn ihr gerade keine Kapazität habt, sagt das ehrlich und verabredet eine Zeit, zu der ihr das Gespräch wieder aufnehmt.",
     "Sprecht nach dem Streit: Fragt erst, wie es dem anderen ging, und beschreibt dann, wie es euch ging und was euch leidtut. Bleibt bei euch, statt zu erklären, was der andere falsch gemacht hat.",
     "Erkennt eure Ohnmacht: Wer sich hilflos fühlt, reagiert oft mit mehr Kontrolle, Strafen oder Lautwerden. Ein Gast rät, stattdessen auf die Bremse zu treten und leiser zu werden.",
     "Vermeidet laut einer Gästin Immer-und-nie-Sätze, Recht-haben-Wollen, Ignorieren, Drohen und Strafen, zum Beispiel keine Filmzeit oder kein Vorlesen.",
     "Streitet ihr als Eltern oft, vereinbart ein Time-out-Zeichen, das auch Kinder zeigen dürfen, und besprecht schwierige Themen in ruhigen Momenten, zum Beispiel auf einem Spaziergang.",
-    "Holt bei festgefahrenem Streit früh Hilfe, etwa bei anonymen Elterntelefonen oder kommunalen Beratungsstellen. Ein Gast sieht Beratung nicht als Scheitern."
+    "Holt bei festgefahrenem Streit früh Hilfe, etwa bei anonymen Elterntelefonen oder kommunalen Beratungsstellen. Ein Gast sieht Beratung nicht als Scheitern.",
+    "Mischt euch beim Streit zwischen Partner und Kind möglichst wenig ein und eilt danach nicht zur Rettung; wenn ihr es nicht aushaltet, geht in einen anderen Raum, und repariert den Streit hinterher gemeinsam."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide grenzen sich mit ihren Gästen vom Ideal eines konfliktfreien, bedürfnisorientierten Familienlebens ab. Eine Elternberaterin nennt die Vorstellung, gute Beziehungen seien immer harmonisch, Unsinn; Konflikte zeigten, dass Bedürfnisse sichtbar werden. Die Hosts bestätigen das aus eigener Erfahrung, eine der Hosts nimmt Schimpfwörter ihres Kindes weniger persönlich, seit sie versteht, dass es seine Enttäuschung noch nicht anders ausdrücken konnte. Ein Psychologe sieht in Machtkämpfen vor allem Ohnmacht bei Eltern und Kindern und nennt das einen Punkt für erste Nothilfe, nicht die ganze Lösung. Ein weiterer Gast beschreibt Eskalationsmuster zwischen Paaren und nennt Hilfsangebote, auch bei verschiedenen Formen von Gewalt. Uneinig sind sich die Gäste nicht, sie setzen unterschiedliche Schwerpunkte: Haltung, Reihenfolge im Konflikt und Hilfe von außen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann betrachten Konflikte aus Sicht des anderen Elternteils: Streitet der Partner mit dem Kind, übertrage sich die Emotion sofort, das Nervensystem melde, das Kind leide und man müsse etwas tun. Sie raten, sich möglichst wenig einzumischen, weil Konflikte normal sind und das Kind daran lernt, sie zu klären. Heftiger Streit könne Kinder in die Rolle bringen, die Eltern voreinander zu retten. Wer das Kind danach tröstet und wieder geht, entmachte nach ihrer Einschätzung den Partner und verwirre das Kind; Papa und Kind dürften ihre eigene Art des Streitens und Lösens finden. Wichtig sei das Reparieren danach. Claudia Schwarzlmüller überlässt die Entscheidung den Eltern, rät aber, die Wirkung auf Kind und Partner zu bedenken. Das ergänzt die Sicht von wunschkind, die Konflikte als normal und als Hinweis auf Bedürfnisse sieht."
     }
    ],
    "quellen": [
@@ -12306,6 +13649,22 @@ window.WISSEN = {
      "datum": "2026-04-07",
      "minute": "24:21",
      "thema": "Niedrigschwellige Hilfsangebote"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 64,
+     "titel": "#61 Wie ihr als Eltern aufhört, euch wegen der Kinder zu streiten",
+     "datum": "2026-06-13",
+     "minute": "28:38",
+     "thema": "Mama leidet, wenn Papa und Kind streiten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 65,
+     "titel": "Nachgefragt #3: Mama-Mediator, Manipulation & Meinungsverschiedenheiten",
+     "datum": "2026-06-20",
+     "minute": "00:34",
+     "thema": "Trösten und dann Papa den Konflikt lösen lassen?"
     }
    ],
    "verwandt": [
@@ -12441,7 +13800,8 @@ window.WISSEN = {
     "Reiseübelkeit",
     "Hörbücher im Auto",
     "Kind will sich selbst anschnallen",
-    "Anschnallen Kleinkind"
+    "Anschnallen Kleinkind",
+    "Moro-Reflex Autositz"
    ],
    "fragen": [
     "Wie überstehe ich eine lange Autofahrt mit Kindern?",
@@ -12449,7 +13809,8 @@ window.WISSEN = {
     "Was kann man Kindern im Auto zu essen mitgeben?",
     "Wie oft Pause mit Neugeborenem im Auto?",
     "Meinem Kind wird im Auto schlecht",
-    "Mein Kind will sich selbst anschnallen und braucht ewig"
+    "Mein Kind will sich selbst anschnallen und braucht ewig",
+    "Schadet das Schreien im Auto dem Urvertrauen?"
    ],
    "alter": [
     "0-1",
@@ -12466,13 +13827,13 @@ window.WISSEN = {
    "tipps": [
     "Teilt sehr lange Strecken in Etappen, wechselt euch beim Fahren ab und lasst einen Elternteil die Kinder betreuen und die Stimmung im Blick behalten.",
     "Nehmt Neugeborene unter etwa drei Monaten spätestens alle zwei Stunden aus der Babyschale, weil die Sitzposition die Atmung beeinträchtigen kann, und setzt euch zum Stillen hinten neben das Baby, statt in der Schale zu stillen.",
+    "Schreit ein junges Baby bei jeder Fahrt, reduziert die Reize, statt mehr anzubieten, und lasst die Sitzeinstellung von einer fachkundigen Person prüfen; bei Unsicherheit holt ärztlichen Rat ein.",
     "Packt reichlich eigenes Essen wie belegte Brote, Obst, Gemüse und Cracker ein, snackt über den Tag und vermeidet viel Süßes wegen der Blutzuckerschwankungen, auch beim Fahrer.",
     "Hebt einen besonderen Snack oder ein Quetschi als Reserve auf und holt ihn heraus, wenn die Stimmung kippt, nicht als Belohnung.",
     "Nehmt Besonderes zum Beschäftigen mit, das es zu Hause nicht gibt, etwa neue Malbücher, Bilderbücher, Sachbücher oder Neues aus der Bibliothek.",
     "Nutzt für Hörbücher richtige Kopfhörer, am besten mit Geräuschunterdrückung, und ladet einzelne Hörspiele statt endloser Playlists, damit ihr nach jeder Geschichte prüfen könnt, ob eine Pause nötig ist.",
     "Spielt in Hörpausen Spiele wie „Ich sehe was, was du nicht siehst“, zählt rote Autos oder singt zusammen.",
-    "Wenn das Kind sich selbst anschnallen will: Gebt ihm den Gurt in die Hand, spielt unterwegs und helft nur so viel wie nötig.",
-    "Bleibt das Kind bei Nein, schnallt es an, begleitet die Wut und endet in Verbindung; wartet nicht 30 Minuten."
+    "Wenn das Kind sich selbst anschnallen will: Gebt ihm den Gurt in die Hand, spielt unterwegs und helft nur so viel wie nötig; bleibt es bei Nein, schnallt es an, begleitet die Wut und endet in Verbindung."
    ],
    "sichtweisen": [
     {
@@ -12482,6 +13843,10 @@ window.WISSEN = {
     {
      "podcast": "gfk",
      "text": "Kathy Weber behandelt in ihrer Folge keine langen Reisen, sondern die Frage eines Vaters, dessen Zweieinhalbjähriger sich selbst anschnallen will und dabei ewig braucht. Sie rät, den Wunsch nach Selbstständigkeit zu stützen (\"Hilf mir, es selbst zu schaffen\"): mit Spiel und Spaß auf dem Weg zum Auto, dem Gurt in der Kinderhand und nur so viel Hilfe wie nötig. Wann losgefahren wird, entscheiden aber die Eltern, denn ein Kleinkind kann die Folgen nicht absehen. Bleibt das Kind bei Nein, schnallt man es laut ihr stellvertretend an, begleitet den Wutausbruch und endet in Verbindung, statt lange zu warten. Das ist ein anderer Blickwinkel als bei den Mutti-Hosts: Es geht um Autonomie und Führung am Autositz, nicht um Proviant und Beschäftigung."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller und Jana Altmann behandeln den Fall eines Babys, das bei jeder Autofahrt schreit. Die Kinderpsychologin beruhigt: Schreien im Auto beschädige das Urvertrauen nicht, denn es sei ein großer Unterschied, ob eine Situation doof ist oder ob ein Kind grundsätzlich erlebt, dass nie jemand kommt. Bei einem drei Monate alten Baby würde sie eher weniger tun und Reize reduzieren, statt Musik oder Mobile anzubieten. Das ist ein Gegenpol zu den Mutti-Hosts, die für ältere Kinder viel Beschäftigung einpacken. Außerdem rät sie, die Sitzposition prüfen zu lassen, weil der noch starke Moro-Reflex in ungünstiger Haltung ständig ausgelöst werden könnte. Jana Altmann erzählt, dass es bei ihrem Baby monatelang schwierig war, mit sieben Monaten besser wurde und ein bestimmtes Lied half."
     }
    ],
    "quellen": [
@@ -12540,6 +13905,14 @@ window.WISSEN = {
      "datum": "2023-07-09",
      "minute": "23:38",
      "thema": "Stellvertretende Kraft, wenn Kooperation fehlt"
+    },
+    {
+     "nr": 72,
+     "titel": "Nachgefragt #5: Memories, Miteinander & Mitfahren",
+     "datum": "2026-09-12",
+     "minute": "04:31",
+     "thema": "Baby schreit bei jeder Autofahrt, Reize reduzieren, Autositz prüfen",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -12547,8 +13920,8 @@ window.WISSEN = {
     "bildschirmzeit",
     "frustrationstoleranz",
     "geschichten-buecher",
-    "kindersitz",
-    "schnuller"
+    "bindung",
+    "kindersitz"
    ],
    "medizinisch": true,
    "einleitung": "Lange Autofahrten mit Kindern bedeuten Hunger, Langeweile, Müdigkeit und oft Geschrei auf engem Raum. Besonders mit Babys und Kleinkindern wird das schnell zur Belastungsprobe für die ganze Familie."
@@ -12563,13 +13936,18 @@ window.WISSEN = {
     "Langeweile aushalten",
     "Warten lernen",
     "Geduld üben",
-    "Frustrationsmuskel"
+    "Frustrationsmuskel",
+    "Nichtstun",
+    "Leerlauf",
+    "Kind kann nicht alleine spielen"
    ],
    "fragen": [
     "Mein Kind sagt ständig, ihm sei langweilig, was tun?",
     "Soll ich bei Langeweile den Fernseher anmachen?",
     "Wie lernt mein Kind zu warten?",
-    "Was tun im Wartezimmer?"
+    "Was tun im Wartezimmer?",
+    "Muss ich mein Kind beschäftigen?",
+    "Mein Fünfjähriger fragt ständig, was er machen soll"
    ],
    "alter": [
     "3-6",
@@ -12587,7 +13965,9 @@ window.WISSEN = {
     "Ab und zu darf Gucken in Ordnung sein, wenn der Wochenbedarf noch nicht ausgeschöpft ist.",
     "Übt das Warten wie eine Kniebeuge: Macht eine Warte-Challenge und steigert die Dauer jeden Tag ein wenig.",
     "Lasst Kinder beim Warten herumlaufen oder nehmt sie auf den Schoß und schaut gemeinsam etwas an, statt sie stillzustellen.",
-    "Zeigt das Aushalten als Vorbild vor, auch wenn es euch selbst nicht immer gelingt."
+    "Zeigt das Aushalten als Vorbild vor, auch wenn es euch selbst nicht immer gelingt.",
+    "Baut kleine Inseln ohne Termine und Screens ein, etwa 20 Minuten nach der Kita, und streicht Termine schrittweise statt von heute auf morgen.",
+    "Ist das Kind überreizt, räumt die Umgebung auf und bietet einfache Materialien an, etwa Bausteine, Papier und Stifte oder draußen Stöcke und Steine."
    ],
    "sichtweisen": [
     {
@@ -12597,6 +13977,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Im Podcast von Danielle Graf und Katja Seide kommt Langeweile nur am Rand vor, im Zusammenhang mit Warten und ADHS. Ein Gast (zum Thema ADHS) beschreibt Langeweile für Kinder mit ADHS als eine Form von Schmerz und lehnt es ab, Kinder damit aus Prinzip zu konfrontieren oder zu bestrafen. Zugleich sagt er, Kinder müssten üben, Frustration auszuhalten, vergleichbar mit einem mentalen Muskel, der später wichtig wird. Das deckt sich mit Kathy Weber darin, dass Medien nicht automatisch die Antwort sind. Er differenziert aber: Training ja, aber in kleinen Schritten, ohne Druck und ohne Strafe, und auch mal das Smartphone ist in Ordnung, solange man es nicht übertreibt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht Langeweile als Einladung: Wenn nichts zu tun ist, kann das Gehirn laut ihr Erlebtes sortieren und Fantasie aufbauen, wobei sie einräumt, dass die Vorgänge dabei kaum erforscht sind. Damit stimmt sie mit Kathy Weber überein, dass Eltern keine Unterhalter sein müssen und Langeweile nicht sofort beseitigt werden soll. Sie differenziert aber: Produktive Langeweile fühlt sich zuerst unangenehm an und führt dann zu Spiel; bei überreizten, erschöpften Kindern entsteht eher leere Unruhe, dann helfen weniger Spielzeug und einfache Materialien. Eine belegte Wenn-dann-Verbindung zur psychischen Gesundheit gebe es nicht, betont sie. Jana Altmann erzählt, dass sie selbst Leerlauf kaum kennt und bei ihrem Kind merkt, dass weniger Programm gut wäre."
     }
    ],
    "quellen": [
@@ -12623,6 +14007,22 @@ window.WISSEN = {
      "datum": "2026-01-27",
      "minute": "1:02:37",
      "thema": "Warten lernen, Warte-Challenge"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 46,
+     "titel": "#45 Warum Langeweile für dein Kind wichtig ist – und wie Kinder davon profitieren",
+     "datum": "2025-10-18",
+     "minute": "03:00",
+     "thema": "Warum Langeweile wichtig ist"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 46,
+     "titel": "#45 Warum Langeweile für dein Kind wichtig ist – und wie Kinder davon profitieren",
+     "datum": "2025-10-18",
+     "minute": "37:48",
+     "thema": "Raum für Langeweile im Alltag schaffen"
     }
    ],
    "verwandt": [
@@ -12630,7 +14030,8 @@ window.WISSEN = {
     "hobby-keine-lust",
     "spielen",
     "frustrationstoleranz",
-    "kreativ"
+    "freizeitstress",
+    "reizueberflutung-vorbeugen"
    ],
    "medizinisch": false,
    "einleitung": "„Mir ist langweilig!“ – und du spürst den Impuls, sofort etwas anzubieten oder den Fernseher anzuschalten. Langeweile ist laut Kathy Weber kein Bedürfnis, sondern ein Zustand, der für die Entwicklung wichtig sein kann und zu Kreativität führt. Hier erfährst du, warum sie bei Langeweile keine Geräte einschaltet und wie das Aushalten in kleinen Schritten gelingt."
@@ -12734,13 +14135,18 @@ window.WISSEN = {
     "nicht funktionieren",
     "Freiwilligkeit",
     "Glücksglas",
-    "Dankbarkeit"
+    "Dankbarkeit",
+    "weniger bespaßen",
+    "Kind machen lassen",
+    "Achtsamkeit mit Kind",
+    "Weniger ist mehr"
    ],
    "fragen": [
     "Wie komme ich im Familienalltag in die Leichtigkeit?",
     "Wie bleibe ich entspannt, wenn mein Kind nicht mitmacht?",
     "Ich bin ständig angespannt und genervt, was tun?",
-    "Wie lerne ich, es mir leicht zu machen?"
+    "Wie lerne ich, es mir leicht zu machen?",
+    "Muss ich mein Kind ständig bespaßen?"
    ],
    "alter": [
     "0-1",
@@ -12755,15 +14161,15 @@ window.WISSEN = {
    ],
    "kurz": "Leichtigkeit ist laut Kathy Weber ein Bedürfnis, für das Eltern selbst zuständig sind und nicht ihre Kinder. Sie beginnt mit der Entscheidung, es sich leicht zu machen, mit Prioritäten statt Müssen und mit kleinen Dingen, die Freude bringen. Je mehr Leichtigkeit bei den Eltern erfüllt ist, desto eher machen Kinder nach ihrer Erfahrung von sich aus mit.",
    "tipps": [
-    "Entscheidet bewusst „Ich darf es leicht haben“ und prüft, welche Bedürfnisse hinter dem Stress stecken, etwa Unterstützung oder Kooperation.",
-    "Sagt euch Sätze wie „Ich entscheide, ob ich Zeitdruck habe“ oder „Ich darf mein Tempo gehen“, schreibt sie auf und hängt sie auf.",
+    "Entscheidet bewusst „Ich darf es leicht haben“ und prüft, welche Bedürfnisse hinter dem Stress stecken, etwa Unterstützung oder Kooperation. Hilfreich sind Sätze wie „Ich entscheide, ob ich Zeitdruck habe“, aufgeschrieben und aufgehängt.",
     "Geht ins Spiel statt in den Kampf, zum Beispiel mit einer erfundenen Mission, bei der das Kind sofort dabei ist.",
     "Fragt euch täglich, was euch heute Freude macht: laut Musik hören und tanzen, in Pfützen springen, Quatsch machen.",
     "Holt euch Entlastung: früher schlafen gehen, Verabredungen absagen, Essen bestellen, Hilfe im Haushalt, Duschen oder Haarewaschen auch mal verschieben.",
     "Verteilt Aufgaben in der Familie nach Stärken und lasst alle ab einem bestimmten Alter mitentscheiden.",
     "Streicht eine Routine, wenn sie gerade Druck erzeugt, und streicht „Das macht man nicht“ aus dem Wortschatz.",
     "Wenn euch etwas Unfreundliches herausgerutscht ist, bedauert es und sagt, dass ihr es am nächsten Morgen anders versucht.",
-    "Nehmt das Kind als Kompass: Wie es in den Tag kommt, zeigt, wie es um eure Leichtigkeit steht."
+    "Nehmt das Kind als Kompass: Wie es in den Tag kommt, zeigt, wie es um eure Leichtigkeit steht.",
+    "Tut und erklärt weniger und lasst dem Kind Raum für eigene Ideen; haltet gelegentlich an und folgt seinem Blick, statt es zu organisieren."
    ],
    "sichtweisen": [
     {
@@ -12773,6 +14179,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Gästin im Podcast von Danielle Graf und Katja Seide sieht das ähnlich wie Kathy Weber: Leichtigkeit hat mit Bedürfnissen zu tun. Sie erklärt, Schwere verhindere Leichtigkeit, weil das Sicherheitssystem im Alarmmodus keine Entspannung zulasse; alles, was Sicherheit signalisiert, etwa Bedürfnisse, Grenzen und kleine Schritte, bringe näher an Leichtigkeit. Abweichend ergänzt sie einen zweiten Weg: Man kann Leichtigkeit auch gezielt einschleusen, zum Beispiel mit Achtsamkeit und Dankbarkeit, ohne zu meditieren. Dazu nennt sie ein Glücksglas, in das Familien einmal pro Woche Zettel mit schönen Momenten legen. Sie sagt offen, dass sie das nicht täglich schaffen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann kommen von einer anderen Seite zur Leichtigkeit als gfk: Sie sprechen weniger über Bedürfnisse als darüber, weniger zu tun und weniger zu erklären. Dadurch hätten Eltern weniger zu tun, das Kind bekomme Raum für eigene Ideen und seine Kompetenz, und das Nervensystem der Eltern könne herunterfahren. Claudia Schwarzlmüller nennt Kinder die besten Achtsamkeitstrainer: Statt sie durch den Tag zu hetzen, könne man anhalten und lernen, wie sie die Welt sehen. Sie betont, dass es den Eltern weniger um Wissen als um Umsetzung gehe, und warnt davor, aus dem Rückblick, man hätte die Zeit mehr genießen sollen, Schuldgefühle oder Genusszwang zu machen. Sie erklärt das Gefühl, früher sei alles besser gewesen, damit, dass das Gehirn Negatives in der Gegenwart übertreibt."
     }
    ],
    "quellen": [
@@ -12823,6 +14233,22 @@ window.WISSEN = {
      "datum": "2025-02-25",
      "minute": "44:57",
      "thema": "Dankbarkeit und das Glücksglas"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 50,
+     "titel": "#49 Weihnachtszauber & Eltern-Learnings des Jahres: Was euch in der Erziehung wirklich hilft",
+     "datum": "2025-12-13",
+     "minute": "18:11",
+     "thema": "Weniger ist oft mehr"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 25,
+     "titel": "#25 Promi-Special: Jennifer Knäble",
+     "datum": "2025-03-15",
+     "minute": "29:09",
+     "thema": "Von Kindern lernen, Achtsamkeit"
     }
    ],
    "verwandt": [
@@ -12830,7 +14256,8 @@ window.WISSEN = {
     "eltern-selbstregulation",
     "trigger-inneres-kind",
     "erschoepfte-eltern",
-    "zeit-fuer-sich"
+    "zeit-fuer-sich",
+    "kindheitserinnerungen"
    ],
    "medizinisch": false,
    "einleitung": "Der Alltag mit Kindern fühlt sich oft schwer an, und alles scheint sich zu verhaken. Leichtigkeit ist laut Kathy Weber ein Bedürfnis, für das du selbst zuständig bist und nicht dein Kind. Hier steht, wie sie mit der Entscheidung beginnt, es sich leicht zu machen, und wie Prioritäten und kleine Freudemomente helfen."
@@ -12848,7 +14275,9 @@ window.WISSEN = {
     "Lerntherapie",
     "Nachteilsausgleich",
     "Konzentrationsprobleme",
-    "Kind versteht Mathe nicht"
+    "Kind versteht Mathe nicht",
+    "Mathe-Schwäche",
+    "Kind hasst Mathe"
    ],
    "fragen": [
     "Mein Kind liest nur Wort für Wort, ist das Legasthenie?",
@@ -12856,7 +14285,8 @@ window.WISSEN = {
     "Mein Kind übt viel und hat am nächsten Tag alles vergessen, was tun?",
     "Mein Kind sagt, es sei dumm in Mathe, wie reagiere ich?",
     "Wer darf Legasthenie oder Dyskalkulie diagnostizieren?",
-    "Mein Kind kann sich in der Schule nicht konzentrieren, was hilft?"
+    "Mein Kind kann sich in der Schule nicht konzentrieren, was hilft?",
+    "Mein Kind hat Dyskalkulie, was kann ich tun?"
    ],
    "alter": [
     "3-6",
@@ -12874,7 +14304,7 @@ window.WISSEN = {
     "Lasst einen Verdacht von Fachleuten abklären (laut den Gästen Ärztinnen, Psychologen oder Kinder- und Jugendlichenpsychotherapeuten, bei Rechnen auch spezialisierte Förderdiagnostik) und nicht allein bei einem privaten Institut; der Begriff Lerntherapie ist nicht geschützt.",
     "Bei Rechnen lohnt früher Blick: Erkennt das Kind Mengen, etwa auf dem Würfel, ohne einzeln abzuzählen? Bleibt es lange beim zählenden Rechnen, sollte man laut einer Gästin spätestens Ende der ersten Klasse handeln.",
     "Setzt dort an, was das Kind schon kann, feiert Gelungenes und seht nicht nur die Fehler, damit es Selbstwirksamkeit erlebt.",
-    "Macht Lernen greifbar: mit Händen, Bewegung und Material, und mit Themen, die das Kind liebt (zum Beispiel mit Lieblingstieren rechnen).",
+    "Macht Lernen greifbar: mit Händen, Bewegung und Material, und mit Themen, die das Kind liebt (zum Beispiel mit Lieblingstieren rechnen). Bei Rechenschwäche empfiehlt Claudia Schwarzlmüller andere Zugänge wie Bilder, Zahlenstrahl und Material wie Knetkügelchen statt mehr vom Gleichen, und sagt dem Kind, dass die Schwäche nichts über seine Intelligenz sagt.",
     "Seid eher emotionale Stütze als Trainer; lest vor oder gemeinsam, gebt Raum für andere Stärken wie Sport oder Kreatives und steigt selbst aus Angst und Leistungsdruck aus.",
     "Sprecht die Schule auf Entlastung an (Nachteilsausgleich), etwa mündliche Tests, mehr Zeit oder ruhiger Raum; bei Kosten für Therapie fragt beim Jugendamt nach.",
     "Bei Konzentrationsproblemen helfen laut einem Gast klare Struktur, nur eine Aufgabe auf einmal, Bewegungspausen statt Strafen, und das Spiel im Flow nicht unnötig zu unterbrechen."
@@ -12883,6 +14313,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen sich mehrere Fachleute dazu, und in einem Punkt sind sich alle einig: Wer Lernschwierigkeiten hat, braucht Entlastung und Ermutigung statt Druck, Beschämung oder noch mehr Üben zu Hause. Ein Gast (Kinder- und Jugendpsychiater) beschreibt Legasthenie als echte neurobiologische Abweichung und sieht Eltern vor allem als emotionale Stütze, nicht als Trainer; Hoffnung der Eltern schütze das Kind. Er warnt vor Instituten, die schnell und teuer therapieren, und nennt Risiken wie Schulangst bis hin zu Depression, wenn Kinder dauerhaft überfordert bleiben. Gäste aus der Lerntherapie sehen das anders gewichtet: Sie kritisieren die medizinische Diagnose als Stempel, der Selbstbild und Elternblick verändere, und setzen auf Förderdiagnostik mit Blick auf Stärken und Lücken; es liege nie am Kind. Eine Gästin zu Dyskalkulie plädiert für frühes Abklären und Einzelarbeit, weil sich echte Dyskalkulie im Klassenverband nicht ausgleichen lasse und auch mehr Zeit bei Tests wenig nütze, wenn die Aufgabe nicht verstanden wird. Zu Konzentration meinen die Hosts, das starre Schulsystem sei oft Teil des Problems; Flow beim Spielen sei wertvoll. Angaben zu Häufigkeit, Gehirn und Kosten stammen von den Gästen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller spricht das Thema nur am Beispiel Dyskalkulie (Rechenschwäche) an, in zwei Antworten auf Hörerfragen. Sie sagt, oft sei nur der passende Lernkanal noch nicht gefunden, die Schule habe nicht immer die beste Methode, und hilfreich seien Bilder, Material wie Tonkügelchen oder Knetmasse und räumliche Darstellungen. Eine der Hosts berichtet, selbst mit einer Fachkraft über ein Bild wie den Zahlenstrahl besser zurechtgekommen zu sein; die Hosts halten es für überwindbar, wenn der richtige Zugang gefunden wird. Das passt zu den wunschkind-Gästen, die Stärken und andere Wege betonen, ist aber weniger differenziert: Eine Diagnose, Kosten oder Abklärung besprechen sie nicht, und ihre Aussagen sind keine Diagnose und kein ärztlicher Rat. Wichtig ist ihnen, dem Kind zu vermitteln, dass die Schwäche nichts über seine Intelligenz sagt."
     }
    ],
    "quellen": [
@@ -12933,6 +14367,22 @@ window.WISSEN = {
      "datum": "2020-12-01",
      "minute": "43:17",
      "thema": "Flow nicht unterbrechen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 68,
+     "titel": "#64 Einschulung – wie der Übergang zum Schulstart gelingt",
+     "datum": "2026-07-25",
+     "minute": "35:07",
+     "thema": "Dyskalkulie des Kindes, anderer Zugang zum Rechnen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 8,
+     "titel": "#8 Einschulung & Hobbies",
+     "datum": "2024-07-27",
+     "minute": "43:03",
+     "thema": "Erfahrung und anderer Zugang"
     }
    ],
    "verwandt": [
@@ -12962,7 +14412,12 @@ window.WISSEN = {
     "Leitwolf",
     "Schutzauftrag",
     "Elternschaft auf Augenhöhe",
-    "Kind will nicht in den Autositz"
+    "Kind will nicht in den Autositz",
+    "Leiten und Folgen",
+    "Marte Meo",
+    "Orientierung geben",
+    "Nein durchhalten",
+    "Leuchtturm"
    ],
    "fragen": [
     "Was ist elterliche Führung?",
@@ -12970,7 +14425,9 @@ window.WISSEN = {
     "Wie führe ich mein Kind, ohne autoritär zu sein?",
     "Wie viel darf mein Kind mitentscheiden?",
     "Warum rastet mein Kind aus, wenn ich es frage, was es möchte?",
-    "Wann darf ich über den Willen meines Kindes hinweggehen?"
+    "Wann darf ich über den Willen meines Kindes hinweggehen?",
+    "Bin ich zu weich mit meinem Kind?",
+    "Soll ich beim Nein bleiben, wenn mein Kind weint?"
    ],
    "alter": [
     "1-3",
@@ -12990,8 +14447,8 @@ window.WISSEN = {
     "Ist das Bedürfnis nach Autonomie unerfüllt, erfüllt es gezielt und lasst das Kind in eurem Rahmen mitentscheiden.",
     "Bildet euch bei Streitthemen wie Medien, Zucker oder Medizin aus verschiedenen Quellen eine eigene Meinung und prüft sie immer wieder; so kommt ihr zu innerer Klarheit.",
     "Habt bei mehreren Kindern im Blick, welches Bedürfnis gerade Vorrang hat (etwa das hungrige Baby), und fangt das ältere Kind danach auf.",
-    "Bleibt die Verantwortung bei euch, etwa bei notwendiger Medizin, und überlasst dem Kind nicht die Folgen.",
-    "Konflikte dürfen sein; wichtig ist, sie nachzubereiten."
+    "Sagt bei Babys und kleinen Kindern, was ihr gerade tut und was als Nächstes kommt (Ich nehme dich jetzt hoch), das gibt Orientierung.",
+    "Prüft vor einem Nein, ob es wirklich wichtig ist, und bleibt dann dabei; ändert ihr eure Meinung, sagt offen, dass ihr gemerkt habt, wie wichtig es dem Kind ist."
    ],
    "sichtweisen": [
     {
@@ -13001,6 +14458,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Im Gespräch mit einer Gästin (Autorin) und den Hosts von „Das gewünschteste Wunschkind“ ist Führung ein Hauptthema. Die Gästin hält ein Ideal von Elternschaft auf Augenhöhe mit Konsensentscheidungen für nicht tragfähig: Kinder brauchten Führung, weil sie dadurch entlastet werden. Sie spricht von respektvollem Leiten, bei dem Eltern ihre Macht annehmen, achtsam nutzen und die Verantwortung tragen. Über den Willen des Kindes geht sie nur hinweg, wenn ein Schutzauftrag (etwa Autositz oder Fahrradhelm) schwerer wiegt, und diese Schwelle sei hoch. Das deckt sich mit Kathy Weber, die Macht ebenfalls fürsorglich nutzen will. Neu ist die offene Ehrlichkeit: Die Gästin räumt ein, dass sie ein Kind manchmal in den Autositz drückt, und sagt, ethisch bleibe das schwierig. Sie betont außerdem, dass Selbstbestimmung nicht heißt, Kinder allein zu lassen, etwa bei Planung oder Medienkonsum."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Erziehung im Kern als Wechsel von Leiten und Folgen (aus der Methode Marte Meo) und liegt damit nah bei Kathy Weber und der Gästin bei Wunschkind: Kinder brauchen Orientierung, und Eltern sollen sie ruhig und eindeutig, aber nicht grob geben. Fragen wie „Wollen wir jetzt Zähne putzen?“ sind für sie keine Ansagen, und schon ein Hauch Zögern in der Stimme liest ein Kind als Verhandlungsspielraum. Sie kritisiert, dass manche in der bedürfnisorientierten Erziehung glauben, nur folgen zu dürfen, sieht das Problem aber im Missverständnis und nicht im Ansatz; autoritäre Erziehung führe dagegen zu Machtkämpfen. Anders als bei Weber ist Umentscheiden ausdrücklich erlaubt: Ein Nein darf man ändern, wenn das Kind ein gutes Argument hat oder es ihm sehr wichtig ist, solange man sich nicht selbst austrickst. Wer hart durchgreifen will, ist ihrer Einschätzung nach zu spät eingestiegen. In einer Folge nennt sie es eine steile These, dass sich bei manchen Eltern mit Diagnosewunsch vieles klärt, wenn sie zuerst das Leiten anschauen."
     }
    ],
    "quellen": [
@@ -13030,22 +14491,6 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 12,
-     "titel": "015: H-wie Handeln statt Reden. Die nonverbale Kommunikation.",
-     "datum": "2019-08-18",
-     "minute": "23:59",
-     "thema": "Entscheiden statt fragen bei kleinen Kindern"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 186,
-     "titel": "Raus aus der Überforderung, hin zu liebevoller Führung als Mama: Elinors Weg mit der LilaLiebe®",
-     "datum": "2025-11-03",
-     "minute": "07:16",
-     "thema": "Aha-Moment: Ansagen statt Fragen"
-    },
-    {
-     "podcast": "gfk",
      "nr": 204,
      "titel": "Bedürfnisse von Schulkindern: Chaos im Klassenzimmer und wie du in deiner Führung bleibst",
      "datum": "2026-02-02",
@@ -13067,6 +14512,22 @@ window.WISSEN = {
      "datum": "2020-10-06",
      "minute": "38:07",
      "thema": "Kontrolliertes Nachgeben und zugewandtes Durchsetzen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 12,
+     "titel": "#12 Der Grundstein der Erziehung",
+     "datum": "2024-09-21",
+     "minute": "02:16",
+     "thema": "Was ist Leiten und Folgen?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "12:17",
+     "thema": "Wann beim Nein bleiben, wann umentscheiden"
     }
    ],
    "verwandt": [
@@ -13075,10 +14536,295 @@ window.WISSEN = {
     "trotz-autonomie",
     "respekt",
     "strafe-konsequenz",
-    "pubertaet-teenager"
+    "eltern-kind-freundschaft"
    ],
    "medizinisch": false,
    "einleitung": "Soll ich mein Kind fragen oder ansagen, und wie viel darf es selbst entscheiden? Kinder brauchen Führung, sagt Kathy Weber: Du bist die Erfahrene und trägst die Verantwortung dafür, dass der Alltag gelingt. Hier steht, wie sich das von Strenge und von Laufenlassen unterscheidet und warum du das Was entscheidest, dein Kind aber beim Wie mitgestalten darf."
+  },
+  {
+   "id": "logisches-denken-kinder",
+   "titel": "Logisches Denken: wie Kinder denken lernen",
+   "synonyme": [
+    "logisches Denken",
+    "magisches Denken",
+    "Denkentwicklung",
+    "Ursache und Wirkung",
+    "egozentrisches Denken",
+    "Kinderlogik",
+    "Warum-Phase",
+    "Warum-Fragen"
+   ],
+   "fragen": [
+    "Ab wann können Kinder logisch denken?",
+    "Mein Dreijähriger denkt schon logisch, stimmt das?",
+    "Warum versteckt sich mein Kind immer am gleichen Ort?",
+    "Warum versteht mein Kind nicht, dass Papa heute nicht kommt?",
+    "Mein Kind fragt ständig „Warum?“, wie antworte ich?",
+    "Muss ich meinem Kind jede Regel erklären?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "grenzen"
+   ],
+   "kurz": "Laut der Kinderpsychologin Claudia Schwarzlmüller denken Kinder vor dem Schulalter konkret und aus der eigenen Perspektive heraus, abstrakte Logik kommt erst später. Was von außen schon logisch klingt, ist meist an die konkrete Situation und die eigene Erfahrung gebunden. Darum helfen Anschauliches, Geduld und kurze, klare Ansagen mehr als lange Erklärungen oder Diskussionen.",
+   "tipps": [
+    "Bindet Zeit an Konkretes: Wochentage mit Ritualen (etwa Müslimontag oder Turnen am Dienstag), Adventskalender, Steinchen in einer Schachtel oder eine Perlenkette mit einer Perle pro Tag bis Papa wiederkommt.",
+    "Besprecht vorher, ob Mama oder Papa heute da ist, um Enttäuschung zu mildern.",
+    "Erklärt bei Warum-Fragen sehr konkret und bildhaft (zum Beispiel Donner wie ein platzender Luftballon), nicht wie Erwachsenenwissenschaft.",
+    "Ihr dürft bei vielen Warum-Fragen ehrlich sagen, dass ihr gerade müde seid und eine Redepause braucht, statt genervt weiterzuantworten.",
+    "Bei Regeln reicht oft ein kurzer, klarer Satz wie „Nein, ich möchte das jetzt nicht“ oder „Bei uns ist das so“; lange Begründungen und Diskussionen überfordern kleine Kinder.",
+    "Fragt bei halbfertigen Argumenten gezielt nach („Wen habt ihr gefragt?“) und lasst das Kind Abläufe Schritt für Schritt durchdenken.",
+    "Seid beim Versteckspiel geduldig: Der Perspektivwechsel dauert, ihr könnt ihn spielerisch üben („Was siehst du von dort oben?“).",
+    "Denkt an die Perspektive des Kindes: Auf überfüllten Märkten sieht es zum Beispiel nur Beine."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller beschreibt das Denken kleiner Kinder als konkret statt abstrakt: Babys „denken mit dem Körper“, später werden Kategorien gebildet, und erst ab dem Schulalter beginnt das Denken mit System und Regeln. Das sei aber kein Schalter, der mit sechs umgelegt wird, sondern ein individueller, fließender Prozess. Vorher mischen sich Logik, Wunschdenken und Erfahrung, und das Kind geht davon aus, dass andere dasselbe denken und wissen wie es selbst. Deshalb versteckt es sich immer am selben Ort oder hält sich die Augen zu. Warum-Fragen sieht sie auch als Kontaktversuch über Sprache, nicht nur als Wissensdurst. Bei Regeln raten die Hosts zu klarer Führung statt Diskussion: Satzfloskeln wie „weil ich es sage“ lehnen sie ab, kurze eigene Ansagen halten sie für entlastender als lange Erklärungen. Jana Altmann ergänzt Alltagsbeispiele und merkt, dass viele Eltern das eigene Kind früher für „logischer“ halten, als es ist."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 40,
+     "titel": "#39 Wie Kinder lernen, logisch zu denken",
+     "datum": "2025-07-26",
+     "minute": "02:06",
+     "thema": "Warum logisches Denken erst um das Schulalter beginnt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 40,
+     "titel": "#39 Wie Kinder lernen, logisch zu denken",
+     "datum": "2025-07-26",
+     "minute": "13:56",
+     "thema": "Beispiele: Windeln-Koffer, Apfel und Nachtisch"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 40,
+     "titel": "#39 Wie Kinder lernen, logisch zu denken",
+     "datum": "2025-07-26",
+     "minute": "17:23",
+     "thema": "Versteckspiel und Perspektivwechsel"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 40,
+     "titel": "#39 Wie Kinder lernen, logisch zu denken",
+     "datum": "2025-07-26",
+     "minute": "22:21",
+     "thema": "Gestern-heute, Zeitverständnis, Wochentage"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "28:53",
+     "thema": "Warum-Fragen-Phase und Redepausen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "30:53",
+     "thema": "Wie viel helfen Begründungen und ab welchem Alter?"
+    }
+   ],
+   "verwandt": [
+    "magisches-denken-fantasie",
+    "sprachentwicklung",
+    "grenzen-setzen",
+    "machtkaempfe"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Ab wann können Kinder logisch denken?“. Hier steht, was dahinter stecken kann und was helfen kann."
+  },
+  {
+   "id": "machtkaempfe",
+   "titel": "Machtkämpfe mit dem Kind",
+   "synonyme": [
+    "Machtkampf",
+    "Kind macht dicht",
+    "Eskalation",
+    "Kooperationsakku leer",
+    "Kind will immer gewinnen",
+    "Machtspiel",
+    "Dauerstreit mit Kind"
+   ],
+   "fragen": [
+    "Woran erkenne ich einen Machtkampf mit meinem Kind?",
+    "Mein Kind macht dicht, je ruhiger ich bleibe, was nun?",
+    "Will mein Kind mich mit Absicht testen?",
+    "Muss ich Machtkämpfe gewinnen, damit mein Kind mich ernst nimmt?"
+   ],
+   "alter": [
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "grenzen",
+    "gefuehle"
+   ],
+   "kurz": "Ein Machtkampf beginnt laut Claudia Schwarzlmüller dort, wo ihr nicht mehr fragt, was das Kind braucht, sondern nur noch wollt, dass es endlich tut, was ihr sagt. Dem Kind geht es dabei selten um Macht, sondern um Autonomie oder Überforderung. Kinder brauchen keine Eltern, die gewinnen, sondern Erwachsene, die Sicherheit geben und rechtzeitig aussteigen können.",
+   "tipps": [
+    "Merkt, wann ihr kämpft (Anspannung, Sätze, die ihr nie sagen wolltet) und wann ihr ruhig und klar leitet, und geht innerlich einen Schritt zurück.",
+    "Gebt Situationen, in denen ihr zu weit drinhängt, bewusst verloren und steigt aus.",
+    "Nehmt Druck raus und schraubt Perfektionismus zurück, etwa mit einem Tag im Schlafanzug oder einem Kindergeburtstag in einfacher Version.",
+    "Nutzt Humor als Abkürzung: Seht euch von außen und fragt euch, was an der Szene als Videoclip lustig wäre. Zum Beispiel können Drachen fauchend die Einkäufe hereintragen.",
+    "Probiert ein „Beschwerdetelefon“: Ihr haltet die Hand ans Ohr und beschwert euch gemeinsam mit dem Kind bei einer erfundenen Stelle über die Situation, so seid ihr wieder ein Team.",
+    "Seid klar mit Zusagen: Wer oft gegen das eigene Nein nachgibt und dann plötzlich mit Nachdruck fordert, erlebt beim Kind harte Reaktionen."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Hosts rahmen Machtkämpfe als normal und menschlich, nicht als böse Absicht des Kindes. Claudia Schwarzlmüller beschreibt das Alter zwischen zwei und sechs als typisch: Der eigene Wille wächst, aber Gefühlsregulation, Perspektivwechsel und Umschalten fehlen noch, das Kind hat nur Plan A. Es handle impulsiv und emotional, nicht strategisch, und lese die Anspannung der Eltern sehr fein: Druck erzeuge Gegendruck, auch bei ruhiger Stimme. Häufiger betroffen seien sensible oder sehr autonome Kinder und Eltern unter Stress, Erschöpfung und Perfektionsdruck. Das Kind sei gleichwertig, aber nicht gleichberechtigt; wer im Machtkampf steckt, sei auf die Stufe des Kindes gerutscht. Sie gibt dazu die Theorie, den Alltag nennt sie schwerer, und für die Analyse einzelner Fälle verweist sie auf ihre Eltern-Community."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "01:54",
+     "thema": "Woran merke ich einen Machtkampf?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "05:42",
+     "thema": "Geht es Kindern um Macht? Kooperationsakku"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "06:17",
+     "thema": "Kind macht dicht, je ruhiger die Mutter bleibt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "42:47",
+     "thema": "Wer ist häufiger betroffen, Stress und Perfektionismus"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 60,
+     "titel": "#59 Machtkämpfe mit deinem Kind – was hilft, wenn Situationen eskalieren",
+     "datum": "2026-05-16",
+     "minute": "45:46",
+     "thema": "Team, Humor als Ausstieg, Beschwerdetelefon"
+    }
+   ],
+   "verwandt": [
+    "trotz-autonomie",
+    "wutanfaelle",
+    "grenzen-setzen",
+    "elterliche-wut",
+    "perfektionismus-fehler",
+    "logisches-denken-kinder"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Woran erkenne ich einen Machtkampf mit meinem Kind?“. Hier steht, was dahinter stecken kann und was helfen kann."
+  },
+  {
+   "id": "magisches-denken-fantasie",
+   "titel": "Magische Phase und Fantasie",
+   "synonyme": [
+    "magisches Denken",
+    "magische Phase",
+    "Fantasie Kind",
+    "Vorstellungskraft",
+    "erfundene Geschichten",
+    "Monster unter dem Bett",
+    "Weihnachtsmann aufklären"
+   ],
+   "fragen": [
+    "Was ist die magische Phase?",
+    "Wie gehe ich mit erfundenen Geschichten meines Kindes um?",
+    "Was hilft gegen Monster unter dem Bett?",
+    "Wann sage ich meinem Kind, dass es den Weihnachtsmann nicht gibt?"
+   ],
+   "alter": [
+    "1-3",
+    "3-6"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "gefuehle"
+   ],
+   "kurz": "Laut Claudia Schwarzlmüller beginnt die magische Phase mit etwa zwei Jahren und klingt meist mit sechs bis sieben Jahren ab, wenn logisches Denken einsetzt. Kinder füllen Lücken im Weltwissen mit magischen Erklärungen. Die Hosts raten, in diese Welt mitzugehen, statt logisch zu argumentieren.",
+   "tipps": [
+    "Spielt bei unwichtigen Dingen bei erfundenen Geschichten mit.",
+    "Arbeitet im Alltag mit Fantasie statt mit Befehlen, zum Beispiel als großer starker Vogel, der das Kind auf dem Rücken trägt.",
+    "Gegen Monster unter dem Bett helfen magische Lösungen wie Monsterspray, ein Gespensternetz am Fenster oder ein Staubsauger, der Gespenster einsaugt.",
+    "Wartet beim Weihnachtsmann, bis das Kind selbst fragt."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Hosts sehen die magische Phase als schöne Zeit, in der Vorstellungskraft, Träume, Poesie und Geschichten blühen. Claudia Schwarzlmüller erklärt, Kinder hätten noch wenig Weltwissen und füllten Lücken magisch, ähnlich wie früher der Donnergott den Donner erklärte. Bei Dreijährigen komme Selbstüberschätzung dazu, sie erzählen mit voller Überzeugung großartige Geschichten. Bei Ängsten wie der Monsterangst hilft ihrer Einschätzung nach eine magische Lösung eher als Logik, das sei kein Reinlegen, sondern Mitgehen in die Welt des Kindes. Sie sagt, Kreativität senke zudem Stress im Gehirn. Jana Altmann bemerkt, dass ihr das Hineindenken als Erwachsene manchmal schwerfällt. Beim Weihnachtsmann halten die Hosts es für richtig zu warten, bis das Kind fragt, oft klären ältere Kinder oder die analytischen Fragen des Kindes es selbst."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "22:36",
+     "thema": "Was ist die magische Phase?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "23:59",
+     "thema": "Weihnachtsmann und Monster"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "05:42",
+     "thema": "Wie reagiere ich auf erfundene Geschichten?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "06:45",
+     "thema": "Mit Fantasie statt Befehl arbeiten"
+    }
+   ],
+   "verwandt": [
+    "logisches-denken-kinder",
+    "weihnachtsmann",
+    "luegen",
+    "angst-kind",
+    "geschichten-buecher"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Was ist die magische Phase?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "mehrere-bezugspersonen",
@@ -13094,14 +14840,19 @@ window.WISSEN = {
     "Mutterinstinkt",
     "sekundäre Bindungspersonen",
     "Paten",
-    "zweites Zuhause"
+    "zweites Zuhause",
+    "Oma betreut Baby",
+    "Babysitter",
+    "Baby abgeben"
    ],
    "fragen": [
     "Wie viele Bezugspersonen braucht ein Kind?",
     "Ist es schlimm, wenn mein Baby bei anderen ist?",
     "Wie bekomme ich Unterstützung im Wochenbett?",
     "Habe ich ein Problem, wenn ich keine Großeltern in der Nähe habe?",
-    "Ist es schlimm, wenn andere nicht jedes Bedürfnis sofort erfüllen?"
+    "Ist es schlimm, wenn andere nicht jedes Bedürfnis sofort erfüllen?",
+    "Darf ich mein Baby bei Oma oder Babysitter lassen?",
+    "Muss ich anderen vorschreiben, wie sie mein Kind behandeln?"
    ],
    "alter": [
     "0-1",
@@ -13118,7 +14869,8 @@ window.WISSEN = {
     "Holt euch möglichst früh Unterstützung, auch im Wochenbett, und gebt Verantwortung ab.",
     "Gewöhnt Babys früh an andere Bezugspersonen, etwa indem sie auch bei anderen in der Trage sind.",
     "Sorgt dafür, dass ihr selbst Erholung und ein Leben außerhalb der Elternrolle habt, denn wenn Eltern ständig an ihre Grenzen gehen, hilft das den Kindern nicht.",
-    "Bleibt zu Hause bei euren Gewohnheiten und teilt Kita oder Betreuungspersonen freundlich mit, wie ihr es macht; lasst sie ihren eigenen Weg mit eurem Kind finden."
+    "Bleibt zu Hause bei euren Gewohnheiten und teilt Kita oder Betreuungspersonen freundlich mit, wie ihr es macht; lasst sie ihren eigenen Weg mit eurem Kind finden.",
+    "Macht beim Abgeben keine langen Vorgaben, sondern vertraut; sagen andere Menschen Sätze, die sich für das Kind nicht gut anfühlen, sprecht später mit dem größeren Kind darüber. Gewalt ist natürlich ausgeschlossen."
    ],
    "sichtweisen": [
     {
@@ -13128,6 +14880,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Im Podcast von Danielle Graf und Katja Seide ordnet die Autorin Nora Imlau andere Bezugspersonen (Großeltern, Freunde, Paten, Fachkräfte) als sekundäre Bindungspersonen ein. Sie seien nicht Heimat wie die Eltern, aber Zuflucht, Entwicklungsbeschleuniger und ein Zuhause neben dem Zuhause, die andere Seiten im Kind zum Klingen bringen. Das deckt sich mit den Hosts von Mutti, dass mehrere Bezugspersonen dem Kind nicht schaden. Imlau differenziert, dass Eltern weiterhin die primäre Bindung bleiben, und sieht einen Gewinn darin, dass andere weniger perfekt auf jedes Signal reagieren: Das fördere die Selbstwirksamkeit des Kindes. Kinder unterschieden gut zwischen Settings, zu Hause und in der Kita könne vieles ganz anders ablaufen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, es gebe meist ein oder zwei sichere Hauptbezugspersonen, und Abgeben sei etwas Wunderbares, weil Kinder dabei lernen, dass mehrere Menschen sicher sein können; Kinder seien biologisch darauf angelegt, Teil einer Gruppe zu sein. Das stimmt mit mutti und Nora Imlau (Wunschkind) überein, dass mehrere Bezugspersonen nicht schaden. Sie betont ausdrücklich, dass Eltern der Haupteinfluss bleiben und Vielfalt guttut, etwa wenn ein Elternteil gern bastelt und der andere nicht. Eltern sollten nicht versuchen, ihr Umfeld zu erziehen: Wenn Oma Dinge anders macht, ist das eine Chance für das Kind, und Kinder können mit Unterschieden umgehen. Wo es nicht um Gewalt geht, rät sie zu Vertrauen statt zu langen Vorgaben."
     }
    ],
    "quellen": [
@@ -13178,6 +14934,14 @@ window.WISSEN = {
      "datum": "2022-08-23",
      "minute": "28:48",
      "thema": "Selbstwirksamkeit durch nicht perfekte Reaktion"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 52,
+     "titel": "#51 Wie Urvertrauen entsteht – und wie Kinder sich im Leben sicher fühlen",
+     "datum": "2026-01-24",
+     "minute": "31:11",
+     "thema": "Wer ist wichtig fürs Urvertrauen, Abgeben"
     }
    ],
    "verwandt": [
@@ -13190,6 +14954,112 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "Viele Eltern tragen die Verantwortung für ihr Kind fast allein, besonders im Wochenbett oder ohne Großeltern in der Nähe. Sie fragen sich, ob das für das Kind reicht und ob es schadet, wenn es auch bei anderen ist."
+  },
+  {
+   "id": "mehrlinge-alltag",
+   "titel": "Mehrlinge: Alltag mit Zwillingen und Drillingen",
+   "synonyme": [
+    "Zwillinge",
+    "Drillinge",
+    "Mehrlingseltern",
+    "Mehrlinge Alltag",
+    "drei Babys gleichzeitig",
+    "Zwillinge Kita",
+    "Zwillinge trennen"
+   ],
+   "fragen": [
+    "Wie schaffe ich den Alltag mit Zwillingen oder Drillingen?",
+    "Wie versorge ich mehrere Babys gleichzeitig?",
+    "Schadet es dem Urvertrauen, wenn ein Kind warten muss?",
+    "Sollen Zwillinge in dieselbe Kita-Gruppe?",
+    "Was tun, wenn nur eins der Zwillinge eingeladen ist?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6"
+   ],
+   "bereiche": [
+    "baby",
+    "eltern",
+    "familie"
+   ],
+   "kurz": "Eine Mutter von Drillingen erzählt im Podcast, was ihr hilft: annehmen, was ist, in Etappen denken, Handgriffe bündeln und sich ein Dorf schaffen. Ein Kind, das mal warten muss, nehme keinen Schaden, wichtig seien präsente, liebevolle Eltern. Jedes Kind soll zudem als eigene Persönlichkeit gesehen werden, nicht nur als Teil der Mehrlinge.",
+   "tipps": [
+    "Denkt in Etappen und Phasen statt an das große Ganze: Schaut nur auf den nächsten Schritt.",
+    "Schafft euch ein Dorf, etwa Großeltern oder Freundinnen, und spielt euch als Eltern die Bälle zu.",
+    "Bündelt Handgriffe: Wenn ihr ohnehin wickelt oder Brei macht, macht ihr es gleich für alle, und ein gemeinsamer Rhythmus erleichtert den Tag.",
+    "Wenn alle schreien, schaut kurz, was jedes Kind braucht, und versorgt zuerst das Dringendste; bleibt beim Füttern aufmerksam und lasst die Kinder nicht allein.",
+    "Gebt jedem Kind Zeit nach Bedarf, zum Beispiel fünf Minuten, und akzeptiert, dass ihr nicht jedem jederzeit gerecht werden könnt.",
+    "Seid flexibel statt perfekt: Der Tag darf mal besser und mal schlechter laufen.",
+    "Schaut bei der Kita-Gruppe genau hin, wie eure Kinder sind, und sprecht mit den Erzieherinnen.",
+    "Erlaubt individuelle Freundschaften und Einladungen und erklärt, dass beim nächsten Mal jemand anderes dran ist."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Mutter von Drillingen im Gespräch geht entspannt und pragmatisch an den Alltag heran: Angst sei ein schlechter Ratgeber, Selbstvertrauen und Instinkt helfen mehr. Auf die Sorge um Bindung und Urvertrauen antwortet sie, ein Kind überstehe es, mal zu warten, solange die Eltern präsent sind und viel Liebe geben. Ruhige Routinen, kurze Wege und wenig Programm tun der Familie nach ihrer Erfahrung gut. Claudia Schwarzlmüller und Jana Altmann loben dieses Mindset und sehen darin auch eine Hilfe für Eltern, die zu viel grübeln. Sie weisen aber darauf hin, dass die Mutter durch Partner und Großmutter viel Unterstützung hat. Bei der Kita-Gruppe betont Claudia Schwarzlmüller die Einzelfallbetrachtung: Manche Mehrlinge unterstützen sich, andere bremsen sich in der Entwicklung. Getrennte Einladungen hält sie für völlig legitim."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 76,
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "10:49",
+     "thema": "Aufteilung im Alltag und Mindset „keine Angst“"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 76,
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "15:47",
+     "thema": "Annehmen und in Etappen denken"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 76,
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "24:36",
+     "thema": "Wenn alle schreien: pragmatisch bleiben"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 76,
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "27:40",
+     "thema": "Urvertrauen und Warten lernen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 76,
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "36:24",
+     "thema": "Kita-Gruppe: zusammen oder getrennt?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 76,
+     "titel": "#69 „Wie soll ich das schaffen?“ – Drillinge und Vertrauen ins eigene Elternsein",
+     "datum": "2026-10-17",
+     "minute": "42:39",
+     "thema": "Rat an werdende Mehrlingseltern"
+    }
+   ],
+   "verwandt": [
+    "dorf-unterstuetzung",
+    "geschwisterbindung",
+    "erschoepfte-eltern",
+    "kita-allgemein",
+    "bindung"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Wie schaffe ich den Alltag mit Zwillingen oder Drillingen?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "kind-haut",
@@ -13206,7 +15076,12 @@ window.WISSEN = {
     "Kind festhalten",
     "Beißphase",
     "Kind schlägt aus Wut",
-    "Aggression Kleinkind"
+    "Aggression Kleinkind",
+    "vorsozial",
+    "Kind beißt in der Kita",
+    "Kopfnüsse",
+    "Kind droht zu hauen",
+    "Backpfeife"
    ],
    "fragen": [
     "Mein Kind haut mich, wie reagiere ich richtig?",
@@ -13215,7 +15090,9 @@ window.WISSEN = {
     "Was tun, wenn mein Kind beißt, tritt oder schubst?",
     "Habe ich etwas falsch gemacht, wenn mein Kind haut?",
     "Mein Vierjähriger ist plötzlich so aggressiv, ist das normal?",
-    "Warum haut mein Kind, wenn es wütend ist?"
+    "Warum haut mein Kind, wenn es wütend ist?",
+    "Mein Kind beißt in der Kita, ist das normal?",
+    "Soll ich mein Kind fragen, warum es gehauen hat?"
    ],
    "alter": [
     "1-3",
@@ -13230,8 +15107,8 @@ window.WISSEN = {
    "tipps": [
     "Bleibt beim Hauen ruhig, sagt wenig oder nichts und haltet die Hände des Kindes fest. Wenn es schlägt, beißt oder sich oder andere verletzen könnte, haltet es mit ruhigem Atem fest und sagt, dass ihr loslasst, sobald es aufhört.",
     "Sagt klar, dass ihr nicht gehauen werden wollt, beendet die Situation, zum Beispiel das gemeinsame Spiel, und macht dann ruhig eure Sache weiter, ohne das Kind zu ignorieren.",
-    "Handelt statt zu reden: Geht sofort dazwischen, trennt die Kinder oder nehmt die Schippe weg und sagt dazu kurz „Stopp, alle bleiben heil“. Wer nur wiederholt Stopp ruft und nichts tut, bei dem macht ein dreijähriges Kind laut Kathy Weber weiter.",
-    "Haltet keinen Vortrag, das Kind weiß meist längst, dass es nicht hauen soll. Zeigt stattdessen eine Alternative, etwa auf ein Kissen hauen, schnell rennen oder gemeinsam überlegen, wie es an das Spielzeug kommt.",
+    "Handelt statt zu reden: Geht sofort dazwischen, trennt die Kinder oder nehmt die Schippe weg und sagt dazu kurz „Stopp, alle bleiben heil“. Wer nur wiederholt Stopp ruft und nichts tut, bei dem macht ein dreijähriges Kind laut Kathy Weber weiter. Mit Warum-Fragen kommt ihr bei kleinen Kindern laut Claudia Schwarzlmüller nicht weiter; sie sind erst ab etwa fünf Jahren sinnvoll.",
+    "Haltet keinen Vortrag, das Kind weiß meist längst, dass es nicht hauen soll. Zeigt stattdessen eine Alternative, etwa auf ein Kissen hauen, schnell rennen oder gemeinsam überlegen, wie es an das Spielzeug kommt. Das Hau-drauf-Kissen funktioniert laut Claudia Schwarzlmüller nicht bei jedem Kind; kleine Kinder haben nur einen Plan A und brauchen die Alternative von außen.",
     "Beobachtet, wann und in welchen Situationen es passiert, und fangt die Attacke ab, bevor sie passiert, etwa bei Frust, Langeweile oder wenn ihr gerade nicht für das Kind da sein könnt. Es reicht, wenn ihr das ein paar Mal am Tag schafft. Kinder von zwei bis drei Jahren könnt ihr auch spielerisch umlenken, etwa mit Kitzeln oder einem Witz, und der Wut ein Bild geben, zum Beispiel einen Wutteufel im Bauch.",
     "Fragt euch, welches Bedürfnis hinter dem Hauen steckt, etwa Ruhe, Bewegung, Überforderung oder Platz in der Familie. Bei Geschwistern kann es helfen, die Reihenfolge im Alltag zu beachten, also zum Beispiel das ältere Kind zuerst zu begrüßen oder auch mal zuerst zu versorgen.",
     "Übt Perspektivwechsel in entspannten Momenten, indem ihr eine Geschichte mit erfundenen Figuren erzählt oder die Szene mit Kuscheltieren nachspielt und zeigt, was man anders hätte tun können.",
@@ -13254,6 +15131,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen mehrere Fachleute dazu, die Hauen als normal und nicht als Bosheit einordnen, was mit Mutti, Nicola Schmidt und Kathy Weber übereinstimmt. Eine Gästin sagt, die Sorge, Hauen und Beißen mache Kinder später gewalttätig, sei unbegründet, warnt aber, dass Kritik am Verhalten kleine Kinder schnell auf ihre ganze Person beziehen lassen. Sie und die Hosts betonen, dass Eltern oft nur das Unterbrechen im Blick haben und die Alternative vergessen; wird nur unterbunden, erstickten die Gefühle. Eine andere Gästin beschreibt Aggression auch als Abgrenzung und als ungeschickten Kontaktversuch und rät, zu beschreiben statt zu moralisieren und dem Kind beim Herunterfahren zu helfen. Eine dritte rät, klar zu stoppen, die Hände sanft zu halten oder Abstand zu nehmen, und erinnert, dass die Grenze dem Selbstschutz dient, nicht der Bestrafung. Die Gäste sprechen im Unterschied zu Mutti kaum von Konsequenzen; sie betonen bei Kindern mit viel Wut, dass Hauen auf ein Kissen nicht für jedes Kind passt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller nennt Hauen, Beißen und Treten bei Kleinkindern normal: Laut ihr kommt es bei etwa 80 Prozent vor, meist zwischen null und drei Jahren, und sie beschreibt es als „vorsozial“ statt unsozial, weil das Kind Sozialverhalten erst lernt. Mit den anderen Podcasts stimmt sie überein, dass Eltern keine Schuld trifft und ein ruhiges, klares Stopp mit Handlung mehr bringt als Reden. Besonders deutlich ist ihre Haltung zur eigenen Grenze: Niemand darf euch hauen, ihr dürft euch verteidigen, etwa die Hand festhalten oder den Raum verlassen, und Weinen über die Grenze ist kein Drama. Die Betonung liegt damit stärker auf der Selbstverteidigung der Eltern als bei den anderen Podcasts, die vor allem Schutz und Alternativen nennen. Sie differenziert außerdem: Beim großen Geschwisterkind gilt zuerst der Schutz des Babys, danach Kontakt statt Vorwurf. In der Kita ist Beißen laut ihr überall Thema, wird mit Sprache besser und gehört in die Hände der Kita; bei anhaltendem Nichtstun rät sie, mehrfach bei Leitung und Träger nachzufassen. Beim Hauen fünfjähriger Kinder sollte man genauer hinschauen, was dahintersteckt."
     }
    ],
    "quellen": [
@@ -13298,28 +15179,28 @@ window.WISSEN = {
      "thema": "Konkretes Vorgehen: Hände halten, Spiel abbrechen"
     },
     {
-     "podcast": "gfk",
-     "nr": 162,
-     "titel": "Gewaltfreie Kommunikation mit Kleinkindern: Wie du Bedürfnisse erkennst, auch wenn dein Kind noch nicht sprechen kann",
-     "datum": "2025-05-19",
-     "minute": "14:20",
-     "thema": "Kinder testen nicht aus, sie machen auf Bedürfnisse aufmerksam"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 65,
-     "titel": "Gemeinsam durch die Wut mit Kathrin Hohmann",
-     "datum": "2021-06-15",
-     "minute": "01:51",
-     "thema": "Wirkung seelischer Gewalt, Aggression nicht tabuisieren"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 210,
      "titel": "Kinder bindungsorientiert begleiten, ohne sich selbst zu verlieren",
      "datum": "2025-11-18",
      "minute": "17:29",
      "thema": "Wut begleiten, wenn das Kind schlägt oder beißt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 4,
+     "titel": "#4 Hilfe! Mein Kind haut, beißt, schlägt!",
+     "datum": "2024-06-01",
+     "minute": "14:27",
+     "thema": "Niemand darf dich hauen: eigene Grenze wahren, klarer Blick, klarer Ton"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "02:50",
+     "thema": "Großes Kind haut das Baby: Baby schützen, Kontakt geben"
     }
    ],
    "verwandt": [
@@ -13346,16 +15227,21 @@ window.WISSEN = {
     "Das war ich nicht",
     "Kind leugnet",
     "Ehrlichkeit",
-    "Lügen als Entwicklungsschritt"
+    "Lügen als Entwicklungsschritt",
+    "Schwindelkompetenz",
+    "Kind lügt mit vier",
+    "Kind behauptet etwas Falsches"
    ],
    "fragen": [
     "Warum lügen Kinder?",
     "Was tun, wenn mein Kind mich anlügt?",
     "Mein Kind sagt, es hat die Hände gewaschen, aber das stimmt nicht",
     "Soll ich mein Kind für Lügen bestrafen?",
-    "Mein Kind sagt, ein anderer war es, was tun?"
+    "Mein Kind sagt, ein anderer war es, was tun?",
+    "Ab wann lügen Kinder bewusst?"
    ],
    "alter": [
+    "1-3",
     "3-6",
     "6-10"
    ],
@@ -13364,8 +15250,9 @@ window.WISSEN = {
     "grenzen",
     "entwicklung"
    ],
-   "kurz": "Kathy Weber hält „Du lügst“ für eine Interpretation und Verurteilung. Sie versteht eine Lüge als Strategie, mit der das Kind sich um ein Bedürfnis kümmert, oft um Zugehörigkeit, manchmal als Ruf nach Hilfe. Statt zu überführen oder zu bestrafen, fragt sie, was das Kind damit mitteilen will, und bleibt mit ihm im Gespräch. Eigene Werte wie Ehrlichkeit benennt sie dabei klar.",
+   "kurz": "Kathy Weber hält „Du lügst“ für eine Interpretation und Verurteilung. Sie versteht eine Lüge als Strategie, mit der das Kind sich um ein Bedürfnis kümmert, oft um Zugehörigkeit, manchmal als Ruf nach Hilfe. Statt zu überführen oder zu bestrafen, fragt sie, was das Kind damit mitteilen will, und bleibt mit ihm im Gespräch. Eigene Werte wie Ehrlichkeit benennt sie dabei klar. Die Kinderdolmetscher und wunschkind sehen frühes Schwindeln als Entwicklungsschritt: Bewusst lügen können Kinder laut Claudia Schwarzlmüller erst mit etwa viereinhalb bis fünf Jahren.",
    "tipps": [
+    "Reagiert auf erfundene Geschichten eines Zwei- bis Dreijährigen mit „Aha, erzähl mal“ und lasst sie stehen, denn die Wahrheit hängt bei Kleinen noch von Wunsch und Gefühl ab.",
     "Fragt euch bei jeder Lüge: Was will mein Kind mir damit sagen, und welches Bedürfnis steckt dahinter? Das holt euch aus der Verurteilung ins Verstehen.",
     "Beschreibt, was ihr wahrnehmt, statt „Du lügst“ zu sagen: „Hier riecht es nach meinem Duschgel, und ich bin irritiert, weil wir etwas anderes abgemacht hatten.“ Fragt dann, was genau passiert ist.",
     "Gebt zuerst Empathie und benennt das vermutete Bedürfnis, etwa Dazugehören. Sprecht auch die mögliche Angst an: „Hast du Sorge, dass es Ärger gibt?“",
@@ -13373,8 +15260,7 @@ window.WISSEN = {
     "Sagt klar, was euch wichtig ist (zum Beispiel Ehrlichkeit), ohne zu verurteilen, und überlegt gemeinsam, was das Kind nächstes Mal sagen oder tun kann.",
     "Behauptet das Kind, etwas erledigt zu haben (Hände waschen), begleitet es und gebt liebevoll klare Anweisungen. Laut Kathy Weber ist das oft ein Ruf nach Führung.",
     "Geht bei einer erfundenen Ausrede wie „der Kobold war es“ nicht auf die Frage nach dem Schuldigen ein. Geht zum Kind, bietet Nähe an und benennt, was ihr seht und vermutet, etwa Schreck und Traurigkeit.",
-    "Lebt Ehrlichkeit vor: Steht dazu, wenn ihr selbst etwas getan habt, das dem Kind nicht gefällt, und begleitet seine Wut.",
-    "Bedankt euch, wenn euer Kind euch etwas Unangenehmes erzählt, und haltet den Raum zum Erzählen offen, ohne Standpauke."
+    "Lebt Ehrlichkeit vor und steht dazu, wenn ihr selbst etwas getan habt, das dem Kind nicht gefällt. Bedankt euch, wenn euer Kind euch etwas Unangenehmes erzählt, haltet den Raum zum Erzählen offen und sorgt dafür, dass die Wahrheit für es nicht mit unangenehmen Folgen verbunden ist."
    ],
    "sichtweisen": [
     {
@@ -13384,6 +15270,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei Danielle Graf und Katja Seide kommen Gäste (Kiran Deuretzbacher, Nicola Schmidt, Lisa Hamann) zum Lügen vor, und alle sehen es als normalen Entwicklungsschritt: Das Kind übt, sich in andere hineinzudenken und vorauszuplanen. Wie Kathy Weber (gfk) fragen sie nach dem Motiv statt nach Strafe, bei Nicola Schmidt lautet die Frage, was das Kind mit der Lüge erreichen wollte, und dann sucht man einen Weg ohne Lüge. Etwas anderes ist die offene Haltung zu Erwachsenen: Man solle ehrlich sagen, dass auch Erwachsene lügen, und Höflichkeitslügen sowie gute und schlechte Geheimnisse unterscheiden, was auch für Missbrauchsprävention wichtig sei. Einen Teenager-Fall (Verschweigen aus Rücksicht) sehen sie ähnlich: erst fragen, dann urteilen; bei Fehlern gemeinsam dafür geradestehen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller ordnet Lügen entwicklungspsychologisch ein: Bewusst und absichtlich nicht die Wahrheit sagen können Kinder laut ihr erst mit etwa viereinhalb bis fünf Jahren; davor passen kleine Kinder die Wirklichkeit ihrem Wunsch an und sind von ihrer Version überzeugt. Das erste echte Lügen, die Schwindelkompetenz, sei ein großer Entwicklungsschritt, über den man sich freuen darf, und kein Zeichen für fehlendes Vertrauen. Das deckt sich mit wunschkind. Wie Kathy Weber (gfk) rät sie von „Du lügst“ ab, begründet es aber anders: Das Kind sehe sich sonst selbst so, statt dass ein Bedürfnis im Blick steht. Sie schlägt vor, die Wahrheit ohne Vorwurf und mit Leichtigkeit zu benennen, etwa „Ich glaube, es war so“. Klagt ein Vierjähriger oft über Unwohlsein, kann dahinter ein echtes, noch nicht benennbares Gefühl stecken."
     }
    ],
    "quellen": [
@@ -13405,27 +15295,11 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 37,
-     "titel": "51 L- wie Lügen. Was tun, wenn mein Kind mich anlügt. Teil 1",
-     "datum": "2021-03-08",
-     "minute": "03:05",
-     "thema": "Lügen als Strategie, Verurteilung loslassen"
-    },
-    {
-     "podcast": "gfk",
      "nr": 38,
      "titel": "52 L- wie Lügen. Was tun, wenn mein Kind mich anlügt. Teil 2",
      "datum": "2021-03-22",
      "minute": "07:16",
      "thema": "Das erfundene Brötchen und der Wunsch zu gefallen"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 85,
-     "titel": "106 L - wie Lügen: Warum dein Kind lügt und wie du darauf reagieren kannst",
-     "datum": "2023-06-25",
-     "minute": "11:30",
-     "thema": "Lügen als Interpretation, Beobachtung statt Lüge"
     },
     {
      "podcast": "gfk",
@@ -13450,6 +15324,22 @@ window.WISSEN = {
      "datum": "2023-03-21",
      "minute": "21:16",
      "thema": "Lügen als kognitiver Entwicklungsschritt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "00:45",
+     "thema": "Ab wann lügen Kinder bewusst?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 11,
+     "titel": "#11 Lügen, Fantasie und magische Phase",
+     "datum": "2024-09-07",
+     "minute": "03:48",
+     "thema": "Unterschied Wahrheit, Fantasie und Lüge"
     }
    ],
    "verwandt": [
@@ -13458,7 +15348,7 @@ window.WISSEN = {
     "gefuehle-begleiten",
     "beduerfnisse-erkennen",
     "gfk-grundannahmen",
-    "weihnachtsmann"
+    "geheimnisse"
    ],
    "medizinisch": false,
    "einleitung": "„Ich hab die Hände gewaschen!“, sagt dein Kind, und du weißt genau, dass das nicht stimmt. Viele Eltern erschrecken, wenn ihr Kind zum ersten Mal schwindelt, und fragen sich, ob sie streng reagieren müssen. Die Podcasts sehen darin vor allem einen Entwicklungsschritt und eine Botschaft: Dein Kind versucht, sich um etwas zu kümmern, das ihm gerade wichtig ist."
@@ -13967,7 +15857,10 @@ window.WISSEN = {
     "Scheinpartizipation",
     "Klassenrat",
     "Kinderrechte",
-    "Kind widerspricht"
+    "Kind widerspricht",
+    "Kind als Chef",
+    "Entweder-oder Kleinkind",
+    "Verantwortung übertragen"
    ],
    "fragen": [
     "Kann ein Baby schon mitbestimmen?",
@@ -13975,9 +15868,11 @@ window.WISSEN = {
     "Muss ich mit meinem Kind alles ausdiskutieren?",
     "Soll mein Kind eine Jacke tragen, wenn es sagt, ihm ist warm?",
     "Was ist Adultismus?",
-    "Wie können Kinder in Kita und Schule mitbestimmen?"
+    "Wie können Kinder in Kita und Schule mitbestimmen?",
+    "Mein Fünfjähriger flippt aus, wenn ich entscheide, was tun?"
    ],
    "alter": [
+    "1-3",
     "3-6",
     "6-10"
    ],
@@ -13987,7 +15882,7 @@ window.WISSEN = {
    ],
    "kurz": "Mitbestimmung heißt laut den Gästen der Folgen, dass Kinder schon früh bei dem mitentscheiden dürfen, was sie selbst betrifft, etwa Hunger, Kleidung, Nähe oder Wickeln. Bei Gesundheit und Sicherheit entscheiden Eltern, im übrigen Alltag gibt es viel Spielraum. Ewiges Diskutieren und Erklären kann Kinder dagegen überfordern; die Gäste sehen hier einen schmalen Grat, der von Kind und Haltung der Eltern abhängt.",
    "tipps": [
-    "Überlegt zuerst, was wirklich Erwachsene entscheiden müssen (Gesundheit, Sicherheit, Weitsicht) und was ihr gemeinsam mit dem Kind entscheiden könnt.",
+    "Überlegt zuerst, was wirklich Erwachsene entscheiden müssen (Gesundheit, Sicherheit, Weitsicht) und was ihr gemeinsam mit dem Kind entscheiden könnt; bei kleinen Kindern geht es nach Kinderpsychologin Claudia Schwarzlmüller vor allem um das, was jetzt stattfindet und was sie überblicken.",
     "Beobachtet Signale schon beim Baby (Mimik, Abwenden, Wegstemmen) und wartet ab, weil kleine Kinder länger zum Überlegen brauchen.",
     "Begleitet Handlungen sprachlich und fragt, zum Beispiel vor dem Wickeln, und wartet auf eine Antwort.",
     "Lasst das Kind bei vermeidbaren Dingen mitentscheiden: liegend oder stehend wickeln, welcher Weg nach Hause, ob es auf den Arm will.",
@@ -14001,6 +15896,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide besprechen Mitbestimmung in mehreren Folgen mit unterschiedlichen Gästen. Eine Gästin (Fachfrau für bedürfnisorientierte Begleitung) sieht fehlende Partizipation schon bei Babys als Kinderschutzthema, weil Kinder sonst lernen, dass sie über ihren Körper nicht bestimmen dürfen; dahinter stecke oft Adultismus, also die Haltung, Erwachsene wüssten alles besser, meist aus Fürsorge und Angst. Eine andere Gästin (Familienbegleiterin) gibt zu bedenken, dass Dauerdiskutieren aus dem Wunsch nach Harmonie entstehen kann und kleine Kinder überfordert; Eltern trügen die Verantwortung und dürften sie nicht aufs Kind schieben. Beide Seiten treffen sich darin, dass es um Körperwahrnehmung ernst nehmen und um Augenmaß geht. Eine Gästin (Autorin) kritisiert zudem Alibi-Beteiligung, bei der Kinder gefragt werden und danach nichts passiert, und fordert Kinderrechte im Grundgesetz. Zum Thema Widerspruch meint eine Gästin, Hinterfragen sei das Erziehungsziel und oft nur eine Phase; eine andere Gästin spricht über Demokratie vorleben, zum Beispiel Wahlen als Familienfest."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller grenzt sich ausdrücklich vom Trend ab, Kleinkinder möglichst viel entscheiden zu lassen: Der eigene Wille entwickle sich erst ab etwa anderthalb bis zwei Jahren, und Entscheidungen, die in die Zukunft reichen oder deren Folgen ein Kind nicht überblickt, seien zu schwer. Auch ein Entweder-oder (Käse oder Marmelade) überfordere Kleine, sie wirken dann, als würden sie sich umentscheiden. Eltern sollen deshalb übernehmen, was das Kind nicht überblicken kann. Das passt zur Vorsicht gegenüber Dauerdiskussionen, die in den anderen Folgen angesprochen wird, ist aber zurückhaltender als die Forderung nach Beteiligung schon beim Baby. Wenn ein Kind frustriert reagiert, weil die Eltern entscheiden, sei das nicht schlecht, es lerne dabei, Frust auszuhalten. Bei Fünfjährigen sieht sie wenig Angst vor einem „Chef-Kind“, solange die Eltern den Rahmen halten: Wer gut führt, kann kleine Aufgabenbereiche wie den Einkauf planen bekommen, und wenn es nicht klappt, übernehmen die Eltern wieder."
     }
    ],
    "quellen": [
@@ -14051,6 +15950,22 @@ window.WISSEN = {
      "datum": "2026-05-26",
      "minute": "16:44",
      "thema": "Wie Eltern auf Hinterfragen reagieren sollten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 6,
+     "titel": "#6 Von Zähneputz-Drama bis Alleine-Mach-Erfolge",
+     "datum": "2024-06-29",
+     "minute": "02:29",
+     "thema": "Entscheidungen zu schwierig, Entweder-oder-Konzept"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 35,
+     "titel": "#34 Mein Kind hört nicht auf mich",
+     "datum": "2025-06-14",
+     "minute": "27:46",
+     "thema": "Mitbestimmung bei Fünfjährigem, Aufgaben übertragen"
     }
    ],
    "verwandt": [
@@ -14075,14 +15990,19 @@ window.WISSEN = {
     "Mittagsschlaf Kleinkind",
     "Baby einschlafen Geschwister dabei",
     "Mittagsschlaf Kita",
-    "Kind muss mittags nicht schlafen"
+    "Kind muss mittags nicht schlafen",
+    "Tagschlaf macht Nachtschlaf",
+    "Ruhezeit",
+    "Schläfchen tagsüber"
    ],
    "fragen": [
     "Mein Kind schläft mittags nicht mehr, was tun?",
     "Warum wacht mein Kind morgens um 4 oder 5 Uhr auf, seit es keinen Mittagsschlaf mehr macht?",
     "Wann hört der Mittagsschlaf auf?",
     "Wann soll mein Kleinkind ohne Mittagsschlaf ins Bett?",
-    "Mein Kind soll in der Kita schlafen, muss das sein?"
+    "Mein Kind soll in der Kita schlafen, muss das sein?",
+    "Schläft mein Kind ohne Mittagsschlaf abends früher ein?",
+    "Beeinflussen Tagesschläfchen den Nachtschlaf?"
    ],
    "alter": [
     "1-3",
@@ -14100,7 +16020,8 @@ window.WISSEN = {
     "Prüft, an welchen Tagen das Kind noch Mittagsschlaf braucht und an welchen er gut wegfallen kann.",
     "Sorgt bei Baby-Schlafenszeit zuerst dafür, dass das ältere Geschwisterkind hat, was es braucht, und bietet ihm Alternativen statt nur zu sagen, die Schwester brauche Schlaf.",
     "Wenn die Kita alle zum Mittagsschlaf legt, sprecht mit ihr: Oft geht ein Ruheplatz oder eine halbe Stunde Buchanschauen mit einer Betreuerin; sonst bietet zu Hause eine Ruhepause an.",
-    "Wenn ihr den Mittagsschlaf weglasst, behaltet die Änderung etwa zwei Wochen bei, weil der Körper sich erst langsam umstellt."
+    "Wenn ihr den Mittagsschlaf weglasst, behaltet die Änderung etwa zwei Wochen bei, weil der Körper sich erst langsam umstellt.",
+    "Fahrt den Tag herunter, wenn der Mittagsschlaf fehlt: ruhig spielen oder puzzeln, langsamer sprechen und weniger Programm einplanen; manche Kinder dösen am Wochenende kurz im Kinderwagen oder Auto, und Eltern tarieren das laut Claudia Schwarzlmüller täglich neu aus."
    ],
    "sichtweisen": [
     {
@@ -14114,6 +16035,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts decken sich weitgehend mit Nicola Schmidt (artgerecht): Sinkt der Schlafbedarf in den ersten zwei Jahren, sollten Eltern ihn im Blick behalten. Wacht ein Zweijähriges nachts um vier auf, bekommt es laut den Hosts wahrscheinlich insgesamt zu viel Schlaf, und der Mittagsschlaf lässt sich ausprobiert weglassen. Sie raten, jede Änderung etwa zwei Wochen beizubehalten, räumen aber ein, dass manche Kinder einfach früh wach sind und man das annehmen muss. Dazu kommt eine Sicht, die bei artgerecht kaum vorkommt: die Kita. Die Hosts und eine Gästin sagen, Kinder müssten mittags nicht schlafen, und sehen Konzepte, die alle hinlegen, kritisch. Die Gästin räumt ein, dass manche Einrichtungen bei ihrer Regel bleiben und sie dafür keine Lösung kennt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält bei vielen Babys und Kleinkindern viel an „Tagschlaf macht Nachtschlaf“ für richtig: Ohne Schläfchen steige laut ihr der Cortisol-Spiegel, das Einschlafen falle schwer, der Schlaf werde unruhiger. Zugleich differenziert sie, dass ein Wegfall des Mittagsschlafs nicht automatisch heißt, dass das Kind abends früher einschläft; auch das Gegenteil sei möglich. Jana Altmann berichtet von einem frühen Zubettgehen ihres Kindes, Claudia schloss andere Verläufe nicht aus. Wie bei artgerecht und Wunschkind gibt es für sie keine Patentlösung, man müsse täglich neu austarieren; Schlaf schwanke von Nacht zu Nacht, und Krankheit, Umzug, Kita-Übergang oder Albträume wirken mit. Eine späte Bettzeit führe oft zu früherem Aufwachen, was sie mit Jetlag vergleicht. Studien nennt sie dafür nicht, die Angaben sind ihre Einschätzung."
     }
    ],
    "quellen": [
@@ -14124,14 +16049,6 @@ window.WISSEN = {
      "datum": "2025-08-12",
      "minute": "00:34",
      "thema": "Typisches Bild der Wechselphase zwischen 24 und 36 Monaten"
-    },
-    {
-     "podcast": "artgerecht",
-     "nr": 41,
-     "titel": "Mittagsschlaf- warum schläft das Kind nicht mehr?",
-     "datum": "2025-08-12",
-     "minute": "01:17",
-     "thema": "Früher ins Bett, aber um 4 bis 5 Uhr wach"
     },
     {
      "podcast": "artgerecht",
@@ -14150,12 +16067,12 @@ window.WISSEN = {
      "thema": "Was tun: Schlafbedarf klären, Mittagsschlaf an manchen Tagen"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 41,
-     "titel": "Mittagsschlaf- warum schläft das Kind nicht mehr?",
-     "datum": "2025-08-12",
-     "minute": "04:45",
-     "thema": "Zweiter Trick: Zubettgehzeit später legen"
+     "podcast": "wunschkind",
+     "nr": 167,
+     "titel": "Wie Kinder entspannt ein- und altersgerecht durchschlafen",
+     "datum": "2025-01-21",
+     "minute": "29:07",
+     "thema": "Mittagsschlaf in der Betreuung, Ruheplatz"
     },
     {
      "podcast": "gfk",
@@ -14167,19 +16084,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 167,
-     "titel": "Wie Kinder entspannt ein- und altersgerecht durchschlafen",
-     "datum": "2025-01-21",
-     "minute": "29:07",
-     "thema": "Mittagsschlaf in der Betreuung, Ruheplatz"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 13,
      "titel": "Wie Kinder schlafen - Familienbett, Einschlafbegleitung und Durchschlafen",
      "datum": "2019-05-29",
      "minute": "31:41",
      "thema": "Kinder müssen mittags nicht schlafen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 26,
+     "titel": "#26 Kinderschlaf",
+     "datum": "2025-03-22",
+     "minute": "04:32",
+     "thema": "Späte Bettzeit führt zu frühem Aufwachen, Jetlag-Vergleich"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 23,
+     "titel": "#23 Babyschlaf",
+     "datum": "2025-02-22",
+     "minute": "06:50",
+     "thema": "Tagschlaf macht Nachtschlaf"
     }
    ],
    "verwandt": [
@@ -14442,7 +16367,11 @@ window.WISSEN = {
     "Langeweile",
     "Alleinspiel",
     "Alleinespielzeit",
-    "freies Spiel"
+    "freies Spiel",
+    "Playdate",
+    "Spielschema",
+    "Folgemomente",
+    "unsichtbarer Freund"
    ],
    "fragen": [
     "Muss ich jeden Tag mit meinem Kind spielen?",
@@ -14450,7 +16379,8 @@ window.WISSEN = {
     "Mein Kind kann nicht allein spielen",
     "Welches Spielzeug braucht mein Kind wirklich?",
     "Mein Kind sagt ständig, ihm ist langweilig",
-    "Mein Kind will nicht alleine spielen, was tun?"
+    "Mein Kind will nicht alleine spielen, was tun?",
+    "Mein Kind will nicht allein im Zimmer spielen"
    ],
    "alter": [
     "0-1",
@@ -14487,6 +16417,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei Danielle Graf und Katja Seide klingt das ähnlich entspannt wie bei mutti: Katja Seide sagt, sie habe selbst eine innere Sperre beim Spielen, empfiehlt aber allen, die es können, sich darauf einzulassen, weil gemeinsames Spielen die Beziehung stärke; ein Kind, das lieber allein spielt, solle man lassen, und Kinder, die Mitspielen einfordern, nicht tadeln. Anders als bei mutti wird Spielen stärker als wertvoll herausgestellt: Zwei Gästinnen beschreiben bindungsstärkendes Spiel als Spiel ohne Ziel und Leistung, nur mit Zugewandtheit und Interesse am Kind, das auch nebenbei im Alltag passiert; für Eltern, die nicht gern spielen, sehen sie Grautöne zwischen Mitspielen und Absagen, und Spielen aus reinem Pflichtgefühl helfe nicht. Mit Artgerecht gemeinsam ist der Ansatz, Alleinspielzeit kleinschrittig aufzubauen und zuverlässig wiederzukommen; ab etwa drei Jahren halte ein Kind laut Katja Seide kurze Wartezeiten aus, und Langeweile bringe oft etwas Tolles hervor. Weniger Spielzeug und offene Materialien nennen mehrere Folgen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht Spielen als die Arbeit des Kindes und als Grundlage für die Gehirnentwicklung, rät Eltern aber nicht zum Dauerspielen, sondern zum Folgen: Das Kind führt, die Eltern sitzen daneben, benennen ab und zu, was es tut, und fragen es nicht ab. Gerade dadurch lernt ein Kind laut ihr, allein Ideen zu entwickeln; bei Vertiefung sollten Eltern nicht stören. Wie die anderen Podcasts hält sie wenig für nötig: Haushaltsdinge, Bausteine, ein Ball, weniger und wechselndes Spielzeug, und sie kritisiert Spielzeug-Marketing nach Lebensmonaten. Dass ein Kind zu Hause nicht allein spielt, hält sie für typbedingt und für etwas, das später kommen kann. Sie differenziert zudem, dass Erwachsene meist die komplexeren Ideen haben und Kinder diese lieber übernehmen; deshalb empfiehlt sie kurzes Anspielen und Zurückziehen. Lange Playdates überfordern Dreijährige ihrer Darstellung nach, kurze Treffen auf dem Spielplatz gehen leichter."
     }
    ],
    "quellen": [
@@ -14505,14 +16439,6 @@ window.WISSEN = {
      "datum": "2024-11-28",
      "minute": "47:00",
      "thema": "Warum Spielen wichtig ist: Spielphasen und Entwicklung"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 22,
-     "titel": "Life Hack Spielen - den Alltag mit Kindern spielerisch meistern",
-     "datum": "2025-05-20",
-     "minute": "08:26",
-     "thema": "Erst spielerisch üben, dann erklären; Stopp-Spiel"
     },
     {
      "podcast": "mutti",
@@ -14540,19 +16466,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 195,
-     "titel": "Wie Spielen die Bindung stärkt und die gesunde Entwicklung unterstützt",
-     "datum": "2025-08-05",
-     "minute": "10:10",
-     "thema": "Was ist bindungsstärkendes Spiel?"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 52,
      "titel": "Welche Spielzeuge brauchen Kinder?",
      "datum": "2020-12-01",
      "minute": "54:55",
      "thema": "Muss ich ständig mit meinem Kind spielen?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 5,
+     "titel": "#5 Spielen, teilen, möglichst lange alleine beschäftigen... ;-)",
+     "datum": "2024-06-15",
+     "minute": "20:33",
+     "thema": "Was Kinder von Eltern beim Spielen brauchen, Flow und Spielzeug"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 12,
+     "titel": "#12 Der Grundstein der Erziehung",
+     "datum": "2024-09-21",
+     "minute": "32:44",
+     "thema": "Folgemomente: dem Kind im Spiel folgen statt abfragen"
     }
    ],
    "verwandt": [
@@ -14579,7 +16513,9 @@ window.WISSEN = {
     "Sharing",
     "Geben und nehmen",
     "Freiwillig teilen",
-    "Müssen Kinder teilen"
+    "Müssen Kinder teilen",
+    "Tauschen statt teilen",
+    "Kind will Sandeimer nicht abgeben"
    ],
    "fragen": [
     "Müssen Kinder auf dem Spielplatz teilen?",
@@ -14604,7 +16540,7 @@ window.WISSEN = {
     "Bietet bei Babys und Kleinkindern ungenutztes Spielzeug anderen Kindern selbstverständlich an, ohne lange zu fragen, zum Beispiel mit den Worten „Du kannst damit spielen, das Kind spielt gerade etwas anderes“.",
     "Tröstet euer Kind, bleibt ruhig und haltet die Gefühle mit aus, wenn ihr entscheidet, dass geteilt wird.",
     "Begründet statt nur „Das ist meins“ zu sagen, zum Beispiel mit „Das Handy ist nicht zum Spielen“.",
-    "Überlegt bei „Mein“ und „Dein“, ob das Beharren wirklich Sinn hat oder ob Teilen für alle besser wäre.",
+    "Probiert Tauschen aus, wenn das Kind dafür etwas Neues bekommt, und legt unter Geschwistern fest, welche Sachen nur einem Kind gehören und welche Familiensachen alle benutzen dürfen.",
     "Sagt eurem Kind: Das ist deins, du entscheidest, ob du teilen magst, ein Nein ist in Ordnung.",
     "Zieht zwei Kinder an einem Spielzeug, sagt Stopp, haltet das Spielzeug (nicht das Kind) fest und gebt beiden Empathie, bis das andere Kind loslassen kann.",
     "Beobachtet zuerst und greift nur zum Schutz ein; bei Kindern ab etwa vier könnt ihr fragen, welche Lösungen sie sehen (abwechseln, zusammen spielen, tauschen)."
@@ -14617,6 +16553,10 @@ window.WISSEN = {
     {
      "podcast": "gfk",
      "text": "Kathy Weber erklärt, dass Teilen für sie freiwillig sein soll: Wem etwas gehört, der entscheidet, ob, wie lange und mit wem. Der Satz „Du musst teilen“ passt ihrer Ansicht nach nicht zur Freiwilligkeit, weil Teilen nur Freude macht, wenn man gern abgibt. Hinter dem Nichtteilen-Wollen sieht sie ein Bedürfnis, etwa selbst zu entscheiden, und nennt das Kind weder egoistisch noch böse. Sie stützt sich auf die Annahme der Gewaltfreien Kommunikation, dass Menschen zum Wohl der Gemeinschaft beitragen wollen, sobald ihre eigenen Bedürfnisse gesehen werden. Erzwungenes Teilen nennt sie Machtmissbrauch, weil Zugehörigkeit daran geknüpft werde. Damit widerspricht sie ausdrücklich der verbreiteten Erwartung, Kinder müssten nett und gerecht gleich behandelt werden, und damit auch der Position der Mutti-Hosts, die Teilen im Grundsatz für nötig halten. Sie räumt aber ein, dass andere Eltern das anders sehen dürfen. Eingreifen will sie nur zum Schutz: Spielzeug festhalten statt dem Kind aus der Hand reißen, beiden Kindern Empathie geben und bei älteren Kindern gemeinsam Lösungen suchen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält es für völlig normal, dass Zweijährige nicht teilen wollen: Das Kind hat gerade verstanden, ein eigenes Ich mit eigenen Sachen zu sein, und noch keine Empathie entwickelt. Mit etwa drei Jahren werde es leichter. Sie steht damit näher bei Kathy Weber als bei den mutti-Hosts: Teilen lerne man hauptsächlich durch Vormachen, einfordern gehe schwer, und ein Nein sei erlaubt. Großzügigkeit entsteht laut ihr nicht durch Zwang, sondern durch Sicherheit, also das Gefühl, selbst zu entscheiden und dass etwas wirklich einem gehört. Tauschen nennt sie als guten Weg. Unter Geschwistern gilt dasselbe Prinzip; der Wunsch eines Kindes, das Geschwister solle tot sein, weil es nichts abgeben wollte, sei normal und zeige eher, wie wichtig ihm das Behalten ist."
     }
    ],
    "quellen": [
@@ -14653,14 +16593,6 @@ window.WISSEN = {
      "thema": "Wie anfangen: Babys, Sandkasten, Handy"
     },
     {
-     "podcast": "mutti",
-     "nr": 18,
-     "titel": "Müssen Kinder teilen?",
-     "datum": "2025-04-22",
-     "minute": "17:53",
-     "thema": "Regenbogenfisch, natürliche Konsequenz"
-    },
-    {
      "podcast": "gfk",
      "nr": 25,
      "titel": "035: S- wie Spielplatzkonflikte friedvoll lösen Teil 2: Was tun, wenn mein Kind nicht teilen will?",
@@ -14669,12 +16601,20 @@ window.WISSEN = {
      "thema": "Wenn das eigene Spielzeug genommen wird: Augenhöhe, Alternativen, Verabschieden"
     },
     {
-     "podcast": "gfk",
-     "nr": 109,
-     "titel": "Streit auf dem Spielplatz: Wie du Konflikte unter Kindern begleiten kannst",
-     "datum": "2024-05-13",
-     "minute": "05:08",
-     "thema": "Konflikt begleiten und auf andere Eltern antworten"
+     "podcast": "kinderdolmetscher",
+     "nr": 5,
+     "titel": "#5 Spielen, teilen, möglichst lange alleine beschäftigen... ;-)",
+     "datum": "2024-06-15",
+     "minute": "40:07",
+     "thema": "Mein Kind will nicht teilen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "21:38",
+     "thema": "Teilen innerhalb der Familie"
     }
    ],
    "verwandt": [
@@ -14701,13 +16641,16 @@ window.WISSEN = {
     "draußen spielen",
     "Kastanien sammeln",
     "Tagträumen",
-    "Abenteuer"
+    "Abenteuer",
+    "Spielplatz Gelassenheit",
+    "im Moment sein"
    ],
    "fragen": [
     "Wie viel Zeit sollte mein Kind in der Natur verbringen?",
     "Was kann ich im Herbst mit meinem Kleinkind draußen machen?",
     "Wir haben keinen Wald in der Nähe, wie bekommt mein Kind Naturerlebnisse?",
-    "Darf mein Kind in Pfützen springen?"
+    "Darf mein Kind in Pfützen springen?",
+    "Wie halte ich Spielplatz-Zeit aus?"
    ],
    "alter": [
     "1-3",
@@ -14727,7 +16670,8 @@ window.WISSEN = {
     "Legt Mandalas aus den Blättern, klebt sie auf, fädelt sie auf eine Schnur oder spielt einfach draußen damit und lasst sie dort.",
     "Sammelt Kastanien oder Eicheln zum Basteln, Zählen, Zahlen legen, Schütten oder Einsortieren in Kästchen.",
     "Macht euch nicht verrückt: Ein Waldausflug mit Picknick und Lagerfeuer ist nicht nötig, zehn Minuten am Straßenbaum reichen.",
-    "Geht regelmäßig raus, auch wenn das Kind murrt: Laut den Hosts fällt die Last meist nach den ersten zehn Schritten ab, und dann wird oft stundenlang gespielt."
+    "Geht regelmäßig raus, auch wenn das Kind murrt: Laut den Hosts fällt die Last meist nach den ersten zehn Schritten ab, und dann wird oft stundenlang gespielt.",
+    "Plant bei Spaziergängen viel Zeit ein, macht keinen Programmmarathon und nehmt auf den Spielplatz nur wenig mit, etwa Schaufel, Löffel und Förmchen."
    ],
    "sichtweisen": [
     {
@@ -14737,6 +16681,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts von „Das gewünschteste Wunschkind“ kommen im Gespräch über digitale Medien auf das Draußensein. Sie sagen, Medien nähmen Kindern Zeit für natürliche Entwicklungsaufgaben wie Natur, Körpergrenzen kennenlernen und Risiken ausprobieren, und Medien-Abenteuer ersetzten den körperlichen Teil nicht. Außerdem meinen sie, Erwachsene erlaubten Kindern heute weniger Abenteuer als früher. Sie vermuten, dass das Gehirn eigentlich viel im Leerlauf (Tagtraummodus) sein sollte und durch ständige Reize kaum noch dazu komme; das könne zu steigenden Burnout-Raten bei Kindern beitragen. Sie räumen selbst ein, dass es dazu noch keine Studien gibt. Anders als bei Nicola Schmidt geht es ihnen weniger um kurze Zeitfenster als um regelmäßiges Rausgehen, auch gegen Murren."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht draußen viele wechselnde, stressfreie Materialien wie Eicheln, Sand, Blumen und Zweige, für die Kinder gemacht seien. Kleinkinder bräuchten kein neues Spielzeug, sondern Zeit zum Anschauen, und für 50 Meter könne man zwei Stunden brauchen. Während Nicola Schmidt auf kurze, regelmäßige Zeitfenster und Wirkungen auf Gehirn und Stress setzt, geht es hier eher um die Haltung der Eltern: Jana Altmann berichtet, sie habe ihr Mindset ändern müssen, um Spielplatzzeit zu genießen, etwa indem sie Sand durch die Finger rieseln lässt und nichts anderes tun muss. Schwarzlmüller nennt Kleinkinder die besten Lehrer für Achtsamkeit."
     }
    ],
    "quellen": [
@@ -14795,6 +16743,14 @@ window.WISSEN = {
      "datum": "2018-12-27",
      "minute": "38:10",
      "thema": "Raus in die Natur trotz Murren"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 5,
+     "titel": "#5 Spielen, teilen, möglichst lange alleine beschäftigen... ;-)",
+     "datum": "2024-06-15",
+     "minute": "34:02",
+     "thema": "Zeit im Augenblick, Spielplatz-Mindset"
     }
    ],
    "verwandt": [
@@ -15064,14 +17020,19 @@ window.WISSEN = {
     "Stress beim Kind",
     "Selbstverletzung",
     "seelische Belastung",
-    "Kinderseele"
+    "Kinderseele",
+    "Depression Oma",
+    "Kinder psychisch kranker Eltern",
+    "psychisch kranker Angehöriger"
    ],
    "fragen": [
     "Woran erkenne ich, dass mein Kind psychisch belastet ist?",
     "Ist das noch eine Phase oder steckt mehr dahinter?",
     "Mein Kind hat oft Bauchschmerzen, ist das die Psyche?",
     "Bin ich schuld, wenn mein Kind depressiv ist?",
-    "Wann sollte ich mir professionelle Hilfe holen?"
+    "Wann sollte ich mir professionelle Hilfe holen?",
+    "Wie gehe ich mit einem depressiven Angehörigen und meinem Kind um?",
+    "Wo bekomme ich Hilfe, wenn ein Elternteil psychisch krank ist?"
    ],
    "alter": [
     "3-6",
@@ -15098,6 +17059,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Mehrere Fachleute und eine betroffene Mutter kommen bei Danielle Graf und Katja Seide zu Wort. Eine Psychologin will weder dramatisieren noch verharmlosen: Eltern müssen keine Diagnostiker sein, sollen aber Veränderungen ernst nehmen. Ein Kinder- und Jugendpsychiater betont, Depression sei eine schwere Erkrankung und kein Erziehungsfehler; Schuld sieht er nur bei Vernachlässigung oder wenn Eltern zusehen und nichts tun. Er erzählt, dass Jugendliche später oft sagen, das Wichtigste sei gewesen, dass die Eltern hinter ihnen standen. Die Hosts fragen nach dem Spagat zwischen Druck und Rückzug, und er räumt ein, dass es eine Gratwanderung ist. Zu Selbstverletzung sagen Gäste, sie sei zuerst ein Symptom und ein Spannungsabbau, Verbote helfen nicht, Ursachen und Fachleute gehören dazu; Aussagen zu Teenagern gelten hier nur eingeschränkt für Kinder bis zehn. Eine Mutter berichtet, wie sie ihr suchtkrankes Kind begleitete: Vorwürfe aufgeben, Grenzen für sich setzen, die Liebe nicht entziehen; zur Versorgung kritisiert sie lange Wartezeiten und fehlende Nachsorge. Bei Aussagen zu Cannabis vertritt der Psychiater seine persönliche, ablehnende Meinung. Alles hier ist Einschätzung der Gäste und ersetzt keine fachliche Beratung."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Im Podcast der Kinderpsychologin Claudia Schwarzlmüller kommt das Thema nur von einer Seite vor: Wie begegnet ein Kind einem psychisch kranken Angehörigen, etwa mit Depression? Sie unterscheidet, wer betroffen ist: Bei einer Hauptbezugsperson des Kindes sollten Eltern sich immer Hilfe vor Ort holen, nicht nur online, und es gebe Angebote für Kinder psychisch kranker Eltern, etwa über das Jugendamt. Bei weiter entfernten Angehörigen erlebten Kinder die Person laut ihr oft vorurteilsfrei und meist als normal, nur manchmal als seltsam. Kinder achten ihrer Einschätzung nach stärker auf die Atmosphäre als auf Worte. Sie rät, bei Kindern ab etwa drei, vier Jahren nach schwierigen Situationen nachzufragen, ob sich das Kind unwohl gefühlt hat, und betont, dass sie nicht in jeden Einzelfall hineinsehen kann. Das ergänzt die Wunschkind-Gäste, die vor allem das belastete Kind selbst im Blick haben. Alles ist Einschätzung der Hosts und ersetzt keine fachliche Beratung."
     }
    ],
    "quellen": [
@@ -15148,6 +17113,14 @@ window.WISSEN = {
      "datum": "2025-08-12",
      "minute": "15:36",
      "thema": "Aus der Vorwurfshaltung aussteigen, kleine Oasen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 19,
+     "titel": "#19 Konflikte im Familienumfeld",
+     "datum": "2024-12-28",
+     "minute": "23:45",
+     "thema": "Psychisch kranke Angehörige und Kinder"
     }
    ],
    "verwandt": [
@@ -15156,7 +17129,7 @@ window.WISSEN = {
     "resilienz",
     "drogen-alkohol-rauchen",
     "eltern-psyche-hilfe",
-    "essstoerungen"
+    "diagnostik-kinder"
    ],
    "medizinisch": true,
    "einleitung": "Dein Kind wirkt verändert, ist oft traurig, ängstlich oder zieht sich zurück, und du fragst dich, ob das noch eine Phase ist. Kinder zeigen Belastung oft über Körper und Verhalten statt über Worte. Hier steht, worauf du achten kannst und wann du dir Hilfe holen darfst."
@@ -15174,18 +17147,24 @@ window.WISSEN = {
     "Babyzeit anstrengend",
     "Idealbild Mutterschaft",
     "Mutterbild",
-    "Überforderung als Mutter"
+    "Überforderung als Mutter",
+    "perfekter Tag",
+    "Weihnachten Druck",
+    "Instagram-Familienbilder"
    ],
    "fragen": [
     "Was sollten werdende Eltern wissen?",
     "Wie verändert sich das Leben mit Baby?",
     "Kann ich mit Baby so weiterleben wie vorher?",
     "Warum ist die Babyzeit so anstrengend?",
-    "Ist es normal, dass die Realität mit Baby nicht zum Bild aus Werbung und Social Media passt?"
+    "Ist es normal, dass die Realität mit Baby nicht zum Bild aus Werbung und Social Media passt?",
+    "Wie viel Druck mache ich mir für besondere Tage?",
+    "Warum werde ich sauer, wenn mein Baby nicht mitspielt?"
    ],
    "alter": [
     "0-1",
-    "1-3"
+    "1-3",
+    "3-6"
    ],
    "bereiche": [
     "baby",
@@ -15200,7 +17179,8 @@ window.WISSEN = {
     "Seid demütig gegenüber Eltern, die schon Kinder haben.",
     "Schaut auf euer eigenes Temperament, denn was euch schwerfällt, wird wahrscheinlich auch beim Kind Thema, und wenn ihr damit umgehen lernt, könnt ihr es ihm beibringen.",
     "Lest vorab über die Babyzeit, damit ihr später denkt: Das habe ich schon gehört, es ist normal.",
-    "Folgt Accounts, die ehrlich über Elternschaft sprechen, wenn geschönte Bilder euch unter Druck setzen, und erlaubt euch Wut, Erschöpfung und gemischte Gefühle."
+    "Folgt Accounts, die ehrlich über Elternschaft sprechen, wenn geschönte Bilder euch unter Druck setzen, und erlaubt euch Wut, Erschöpfung und gemischte Gefühle.",
+    "Gestaltet besondere Tage entspannt: Sie dürfen besonders sein, aber ohne Anspruch auf die perfekte Erinnerung."
    ],
    "sichtweisen": [
     {
@@ -15210,6 +17190,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide teilen die Mutti-Sicht, dass sie auf die Babyzeit nicht vorbereitet waren (Abendschreiphasen, kaum Zeit zum Duschen) und dass man sich nicht ganz vorbereiten kann, ein Grundstock an Wissen aber hilft. Sie wollen keine Angst machen, sondern Druck nehmen. Stärker als bei Mutti geht es ihnen und ihren Gästinnen um romantisierte Bilder aus Werbung und sozialen Medien und um das Mutterbild, das Frauen unsichtbare Dauerzuständigkeit zuschreibt. Eine Gästin deutet Erschöpfung und Überforderung deshalb als strukturelles Problem statt als persönliches Scheitern, und Wut, Erschöpfung und Ambivalenz gehörten zur Mutterschaft dazu. Danielle Graf widerspricht außerdem der Annahme, Stillen klappe rein instinktiv: Es sei ein Lernprozess."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann nehmen einen anderen Blickwinkel ein als Mutti und Wunschkind: Es geht ihnen weniger um die Babyzeit insgesamt als um den Druck, besondere Tage perfekt zu machen, etwa Weihnachten oder den Schulstart. Laut Claudia setzt das alle unter Anspruch, auch das Kind, das gar keine Idee davon hat, dass ein Tag wertvoll sein soll. Jana erzählt, dass sie sich ein schönes Badeerlebnis mit ihrem sieben Monate alten Baby ausgemalt hatte, es lief anders, und sie merkte, wie unrealistisch ihre Erwartung an das Baby war. Wie die anderen Podcasts verweisen sie auf Social-Media-Bilder, die den Aufwand hinter der einen perfekten Minute nicht zeigen. Beide finden es entlastend, dass sich Erinnerungen ohnehin nicht planen lassen."
     }
    ],
    "quellen": [
@@ -15268,6 +17252,14 @@ window.WISSEN = {
      "datum": "2026-09-15",
      "minute": "02:08",
      "thema": "Das Bild von Mutterschaft vor dem ersten Kind"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "15:23",
+     "thema": "Weihnachtsdruck und die Erwartung perfekter Erinnerungen"
     }
    ],
    "verwandt": [
@@ -15432,19 +17424,27 @@ window.WISSEN = {
     "zu viel Programm",
     "hochsensibel",
     "Stresszeichen",
-    "nach der Kita überreizt"
+    "nach der Kita überreizt",
+    "Reizoffenheit",
+    "Zoo mit Kleinkind",
+    "Baby überreizt",
+    "Weihnachten überreizt",
+    "Supermarkt überfordert Kind"
    ],
    "fragen": [
     "Wie kann ich Meltdowns vorbeugen?",
     "Mein Kind ist ständig überreizt, was kann ich ändern?",
     "Soll ich mein Kind viele Entscheidungen treffen lassen?",
     "Wie viel Programm am Wochenende ist für Kinder okay?",
-    "Woran erkenne ich, dass mein Kind gestresst ist?"
+    "Woran erkenne ich, dass mein Kind gestresst ist?",
+    "Warum hat mein Kind im Zoo schlechte Laune?",
+    "Mein Partner sieht bei Lärm kein Problem, bin ich zu sensibel?"
    ],
    "alter": [
     "1-3",
     "3-6",
-    "6-10"
+    "6-10",
+    "0-1"
    ],
    "bereiche": [
     "gefuehle",
@@ -15456,8 +17456,8 @@ window.WISSEN = {
     "Sorgt für klare Führung, Routinen und Struktur, denn das entlastet das Nervensystem des Kindes.",
     "Stellt nicht bei jeder Kleinigkeit zwei Optionen zur Wahl, denn jede Entscheidung kostet Kraft, und wenn das Kind von sich aus sagt, was es möchte, ist das schon Autonomie.",
     "Bleibt bei eurer Entscheidung und macht es spielerisch, wenn das Kind bei Bechern oder Socken ständig die Wahl ändert, denn Lachen baut Stress ab.",
-    "Plant Ruhetage nach aufregenden Tagen und reiht nicht Kita, Freizeitpark und Kindergeburtstag aneinander.",
-    "Holt das Kind aus dem Spiel, bevor die Stimmung kippt, und lasst es zwischendurch eine Pause machen.",
+    "Plant Ruhetage nach aufregenden Tagen und reiht nicht Kita, Freizeitpark und Kindergeburtstag aneinander. Für kleine Kinder genügen laut Claudia Schwarzlmüller ruhige Ziele wie ein Ententeich, ein kleiner Spielplatz oder die Natur; Zoo, Supermarkt oder Feste sind viel Input, Feste plant ihr besser nur kurz.",
+    "Holt das Kind aus dem Spiel, bevor die Stimmung kippt, und lasst es zwischendurch eine Pause machen. Bei Babys kann ein Tuch über der Babyschale helfen, und schwierige Situationen wie das Anziehen gelingen in einem reizarmen Raum leichter.",
     "Sagt dem Kind klar, was ihm gerade zu viel wird, zum Beispiel „heute ohne Hörbox, das ist zu viel für den Kopf“.",
     "Erzählt von euch selbst, was euch guttut, damit Kinder früh lernen, ihre eigenen Reizgrenzen zu spüren.",
     "Sucht wenn möglich eine Sportart, die dem Kind Spaß macht, denn Bewegung reguliert langfristig."
@@ -15470,6 +17470,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide stimmen mit Mutti überein, dass Eltern unterschätzen, wie viel Alltag für Kinder bedeutet, und dass Dosierung und Pausen wichtig sind. Die Gästin einer Folge zu Stress beschreibt, dass sich Überlastung je nach Kind als Weinerlichkeit, Nörgeln, Wut, Kribbeligkeit oder Schlafprobleme zeigt und dass auch schöne Dinge wie Vorfreude oder ein Kindergeburtstag Stress auslösen können. Sie nennt viele Reize (Licht, Geräusche, Gerüche, Etiketten, Nähte, Wärme, Gefühle anderer), die Erwachsene ausblenden, Kinder aber nicht, und rät, den Stressauslösern nachzugehen und sie mit Hilfen wie Sonnenbrille, Gehörschutz oder Rückzug zu verringern. Anders als bei Mutti geht es also stärker um das genaue Erkennen individueller Auslöser, besonders bei hochsensiblen Kindern, und weniger um Führung und Entscheidungen. Ein Gast einer anderen Folge unterscheidet Reize schlückchenweise (kleine Herausforderungen im Alltag) von wasserfallartigen (Handy, Zucker, Dauer-Action) und warnt vor Dauer-Entertainment; er verurteilt Eltern dabei nicht, denn der Druck sei groß. Das sind Einschätzungen der Gäste, keine belegten Tatsachen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt „Reizoffenheit“ ausdrücklich als Beobachtung und nicht als Diagnose: Manche Babys schlafen bei Überforderung ein, viele können das nicht und nehmen alles auf. Laut ihr können Kinder Reize erst in der Pubertät richtig filtern, bis dahin müssen Erwachsene schützen und Grenzen setzen. Überforderung zeigt sich oft zeitversetzt, etwa abends als Geschrei oder Wutanfall; auch Weihnachtszeit, Zoo, Supermarkt oder ein langer Kita-Tag sind für sie viel Input, und schon eine Unternehmung pro Tag kann für Kleinkinder genug sein. Das deckt sich mit mutti und Wunschkind beim Dosieren und Pausen planen. Anders als mutti rückt sie die Entscheidungslast weniger in den Mittelpunkt und stärker die Umgebung: ruhige Ziele, ein reizarmes Kinderzimmer und kurze Feste. Sie regt außerdem an, zu prüfen, ob ein Elternteil das Kind aus der Situation holen will, weil es selbst weg möchte; Zutrauen („Das schaffst du schon“) und Wegnehmen sind dann abzuwägen. Auch Langeweile aushalten und Handy-Scrollen als vermeintliche Entspannung kommen vor."
     }
    ],
    "quellen": [
@@ -15488,14 +17492,6 @@ window.WISSEN = {
      "datum": "2026-06-02",
      "minute": "24:33",
      "thema": "Zu viele Entscheidungen belasten das Nervensystem"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 49,
-     "titel": "Hat mein Kind Wutanfälle oder Meltdowns?",
-     "datum": "2026-06-02",
-     "minute": "28:34",
-     "thema": "Zusammenfassung der Tipps, Reizdosierung"
     },
     {
      "podcast": "mutti",
@@ -15528,6 +17524,22 @@ window.WISSEN = {
      "datum": "2026-01-27",
      "minute": "31:56",
      "thema": "Schlückchenweise statt wasserfallartige Reize"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 22,
+     "titel": "#22 Gefühlsstarke Kinder",
+     "datum": "2025-02-08",
+     "minute": "13:19",
+     "thema": "Was bedeutet Reizoffenheit? Zeitversetzte Folgen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 48,
+     "titel": "#47 Wie Kinder lernen, mit Wut umzugehen – und was du dabei tun kannst",
+     "datum": "2025-11-15",
+     "minute": "11:30",
+     "thema": "Überreizung, eine Unternehmung pro Tag, ruhige Orte"
     }
    ],
    "verwandt": [
@@ -15793,12 +17805,16 @@ window.WISSEN = {
     "Gebet",
     "Dankbarkeit",
     "Zahnputzlied",
-    "Abendritual"
+    "Abendritual",
+    "Hoch und Tief",
+    "Pfannkuchen-Sonntag",
+    "Weihnachtsrituale"
    ],
    "fragen": [
     "Welche Rituale tun Familien gut?",
     "Wie stärke ich den Zusammenhalt in der Familie?",
-    "Was ist der Unterschied zwischen Ritual und Routine?"
+    "Was ist der Unterschied zwischen Ritual und Routine?",
+    "Wie schaffe ich meinem Kind eine schöne Kindheit?"
    ],
    "alter": [
     "1-3",
@@ -15817,7 +17833,9 @@ window.WISSEN = {
     "Erzählt abends, was am Tag schön war, oder dankt dafür, auch ohne religiösen Bezug.",
     "Malt gemeinsam ein Bild oder macht zusammen Musik, weil gemeinsames Erschaffen verbindet.",
     "Wählt kleine, verbindende Momente, die für alle machbar sind, auch wenn sie nur zehn Minuten dauern, etwa nach stressigen Tagen ein gemeinsames Abendessen.",
-    "Bei großem Altersunterschied zwischen Geschwistern wählt abwechselnd für die Kleinen und für die Älteren aus, zum Beispiel Spielrunden nur mit den Älteren."
+    "Bei großem Altersunterschied zwischen Geschwistern wählt abwechselnd für die Kleinen und für die Älteren aus, zum Beispiel Spielrunden nur mit den Älteren.",
+    "Sammelt abends die Hochs des Tages, etwa mit einem Foto oder Kieselsteinen, die für gute Momente von einer Tasche in die andere wandern.",
+    "Wählt Rituale, die allen Spaß machen, und haltet bei unregelmäßigem Alltag nur ein bis zwei Anker wie das Vorlesen fest."
    ],
    "sichtweisen": [
     {
@@ -15827,6 +17845,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts von „Das gewünschteste Wunschkind“ fassen Rituale lockerer: Sie finden das Wort fast zu hoch und sehen darin eher einen gemeinsamen Rahmen oder ein Angebot, das nach Konflikttagen wieder verbindet. Genannt werden gemeinsames Abendessen, ein Obstteller am Abend, Familienfilmabend oder Spiele; Kinder fordern solche positiven Momente laut den Hosts von selbst ein. Damit stimmen sie mit den Mutti-Hosts überein, dass es um Verbindung geht. Anders als dort steht nicht das Singen oder Danken im Mittelpunkt, sondern kleine, machbare Momente. Negative Rituale wie das Zählen bis drei sind ausdrücklich nicht gemeint, und die Gäste sehen Rituale nicht als Allheilmittel, sondern als einen Tipp, der vielen helfen kann."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller bestätigt den Wert von Wiederholung, Vertrautheit und Orientierung, ordnet Rituale aber nüchtern ein: Für eine später als schön erinnerte Kindheit gebe es keine Checkliste, entscheidend seien Verbindung, gemeinsames Tun und das Familienklima, nicht einzelne Programmpunkte. Erinnerungen ließen sich nicht bestellen; vielleicht bleibe der Regenwurm auf dem Parkplatz hängen statt des Pfannkuchen-Sonntags. Anders als die Mutti-Hosts legt sie damit weniger Gewicht auf das Ritual selbst als auf das Gefühl dabei. Sie nennt als Beispiele ein tägliches Hoch und Tief oder das Sammeln guter Momente, weil das Gehirn Negatives besser erinnere; das sei Training, keine Pflicht. In einer Folge mit Gästen heißt es zudem, bei unregelmäßigem Alltag reichten ein bis zwei feste Anker wie das abendliche Vorlesen, am Wochenende dürfe es locker sein."
     }
    ],
    "quellen": [
@@ -15877,6 +17899,22 @@ window.WISSEN = {
      "datum": "2021-11-30",
      "minute": "53:11",
      "thema": "Obstteller, Filmabend, Spiele"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "35:38",
+     "thema": "Rituale schaffen?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 8,
+     "titel": "#8 Einschulung & Hobbies",
+     "datum": "2024-07-27",
+     "minute": "32:24",
+     "thema": "Was war schön heute? Hoch und Tief"
     }
    ],
    "verwandt": [
@@ -15885,7 +17923,7 @@ window.WISSEN = {
     "geschichten-buecher",
     "bindung",
     "geschwisterstreit",
-    "familienkonferenz"
+    "kindheitserinnerungen"
    ],
    "medizinisch": false,
    "einleitung": "Im Familienalltag fehlt oft das Gefühl von Verbundenheit, und viele Eltern fragen sich, was gemeinsame Rituale dazu beitragen können. Unklar ist ihnen zudem, worin sich Rituale von bloßen Routinen unterscheiden."
@@ -15901,13 +17939,19 @@ window.WISSEN = {
     "Einnässen nach Trennung",
     "will wieder Flasche",
     "braucht wieder Einschlafbegleitung",
-    "Rückschritt Entwicklung"
+    "Rückschritt Entwicklung",
+    "Babysprache",
+    "wieder Windel",
+    "wieder einnässen",
+    "Kind macht wieder in die Hose"
    ],
    "fragen": [
     "Warum fällt mein Kind plötzlich zurück?",
     "Mein Kind braucht wieder Einschlafbegleitung, wie lange gehe ich mit?",
     "Mein Kind nässt nach der Trennung wieder ein, was bedeutet das?",
-    "Wo finde ich Hilfe für mein belastetes Kind?"
+    "Wo finde ich Hilfe für mein belastetes Kind?",
+    "Mein Kind will wieder Windeln, seit das Baby da ist",
+    "Mein Kind redet wieder wie ein Baby, ist das normal?"
    ],
    "alter": [
     "1-3",
@@ -15919,19 +17963,25 @@ window.WISSEN = {
     "gefuehle",
     "schlaf"
    ],
-   "kurz": "Laut zwei Gästinnen von Danielle Graf und Katja Seide zeigen Kinder Überforderung oft, indem sie auf eine frühere Entwicklungsstufe zurückgehen, etwa mehr Nähe, Flasche oder Einnässen. Das sei eine Art Stressabbau und kein Misserfolg der Eltern. Eltern können das kurz mittragen und danach behutsam wieder Richtung Selbstständigkeit gehen. Bei Unsicherheit oder anhaltenden Problemen ist professionelle Beratung sinnvoll.",
+   "kurz": "Laut Gästinnen von Danielle Graf und Katja Seide sowie der Kinderpsychologin Claudia Schwarzlmüller (Kinderdolmetscher) zeigen Kinder Überforderung oft, indem sie auf eine frühere Entwicklungsstufe zurückgehen, etwa mehr Nähe, Flasche, Babysprache oder Einnässen. Das sei eine Art Stressabbau oder Bewältigungsstrategie und kein Misserfolg der Eltern. Eltern können das kurz mittragen und danach behutsam wieder Richtung Selbstständigkeit gehen. Bei Unsicherheit, Krankheit als möglicher Ursache oder anhaltenden Problemen ist ärztliche oder professionelle Beratung sinnvoll.",
    "tipps": [
     "Geht die Regression kurz mit: mehr Nähe, mehr Einschlafbegleitung, mehr Tragen, wenn das Kind es gerade braucht.",
     "Sagt dem Kind, dass ihr den Eindruck habt, es brauche das gerade, und dass es ihm bald wieder besser geht.",
+    "Klärt bei Rückfällen beim Trockenwerden zuerst, ob Krankheit oder Verstopfung dahintersteckt (bei Unsicherheit ärztlich abklären lassen), senkt dann die Erwartungen und geht in kleinen, klaren Schritten voran.",
     "Bestraft Rückschritte nicht, sondern nehmt sie wahr und fragt euch, was das Kind belastet.",
     "Die Dauer hängt laut einer Gästin von der Größe der Belastung ab, bei einem Trauerfall länger als bei kurzem Schulstress. Sie nennt als Beispiel zwei bis vier Wochen und rät, dabei die eigenen Grenzen im Blick zu behalten.",
     "Führt das Kind danach schrittweise zurück, etwa von langer Einschlafbegleitung zu Vorlesen und Gute-Nacht-Kuss.",
-    "Nutzt eine Erziehungsberatungsstelle vor Ort als ersten Anlaufpunkt, wenn ihr unsicher seid oder die Rückschritte anhalten."
+    "Nutzt eine Erziehungsberatungsstelle vor Ort als ersten Anlaufpunkt, wenn ihr unsicher seid oder die Rückschritte anhalten.",
+    "Reagiert nicht genervt oder mit Argumenten wie „Du kannst dich doch schon allein anziehen“; eine zweite Flasche oder Decke zuzulassen, ist laut Claudia Schwarzlmüller in Ordnung."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Die Gästin Michelle Liussi erklärt, die Psyche gehe bei Belastung unbewusst auf ein Entwicklungslevel zurück, in dem Sicherheit und Kompetenz da waren, um Energie zu tanken. Eltern täten dem Kind einen Gefallen, wenn sie das kurz mittragen, eine feste Zeitangabe gebe es aber nicht und Eltern dürften ihre Grenzen ernst nehmen. Die Gästin Ute Steffens beschreibt Rückfälle wie Flasche, Einnässen oder Einkoten als häufigen Ausdruck von Überforderung bei Trennungskindern. Solche Regressionen sollten wahrgenommen werden, seien aber nicht immer auf die Trennung zurückzuführen. Sie nennt Erziehungsberatungsstellen als Anlaufstelle und sagt, nach ihrer Erfahrung reichten oft drei bis zehn Sitzungen, damit Eltern einen inneren Kompass finden. Eine genaue Einordnung sei ohne viele Informationen nicht möglich."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Rückschritte als kluge Bewältigungsstrategie: Ist etwas zu schwer, geht das Kind eine Zeit lang zwei Schritte zurück und nimmt Anlauf, oder es holt sich damit Sicherheit und Aufmerksamkeit, so wie man in Unsicherheit eine alte Freundin anruft statt jemand Neues kennenzulernen. Typische Auslöser sind ein Geschwisterchen, Schuleintritt oder Umzug, ein festes Alter gibt es nicht. Beispiele sind Windel, Flasche, Babysprache bei Schulkindern oder Rückfälle beim Trockenwerden. Das deckt sich mit den Gästinnen bei Wunschkind: gelassen reagieren und das Kind „auftanken“ lassen. Sie differenziert beim Trockenwerden: Rückfälle seien häufig und gut reparierbar, doch zuerst sollten Krankheit oder Verstopfung geklärt werden; bis etwa fünf Jahre machen sich die Hosts keine Sorgen, danach würden sie Hilfe in Betracht ziehen. Dauert ein Verhalten lange nach dem Auslöser an, lohnt sich genaueres Hinschauen."
     }
    ],
    "quellen": [
@@ -15958,6 +18008,30 @@ window.WISSEN = {
      "datum": "2026-04-21",
      "minute": "31:24",
      "thema": "Belastung einordnen und Unterstützungsmöglichkeiten"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 32,
+     "titel": "#31 Geschwister: Boxkämpfe, Verhaltens-Rückfälle und \"schon wieder kaputt!\"",
+     "datum": "2025-05-17",
+     "minute": "33:33",
+     "thema": "Rückfälle bei Windel und Anziehen nach dem Geschwisterkind"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "33:53",
+     "thema": "Rückfall in Babysprache bei älteren Kindern"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 51,
+     "titel": "#50 Wie Trockenwerden funktioniert – und wie du dein Kind entspannt begleitest",
+     "datum": "2026-01-10",
+     "minute": "38:34",
+     "thema": "Rückfälle beim Trockenwerden"
     }
    ],
    "verwandt": [
@@ -15965,7 +18039,8 @@ window.WISSEN = {
     "trocken-werden",
     "einschlafen",
     "psychische-gesundheit-kind",
-    "veraenderungen-umzug"
+    "veraenderungen-umzug",
+    "sprachentwicklung"
    ],
    "medizinisch": true,
    "einleitung": "Dein Kind, das schon trocken war, nässt wieder ein, will plötzlich die Flasche oder braucht wieder jemanden zum Einschlafen. Zwei Gästinnen erklären, dass Kinder bei Überforderung oft auf eine frühere Entwicklungsstufe zurückgehen. Das ist eine Art Stressabbau und kein Misserfolg der Eltern, und hier steht, wie du es eine Weile mittragen und danach behutsam wieder Richtung Selbstständigkeit gehen kannst."
@@ -15982,14 +18057,19 @@ window.WISSEN = {
     "Einschlaftraining",
     "Schlafambulanz",
     "Schlafberatung",
-    "Jedes Kind kann schlafen lernen"
+    "Jedes Kind kann schlafen lernen",
+    "Schlafcoach",
+    "Night Nanny",
+    "Beziehungsabbruch"
    ],
    "fragen": [
     "Soll ich mein Baby schreien lassen?",
     "Was ist von Schlaflernprogrammen zu halten?",
     "Ist Schlaftraining schädlich?",
     "Woran erkenne ich eine gute Schlafberatung?",
-    "Ist Schreienlassen wissenschaftlich belegt schädlich?"
+    "Ist Schreienlassen wissenschaftlich belegt schädlich?",
+    "Soll ich ein Schlaftraining machen?",
+    "Was kann ich tun, wenn ich dringend Schlaf brauche?"
    ],
    "alter": [
     "0-1",
@@ -16006,6 +18086,7 @@ window.WISSEN = {
     "Wählt eine Beratung, die auf eure Bedenken eingeht, Alternativen zeigt und euch erlaubt, euer Kind zu trösten.",
     "Seid vorsichtig, wenn Druck entsteht, es müsse um jeden Preis so gemacht werden.",
     "Sucht bei Unterstützungsbedarf bindungs- und beziehungsorientierte Beraterinnen oder Berater; laut einer Gästin gibt es davon immer mehr.",
+    "Wenn ihr dringend Schlaf braucht: Wechselt euch mit dem Partner ab, legt euch tagsüber mit hin und fragt Freunde oder Großeltern, mit dem Baby spazieren zu gehen.",
     "Lasst euch nicht von der Sorge treiben, dass jedes kurze Weinen schadet, und schaut euch die Hintergründe an, bevor ihr Methoden pauschal verurteilt, so die mutti-Hosts."
    ],
    "sichtweisen": [
@@ -16016,6 +18097,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In der ersten Folge des Podcasts lehnen die Hosts Schlaflernprogramme sehr deutlich ab. Sie führen sie auf die Methode eines Arztes zurück, der verzweifelten Müttern ein Notfallprogramm gab: schreien lassen, in wachsenden Abständen kurz beruhigen, wieder gehen. Die Methode wirke liebevoll und funktioniere, doch laut den Hosts schlafe das Kind aus Resignation; sie sprechen von Stress und Cortisol, das Gehirn und Angstzentrum beeinflussen könne. Diese Aussagen sind ihre Sicht und werden nicht belegt. Sie kritisieren auch, dass die Methode noch von Eltern, Hebammen und Kinderärzten weiterempfohlen wird. Eine Gästin in einer späteren Folge formuliert vorsichtiger: Kinder lernten vermutlich eher, dass ihr Appell nicht erwidert wird, und forderten bei Entwicklungsphasen oder Krankheit wieder Nähe. Sie schildert zugleich eine Schlafambulanz, die auf ihre Bedenken einging und keinen Druck machte. Katja Seide bleibt dabei: Babys auf keinen Fall schreien lassen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller trennt Schlafcoaching, wo sie viele fantastische Coaches sieht, von Schlaftraining, das meist mit Beziehungsabbrüchen arbeitet, also Schreienlassen in festen Abständen. Davon rät sie deutlich ab. Laut ihr gebe es Untersuchungen, wonach solche Methoden nur kurzfristig schneller zum Einschlafen führen, weil das Baby aufgibt und aus Erschöpfung einschläft. Außerdem lasse sich Einschlafen nicht unter Druck erzwingen; Schlaftraining behandle es, als wäre es etwas Aktives, das das Kind böswillig zurückhält. Damit liegt sie bei Wunschkind und Mutti-Hosts in der Ablehnung, zeigt aber ausdrücklich Verständnis für verzweifelte Eltern und nennt Alternativen: abwechseln mit dem Partner, Nachtbabysitter oder Hilfe aus dem Umfeld. Jana Altmann erzählt, dass bei ihr das Abwechseln mit ihrem Mann half."
     }
    ],
    "quellen": [
@@ -16066,6 +18151,22 @@ window.WISSEN = {
      "datum": "2026-11-25",
      "minute": "24:48",
      "thema": "Cortisolstudie und Bindungsstudien (Aussage der Hosts)"
+    },
+    {
+     "nr": 24,
+     "titel": "#24 Babyschlaf Teil2",
+     "datum": "2025-03-08",
+     "minute": "24:13",
+     "thema": "Schlafcoaching oder Schlaftraining, Beziehungsabbrüche",
+     "podcast": "kinderdolmetscher"
+    },
+    {
+     "nr": 24,
+     "titel": "#24 Babyschlaf Teil2",
+     "datum": "2025-03-08",
+     "minute": "31:10",
+     "thema": "Kreative Möglichkeiten, selbst zu schlafen",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -16273,29 +18374,41 @@ window.WISSEN = {
     "Schnuller abgewöhnen",
     "Daumenlutschen",
     "Schnullerfee",
-    "Saugverwirrung"
+    "Saugverwirrung",
+    "Schnullerentwöhnung",
+    "Schnullerbaum",
+    "weißes Rauschen",
+    "Federwiege"
    ],
    "fragen": [
     "Mein Baby nimmt keinen Schnuller, was tun?",
     "Wie gewöhne ich mein Baby an den Schnuller?",
     "Hilft ein Schnuller beim Autofahren?",
-    "Bis wann darf mein Kind den Schnuller haben?"
+    "Bis wann darf mein Kind den Schnuller haben?",
+    "Wie klappt die Schnullerfee?",
+    "Mein Kind lutscht jetzt am Daumen statt am Schnuller",
+    "Sind weißes Rauschen und Federwiege schlecht für mein Baby?"
    ],
    "alter": [
-    "0-1"
+    "0-1",
+    "1-3",
+    "3-6"
    ],
    "bereiche": [
     "gesundheit",
     "baby"
    ],
-   "kurz": "Viele Babys nehmen den Schnuller nicht von allein, deshalb müsst ihr es aktiv üben und es auch wirklich wollen. Er kann Eltern entlasten, wenn das Baby ein großes Nuckelbedürfnis hat, gilt aber als pragmatische Hilfe, nicht als Dauerlösung. Wann ihr ihn abgewöhnt, sehen die Hosts und ein Zahnarzt als Gast unterschiedlich; bei Zahn- und Stillfragen holt euch im Zweifel ärztlichen Rat.",
+   "kurz": "Viele Babys nehmen den Schnuller nicht von allein, deshalb müsst ihr es aktiv üben und es auch wirklich wollen. Er kann Eltern entlasten, wenn das Baby ein großes Nuckelbedürfnis hat, gilt aber als pragmatische Hilfe, nicht als Dauerlösung. Wann ihr ihn abgewöhnt, sehen die Hosts und ein Zahnarzt als Gast unterschiedlich; bei Zahn- und Stillfragen holt euch im Zweifel ärztlichen Rat. Die Kinderpsychologin Claudia Schwarzlmüller sieht das Abgewöhnen als vorübergehendes, wenig dramatisches Thema und rät, im zweiten Lebensjahr schrittweise zu reduzieren und das Kind zu beteiligen.",
    "tipps": [
     "Gewöhnt den Schnuller in entspannten Situationen an, nicht erst, wenn das Baby schon weint.",
     "Haltet ihn locker fest, streicht unter dem Kinn entlang, um den Saugreflex auszulösen, und steckt ihn geduldig immer wieder rein.",
     "Gebt ihn, wenn das Baby nur nuckeln und sich beruhigen will, denn bei Hunger nimmt es ihn nicht.",
     "Nutzt den Schnuller beim Autofahren und im Kinderwagen, wo er ein großer Gewinn war.",
     "Greift, wenn ihr einen Schnuller gebt, nach Möglichkeit zu flachen, zahnschonenden Modellen; ein Zahnarzt als Gast hält den Schnuller bis etwa zwei Jahre für vertretbar.",
-    "Überlegt früh, wie ihr ihn wieder abgewöhnt, zum Beispiel ruckartig im Urlaub oder mit der Schnullerfee. Die Hosts rechnen mit großen Unterschieden, bei manchen Kindern ist der Abschied nach zwei, drei Tagen vergessen, bei anderen heftig."
+    "Überlegt früh, wie ihr ihn wieder abgewöhnt, zum Beispiel ruckartig im Urlaub oder mit der Schnullerfee. Die Hosts rechnen mit großen Unterschieden, bei manchen Kindern ist der Abschied nach zwei, drei Tagen vergessen, bei anderen heftig.",
+    "Gewöhnt den Schnuller nach Claudia Schwarzlmüller im zweiten Lebensjahr schrittweise ab, tagsüber zuerst und nachts zuletzt, und beteiligt das Kind mit Schnullerfee, Schnullerbaum oder einem Abschiedsritual.",
+    "Bietet Ersatz zum Beruhigen an, etwa Kuscheltier, immer dasselbe Lied oder Spruch, Schaukeln oder etwas zum Kneten, und entsorgt Ersatz-Schnuller, wenn ihr nicht weich werden wollt.",
+    "Nutzt Schnuller, weißes Rauschen oder Federwiege nur kurz als Übergang zum Einschlafen; geht ohne Dauerstimulation nichts, holt euch laut einem Gast Unterstützung."
    ],
    "sichtweisen": [
     {
@@ -16305,6 +18418,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide ordnen den Schnuller als individuelle Abwägung ein: Saugen beruhigt und hilft vielen Kindern beim Einschlafen, und wer nicht den halben Tag an der Brust stillen möchte, kann bei hohem Saugbedürfnis laut den Hosts guten Gewissens einen Sauger geben. Als größte Gefahr bei gestillten Babys nennen sie die Saugverwirrung. Das deckt sich mit der pragmatischen Linie des mutti-Podcasts. Neu kommt die Frage nach dem Abgewöhnen: Ein Zahnarzt als Gast hält den Schnuller bis etwa zwei Jahre für vertretbar und rät, ihn spätestens mit zweieinhalb bis drei Jahren abzugewöhnen, Katja Seide sieht das entspannter und betont die Selbstberuhigung ihres Kindes. Eine Stillberaterin im Gespräch sieht den Schnuller als Hilfsmittel nach dem Motto so viel wie nötig, so wenig wie möglich und bemängelt, dass kaum jemand zum Abgewöhnen berät."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller setzt beim Abgewöhnen an, das die anderen Podcasts nur am Rand behandeln. Sie nennt es ein vorübergehendes Thema ohne Folgen für die Entwicklung, solange die Methode halbwegs normal ist, und ein Kind darf sich dabei eine Zeit lang schlecht fühlen. Saugen sei kein tiefes Grundbedürfnis, sondern eine sehr wirksame Beruhigungsmethode und Gewohnheit. Die meisten Fachleute empfehlen laut ihr, im zweiten Lebensjahr schrittweise zu reduzieren, idealerweise bis spätestens drei Jahre, ein Zahnarzt oder Kinderarzt kann das einschätzen. Sie rät, zuerst tagsüber und ganz zuletzt nachts zu verzichten, das Kind zu beteiligen (Schnullerfee, Schnullerbaum, gemeinsam abgeben) und eher offene Wege zu wählen als ein heimlich zerschnittenes Exemplar. Das ist entspannter als die Zahnarzt-Linie bei wunschkind und ergänzt die Anfangsfrage von mutti um das Ende der Schnullerzeit; Jana Altmann berichtet, dass es bei ihnen nach rund einer Woche mit Schnullerfee, Brief und Buch klappte. In einer weiteren Folge hat ein Gast nichts gegen Schnuller, weißes Rauschen oder Federwiege als kurze Einschlafhilfe, warnt aber vor stundenlanger Dauernutzung."
     }
    ],
    "quellen": [
@@ -16347,6 +18464,30 @@ window.WISSEN = {
      "datum": "2026-10-06",
      "minute": "14:52",
      "thema": "Schnuller als Hilfsmittel, Nuckeln an der Brust"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 47,
+     "titel": "#46 Wie der Schnuller gehen kann – und was für die kindliche Selbstregulation wichtig ist",
+     "datum": "2025-11-01",
+     "minute": "01:19",
+     "thema": "Einstieg Schnuller- und Daumenentwöhnung, Entspannung vorab"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 47,
+     "titel": "#46 Wie der Schnuller gehen kann – und was für die kindliche Selbstregulation wichtig ist",
+     "datum": "2025-11-01",
+     "minute": "27:39",
+     "thema": "Methoden: Schnullerfee, Schnullerbaum, Körbchen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 67,
+     "titel": "#63 Schnuller, White Noise & die Angst vorm zweiten Kind",
+     "datum": "2026-07-11",
+     "minute": "01:28",
+     "thema": "Haltung zu Schnuller, weißem Rauschen und Federwiege"
     }
    ],
    "verwandt": [
@@ -16371,13 +18512,18 @@ window.WISSEN = {
     "Schreiambulanz",
     "Schütteltrauma",
     "Regulationsstörung",
-    "Osteopathie Baby"
+    "Osteopathie Baby",
+    "High-Need-Baby",
+    "Dreimonatskoliken",
+    "Erinnerungsweinen",
+    "Baby weint stundenlang"
    ],
    "fragen": [
     "Mein Baby schreit stundenlang, was kann ich tun?",
     "Wo bekomme ich Hilfe bei einem Schreibaby?",
     "Was tun, wenn ich vor Verzweiflung das Baby schütteln könnte?",
-    "Hilft Osteopathie bei Schreibabys?"
+    "Hilft Osteopathie bei Schreibabys?",
+    "Mein Baby weint stundenlang, was kann ich tun?"
    ],
    "alter": [
     "0-1"
@@ -16393,12 +18539,19 @@ window.WISSEN = {
     "Wenn ihr merkt, dass ihr dem Baby etwas antun könntet: Legt es sicher ins Bettchen oder auf den Boden, geht sofort aus dem Raum und baut die Anspannung draußen ab. Schütteln kann laut den Hosts zu schweren Verletzungen oder zum Tod führen.",
     "Sagt Partner, Partnerin oder Nachbarin Bescheid, damit jemand nach dem Baby schaut und euch ablöst.",
     "Holt euch früh Hilfe: erste Ansprechperson ist die Kinderärztin oder der Kinderarzt; hilfreich können auch Schreiambulanzen, Frühe Hilfen, Emotionelle Erste Hilfe oder ähnliche Angebote sein.",
-    "Seid vorsichtig mit teuren Wundermitteln: Laut einem Gast gibt es für Osteopathie bei Schreibabys keine überzeugenden Belege, geprüfte Hilfe sei besser."
+    "Seid vorsichtig mit teuren Wundermitteln: Laut einem Gast gibt es für Osteopathie bei Schreibabys keine überzeugenden Belege, geprüfte Hilfe sei besser.",
+    "Steigt aus dem Dauer-Mehr-Machen aus: Tragen, Fahren oder Hüpfen nehmen laut einem Gast nur die Spitzen raus; Claudia Schwarzlmüller empfiehlt stattdessen, in ruhigen Phasen langsam und leise mit dem Baby in Kontakt zu gehen und lange auf seine Antwort zu warten.",
+    "Wenn ihr die liebevollen Gefühle zum Kind verliert, euch abgestoßen fühlt oder der Stress nicht endet, holt euch Unterstützung, zum Beispiel eine niedrigschwellige Erziehungsberatung, laut einem Gast müsst ihr das nicht aushalten.",
+    "Lasst körperliche Ursachen ärztlich abklären; bei Unsicherheit gilt immer: Kinderärztin oder Kinderarzt fragen."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen offen über Überforderung und extreme Gefühle. Eine Host erzählt, dass das Schreien ihres Kindes Hilflosigkeit, Versagensgefühle und Perfektionismus verstärkte und sie zeitweise Verständnis für Eltern entwickelte, die in Verzweiflung ein Baby schütteln. Der wichtigste Schritt sei, das Baby sicher abzulegen und wegzugehen. In einer späteren Folge zur Kinderosteopathie ordnet ein Gast die Studien ein: Die oft genannten großen Erfolge stammten aus Untersuchungen ohne Kontrollgruppe, und eine neuere Studie fand zwischen Osteopathie und leichter Berührung keinen Unterschied. Er zeigt Verständnis für Eltern, die jeden Strohhalm nutzen wollen, empfiehlt aber geprüfte Anlaufstellen. Alles hier ist Erfahrung und Einschätzung der Hosts und des Gasts; bei starkem oder plötzlich verändertem Schreien klärt eine Ärztin oder ein Arzt ab."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller empfiehlt bei einem Baby, das viel und untröstlich schreit, zuerst die ärztliche Abklärung körperlicher Ursachen, hält aber eine „Diagnose“ wie High-Need-Baby für emotional entlastend, ohne dass sie das Schreien ändert. Sie warnt vor dem Sog, immer mehr zu tun (stundenlang laufen, hüpfen, fahren), und rät, stattdessen in das Tempo des Babys einzusteigen, ruhig und langsam mit ihm in Kontakt zu treten. Sie stellt den körperorientierten Ansatz von Thomas Harms vor, bei dem das Weinen begleitet statt weggemacht wird, und spricht von möglichem Erinnerungsweinen; sie räumt aber ein, dass der Mechanismus unklar ist und nichts bei allen Babys hilft. Ein Gast (Fachperson für Begleitung von Familien mit Schreibabys) beschreibt den Teufelskreis aus Dauer-Beruhigen, Erschöpfung und Selbstzweifeln und nennt als Alarmzeichen für Eltern schwindende liebevolle Gefühle und anhaltenden Stress. Anders als die Wunschkind-Hosts, die vor allem das Aushalten und Hilfe holen betonen, gehen die Kinderdolmetscher stärker auf die Deutung und Begleitung des Weinens ein; alle sind sich einig, dass Eltern früh Unterstützung suchen sollen. Medizinisches gilt hier nur als Einschätzung der Hosts und Gäste."
     }
    ],
    "quellen": [
@@ -16425,6 +18578,30 @@ window.WISSEN = {
      "datum": "2025-12-30",
      "minute": "36:22",
      "thema": "Welche Fachstellen sinnvoller sind: Kinderarzt, Frühe Hilfen, Schreiambulanz"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 21,
+     "titel": "#21 High Need Babys",
+     "datum": "2025-01-25",
+     "minute": "12:47",
+     "thema": "Ärztliche Abklärung, weniger Reize, Feinzeichen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 66,
+     "titel": "#62 High Need Babys & Trauma-Schreien: Was dein Baby dir mit seinem Weinen sagen will",
+     "datum": "2026-06-27",
+     "minute": "10:57",
+     "thema": "Das Immer-mehr-Machen und der Teufelskreis der Eltern"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 67,
+     "titel": "#63 Schnuller, White Noise & die Angst vorm zweiten Kind",
+     "datum": "2026-07-11",
+     "minute": "17:31",
+     "thema": "Alarmzeichen und wann Hilfe nötig ist"
     }
    ],
    "verwandt": [
@@ -16670,13 +18847,16 @@ window.WISSEN = {
     "früher einschulen",
     "Kann-Kind",
     "Schulfähigkeit",
-    "Schulbereitschaft"
+    "Schulbereitschaft",
+    "Einschulungsalter",
+    "Einschulung zurückstellen"
    ],
    "fragen": [
     "Woran merke ich, dass mein Kind schulreif ist?",
     "Soll ich mein Kind zurückstellen lassen?",
     "Wann ist eine frühere Einschulung sinnvoll?",
-    "Gibt es ein bestes Einschulungsalter?"
+    "Gibt es ein bestes Einschulungsalter?",
+    "Wer entscheidet über die Einschulung?"
    ],
    "alter": [
     "3-6"
@@ -16694,7 +18874,8 @@ window.WISSEN = {
     "Nutzt die Monate bis zur Einschulung, vermeintliche Schwächen zu stärken, etwa Selbstwert und Umgang mit Gefühlen.",
     "Tauscht euch mit den pädagogischen Fachkräften aus, wenn ihr eine ähnliche Sprache sprecht.",
     "Schaut auf das, was euer Kind schon gut kann, und auf Entwicklungsfelder, bei denen ihr es unterstützen könnt.",
-    "Vertraut eurem Bauchgefühl: Eltern spüren laut der Gästin meist schon, wohin es geht; zögert ihr, ist ein Jahr mehr Zeit in der Regel ratsamer, wenn ihr die Wahl habt."
+    "Vertraut eurem Bauchgefühl: Eltern spüren laut der Gästin meist schon, wohin es geht; zögert ihr, ist ein Jahr mehr Zeit in der Regel ratsamer, wenn ihr die Wahl habt.",
+    "Prüft bei einem komischen Gefühl, ob es vom Kind kommt oder davon, dass für euch die Kleinkindzeit endet."
    ],
    "sichtweisen": [
     {
@@ -16704,6 +18885,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts und eine Gästin (Lehrerin) liegen nah bei Kathy Weber (gfk), setzen aber andere Akzente. Katja Seide kritisiert, dass die Schuleingangsuntersuchung fast nur Fachliches prüft; sie schaut selbst auf Fragen wie: Kann mein Kind sagen, was es will, auf andere zugehen, mit Misserfolgen umgehen? Sie ließ ihr Kind trotz guter Lese- und Rechenfähigkeiten erst mit fast sieben einschulen und betont, dass das ihre persönliche Entscheidung war. Die Gästin sagt, wissenschaftlich lasse sich kein optimales Einschulungsalter bestimmen, und spricht lieber von Schulfähigkeit als von Schulreife. Aus ihrer Erfahrung tut Zeit den Kindern tendenziell gut, vor allem emotional und sozial; eine Pauschalregel sei das aber nicht, und auch früh eingeschulte Kinder schafften es gut. Weber ist bei der Rückstellung klarer entscheidungsorientiert, die Gästin legt mehr Gewicht darauf, was die Schule selbst leisten muss."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, dass die Einschulung in vielen Bundesländern nicht mehr den Eltern überlassen ist und Rückstellungen in den letzten Jahren schwerer durchzusetzen sind; Eltern sollten sich zu den Regeln im eigenen Bundesland erkundigen. Besteht eine Wahl, rät sie, nicht allein zu entscheiden, weil Eltern einen besonderen Blick und einen Schutzimpuls haben, und die Einschätzung der Erzieherinnen und Erzieher ernst zu nehmen. Damit liegt sie bei Kathy Weber und den Wunschkind-Hosts, die ebenfalls den Austausch mit Fachkräften betonen. Neu ist ihr Hinweis, bei einem komischen Gefühl zu prüfen, ob es am Kind liegt oder daran, dass für einen selbst die Kleinkindzeit endet. Sie nennt keine festen Reifekriterien, sondern setzt auf die Außensicht von Menschen, die das Kind kennen."
     }
    ],
    "quellen": [
@@ -16754,6 +18939,22 @@ window.WISSEN = {
      "datum": "2020-11-17",
      "minute": "1:03:41",
      "thema": "Emotionale und soziale Reife"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 68,
+     "titel": "#64 Einschulung – wie der Übergang zum Schulstart gelingt",
+     "datum": "2026-07-25",
+     "minute": "04:12",
+     "thema": "Kann-Kind: Wer entscheidet über die Einschulung?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 8,
+     "titel": "#8 Einschulung & Hobbies",
+     "datum": "2024-07-27",
+     "minute": "09:44",
+     "thema": "Nicht allein entscheiden, Kita fragen"
     }
    ],
    "verwandt": [
@@ -16784,7 +18985,9 @@ window.WISSEN = {
     "Schulhofreife",
     "Schulfähigkeit",
     "Schuleingangsuntersuchung",
-    "Schleife binden"
+    "Schleife binden",
+    "Ernst des Lebens",
+    "Eltern als Lehrer"
    ],
    "fragen": [
     "Wie bereite ich mein Kind auf die Schule vor?",
@@ -16793,7 +18996,8 @@ window.WISSEN = {
     "Wie bleibe ich bei Hausaufgaben geduldig?",
     "Wann ist der richtige Zeitpunkt für die Einschulung?",
     "Mein Kind hat keine Lust auf Hausaufgaben, was tun?",
-    "Mein Vorschulkind rastet ständig aus, ist das normal?"
+    "Mein Vorschulkind rastet ständig aus, ist das normal?",
+    "Muss ich mein Kind vor der Einschulung Rechnen und Schreiben üben lassen?"
    ],
    "alter": [
     "3-6",
@@ -16833,6 +19037,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts und ihre Gäste halten Vorbereitung für mehr als Wissen und sehen Schulfähigkeit in emotionalen, motorischen, sozialen und kognitiven Bereichen; Katja Seide nennt die „Schulhofreife“ fast wichtiger als die Schulreife. Die Ausbrüche vor der Einschulung („Vorschulpubertät“) erklären sie nicht mit Hormonen, das nennen sie eine Urban Legend, sondern mit der Hilflosigkeit und Angst vor dem Unbekannten, die Kinder nicht in Worte fassen können. Damit stehen sie nah bei Kathy Weber (gfk) und den Mutti-Hosts: Eltern sollen eigene Sorgen sortieren, nicht mit Druck-Sätzen arbeiten und in den ersten Wochen mehr Nähe erlauben. Anders als bei Weber gibt es hier viel Alltagsübung, etwa Bestellen beim Bäcker, Aufträge im Supermarkt oder Navigationsspiele, und die Gäste raten zu Klettschuhen statt zu Schleifenbinden. Eine Pädagogin stellt Beziehungsstärke und Bewältigungskraft über Abhaklisten und warnt davor, dem Kind alle Stolpersteine aus dem Weg zu räumen. Bei Hausaufgaben sind sie kritischer als die anderen Podcasts: Sie halten sie für wenig sinnvoll, empfehlen aber pragmatisch ein Zeitlimit, Verständnis zeigen und mit der Lehrkraft über weniger Umfang sprechen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller rät, den Schulstart nicht als Ernst des Lebens zu verkaufen, sondern als Beginn von etwas Neuem, bei dem das Kind lesen und schreiben lernen darf, ohne es zu sehr zu hypen. Mit mutti ist sie sich einig, dass Alltag und Soft Skills (Teamfähigkeit, Empathie, Konzentration, Regeln einhalten, Selbstständigkeit bei An- und Ausziehen und Toilette) wichtiger sind als Zahlen und Buchstaben. Sie nennt Studien, nach denen Eltern, die Schulfähigkeiten vorab üben, in eine Schulhaltung geraten und Kinder dadurch eher Angst vor der Schule bekommen. Ihre Sorge um Tränen beim Abschied hält sie meist für unbegründet, weil der Gruppendruck gut wirke; das ist ruhiger als der Blick von gfk und wunschkind auf die emotionale Brücke. Bei Hausaufgaben sagt sie klar, Eltern sollten Eltern bleiben und keine Lehrer werden. Landet man beim hundertsten Erklären, passe der Ansatz nicht, und man solle früh einen anderen Zugang, die Lehrkraft oder Hausaufgabenbetreuung suchen."
     }
    ],
    "quellen": [
@@ -16851,14 +19059,6 @@ window.WISSEN = {
      "datum": "2026-07-07",
      "minute": "11:27",
      "thema": "Eltern müssen sich selbst vorbereiten"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 54,
-     "titel": "So bereiten wir unser Kind auf die Schule vor",
-     "datum": "2026-07-07",
-     "minute": "20:29",
-     "thema": "Schule ernst, aber nicht zu ernst nehmen"
     },
     {
      "podcast": "artgerecht",
@@ -16893,12 +19093,20 @@ window.WISSEN = {
      "thema": "Der harte Übergang von der Kita in die Schule und emotionale Brücken"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 8,
-     "titel": "Die Vorschulpupertät",
-     "datum": "2019-03-12",
-     "minute": "02:31",
-     "thema": "Hormonmythos und die Erklärung Hilflosigkeit"
+     "podcast": "kinderdolmetscher",
+     "nr": 68,
+     "titel": "#64 Einschulung – wie der Übergang zum Schulstart gelingt",
+     "datum": "2026-07-25",
+     "minute": "09:20",
+     "thema": "Vorläuferfähigkeiten und Alltagslernen statt Schulhaltung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 68,
+     "titel": "#64 Einschulung – wie der Übergang zum Schulstart gelingt",
+     "datum": "2026-07-25",
+     "minute": "17:45",
+     "thema": "Eltern als Lehrer, Ungeduld bei Hausaufgaben"
     }
    ],
    "verwandt": [
@@ -16927,7 +19135,10 @@ window.WISSEN = {
     "Angst in der Schwangerschaft",
     "Ratschläge Schwangerschaft",
     "nicht gern schwanger",
-    "Sex in der Schwangerschaft"
+    "Sex in der Schwangerschaft",
+    "zweite Schwangerschaft",
+    "Schwangerschaft mit Kleinkind",
+    "Fehlgeburt Erholung"
    ],
    "fragen": [
     "Ich bin in der Schwangerschaft ständig müde, was tun?",
@@ -16935,7 +19146,8 @@ window.WISSEN = {
     "Wie starte ich mit Reserven in die Babyzeit?",
     "Wie baue ich Kontakt zum Baby im Bauch auf?",
     "Alle geben mir ungefragt Ratschläge zur Schwangerschaft, was tun?",
-    "Ich bin nicht gern schwanger, bin ich eine schlechte Mutter?"
+    "Ich bin nicht gern schwanger, bin ich eine schlechte Mutter?",
+    "Wie schaffe ich die zweite Schwangerschaft mit einem Kleinkind?"
    ],
    "alter": [
     "0-1"
@@ -16968,6 +19180,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen mit Gästinnen vor allem über das Gefühlsleben in der Schwangerschaft. Eine Gästin sagt, Schwangere hätten ein Recht, auch unglücklich zu sein, das mache sie nicht zur schlechteren Mutter; gegen Ängste gebe es kein Patentrezept, ihr helfe Reden und Aufschreiben. Zu ungefragten Ratschlägen heißt es: freundlich bedanken, die Sorge dahinter sehen und trotzdem selbst entscheiden; Bauchtatschen sei übergriffig. Partner sollten laut der Gästin Solidarität und Wertschätzung zeigen, damit die Gleichberechtigung nicht verrutscht. Eine andere Gästin stellt eine psychologische Begleitung vor der Geburt vor und räumt selbst ein, dass es dazu bisher vor allem Beobachtungsstudien gibt; die Hosts fragen nach Belegen. Mit den mutti-Hosts und gfk teilt der Podcast, dass Schwangerschaft auch emotional begleitet werden soll. Anders ist, dass hier Ängste und Außendruck im Mittelpunkt stehen und weniger Erholung oder Kontakt zum Baby."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Bei den Kinderdolmetschern geht es um Selbstfürsorge statt Leistungsdruck: Eine Expertin (Rolle laut Folge: Fachfrau für die mentale Gesundheit von Müttern) sagt, schon in der Schwangerschaft stünden viele Kurse, Umzüge und To-do-Listen im Vordergrund, und rät, sich zu fragen, was einem vorher guttat, und sich „Ich muss nicht“ zu erlauben. Das deckt sich mit der Erholungs-Linie der mutti-Hosts. Eine Hebamme beschreibt als größten Unterschied bei der zweiten Schwangerschaft, dass es keine Pause gibt, weil das ältere Kind versorgt werden muss; sie empfiehlt, dem engsten Kreis früh Bescheid zu sagen und Hilfe anzunehmen, und hält das Tragen des Kleinkinds ohne Besonderheiten für normal. Sie gibt außerdem an, dass eine Fehlgeburt ähnlich wie ein Wochenbett Schutz und Regeneration braucht. Das sind Einschätzungen der Gäste, kein ärztlicher Rat; bei Beschwerden oder Unsicherheit sollten Hebamme oder Ärztin gefragt werden."
     }
    ],
    "quellen": [
@@ -16996,14 +19212,6 @@ window.WISSEN = {
      "thema": "GfK schon in der Schwangerschaft"
     },
     {
-     "podcast": "gfk",
-     "nr": 4,
-     "titel": "003: P- wie Praxis: ab wann und wie kann ich die GfK mit meinem Baby praktizieren.",
-     "datum": "2019-03-03",
-     "minute": "07:02",
-     "thema": "Die vier Schritte mit dem Baby im Bauch üben"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 78,
      "titel": "WOW MOM - Schwangerschaft mit Lisa Harmann",
@@ -17026,6 +19234,22 @@ window.WISSEN = {
      "datum": "2025-12-09",
      "minute": "04:04",
      "thema": "Warum Ängste in der Schwangerschaft im Fokus stehen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 73,
+     "titel": "#67 Das zweite Baby – was diesmal alles anders ist mit Hebamme Sissi Rasche",
+     "datum": "2026-09-19",
+     "minute": "04:13",
+     "thema": "Zweite Schwangerschaft: Müdigkeit, Hilfe annehmen, Kleinkind tragen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 44,
+     "titel": "#43 Stilldemenz & After-Baby-BRAIN – was im Kopf von Müttern wirklich passiert",
+     "datum": "2025-09-20",
+     "minute": "07:41",
+     "thema": "Leistungsdruck in der Schwangerschaft und Selbstfürsorge"
     }
    ],
    "verwandt": [
@@ -17163,7 +19387,11 @@ window.WISSEN = {
     "Schüchternheit Temperament",
     "Angst vor Menschenmengen",
     "soziale Ängste",
-    "Überbehütung"
+    "Überbehütung",
+    "Kind sitzt am Rand",
+    "traut sich nicht mitzumachen",
+    "introvertiert",
+    "spielt am liebsten allein"
    ],
    "fragen": [
     "Wie stärke ich ein schüchternes Kind?",
@@ -17171,7 +19399,9 @@ window.WISSEN = {
     "Mein Kind sagt Nein zum Kindergeburtstag, was tun?",
     "Die Eingewöhnung in der Kita dauert ewig, ist das normal?",
     "Mein Kind hat Angst vor vielen Menschen, was tun?",
-    "Wann sollte ich mit einem schüchternen Kind zum Psychologen?"
+    "Wann sollte ich mit einem schüchternen Kind zum Psychologen?",
+    "Mein Kind steht im Kurs nur am Rand, was tun?",
+    "Mein Kind spielt am liebsten allein, ist das schlimm?"
    ],
    "alter": [
     "1-3",
@@ -17191,7 +19421,9 @@ window.WISSEN = {
     "Bereitet vor, was das Kind in einer unbekannten Situation tun kann, etwa wo es im Notfall nach der Mama fragt, und übt zwei einfache Fragen zum Merken.",
     "Sucht einen Bereich, in dem euer Kind Leidenschaft und gute Erlebnisse hat, zum Beispiel ein Hobby in kleiner Gruppe; das stärkt laut der Gästin sein Selbstvertrauen.",
     "Vermeidet nicht dauerhaft Situationen, die dem Kind Angst machen, sondern setzt es immer wieder behutsam hinein und traut ihm etwas zu.",
-    "Sprecht nicht vor dem Kind über seine Schüchternheit und sagt, dass sein Verhalten euch anstrengt, nicht dass das Kind anstrengend ist. Holt euch bei extremen Hemmungen, Verstummen oder Tics Rat bei Fachleuten."
+    "Sprecht nicht vor dem Kind über seine Schüchternheit und sagt, dass sein Verhalten euch anstrengt, nicht dass das Kind anstrengend ist. Holt euch bei extremen Hemmungen, Verstummen oder Tics Rat bei Fachleuten.",
+    "Lasst euer Kind in neuen Situationen erst zuschauen und beschreibt ruhig, was es sieht, zum Beispiel „Da klettert ein Kind hoch“, statt es zum Mitmachen zu schieben.",
+    "Zeigt als Vorbild, wie ihr auf Besuch und Freunde zugeht; ein Kind, das gern allein spielt und zufrieden wirkt, braucht laut Claudia Schwarzlmüller keinen Eingriff."
    ],
    "sichtweisen": [
     {
@@ -17201,6 +19433,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In „Das gewünschteste Wunschkind“ spricht die Gästin Inke Hummel über Schüchternheit als Temperamentsmerkmal, das weder gut noch schlecht sei: Der Furchtmechanismus springe schneller an, neue und reizreiche Situationen verunsicherten stärker. Wie Kathy Weber lehnt sie Druck und Zwang ab; mit guter Beziehung, Zeit und kleinen Schubsern komme man meist aus. Sie differenziert aber stärker zwischen Selbstbewusstsein (sich kennen und für sich sorgen) und Selbstvertrauen und rät, dem Kind in einem Bereich, den es möchte, ein bisschen mehr zuzutrauen, als das Eltern-Herz gut findet. Sie warnt außerdem vor Überbehütung und davor, Situationen aus Fürsorge dauerhaft zu vermeiden; ein Kind solle immer wieder, nicht täglich, behutsam hineinkommen. Professionelle Hilfe hält sie bei extremen Hemmungen, Tics, Verstummen in bestimmten Situationen oder anhaltender Stagnation für sinnvoll, meist sei es aber nicht nötig. Die Hosts stimmen weitgehend zu."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann raten bei schüchternen Kindern zu Geduld statt Druck: Wer ein Kind schiebt oder stark animiert, erreicht meist mehr Rückzug, auch wenn manche einen kleinen Schubs brauchen. Zuschauen sei eine aktive Tätigkeit, mit der das Kind die Lage einordnet; Eltern können mitschauen und ruhig beschreiben, was dort passiert. Ein Vierjähriger, der gern allein spielt und zufrieden ist, braucht laut Claudia keinen Eingriff, und manche Kinder sind introvertierter. Das deckt sich mit Kathy Weber (gfk) und wunschkind in der Ablehnung von Zwang, ist aber stärker auf alltägliche Situationen wie Kurse und Verabredungen bezogen und weniger auf Selbstwert und Hilfe bei extremen Hemmungen. Sie betont das Vorbild der Eltern und mahnt Eltern, zu prüfen, ob der Wunsch nach vielen Freunden der eigene ist."
     }
    ],
    "quellen": [
@@ -17259,6 +19495,14 @@ window.WISSEN = {
      "datum": "2021-06-01",
      "minute": "25:52",
      "thema": "Wann psychologische Hilfe sinnvoll ist"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 38,
+     "titel": "#37 Wie Kinder Freundschaften schließen",
+     "datum": "2025-07-12",
+     "minute": "17:28",
+     "thema": "Schüchternes Kind unterstützen"
     }
    ],
    "verwandt": [
@@ -17267,7 +19511,7 @@ window.WISSEN = {
     "selbststaendigkeit",
     "fremdeln",
     "angst-kind",
-    "freundschaften"
+    "anderssein-kommentare"
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind versteckt sich hinter deinem Bein, wenn jemand Hallo sagt, und beim Geburtstag steht es lieber am Rand. Du möchtest helfen und fragst dich, ob du es anschieben solltest. Hier geht es darum, wie du dein Kind in seinem Tempo stärken kannst."
@@ -17295,7 +19539,10 @@ window.WISSEN = {
     "Lasst Kinder Kinder sein",
     "Zutrauen",
     "Mitarbeit im Haushalt",
-    "Kinder mithelfen lassen"
+    "Kinder mithelfen lassen",
+    "Alleine machen",
+    "Kind will alles selbst machen",
+    "Service herunterfahren"
    ],
    "fragen": [
     "Wie fördere ich Selbstständigkeit bei meinem Kind?",
@@ -17307,7 +19554,8 @@ window.WISSEN = {
     "Wie viel kann ich meinem Kind zutrauen?",
     "Mein Kind macht morgens nichts selbst, was tun?",
     "Nimmt Verantwortung dem Kind die Kindheit?",
-    "Was ist der Unterschied zu Parentifizierung?"
+    "Was ist der Unterschied zu Parentifizierung?",
+    "Mein Kind will sich nicht selbst anziehen, was tun?"
    ],
    "alter": [
     "1-3",
@@ -17347,6 +19595,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In „Das gewünschteste Wunschkind“ tauchen zwei Linien auf. Zum einen fordern Gast und Hosts, Kindern echte Aufgaben im Haushalt zu geben und dabei zu bleiben, auch wenn das Kind zunächst nicht will; in den zwei Jahren vor der Schule solle die Haltung zu „Du bist jetzt größer“ kippen, und Konflikte darum lehre das Aushandeln. Eltern, die sofort springen, nähmen dem Kind laut den Hosts die Chance auf Impulskontrolle, und sie sagen, Eltern trauten Kindern oft zu wenig zu. Das liegt nah bei mutti. Zum anderen sagt ein Gast, viele alte Glaubenssätze („nicht verwöhnen“, früh allein schlafen) drehten sich um ein überholtes Selbstständigkeitsverständnis; Nähe- oder Liebesentzug führe nicht zu Selbstständigkeit. Er stellt Verbundenheit in den Mittelpunkt, Eltern sollten beim Regulieren helfen, damit das Kind seine Kräfte entwickelt. Das ähnelt Kathy Webers Blick auf das Bedürfnis. Eine Gästin erinnert außerdem daran, dass Selbstständigkeit viele Hirnleistungen voraussetzt und Eltern Druck von außen nicht ungefiltert weitergeben sollten. Die Gästin Inke Hummel sagt zudem, das richtige Maß beim Loslassen, etwa auf dem Schulweg, lasse sich nur ausprobieren; wer Kinder in Watte packe, erfahre nicht, ob es schon klappen würde."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Selbstständigkeit als Haltung der Eltern: Die Familie ist von Anfang an ein Team, in dem jeder macht, was er schon kann, und Eltern sind keine Dienstleister ihres Kindes. Sie setzt wie mutti auf Zutrauen und darauf, Frust und längere Zeiten auszuhalten, und sagt wie die mutti-Hosts, dass Eltern Kindern hierzulande oft zu wenig zutrauen. Besonders ausführlich geht sie darauf ein, woran ein Kind genau scheitert (etwa Kraft oder ein Teilschritt bei der Socke), und rät, dieses Stück gezielt zu üben und dem Kind den letzten Schritt selbst machen zu lassen. Sie unterscheidet Autonomie von Selbstständigkeit: Kleinkinder brauchen laut ihr viel praktisches Selbermachen, aber weniger freie Entscheidungen, als oft angenommen wird, und sie kritisiert den Trend, Kinder alles entscheiden zu lassen. Ähnlich wie Kathy Weber nennt sie Rückschritte normal, die Entwicklung verlaufe in Wellen und man könne jederzeit anfangen. Bei größeren Kindern empfiehlt sie, ganze Zuständigkeitsbereiche samt Planung zu übergeben. Eltern sollen sich vom Dienstleister zum Coach wandeln, und an manchen Tagen darf man trotzdem pragmatisch einfach helfen."
     }
    ],
    "quellen": [
@@ -17391,14 +19643,6 @@ window.WISSEN = {
      "thema": "Überholtes Verständnis von Selbstständigkeit, Verbundenheit statt Selbstständigkeit"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 147,
-     "titel": "Beziehungsorientiert durch die Grundschulzeit",
-     "datum": "2024-09-03",
-     "minute": "20:05",
-     "thema": "Das richtige Mittelmaß bei Verantwortung"
-    },
-    {
      "podcast": "mutti",
      "nr": 13,
      "titel": "Warum Kinder Verantwortung brauchen",
@@ -17407,12 +19651,20 @@ window.WISSEN = {
      "thema": "Bergführer-Metapher"
     },
     {
-     "podcast": "mutti",
-     "nr": 13,
-     "titel": "Warum Kinder Verantwortung brauchen",
-     "datum": "2025-03-12",
-     "minute": "44:21",
-     "thema": "Parentifizierung und altersgerechte Verantwortung"
+     "podcast": "kinderdolmetscher",
+     "nr": 42,
+     "titel": "#41 Alleine machen! Wie Kinder Selbstständigkeit lernen",
+     "datum": "2025-08-23",
+     "minute": "06:07",
+     "thema": "Haltung: Wir sind ein Team, kein Dienstleister"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 6,
+     "titel": "#6 Von Zähneputz-Drama bis Alleine-Mach-Erfolge",
+     "datum": "2024-06-29",
+     "minute": "05:19",
+     "thema": "Erste Dinge, die ein Kind alleine machen kann; Service herunterfahren"
     }
    ],
    "verwandt": [
@@ -17442,7 +19694,9 @@ window.WISSEN = {
     "Selbstliebe",
     "Selbstwirksamkeit",
     "Selbstbild",
-    "Selbstsicherheit"
+    "Selbstsicherheit",
+    "Selbstüberschätzung",
+    "Noten Selbstzweifel"
    ],
    "fragen": [
     "Mein Kind sagt „Ich bin dumm“, was tun?",
@@ -17450,7 +19704,8 @@ window.WISSEN = {
     "Wie stärke ich das Selbstwertgefühl meines Kindes?",
     "Mein Kind findet sich hässlich",
     "Wie stärke ich meinen eigenen Selbstwert als Elternteil?",
-    "Mein Kind sagt, es sei schlecht in Mathe, was tun?"
+    "Mein Kind sagt, es sei schlecht in Mathe, was tun?",
+    "Mein Dreijähriger sagt, er kann alles, was tue ich?"
    ],
    "alter": [
     "1-3",
@@ -17466,13 +19721,13 @@ window.WISSEN = {
    "tipps": [
     "Übersetzt „Ich kann das nicht“ mit Empathie („Du würdest das gern können und weißt nicht, wie?“) und fragt: Was würde dir helfen?",
     "Widerlegt negative Sätze nicht und verurteilt sie nicht; nehmt sie mit Gefühl und Bedürfnis auf („Wärst du gern schlauer?“, „Bist du traurig oder sauer?“).",
-    "Ergänzt einen stärkenden Satz in Ich-Form ohne „nicht“, etwa „Ich probiere, es zu schaffen“, und sprecht ihn gemeinsam oder stellvertretend für das Kind.",
-    "Feiert Gelungenes gemeinsam („Du hast es allein geschafft“) und wiederholt das Feiern später am Tag. Unterstützt Autonomie mit „Ich bin da, damit du es allein schaffst“.",
-    "Lebt Fehlerkultur vor: Erzählt, was euch misslungen ist und was ihr anders machen wollt.",
+    "Ergänzt einen stärkenden Satz in Ich-Form ohne „nicht“, etwa „Ich probiere, es zu schaffen“, und sprecht ihn gemeinsam oder stellvertretend für das Kind. Solche Sätze bringen laut Claudia Schwarzlmüller aber wenig, wenn sie nicht zu den täglichen Erfahrungen des Kindes passen.",
+    "Feiert Gelungenes gemeinsam („Du hast es allein geschafft“) und wiederholt das Feiern später am Tag. Unterstützt Autonomie mit „Ich bin da, damit du es allein schaffst“, und fragt bei Erfolgen, was das Kind diesmal anders gemacht hat, statt nur „Du bist super“ zu sagen.",
+    "Lebt Fehlerkultur vor: Erzählt, was euch misslungen ist und was ihr anders machen wollt. Eine Note oder ein Fehler ist nur eine Momentaufnahme, schafft zu Hause ein Gegengewicht, indem ihr Stärken wertschätzt, die nichts mit Noten zu tun haben.",
     "Schaut auf euren eigenen Selbstwert: Erkennt eure Glaubenssätze, fühlt bei Triggern dem Gefühl nach, sagt bewusst Nein, um Ja zu euch zu sagen.",
-    "Trennt Moment und Kind: Eine schlechte Arbeit oder ein Fehler ist noch keine Identität. Fragt bei Erfolgen, was das Kind diesmal anders gemacht hat, statt nur zu sagen: Du bist super.",
     "Traut dem Kind altersgemäße Hürden zu und helft nur so weit wie nötig, denn Selbstwirksamkeit entsteht laut einem Autor nur durch eigene Erfahrung.",
-    "Fragt euch, was ihr dem Kind zurückspiegelt, auch mit Mimik und Erwartungen, und besprecht Verhalten statt das Kind als Person zu bewerten; Liebe sollte nicht an Leistung hängen."
+    "Fragt euch, was ihr dem Kind zurückspiegelt, auch mit Mimik und Erwartungen, und besprecht Verhalten statt das Kind als Person zu bewerten; Liebe sollte nicht an Leistung hängen.",
+    "Lasst Selbstüberschätzung bei Drei- bis Vierjährigen stehen und greift nur bei Gefahr ein; ab etwa vier Jahren könnt ihr ehrliches, neutrales Feedback geben. Denkt bei Alltagsproblemen auch mal laut nach, damit das Kind die Schritte miterlebt."
    ],
    "sichtweisen": [
     {
@@ -17482,6 +19737,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts Danielle Graf und Katja Seide teilen mit gfk die Grundlage: Selbstwert wächst auf Bindung und Autonomie (laut Stefanie Stahl zwei der psychischen Grundbedürfnisse), und Eltern sind Vorbild und Spiegel. Die Gäste setzen mehr bei Erfahrung und Zutrauen an. Eine Coachin erklärt, ein negatives Selbstbild entstehe aus wiederholten Erfahrungen, die ein Kind deutet, und eine Erfahrung sei noch keine Identität; dabei lesen Kinder auch Mimik und unausgesprochene Erwartungen der Eltern. Ein Autor betont, Selbstwirksamkeit entstehe nur durch eigene Erfahrung und nicht durch den Satz, dass das Kind es schon schaffe; Eltern sollen nur so weit helfen wie nötig. Anders als Kathy Weber, die negative Sätze nicht widerlegt, empfiehlt die Coachin, nach Ausnahmen im Erleben des Kindes zu fragen, und hält manche Selbsteinschätzungen für realistisch, andere für einengend. Bei ADHS rät eine Gästin, zuerst die schwierige Lage des Kindes anzuerkennen, statt nur zu sagen, es schaffe das. Die Gäste sprechen aus Coaching und Erfahrung und nennen kaum Studien."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Selbstwert lasse sich nicht mit einem Zehn-Punkte-Plan herstellen, und Eltern sollen sich nicht zu viel Verantwortung aufladen. Das Kind sammelt den ganzen Tag Beweise, ob ein Satz stimmt; gute Sätze und Mantren schaden nicht, bringen aber wenig ohne passende Erfahrungen. Sagt ein Kind „Ich bin dumm“, ist das laut ihr oft eine Fehlinterpretation, weil Kinder bis etwa fünf, sechs Jahre Zufall und äußere Gründe noch nicht verstehen; sie rät zu neugierigem Nachfragen, wo Kathy Weber die Aussage als Wunsch übersetzt und die Coachin bei wunschkind nach Ausnahmen fragt. Drei- bis Vierjährige überschätzen sich großartig, was zur magischen Phase gehört und nicht widerlegt werden muss; später darf ehrliches Feedback dazukommen. In der Schule, wo das Kind zum ersten Mal bewertet wird, hält sie ein Gegengewicht zu Hause für wichtig, weil eine Note nur eine Momentaufnahme ist."
     }
    ],
    "quellen": [
@@ -17503,27 +19762,11 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 52,
-     "titel": "69 S- wie Selbstwert stärken Teil 2- wie du dein Kind stärken kannst",
-     "datum": "2021-11-21",
-     "minute": "08:02",
-     "thema": "Konkrete Rituale: wertschätzendes Sprechen, Dankbarkeitsrunde"
-    },
-    {
-     "podcast": "gfk",
      "nr": 103,
      "titel": "Ich kann das nicht - So kannst du mit Glaubenssätzen den Selbstwert deines Kindes stärken.",
      "datum": "2024-03-25",
      "minute": "11:56",
      "thema": "„Ich bin hässlich“: Rückfragen und Spiegelübung"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 156,
-     "titel": "Starkes Selbst bei Kindern: Wie du das Selbstbewusstsein, Selbstwertgefühl und Selbstvertrauen deines Kindes stärkst",
-     "datum": "2025-04-07",
-     "minute": "06:18",
-     "thema": "Fürsorge, Führung, Liebe, Achtung in dieser Reihenfolge"
     },
     {
      "podcast": "gfk",
@@ -17548,6 +19791,22 @@ window.WISSEN = {
      "datum": "2026-09-22",
      "minute": "05:29",
      "thema": "Selbstbewusstsein, Selbstwertgefühl, Selbstwirksamkeit"
+    },
+    {
+     "nr": 20,
+     "titel": "#20 Selbstwert und Selbstbewusstsein deines Kindes",
+     "datum": "2025-01-11",
+     "minute": "23:41",
+     "thema": "Mein Kind sagt, es ist dumm",
+     "podcast": "kinderdolmetscher"
+    },
+    {
+     "nr": 55,
+     "titel": "#54 Warum Kinder sich vergleichen – und was hinter Wettbewerben steckt",
+     "datum": "2026-03-07",
+     "minute": "19:10",
+     "thema": "Selbstbewusstsein nicht abtrainieren, Selbstüberschätzung",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -17578,14 +19837,22 @@ window.WISSEN = {
     "Toleranzfenster",
     "Stresstoleranzfenster",
     "Selbstmitgefühl",
-    "Übererregung"
+    "Übererregung",
+    "Dankbarkeit",
+    "Singen",
+    "Co-Regulation",
+    "Stimmung überträgt sich",
+    "ruhig bleiben"
    ],
    "fragen": [
     "Wie beruhige ich mich, wenn mein Kind schreit?",
     "Warum werde ich so hektisch, wenn mein Kind weint?",
     "Wie atme ich richtig bei Stress?",
     "Wie grenze ich mich ab, wenn mir alles zu viel wird?",
-    "Warum schalte ich bei Stress ab, statt laut zu werden?"
+    "Warum schalte ich bei Stress ab, statt laut zu werden?",
+    "Überträgt sich meine Anspannung auf mein Kind?",
+    "Darf ich vor meinem Kind traurig sein oder weinen?",
+    "Wie komme ich als Mama im Alltagsstress schnell runter?"
    ],
    "alter": [
     "0-1",
@@ -17599,12 +19866,12 @@ window.WISSEN = {
    "kurz": "Gestresste Eltern geraten laut Nicola Schmidt innerlich in einen Alarmmodus, werden fahrig oder erstarren. Sie bezeichnet den Atem als Fernbedienung des Stresssystems: kurz ein- und lang ausatmen verändere den inneren Zustand, und wenn ihr euch beruhigt, beruhige sich auch das Kind über kurz oder lang. Wenn Überforderung dauerhaft anhält, kann professionelle Hilfe sinnvoll sein.",
    "tipps": [
     "Atmet kurz ein und lange aus, etwa fünfmal hintereinander; das verändert nach Aussage der Host den inneren Zustand.",
-    "Merkt, wann ihr körperlich fahrig werdet, und haltet bewusst inne.",
+    "Sagt offen, wenn ihr einen schlechten Tag habt und kurz Ruhe braucht, und dass es nicht am Kind liegt; Weinen vor dem Kind ist laut den Hosts in Ordnung.",
     "Beruhigt zuerst euch selbst, denn laut der Host beruhigt sich das Kind über kurz oder lang, wenn ihr euch beruhigt.",
     "Entscheidet euch klar: jetzt ganz beim Kind sein oder bewusst kurz etwas erledigen und dann zurückkommen, statt halb bei beidem zu sein (Kathy Weber).",
     "Schaut mit Beobachtung, Gefühl, Bedürfnis und Bitte auf euch selbst (Selbstempathie), zum Beispiel mit einem Empathietagebuch, in dem ihr festhaltet, welche Gefühle heute da waren.",
     "Setzt Grenzen für euch statt gegen andere: Bittet Besuch, sich anzumelden, und stellt das Handy auf „Nicht stören“.",
-    "Plant kleine geschützte Momente ein und feiert sie bewusst, etwa Stille mit dem Kind bei einer gemeinsamen Tätigkeit.",
+    "Probiert Alltagshilfen aus: singt, auch schief, sucht Dinge, für die ihr dankbar seid, oder fragt euch im Chaos, was daran lustig wäre, wenn ihr nicht beteiligt wärt.",
     "Probiert bei akutem Stress aktive Strategien, falls Atmen allein nicht klappt: abklopfen, schütteln, auf den Boden stampfen, kaltes Wasser über die Hände oder rückwärts rechnen.",
     "Checkt mehrmals am Tag kurz ein, ob ihr noch ruhig, schon angespannt oder schon abgeschaltet seid, und deckt Grundbedürfnisse wie Trinken, Essen und Toilette ab, denn sie senken eure Stressschwelle."
    ],
@@ -17620,6 +19887,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen sich zum Thema viele Gäste, die sich in zwei Punkten einig sind: Unter Stress ist das Gehirn auf Kampf oder Flucht eingestellt, deshalb kommt zuerst die eigene Regulation und erst danach das Erklären oder die Strategie. Das deckt sich mit Nicola Schmidt, die im Podcast auch selbst vorkommt (Tiger-Check, langes Ausatmen, Summen), und mit Kathy Webers Blick auf Selbstempathie. Neu ist das Modell vom Toleranzfenster mit Über- und Untererregung, das Eltern sowohl Wüten als auch Abschalten erklärt. Eine Gästin differenziert, dass Atmen ohne Übung für viele im Akutfall nicht funktioniert, und rät zu aktiven Strategien wie Abklopfen oder Stampfen. Mehrere Gäste betonen außerdem, dass Regulation im ruhigen Alltag vorbereitet wird, über Grundbedürfnisse, Achtsamkeit und das Hinschauen auf eigene Prägungen, und dass das ein Prozess ohne Perfektion ist."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Im Podcast der Kinderpsychologin Claudia Schwarzlmüller und von Jana Altmann kommt Selbstregulation breiter und alltagsnäher vor als bei Nicola Schmidts Atemfokus. Sie nennen als Soforthilfen Dankbarkeit, Singen, Lachen, ein gespieltes Lächeln von etwa einer Minute, Bewegung und eine Siegerpose; Claudia ordnet starke Gegenreize wie kaltes Wasser eher für Extremsituationen ein. Wichtig ist ihnen, dass niemand pädagogisch perfekt sein muss und dass es kein Grund für Schuldgefühle ist, wenn es nicht klappt: Kinder müssten nicht immer ein entspanntes Umfeld haben. Sie raten auch, ehrlich über die eigene Stimmung zu sein, weil Kinder diese ohnehin spüren und eine Übereinstimmung von Wahrnehmung und Worten entlastet. In einer Folge beschreibt ein Gast, Körperkontakt beruhige ein Baby nur, wenn Eltern selbst im Körper ruhen; er nennt dafür das Bild der Ampel und des Leuchtturms und rät zu einem Gegenüber zum gemeinsamen Regulieren. Damit liegt er bei Schmidt und den Wunschkind-Gästen, die ebenfalls beim eigenen Körper ansetzen, und ergänzt, dass Selbstregulation auch Beziehungsarbeit ist. Alles ist Einschätzung der Hosts und Gäste und keine Therapie."
     }
    ],
    "quellen": [
@@ -17630,14 +19901,6 @@ window.WISSEN = {
      "datum": "2024-03-19",
      "minute": "05:07",
      "thema": "Atem als Fernbedienung des Stresssystems"
-    },
-    {
-     "podcast": "artgerecht",
-     "nr": 10,
-     "titel": "Wie kann ich sein?",
-     "datum": "2024-03-19",
-     "minute": "03:46",
-     "thema": "Freeze und die zweite Ebene: wie kann ich in mir sein"
     },
     {
      "podcast": "gfk",
@@ -17665,14 +19928,6 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 121,
-     "titel": "Kinder verstehen statt bestrafen - mit Julia Scharnowski",
-     "datum": "2023-09-05",
-     "minute": "04:24",
-     "thema": "Löschstrategien und präventiver Brandschutz durch Achtsamkeit"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 152,
      "titel": "Wie wir unsere eigene Prägung verarbeiten und Stress verringern können",
      "datum": "2024-10-08",
@@ -17686,6 +19941,22 @@ window.WISSEN = {
      "datum": "2026-05-05",
      "minute": "09:12",
      "thema": "Das Konzept des Toleranzfensters"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 13,
+     "titel": "#13 Alltags-Stress-Situationen mit Kind",
+     "datum": "2024-10-05",
+     "minute": "00:37",
+     "thema": "Warum Selbstfürsorge für Eltern wichtig ist"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 66,
+     "titel": "#62 High Need Babys & Trauma-Schreien: Was dein Baby dir mit seinem Weinen sagen will",
+     "datum": "2026-06-27",
+     "minute": "20:21",
+     "thema": "Körperkontakt wirkt nur, wenn Eltern im Körper ruhen"
     }
    ],
    "verwandt": [
@@ -17816,7 +20087,10 @@ window.WISSEN = {
     "Fake News",
     "Influencer",
     "Recht am eigenen Bild",
-    "Kindersicherung"
+    "Kindersicherung",
+    "Sharenting",
+    "Kinderfotos posten",
+    "Kinderfotos Instagram"
    ],
    "fragen": [
     "Ab wann darf mein Kind Instagram, TikTok oder WhatsApp nutzen?",
@@ -17824,9 +20098,14 @@ window.WISSEN = {
     "Soll ich Social Media verbieten oder begleiten?",
     "Darf ich das Handy meines Kindes kontrollieren?",
     "Wie schütze ich mein Kind vor Fremden und Fake News?",
-    "Mein Kind umgeht die Bildschirmzeit-Sperre, was tun?"
+    "Mein Kind umgeht die Bildschirmzeit-Sperre, was tun?",
+    "Darf ich Fotos von meinem Kind auf Instagram posten?",
+    "Soll ich Fotos von Kindergeburtstagen in der Gruppe teilen?"
    ],
    "alter": [
+    "0-1",
+    "1-3",
+    "3-6",
     "6-10"
    ],
    "bereiche": [
@@ -17843,12 +20122,17 @@ window.WISSEN = {
     "Gebt Kindern bei Messengern Grundregeln mit: keine persönlichen Daten teilen, keine Fremden-Chats, niemanden ohne Erlaubnis fotografieren, nichts Beleidigendes weiterleiten.",
     "Fördert kreative statt nur konsumierende Nutzung, etwa Pflanzen-Bestimmungs-Apps, Videoschnitt oder eigene Hörspiele. Bis zum Ende der Grundschule können Kindersuchmaschinen wie fragFINN und Jugendschutzprogramme helfen (Empfehlung der Gästinnen).",
     "Sprecht über Influencer, Challenges und Fake News: Warum will das Kind das Produkt, was ist an einer Challenge gefährlich, woran erkennt man Fakten? Lebt selbst einen bewussten Medienumgang und Qualitätsmedien vor.",
-    "Wenn ihr das Handy einsehen wollt: Sagt es offen an und vereinbart Termine, statt heimlich zu schauen. Fragt euch, ob eine Maßnahme euch beruhigt oder das Kind unter Dauerkontrolle setzt."
+    "Wenn ihr das Handy einsehen wollt: Sagt es offen an und vereinbart Termine, statt heimlich zu schauen. Fragt euch, ob eine Maßnahme euch beruhigt oder das Kind unter Dauerkontrolle setzt.",
+    "Überlegt, ob ihr Fotos eurer Kinder überhaupt posten wollt; eine Gästin rät, sie gar nicht erkennbar zu zeigen, und die Hosts fragen vor Kindergeburtstagen, ob Fotos in der Gruppe geteilt werden dürfen."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide nehmen die Ängste der Eltern ernst, kommen aber über mehrere Folgen zum Schluss, dass Online-Kontakte Kinder nicht automatisch zu Einzelgängern machen, und schildern eigene gelungene Online-Freundschaften. Die Gäste, darunter Medienexpertinnen und eine Lehrerin, raten durchgängig zu Begleitung und Gespräch statt Verbot, weil heimliche Nutzung dazu führt, dass sich Kinder bei Problemen aus Angst vor Ärger nicht melden. Zugleich sind sie skeptisch gegenüber Technik allein und gegenüber Plattformen: Eine Gästin sieht TikTok eher als Fluch denn als Segen und wünscht sich strengere gesetzliche Vorgaben, eine andere erklärt den Sog sozialer Medien mit häufiger Belohnung und fehlender Erwartbarkeit von Antworten. Beim Kontrollieren sind sich Lisa Hamann und Danielle Graf einig, dass heimliches Schauen tabu ist, außer bei Lebensgefahr. Konkrete App- und Dienstnamen sind Empfehlungen der Gästinnen, keine Bewertung der Hosts."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann behandeln einen anderen Blickwinkel als wunschkind: nicht die Nutzung durch das Kind, sondern was Eltern über ihre Kinder posten. Eine Gästin rät nach Beratung mit Fachleuten, Kinder gar nicht erkennbar zu zeigen. Laut den Hosts und der Gästin werden auch ganz normale, bekleidete Alltagsfotos missbraucht, ein privates Profil sei nicht sicher, und alte Bilder könnten später zu Mobbing führen. Jana Altmann nennt als Argument, dass man einem Fremden, der um ein Foto bittet, auch Nein sagen würde. Das sind Einschätzungen der Gästin und der Hosts, keine belegten Zahlen. Sie unterstützen den Verzicht, weil sie Kinderschutz höher gewichten, und raten, Rücksicht auf Familien zu nehmen, die keine Fotos in Gruppen wollen."
     }
    ],
    "quellen": [
@@ -17899,6 +20183,22 @@ window.WISSEN = {
      "datum": "2026-09-08",
      "minute": "19:25",
      "thema": "Interesse oder Kontrolle: Handy und Privatsphäre"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 33,
+     "titel": "#32 Promi-Special: Nina Bott",
+     "datum": "2025-05-24",
+     "minute": "09:17",
+     "thema": "Warum auch normale Fotos missbraucht werden"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 33,
+     "titel": "#32 Promi-Special: Nina Bott",
+     "datum": "2025-05-24",
+     "minute": "12:45",
+     "thema": "Nichts mit Prominenz zu tun, privat schalten reicht nicht"
     }
    ],
    "verwandt": [
@@ -17911,6 +20211,102 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind will ein Handy, Instagram oder WhatsApp, weil alle anderen es auch haben. Viele Eltern wissen nicht, ab wann das passt, welche Regeln sinnvoll sind und wie sie ihr Kind schützen können. Hier sprechen die Hosts und ihre Gäste darüber, wie sie damit umgehen."
+  },
+  {
+   "id": "sprachentwicklung",
+   "titel": "Sprachentwicklung: wie Kinder sprechen lernen",
+   "synonyme": [
+    "Sprechen lernen",
+    "Sprachentwicklung Baby",
+    "Kind spricht spät",
+    "eigene Wörter",
+    "Babysprache",
+    "Gebärden Baby",
+    "Wortschatzexplosion"
+   ],
+   "fragen": [
+    "Wie fördere ich die Sprachentwicklung meines Kindes?",
+    "Soll ich mit meinem Baby in Babysprache reden?",
+    "Muss ich die falschen Wörter meines Kindes korrigieren?",
+    "Brauchen Babys Gebärden?",
+    "Mein Kind fällt in Babysprache zurück, ist das schlimm?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "baby"
+   ],
+   "kurz": "Laut der Kinderpsychologin Claudia Schwarzlmüller beginnt Sprachentwicklung schon vor der Geburt, und viel Sprechen, Singen und echter Kontakt helfen ihr am meisten. Die höhere, melodische Babysprache dürft ihr benutzen, eigene und falsch ausgesprochene Wörter des Kindes sind in Ordnung. Das Tempo ist sehr unterschiedlich; bei Sorgen um die Sprache ist eine Fachperson (Kinderarzt, Logopädie) die richtige Anlaufstelle.",
+   "tipps": [
+    "Sprecht viel mit dem Baby, auch wenn es noch nicht antwortet, und sagt im Alltag, was eure Hände tun, aber ohne Druck und nicht ständig.",
+    "Sprecht ruhig in höherer Stimme und singt, auch wenn es schief klingt.",
+    "Gebärden zu eurem Sprechen sind schön, wenn es Spaß macht, aber nicht nötig.",
+    "Verwendet die Wörter des Kindes ruhig mit; es entwickelt sich von allein weiter.",
+    "Wenn das Kind in Babysprache zurückfällt, braucht es gerade Geborgenheit; das ist laut den Hosts kein Grund zur Sorge.",
+    "Gebt Sprache echten Kontakt mit Blick, Mimik und Gestik; ein Bildschirm kann das nicht ersetzen.",
+    "Entspannt euch, wenn das Nachbarskind schon mehr kann: Sprache entwickelt sich sehr unterschiedlich. Bei Unsicherheit fragt eine Fachperson."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller sagt ausdrücklich, sie sei keine Logopädin und gebe Wissen aus der Zusammenarbeit mit Logopäden weiter. Sie erklärt, ab etwa der 25. Schwangerschaftswoche höre das Baby Melodie und Rhythmus der Sprache, und Kinder müssten aus dem Lautstrom erst einzelne Wörter herausfiltern. Die automatisch höhere, langsamere Babysprache helfe dabei, sie solle nicht unterdrückt werden. Den Wechsel vom eigenen Namen zu „ich“ ab etwa zwei Jahren nennt sie einen Meilenstein. Falsch ausgesprochene Wörter und Rückfälle in Babysprache sieht sie gelassen, Letzteres wie Auftanken vor dem nächsten Schritt. Bei Bildschirmen betont sie, Sprache brauche echte Interaktion, ein Bildschirm sei verlorene Entwicklungszeit. Beide Hosts sind gegen Druck und für Spaß an Sprache, Jana Altmann schätzt, dass sie über Sprache Einblick in das Denken ihres Kindes bekommt."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "03:56",
+     "thema": "Wie wichtig ist viel Sprechen mit dem Baby"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "06:33",
+     "thema": "Babysprache (Infant Directed Speech)"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "13:15",
+     "thema": "Eigene Wörter und falsche Aussprache"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "18:02",
+     "thema": "Bildschirm und Sprache"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 37,
+     "titel": "#36 Wie Kinder sprechen lernen",
+     "datum": "2025-06-28",
+     "minute": "33:53",
+     "thema": "Rückfall in Babysprache"
+    }
+   ],
+   "verwandt": [
+    "bildschirmzeit",
+    "regression-rueckschritte",
+    "sprache-formulierungen",
+    "logisches-denken-kinder",
+    "kindheitserinnerungen"
+   ],
+   "medizinisch": true,
+   "einleitung": "Viele Eltern kennen diese Situation: „Wie fördere ich die Sprachentwicklung meines Kindes?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "ansagen-positiv-formulieren",
@@ -18031,7 +20427,12 @@ window.WISSEN = {
     "Clustern",
     "Stilldruck",
     "Stillen ohne Dogma",
-    "Stillen Kita-Eingewöhnung"
+    "Stillen Kita-Eingewöhnung",
+    "Nachtstillen",
+    "Stillen Milchmenge",
+    "weiche Brust",
+    "Kohl in der Stillzeit",
+    "Stillstreik"
    ],
    "fragen": [
     "Ist es normal, dass Stillen weh tut?",
@@ -18042,7 +20443,8 @@ window.WISSEN = {
     "Was tun gegen Milchstau beim Abstillen?",
     "Wie verabschieden wir uns von der Brust?",
     "Baby trinkt abends stundenlang, ist das Clustern?",
-    "Woran erkenne ich, dass mein Baby genug trinkt?"
+    "Woran erkenne ich, dass mein Baby genug trinkt?",
+    "Darf ich in der Stillzeit Kohl essen?"
    ],
    "alter": [
     "0-1",
@@ -18053,17 +20455,17 @@ window.WISSEN = {
     "essen",
     "eltern"
    ],
-   "kurz": "Stillen muss man erst lernen, und leichtes Unbehagen am Anfang kann dazugehören. Anhaltende Schmerzen ohne erkennbare Ursache sind nicht normal, dann hilft eine Hebamme oder Stillberatung. Wenn Dauerstillen erschöpft, sind Zufüttern oder Abstillen eine persönliche Entscheidung ohne schlechtes Gewissen; die Hosts von wunschkind lehnen Druck und Dogmen in beide Richtungen ab. Das sind Erfahrungen und Einschätzungen, kein ärztlicher Rat; bei Unsicherheit fragt Hebamme, Stillberatung oder Ärztin.",
+   "kurz": "Stillen muss man erst lernen. Anhaltende Schmerzen sind nicht normal, dann hilft früh eine Hebamme oder Stillberatung; ob leichtes Unbehagen am Anfang dazugehört, sehen die Stimmen unterschiedlich. Wenn Dauerstillen erschöpft, sind Zufüttern oder Abstillen eine persönliche Entscheidung ohne schlechtes Gewissen; die Hosts von wunschkind lehnen Druck und Dogmen in beide Richtungen ab. Das sind Erfahrungen und Einschätzungen, kein ärztlicher Rat; bei Unsicherheit fragt Hebamme, Stillberatung oder Ärztin.",
    "tipps": [
     "Holt euch bei Schmerzen früh Hilfe bei Hebamme oder Stillberatung, statt durchzuhalten, und lasst echte Schmerzen ohne Ursache abklären.",
     "Lasst abklären, ob ein verkürztes Zungenbändchen dahintersteckt, wenn das Baby schlecht saugt und nicht satt wird.",
     "Wenn Dauerstillen in einer Clusterphase nicht mehr geht, dürft ihr einmal Pre-Milch zufüttern, und bei einer Mutter lief die Milchbildung danach normal weiter.",
     "Legt beim nächtlichen Abstillen nach Gordon ein stillfreies Zeitfenster fest, etwa 22 bis 2 Uhr, und weitet es über etwa eine Woche schrittweise aus, wobei dieses Vorgehen ab zwölf Monaten empfohlen wird und vier Stunden als guter Anfang gelten.",
     "Vermeidet Milchstau, indem ihr tagsüber etwas abpumpt oder einzelne Mahlzeiten weiterstillt und Stillmahlzeiten schrittweise durch Brei oder Flasche ersetzt.",
-    "Informiert euch schon in der Schwangerschaft über Clustern: Häufiges Trinken, oft abends, ist laut einer Stillberaterin nicht automatisch ein Zeichen für zu wenig Milch.",
-    "Ob das Baby genug trinkt, zeigen laut einer Stillberaterin mehrere Hinweise zusammen: nasse Windeln, Stuhl, Verhalten, Haut und Muskelspannung und das Gewicht; bei Zweifeln hilft eine Stillberatung.",
+    "Informiert euch schon in der Schwangerschaft über Clustern: Häufiges Trinken, oft abends, ist laut einer Stillberaterin nicht automatisch ein Zeichen für zu wenig Milch; ob das Baby genug trinkt, zeigen laut einer Stillberaterin mehrere Hinweise zusammen: nasse Windeln, Stuhl, Verhalten, Haut und Muskelspannung und das Gewicht, und bei Zweifeln hilft eine Stillberatung.",
     "Überlegt beim Abstillen, welches Bedürfnis hinter dem Stillen steckt (Nähe, Trost, Hunger), plant dafür Alternativen und geht schrittweise vor; beim ersten Nein bleibt klar und zugewandt.",
-    "Stillt so lange, wie es für beide passt, und prüft Zwischenwege wie nur abends stillen; als stillende Person dürft ihr sagen, dass ihr nicht mehr möchtet."
+    "Stillt so lange, wie es für beide passt, und prüft Zwischenwege wie nur abends stillen; als stillende Person dürft ihr sagen, dass ihr nicht mehr möchtet.",
+    "Will euer Baby nachts ständig an die Brust, schaut mit einer Stillberatung, ob der Milchtransfer klappt, und erwartet nicht, dass Abstillen oder Flasche den Schlaf automatisch verbessern."
    ],
    "sichtweisen": [
     {
@@ -18077,6 +20479,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide holen sich Stillberaterinnen und Fachleute und stellen sich ausdrücklich gegen Dogmen in beide Richtungen. Eine Stillberaterin sagt, viel Stillwissen sei verloren gegangen, Sätze wie \"Stillen ist Liebe\" oder \"Stillen tut nicht weh\" seien zu absolut, und auch eine erschöpfte Mutter sei nicht das Beste fürs Baby; sie sei nicht die Stillmafia und berate auch zum Abstillen. Das deckt sich mit der Kritik der mutti-Hosts an Stillstigma, ist aber weniger gegen Stillberatung gerichtet: Katja Seide berichtet, dass ihr eine Stillberaterin sehr geholfen hat. Zu Clustern sagt die Beraterin, häufiges Trinken, oft abends, sei normal und eine Art Bestellung der Milch für später, werde aber selten erklärt. Beim Abstillen ist eine Beraterin im Ton nah an Kathy Weber: Stillen sei eine Strategie für Bedürfnisse wie Nähe oder Trost, man solle Alternativen anbieten, schrittweise vorgehen und beim Nein des Kindes klar und zugewandt bleiben. Anders als bei gfk geht es hier auch um Praxis und Zeitpunkt, und es gilt: so lange, wie es für beide passt. Eine Gästin zu oralen Restriktionen (zu kurzes Zungenband) räumt selbst ein, dass das Thema kontrovers ist und nicht jedes Band behandelt werden muss. Alle Angaben sind Aussagen der Gäste und ersetzen keinen ärztlichen Rat."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Hosts Claudia Schwarzlmüller (Kinderpsychologin) und Jana Altmann sprechen mit der Hebamme und Stillberaterin Regine Gresens. Sie sagt, Schmerzen seien nicht normal, sondern ein Signal, meist weil das Kind die Brust nicht gut erfasst, und rät zu früher Beratung statt zu Stillhütchen als erster Lösung; damit ist sie deutlicher als eine mutti-Hostin, die „schmerzfrei“ für idealisiert hält. Eine weiche Brust nach einigen Wochen heiße nicht, dass die Milch weg ist, und sei kein Grund, gleich zuzufüttern; auch Kohl und andere blähende Lebensmittel müsse man in der Stillzeit nicht meiden. Nächtliches Stillen sei meist Einschlafen und Regulation statt Hunger, und Abstillen oder Flasche bringe nicht automatisch bessere Nächte. Beim Abstillen betont sie wie Kathy Weber (gfk) Begleitung von Trauer und Protest und hält zwei Nächte plötzliche Trennung für ziemlich hart, was anders klingt als der Weg einer mutti-Hostin; ein klares Gefühl der Mutter sei Voraussetzung. Alles sind Aussagen der Gästin und kein ärztlicher Rat."
     }
    ],
    "quellen": [
@@ -18095,22 +20501,6 @@ window.WISSEN = {
      "datum": "2026-10-28",
      "minute": "30:30",
      "thema": "Abstillmethoden: nächtliches Abstillen nach Gordon"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 42,
-     "titel": "Ist das Fläschchen schlecht für mein Baby?",
-     "datum": "2026-04-14",
-     "minute": "21:43",
-     "thema": "Unangenehm vs. schmerzhaft, Mineralstoffmangel"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 36,
-     "titel": "Unser Baby ist da - Wie war die Geburt?",
-     "datum": "2026-03-03",
-     "minute": "09:12",
-     "thema": "Clusterphase und bewusstes Zufüttern mit Pre-Milch"
     },
     {
      "podcast": "gfk",
@@ -18143,6 +20533,22 @@ window.WISSEN = {
      "datum": "2026-05-12",
      "minute": "28:05",
      "thema": "Praktisches Vorgehen: Situationen, Alternativen, Reihenfolge"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 80,
+     "titel": "#72 Stillen: Milch, Mythen und schlaflose Nächte – mit Regine Gresens",
+     "datum": "2026-11-28",
+     "minute": "06:39",
+     "thema": "Schmerzen sind nicht normal: Ursachen und Hilfe"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 80,
+     "titel": "#72 Stillen: Milch, Mythen und schlaflose Nächte – mit Regine Gresens",
+     "datum": "2026-11-28",
+     "minute": "32:03",
+     "thema": "Nächtliches Stillen: Milch oder Regulation?"
     }
    ],
    "verwandt": [
@@ -18171,7 +20577,10 @@ window.WISSEN = {
     "Aufstehen beim Essen",
     "Knigge",
     "Restaurant mit Kind",
-    "Kooperationskontingent"
+    "Kooperationskontingent",
+    "Kind lässt sich beim Essen ablenken",
+    "Kind isst langsam",
+    "Restaurant mit Kleinkind"
    ],
    "fragen": [
     "Muss mein Kind am Tisch still sitzen?",
@@ -18180,7 +20589,8 @@ window.WISSEN = {
     "Kind zappelt und fällt vom Stuhl, was tun?",
     "Wie bringe ich meinem Kind bei, ordentlich zu essen?",
     "Mein Kind steht ständig vom Tisch auf, was braucht es?",
-    "Wie klappt ein Restaurantbesuch mit kleinem Kind?"
+    "Wie klappt ein Restaurantbesuch mit kleinem Kind?",
+    "Mein Kind lässt sich beim Essen ständig ablenken, was tun?"
    ],
    "alter": [
     "1-3",
@@ -18216,6 +20626,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts von „Das gewünschteste Wunschkind“ sind pragmatisch und liegen nah bei den Mutti-Hosts und Kathy Weber (gfk): Der Erziehungsmoment soll nicht an den Tisch, und die Vorstellung vom friedlichen Familienessen stamme oft aus der eigenen Kindheit. Nicola Schmidt (als Gästin) sagt, Kinder bis drei könnten nur kurz am Tisch sitzen, am Abend sei das „Kooperationskontingent“ oft aufgebraucht, und rät, sich eher vom Idealbild zu verabschieden, als durchzudrücken. Katja Seide empfiehlt, nicht das Aufstehen, sondern das Essen mitnehmen zu lösen: Hände abwischen, dann darf das Kind gehen. Eine Ernährungsfachfrau sieht Entspannung am Tisch als wichtiger als den Teller und rät, nicht zu bewerten, sondern bei Unruhe als Ich-Botschaft anzusprechen. Anders als die Mutti-Hosts, die klare Regeln halten, steht hier das Nachgeben bei kleinen Kindern stärker im Vordergrund. Im Restaurant empfehlen die Hosts leichte Orte, Beschäftigung und ein Buffet, weil kaum ein Kind durchgehend brav sitzt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller lehnt Druck bei Tischmanieren ab: Sie entwickelten sich, wenn das Kind sich für Gespräche interessiert und Erwachsene beim Essen sieht. Kinder seien laut ihr chronisch unterbewegt und hätten in den ersten Lebensjahren einen starken Entwicklungsdrang, deshalb wollten viele nicht sitzen; geht das Gespräch über den Kopf des Kindes hinweg, werde Sitzen noch schwerer. Die Sorge, ein Kind, das jetzt aufsteht, laufe später im Meeting herum, nennen die Hosts unbegründet; wichtiger als Haltung sei die Atmosphäre am Tisch. Für Ablenkung rät sie, einen Folgemoment einzubauen, also kurz mitzugehen und das Kind dann zurückzuleiten, statt die Leitung ganz abzugeben. Damit liegen sie nah bei Mutti und Wunschkind, setzen aber stärker auf Leiten mit Humor als auf feste Regeln."
     }
    ],
    "quellen": [
@@ -18242,14 +20656,6 @@ window.WISSEN = {
      "datum": "2025-04-09",
      "minute": "27:11",
      "thema": "Tischmanieren als kulturelle Norm"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 16,
-     "titel": "Müssen Kinder am Tisch still sitzen?",
-     "datum": "2025-04-09",
-     "minute": "43:35",
-     "thema": "Spielerisch üben und Essen mit den Händen nicht abwerten"
     },
     {
      "podcast": "mutti",
@@ -18282,6 +20688,14 @@ window.WISSEN = {
      "datum": "2026-07-28",
      "minute": "46:20",
      "thema": "Nicht bewerten, Vorbild sein, Bedürfnis nach Bewegung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 16,
+     "titel": "#16 Kindliches Verhalten rund ums Essen",
+     "datum": "2024-11-16",
+     "minute": "31:22",
+     "thema": "Kinder wollen nicht sitzen"
     }
    ],
    "verwandt": [
@@ -18311,7 +20725,10 @@ window.WISSEN = {
     "Belohnung und Bestrafung",
     "Strafen ohne Strafe",
     "Auszeit",
-    "stille Treppe"
+    "stille Treppe",
+    "Fehlerkultur",
+    "Kind haut Konsequenz",
+    "Strafen vermeiden"
    ],
    "fragen": [
     "Was ist der Unterschied zwischen Strafe und Konsequenz?",
@@ -18321,7 +20738,8 @@ window.WISSEN = {
     "Braucht es eine Konsequenz, wenn mein Kind etwas aus Versehen kaputt macht?",
     "Wie erziehe ich ohne Strafen, wenn der Stress hochkocht?",
     "Ist die stille Treppe eine Strafe?",
-    "Sind Wenn-dann-Sätze immer schlecht?"
+    "Sind Wenn-dann-Sätze immer schlecht?",
+    "Was ist die richtige Reaktion, wenn mein Kind haut?"
    ],
    "alter": [
     "1-3",
@@ -18336,12 +20754,12 @@ window.WISSEN = {
     "Fragt euch, ob die Folge zum Verhalten passt, denn wer mit Essen wirft, bekommt danach kein Eis, während kein Eis wegen nicht aufgeräumter Sachen eine Strafe ohne Zusammenhang wäre.",
     "Setzt Grenzen früh, bevor etwas eskaliert, und entscheidet nicht im Zorn, denn Wut führt schnell in den Strafmodus und ihr überlegt besser später in Ruhe, was angemessen ist.",
     "Zieht die Folge direkt und sofort, etwa indem ihr nach der Pfütze gleich nach Hause geht und das Kind umzieht, und kündigt nur an, was ihr wirklich durchziehen wollt; lange Strafen wie eine Woche Hausarrest kann ein Kind zeitlich nicht überblicken; bei Kindern unter etwa drei Jahren stellt laut Herbert Renz-Polster das Kind den Zusammenhang ohnehin nicht her.",
-    "Probiert vor einer Konsequenz andere Wege: ein Spiel, Gegenständen eine Stimme geben, gemeinsam anpacken oder nonverbale Hinweise.",
-    "Macht ein Kind etwas aus Versehen kaputt, braucht es keine Maßnahme, ihr wischt gemeinsam auf und stellt Gläser sicherer hin oder nehmt zeitweise Becher.",
+    "Probiert vor einer Konsequenz andere Wege: ein Spiel, Gegenständen eine Stimme geben, gemeinsam anpacken oder nonverbale Hinweise. Geht etwas aus Versehen kaputt, braucht es keine Maßnahme, ihr wischt gemeinsam auf.",
     "Statt Süßes zu verbieten, vertröstet verbindlich („Nach dem Frühstück gibt es Gummibärchen“) und haltet das Versprechen.",
     "Rechnet damit, dass es viele Wiederholungen und Jahre brauchen kann, bis eine Konsequenz beim Kind ankommt.",
     "Fragt euch im Stressmoment, ob ihr gerade selbst bereit seid zu kooperieren und was ihr dafür braucht, etwa eine Pause oder Empathie, und fragt, welches Bedürfnis hinter dem Verhalten des Kindes steckt (Kathy Weber, gfk).",
-    "Habt ihr doch gestraft oder gedroht, verurteilt euch nicht, sondern geht zum Kind, bedauert und sagt, welches Bedürfnis euch dabei wichtig war; sprecht nach Konflikten darüber, statt zu schweigen (Kathy Weber, gfk)."
+    "Habt ihr doch gestraft oder gedroht, verurteilt euch nicht, sondern geht zum Kind, bedauert und sagt, welches Bedürfnis euch dabei wichtig war; sprecht nach Konflikten darüber, statt zu schweigen (Kathy Weber, gfk).",
+    "Gibt es beim Hauen keine passende Konsequenz, sagt klar „Hauen ist nicht, mich haut keiner“, brecht die Situation bei Bedarf ab und schaut, wie viel Stress vorher war."
    ],
    "sichtweisen": [
     {
@@ -18359,6 +20777,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide teilen in den meisten Folgen die klare Kritik an Strafen und zählen sie nicht zur bedürfnisorientierten Erziehung; auch bei Danielle Graf kommt der Impuls in der Wut vor, etwa das WLAN abzuschalten. Mehrere Gäste und Gästinnen (unter anderem Katia Saalfrank, Nora Imlau, Aida Sürig de Rodriguez, Kathrin Hohmann) sagen, Strafen wirkten kurzfristig, schwächten aber Beziehung und Selbstwert, und ausgedachte logische Konsequenzen seien meist nur weichere Strafen. Damit stehen sie näher bei gfk und der artgerecht-Kritik als bei mutti. Differenzierter sind Herbert Renz-Polster und Kammern: Renz-Polster trennt Strafe von einer klaren, schützenden Antwort, die bei älteren Kindern sinnvoll sein kann, und Kammern hält Wenn-dann-Sätze nicht pauschal für schlecht, rät aber, eine Strafe ehrlich so zu nennen und Konsequenzen als gemeinsame Wiedergutmachung zu verstehen. Susanne Mierau geht am weitesten und zählt Auszeiten, stille Treppe und Wegschicken als psychische Gewalt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller geht in ihren Folgen weiter als die Mutti-Hosts und steht Kathy Weber nahe: Am liebsten würde sie ganz aus dem Konzept von Strafen und ausgedachten Konsequenzen aussteigen; Kinder müssten unterrichtet, nicht bestraft werden. Sie unterscheidet wie Nicola Schmidt zwischen echter Konsequenz (ohne Schuhe geht man bei Kälte nicht raus) und Strafe ohne Bezug und sieht Strafen als Auslöser für Machtkämpfe, in denen Kinder schlecht kooperieren. Die meisten Fehler entstünden, weil Kinder ausprobieren, deshalb vergleicht sie es mit einer guten Fehlerkultur im Unternehmen. Beim Hauen gebe es oft keine passende Konsequenz; dann zählten klare Worte, Abbruch der Situation und ein Blick auf den Stress davor. Jana Altmann bleibt skeptisch, greift im Alltag selbst manchmal zu Zählen oder Wegnehmen und fragt nach praktikablen Lösungen; beide nennen es einen Prozess und kein Alles-oder-nichts, und bei Gefahr soll man selbstverständlich handeln."
     }
    ],
    "quellen": [
@@ -18369,14 +20791,6 @@ window.WISSEN = {
      "datum": "2026-06-16",
      "minute": "02:14",
      "thema": "Einstieg: Was sind Konsequenzen, was Strafen?"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 51,
-     "titel": "Strafe oder Konsequenz - So erkennen Eltern den Unterschied",
-     "datum": "2026-06-16",
-     "minute": "20:16",
-     "thema": "Drohen oder Konsequenzen ankündigen?"
     },
     {
      "podcast": "gfk",
@@ -18412,19 +20826,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 118,
-     "titel": "Es geht auch ohne Strafen! Mit Aida S. de Rodriguez",
-     "datum": "2023-07-25",
-     "minute": "16:47",
-     "thema": "Logische Konsequenzen sind meist Strafen"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 210,
      "titel": "Kinder bindungsorientiert begleiten, ohne sich selbst zu verlieren",
      "datum": "2025-11-18",
      "minute": "27:31",
      "thema": "Konsequenz oder Strafe?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 14,
+     "titel": "#14 Strafen und Konsequenzen",
+     "datum": "2024-10-19",
+     "minute": "07:11",
+     "thema": "Unterschied Konsequenz und Strafe, Machtkampf"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 15,
+     "titel": "#15 Wie geht ein Leben ohne Strafen?",
+     "datum": "2024-11-02",
+     "minute": "00:37",
+     "thema": "Bringen Strafen überhaupt etwas?"
     }
    ],
    "verwandt": [
@@ -18433,7 +20855,7 @@ window.WISSEN = {
     "aufraeumen-haushalt",
     "regeln-ohne-schimpfen",
     "zu-streng",
-    "aergern-provozieren"
+    "impulskontrolle-kleinkind"
    ],
    "medizinisch": true,
    "einleitung": "Wenn Kinder Regeln brechen, greifen Eltern schnell zu Drohungen oder Verboten und fragen sich danach, ob das fair war. Die Grenze zwischen Strafe und Konsequenz ist im Alltag schwer zu erkennen."
@@ -18579,7 +21001,9 @@ window.WISSEN = {
     "Mama und Papa streiten",
     "Elternkonflikt",
     "Loyalitätskonflikt",
-    "Spillover"
+    "Spillover",
+    "Versöhnung vor dem Kind",
+    "Mismatch und Repair"
    ],
    "fragen": [
     "Dürfen meine Kinder miterleben, wenn wir uns streiten?",
@@ -18606,7 +21030,7 @@ window.WISSEN = {
     "Gebt den Kindern ein Update, wo ihr steht, etwa am nächsten Morgen: \"Wir haben das gestern Abend geregelt.\"",
     "Bedauert bei Bedarf vor den Kindern, wie ihr miteinander gesprochen habt.",
     "Fragt danach, was beim Kind angekommen ist, und fangt es auf.",
-    "Eine Geste wie Hand aufs Herz kann für \"Ich bleibe bei mir, ihr bleibt bei euch\" stehen.",
+    "Lasst das Kind die Versöhnung miterleben, wenn es den Streit mitbekommen hat. Korrigiert den Partner nicht vor dem Kind, wenn er gerade führt, sondern helft ihm, die Situation zu lesen, etwa mit einer Beobachtung statt eines Vorwurfs.",
     "Vermeidet Herabwürdigung, Beleidigung und Gewalt, und bittet Kinder nicht, etwas vor dem anderen Elternteil geheim zu halten.",
     "Achtet nach Streit auf Anzeichen beim Kind: nervöser, ruhiger, zurückgezogen oder verändertes Schlafverhalten, auch wenn es nichts sagt.",
     "Passt auf, dass der Stress aus dem Streit nicht in die Erziehung überschwappt, und bleibt für das Kind verlässlich."
@@ -18619,6 +21043,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen mit Gästen darüber, dass Streit vor Kindern nicht grundsätzlich schadet, ähnlich wie Kathy Weber. Entscheidend sei das Wie: Respektvolles Aushandeln auf Augenhöhe zeigt Kindern, wie man Standpunkte vertritt, während Herabwürdigung, Bloßstellen des Partners oder fliegende Gegenstände schaden. Ein Gast betont zusätzlich, dass Häufigkeit und Heftigkeit zählen und dass angepasste oder ruhige Kinder leicht übersehen werden, obwohl auch sie unter Stress stehen. Kalter Konflikt mit Schweigen sei nicht besser. Anders als Kathy Weber, die zum Vertagen rät, nennen sie keine feste Grenze; sie raten, nach dem Streit zu fragen, wie es für das Kind war."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, es gebe keine konfliktfreien Familien. Entscheidend sei laut ihr nicht der Streit, sondern die Versöhnung oder Entschuldigung danach, die das Kind mitbekommt (Mismatch und Repair). Das deckt sich mit gfk und wunschkind, dass Streit vor Kindern nicht grundsätzlich schadet. Sie betont zusätzlich den Tonfall, an dem Kinder Anspannung auch bei harmlosen Worten merken, und rät, ganz heftige Themen nicht vor dem Kind zu besprechen. Ständiges lautes Anschreien und Eskalieren kann Kinder überfordern, und bei häufig gewalttätigem Streit müsse man genau hinschauen. Realistisch sagt sie, das Ideal sei nicht immer machbar, Eltern sollten sich nicht stressen und weder alle Schuld auf sich nehmen noch von sich schieben. Etwas weniger ausformuliert als gfk ist ihr Rat für das Gespräch mit dem Kind, dafür betont sie das Reparieren statt Perfektion."
     }
    ],
    "quellen": [
@@ -18655,14 +21083,6 @@ window.WISSEN = {
      "thema": "Wie Kinder bei dauerhaft ungeklärten Konflikten reagieren können"
     },
     {
-     "podcast": "gfk",
-     "nr": 32,
-     "titel": "046 P- wie Papas und die GfK Teil 6: Wie mein Mann und ich die GfK leben",
-     "datum": "2020-12-14",
-     "minute": "30:44",
-     "thema": "Wie streiten wir vor den Kindern?"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 230,
      "titel": "Hört auf zu streiten! – Konflikte im Familienalltag bewältigen",
@@ -18679,12 +21099,20 @@ window.WISSEN = {
      "thema": "Wie viel Streit Kinder mitbekommen dürfen"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 204,
-     "titel": "Bindungsorientierte Erziehung als Team - gemeinsam Konflikte bewältigen und als Elternpaar gestärkt aus ihnen hervorgehen",
-     "datum": "2025-10-07",
-     "minute": "27:09",
-     "thema": "Streit und Kritik vor den Kindern"
+     "podcast": "kinderdolmetscher",
+     "nr": 72,
+     "titel": "Nachgefragt #5: Memories, Miteinander & Mitfahren",
+     "datum": "2026-09-12",
+     "minute": "03:15",
+     "thema": "Mismatch und Repair: Versöhnung vor dem Kind"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 64,
+     "titel": "#61 Wie ihr als Eltern aufhört, euch wegen der Kinder zu streiten",
+     "datum": "2026-06-13",
+     "minute": "46:31",
+     "thema": "Streiten vor dem Kind ist okay, Tonfall"
     }
    ],
    "verwandt": [
@@ -18825,13 +21253,18 @@ window.WISSEN = {
     "Streit auf dem Spielplatz",
     "Konflikte unter Kindern",
     "Kinder lösen Streit selbst",
-    "Streit zwischen Freunden"
+    "Streit zwischen Freunden",
+    "Geschwister streiten lassen",
+    "nicht eingreifen bei Streit",
+    "Kind wird gehänselt"
    ],
    "fragen": [
     "Warum streiten Kinder so viel?",
     "Wann hört das Streiten bei Kindern auf?",
     "Wie bringe ich meinem Kind bei, Streit selbst zu lösen?",
-    "Soll ich bei Streit um Spielzeug eingreifen?"
+    "Soll ich bei Streit um Spielzeug eingreifen?",
+    "Wann soll ich bei Streit unter Kindern eingreifen?",
+    "Soll sich mein Kind in der Kita selbst wehren?"
    ],
    "alter": [
     "1-3",
@@ -18845,11 +21278,13 @@ window.WISSEN = {
    "kurz": "Streit beginnt laut Nicola Schmidt mit etwa anderthalb bis zwei Jahren, meist um Spielzeug oder Orte, und die Auslöser werden mit dem Alter komplexer. Zuverlässig lösen Kinder Konflikte erst mit etwa zehn Jahren. Sie rät, nicht per Machtwort zu entscheiden, sondern beide Kinder zu fragen, was sie brauchen, auch wenn das im Moment länger dauert. Auch Kathrin Hohmann rät, zuerst zu beruhigen und dann zu moderieren statt zu richten, bei Gewalt aber immer einzugreifen.",
    "tipps": [
     "Schätzt zuerst ein, ob ihr nur beobachten könnt; bei Gewalt geht ihr immer dazwischen, damit Kinder Schutz erfahren.",
+    "Lest im Gesicht der Kinder, ob beide nur sauer sind oder eines überfordert wirkt, und greift nur im zweiten Fall ein; bis etwa dreieinhalb Jahre braucht es bei schweren Konflikten mehr Unterstützung.",
     "Geht auf Augenhöhe und beruhigt die Kinder zuerst, denn im Stress können sie nicht über Lösungen nachdenken.",
     "Fragt euer Kind, was es braucht, damit es merkt, welche Impulse in ihm stecken.",
     "Fragt auch das andere Kind, was es braucht, damit beide die Absichten des anderen verstehen.",
     "Fragt beide nach Lösungsideen und verhandelt gemeinsam, was davon machbar ist.",
     "Entscheidet nicht per Machtwort, wer die Schippe oder die Schaukel bekommt, wenn ihr dem Kind das Lösen von Streit beibringen wollt.",
+    "Ermutigt euer Kind, bei Ärger in der Kita Hilfe zu holen oder wegzugehen, und tröstet es nachher, wenn andere es abgewertet haben.",
     "Sorgt für eure eigene Entspannung, bevor ihr einen Streit begleitet; hitzig könnt ihr nicht feinfühlig zuhören."
    ],
    "sichtweisen": [
@@ -18860,6 +21295,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In einer Folge mit Kathrin Hohmann beschreiben Danielle Graf und Katja Seide vier Schritte für Konflikte zwischen Kindern: Situation einschätzen, auf Augenhöhe gehen und mitregulieren, aktiv zuhören und gemeinsam eine Lösung suchen, achtsam mit sich selbst sein. Anders als die Artgerecht-Sicht, die vor allem das Fragen nach Bedürfnissen betont, setzt Hohmann stärker auf das Beruhigen zuerst, weil Kinder im Stress nicht über Lösungen nachdenken können. Übereinstimmung gibt es beim Verzicht auf Machtworte: Erwachsene moderieren wie ein Sprachrohr, sie sind weder Richter noch Polizist, und niemand soll als Verlierer dastehen, sonst werde der Streit oft heimlich und aggressiver ausgetragen. Neu ist die klare Grenze: Bei Gewalt gehen Erwachsene immer dazwischen, damit Kinder Schutz erfahren. Hohmann sieht in Konflikten ein hohes Lernpotenzial und betont, dass das Zeit braucht und jeder kleine Fortschritt zählt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht kleine Konflikte als Übungsfeld: Kinder lernen darin, sich durchzusetzen und sich zurückzunehmen. Bis etwa dreieinhalb Jahre brauchen sie bei schweren Konflikten aber noch Unterstützung, weil sie ihre Impulse erst steuern lernen. Ob ihr eingreifen müsst, lest ihr laut ihr am Gesicht der Kinder ab: Sind beide nur sauer, ist es kein Problem, wirkt eines überfordert, helft ihr. Anders als die Artgerecht- und Wunschkind-Sicht, die vor allem aktiv moderieren, betont sie das Aushalten und Heraushalten. Wird ein Kind in der Kita geärgert oder abgewertet, rät sie zu Hilfe holen oder weggehen statt Zurückschlagen und dazu, hinterher zu trösten; wie sich ein Kind wehrt, hänge von seiner Persönlichkeit ab."
     }
    ],
    "quellen": [
@@ -18902,6 +21341,22 @@ window.WISSEN = {
      "datum": "2025-01-21",
      "minute": "07:26",
      "thema": "Drei Fragen zum Streitlösen"
+    },
+    {
+     "nr": 50,
+     "titel": "#49 Weihnachtszauber & Eltern-Learnings des Jahres: Was euch in der Erziehung wirklich hilft",
+     "datum": "2025-12-13",
+     "minute": "20:02",
+     "thema": "Geschwister machen lassen, wann sich ein Kind selbst wehrt",
+     "podcast": "kinderdolmetscher"
+    },
+    {
+     "nr": 20,
+     "titel": "#20 Selbstwert und Selbstbewusstsein deines Kindes",
+     "datum": "2025-01-11",
+     "minute": "34:29",
+     "thema": "Wenn andere Kinder abwerten: trösten statt eingreifen",
+     "podcast": "kinderdolmetscher"
     }
    ],
    "verwandt": [
@@ -18910,7 +21365,7 @@ window.WISSEN = {
     "teilen",
     "frustrationstoleranz",
     "gefuehle-begleiten",
-    "aggression-kinder"
+    "selbstwert-kind"
    ],
    "medizinisch": false,
    "einleitung": "Kaum sitzen die Kinder zusammen, fliegen die Fetzen, meist ums Spielzeug oder den besten Platz. Streit beginnt laut Nicola Schmidt mit etwa anderthalb bis zwei Jahren, und zuverlässig lösen Kinder Konflikte erst mit etwa zehn. Hier steht, warum du nicht per Machtwort entscheidest, sondern beide fragst, was sie brauchen."
@@ -18931,7 +21386,9 @@ window.WISSEN = {
     "Morgenplan",
     "Trödeln morgens",
     "Phasenübergang",
-    "Time Timer"
+    "Time Timer",
+    "Outfit am Vorabend",
+    "Kleidung abends rauslegen"
    ],
    "fragen": [
     "Wie komme ich morgens stressfrei aus dem Haus?",
@@ -18939,7 +21396,8 @@ window.WISSEN = {
     "Mein Kind trödelt morgens",
     "Mein Kind braucht morgens lange, was tun?",
     "Wie schaffen wir es morgens pünktlich zur Schule?",
-    "Mein Kind sagt morgens immer Nein, was braucht es?"
+    "Mein Kind sagt morgens immer Nein, was braucht es?",
+    "Muss ich Kleidung abends rauslegen?"
    ],
    "alter": [
     "1-3",
@@ -18956,9 +21414,9 @@ window.WISSEN = {
     "Stellt euch am Vorabend vor, wie der nächste Morgen reibungslos klappt, startet mit dieser Erwartung und visualisiert gezielt die Problemstelle, etwa Umziehen oder Haus verlassen.",
     "Legt eure eigene Morgenroutine fest (aufstehen, anziehen, Frühstück, Tisch decken und abräumen, Zähne putzen, losgehen), bei der die Kinder mitmachen können, aber auch die Folgen tragen.",
     "Gebt für jeden Schritt ein Zeitfenster, in dem ihr Hilfe anbietet, und macht danach mit euren eigenen Dingen weiter.",
-    "Seid selbst fertig, bevor ihr zum Aufbruch drängt, also angezogen und mit Schuhen an.",
+    "Seid selbst fertig (angezogen, Schuhe an, Tasche gepackt), bevor ihr zum Aufbruch drängt, und gebt dem Kind in der Wartezeit eine sinnvolle Aufgabe wie den Schlüssel halten, denn nach den Aussagen der Kinderdolmetscher-Hosts beginnen Kinder nach 20 bis 30 Sekunden Warten oft etwas anderes.",
     "Hört auf, ständig zu erinnern, sagt Dinge einmal und lasst das Kind die Folgen selbst erleben.",
-    "Plant etwa zehn Minuten Puffer ein, geht möglichst früher los und lasst nach dem Ende des Frühstücks keine zweite Runde zu.",
+    "Plant etwa zehn Minuten Puffer ein, geht möglichst früher los und lasst nach dem Ende des Frühstücks keine zweite Runde zu; legt am Vorabend das Outfit raus oder zieht dem Kind schon abends Teile der Kleidung an, rechnet aber damit, dass es seine Meinung ändert.",
     "Sagt „Wir gehen jetzt“ und geht ruhig vor die Tür oder ins Treppenhaus, ohne zu drohen, und werdet lieber ruhiger und langsamer, wenn es hektisch wird.",
     "Lenkt den Fokus um, wenn das Kind partout nicht mitkommt, etwa mit dem Autoschlüssel, den es in die Hand bekommt, und geht bei Quatsch kommentarlos weg und macht etwas anderes.",
     "Übt für die Schule den früheren Aufbruch einige Wochen vorher, stellt den Wecker früher und streicht notfalls das Spielen am Morgen, damit es nach der Schule stattfinden kann."
@@ -18975,6 +21433,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sehen den Morgen vor allem als Frage von Übergängen: Für viele Kinder sei der Wechsel zwischen Situationen das Schwierige, nicht das Ziel. Sie nennen gestufte Ankündigungen, Sanduhr oder Time Timer, genug Zeitpuffer und ein Ritualbüchlein, ausdrücklich ohne Belohnungssystem; das deckt sich mit der Ruhe und dem Puffer bei mutti. Abweichend betonen sie, dass Kooperation keine Einbahnstraße ist: An wichtigen Tagen bittet man um Unterstützung, an anderen ist man flexibel. Katia Saalfrank und eine Gästin raten, den eigenen Stress zu senken und zu fragen, was morgens wirklich nötig ist; Saalfrank hält Hochreißen und Anbrüllen für ungünstig. Für verträumte oder hibbelige Kinder nennt eine Gästin Checklisten, einen Anziehparcours und sichtbare Zeit, mit dem Ziel weniger Zuspätkommen statt Perfektion; die Hosts geben keine Garantie."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller nennt das Fertigmachen der Kinder als häufigste Stresssituation in ihrer Instagram-Umfrage und versteht es als Management-Aufgabe: Familienunternehmen führen, mit genug Zeit und klarem Ablauf statt im Tempo des Kindes. Laissez-faire sei abends möglich, morgens nicht; sie verweist dabei auf das Prinzip Leiten und Folgen. Das deckt sich mit dem Rat der anderen Podcasts nach Puffer und eigener Fertigkeit, setzt aber stärker auf klare Führung als auf das Erkunden von Bedürfnissen am Morgen. Praktisch empfehlen die Hosts, Kleidung am Vorabend herauszulegen oder das Kind schon abends anzuziehen, und ein Gast (Papa und Erzieher) berichtet, wie sehr er als Vater erst verstand, wie viel schon früh am Morgen passiert; er rät, die Jahre als Phase zu sehen. Jana Altmann erzählt, dass sie früher den Weg des geringsten Widerstands ging und erst später lernte zu leiten."
     }
    ],
    "quellen": [
@@ -18985,14 +21447,6 @@ window.WISSEN = {
      "datum": "2024-05-27",
      "minute": "04:22",
      "thema": "Wärme, Nähe und Hilfe am Morgen, Ablaufplan"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 20,
-     "titel": "Wie gelingt ein stressfreier Morgen mit Kindern?",
-     "datum": "2025-05-06",
-     "minute": "08:13",
-     "thema": "Widersprüchliche Ratgeber und Stressroutine"
     },
     {
      "podcast": "mutti",
@@ -19027,20 +21481,28 @@ window.WISSEN = {
      "thema": "Plan am Vortag mit Farben und Symbolen"
     },
     {
-     "podcast": "gfk",
-     "nr": 78,
-     "titel": "99 L - wie Leichtigkeit: Wie du den Alltag mit deinem Kind entspannter gestaltest",
-     "datum": "2023-03-19",
-     "minute": "05:09",
-     "thema": "Zeitdruck ist eine eigene Entscheidung"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 42,
      "titel": "Teil 5: Aufbrüche, Abbrüche und Pünktlich sein",
      "datum": "2020-07-14",
      "minute": "04:41",
      "thema": "Countdown-Regel, Wecker, Time Timer, Sanduhr"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 13,
+     "titel": "#13 Alltags-Stress-Situationen mit Kind",
+     "datum": "2024-10-05",
+     "minute": "05:36",
+     "thema": "Top-Stressthema: Kinder fertig machen, Management-Situation"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 62,
+     "titel": "#60 Wie Elternschaft fairer wird – Gast-Special mit Jonas Kozi",
+     "datum": "2026-05-30",
+     "minute": "33:04",
+     "thema": "Fremdbestimmt aufstehen, Outfit rauslegen"
     }
    ],
    "verwandt": [
@@ -19067,7 +21529,10 @@ window.WISSEN = {
     "Kind isst heimlich Süßes",
     "Gummibärchen",
     "zuckerfreie Snacks",
-    "Quetschies"
+    "Quetschies",
+    "Bonbon-Tag",
+    "Süßigkeitenschüssel",
+    "Weihnachtsnaschen"
    ],
    "fragen": [
     "Wie viele Süßigkeiten sind für Kinder okay?",
@@ -19075,7 +21540,8 @@ window.WISSEN = {
     "Mein Kind will ständig Süßes, was tun?",
     "Wie gehe ich mit Halloween-Süßigkeiten um?",
     "Mein Kind hat heimlich viel Süßes gegessen",
-    "Welche Snacks sind gut für die Zähne?"
+    "Welche Snacks sind gut für die Zähne?",
+    "Süßigkeitenschublade oder feste Regel?"
    ],
    "alter": [
     "1-3",
@@ -19091,12 +21557,12 @@ window.WISSEN = {
     "Schaut zuerst auf euren eigenen Umgang mit Süßem und was ihr als Familie wollt. Kauft wenig ein, dann muss auch weniger verboten werden; wollt ihr Süßes nicht zugänglich haben, bewahrt es außer Reichweite auf, statt es zu verbieten und offen stehen zu lassen.",
     "Legt eine feste Zeit für Süßes fest, zum Beispiel ein Stück Kuchen am späten Nachmittag, und vermeidet Süßes direkt vor den Mahlzeiten. Gekaufte Süßigkeiten müssen nicht sofort gegessen werden, das übt auch Geduld.",
     "Teilt große Mengen ein, etwa nach Halloween: Das Kind sucht sich ein paar Teile für die Woche oder eines pro Tag aus.",
-    "Überlegt vorher, wo eure Grenze liegt und warum, sonst gebt ihr beim Quengeln schnell nach. Zieht als Eltern an einem Strang.",
-    "Haltet den Frust der Kinder aus, wenn ihr einen neuen Rahmen einführt. Nach einigen Wochen wird es leichter.",
+    "Überlegt vorher, wo eure Grenze liegt und warum, sonst gebt ihr beim Quengeln schnell nach. Zieht als Eltern an einem Strang. Haltet den Frust der Kinder aus, wenn ihr einen neuen Rahmen einführt. Nach einigen Wochen wird es leichter.",
     "Setzt Kinder nicht ständig Weißbrot, Honig- oder Marmeladenbrot, Quetschies oder Müsliriegeln aus, denn laut Nicola Schmidt kommt es darauf an, wie oft am Tag der Zahnschmelz mit Zucker in Kontakt kommt.",
     "Sprecht über euch selbst, etwa dass euch etwas zu süß ist oder ihr danach müde werdet, damit Kinder sehen, dass Ablehnen möglich ist.",
     "Argumentiert nicht mit „sonst wirst du dick“, schaut lieber auf Wohlbefinden und Körpergefühl, und kommentiert Essen und Körper eures Kindes nicht.",
-    "Knüpft Süßes und Nachtisch nie an Bedingungen wie Aufessen, und verzichtet auf Essbelohnungen und die Einteilung in gesund und ungesund; laut einer Gästin wird das Verbotene sonst erst recht spannend."
+    "Knüpft Süßes und Nachtisch nie an Bedingungen wie Aufessen, und verzichtet auf Essbelohnungen und die Einteilung in gesund und ungesund; laut einer Gästin wird das Verbotene sonst erst recht spannend.",
+    "Wählt ein Konzept, das ihr durchhalten könnt, etwa einen festen Süßigkeitentag, eine Schüssel, eine Handvoll oder eine Schublade, bei der das Kind Bescheid sagt, und leitet klar mit \"So ist das bei uns, ein Stück\", statt mit kleinen Kindern zu verhandeln."
    ],
    "sichtweisen": [
     {
@@ -19114,6 +21580,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts Danielle Graf und Katja Seide streifen das Thema in zwei Folgen. Sie sagen, die Vorliebe für Süßes sei angeboren, weil süße Beeren energiereich und ungiftig sind, und empfehlen Süßes nur nach den Hauptmahlzeiten und nie an Bedingungen geknüpft; Nachtisch gibt es auch, wenn wenig gegessen wurde. Uneinig sind sie bei der Reihenfolge: Einer hält Nachtisch nach dem Essen für gängig, der andere serviert ihn eher vorher und nennt das einen Versuch wert, weil das Kind sonst den Nachtisch nicht einrechnet. In einer späteren Folge rät eine Gästin (Schiftern) davon ab, Essen als gesund oder ungesund zu bewerten oder Süßes zu rationieren, weil das Ungesunde dadurch verboten und spannend werde. Das liegt nah an der Skepsis der mutti-Hosts gegenüber strengen Verboten und an der Orientierung durch einen Rahmen bei gfk, ist aber grundsätzlicher gegen jede Essensbelohnung. Zahngesundheit spielt hier keine Rolle, anders als bei Nicola Schmidt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller sagt, es gebe keine allgemeine Regel, es hänge von der Familie und dem eigenen Umgang der Eltern ab. Sie nennt als wissenschaftliche Empfehlung gar keinen Zucker und sagt, in den ersten zwei Jahren brauche ein Kind nichts Süßes; sie selbst habe ihrem ersten Sohn lange nichts gegeben. Das ist ihre Aussage, die Hosts betonen, kein Medizin-Podcast zu sein. Damit ist sie strenger als die entspannte mutti-Haltung, bleibt aber bei klaren Konzepten statt Verboten: Süßigkeitenschublade mit Bescheid sagen, ein Süßigkeitentag, Schüssel oder eine Handvoll. Wie gfk setzt sie auf elterliche Führung; bei kleinen Kindern helfe Argumentieren nicht, Eltern müssten festlegen. Jana Altmann wünscht sich selbst oft eine feste Begrenzung. Bei Unsicherheit zu Ernährung und Zahngesundheit solltet ihr Kinderärztin oder Zahnarzt fragen."
     }
    ],
    "quellen": [
@@ -19132,14 +21602,6 @@ window.WISSEN = {
      "datum": "2025-09-02",
      "minute": "10:59",
      "thema": "Einstieg: kein Alles-oder-nichts beim Süßen"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 31,
-     "titel": "Kindern den Umgang mit Süßigkeiten beibringen",
-     "datum": "2025-09-02",
-     "minute": "25:58",
-     "thema": "Feste Zeiten für Süßes und Einteilen"
     },
     {
      "podcast": "mutti",
@@ -19167,19 +21629,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 35,
-     "titel": "Gute Tipps für schlechte Esser",
-     "datum": "2020-04-07",
-     "minute": "50:23",
-     "thema": "Süßes ohne Bedingungen, Nachtisch vorher oder nachher"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 246,
      "titel": "Mehr Entspannung am Familientisch - kindliches Essverhalten besser verstehen",
      "datum": "2026-07-28",
      "minute": "40:33",
      "thema": "Gesund gleich eklig, Ungesund gleich Belohnung, Rationieren"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 17,
+     "titel": "#17 Süßigkeiten, Gemüseverweigerung und Extra-Kochen fürs Kind",
+     "datum": "2024-11-30",
+     "minute": "37:58",
+     "thema": "Familienabhängig, in den ersten zwei Jahren nichts Süßes"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 17,
+     "titel": "#17 Süßigkeiten, Gemüseverweigerung und Extra-Kochen fürs Kind",
+     "datum": "2024-11-30",
+     "minute": "39:31",
+     "thema": "Zucker nicht nötig, Geschmack und Süßigkeitenschublade"
     }
    ],
    "verwandt": [
@@ -19391,7 +21861,7 @@ window.WISSEN = {
     "erziehungsstile",
     "wutanfaelle",
     "gefuehlsstarke-hochsensible-kinder",
-    "laute-kinder"
+    "impulskontrolle-kleinkind"
    ],
    "medizinisch": false,
    "einleitung": "Wenn ein Kind sich schwierig verhält, fühlen sich Eltern schnell verantwortlich oder von anderen beurteilt. Es ist unklar, wie viel davon an der Erziehung liegt und wie viel am Kind selbst."
@@ -19507,7 +21977,9 @@ window.WISSEN = {
     "Geschwister gestorben",
     "Sternenkind",
     "Kind verloren",
-    "Abschied nehmen"
+    "Abschied nehmen",
+    "Kind will nach Todesfall nicht in die Schule",
+    "Fehlgeburt Geschwisterkind"
    ],
    "fragen": [
     "Wie erkläre ich meinem Kind den Tod?",
@@ -19515,7 +21987,8 @@ window.WISSEN = {
     "Wie begleite ich mein Kind, wenn sein Geschwisterchen gestorben ist?",
     "Was sage ich Eltern, die ein Kind verloren haben?",
     "Mein Partner trauert anders als ich, was tun?",
-    "Soll man einen Toten nochmal anschauen?"
+    "Soll man einen Toten nochmal anschauen?",
+    "Mein Kind will nach einem Todesfall nicht in die Schule, was tun?"
    ],
    "alter": [
     "1-3",
@@ -19533,7 +22006,7 @@ window.WISSEN = {
     "Sagt nicht, jemand sei eingeschlafen, weil Kinder Schlafen sonst mit Angst verbinden können; sagt stattdessen, dass das Herz aufgehört hat zu schlagen.",
     "Sprecht kindgerecht über den Verlust und fasst als Erwachsene Gefühle in Worte; Kinder dürfen zwischen traurig, fröhlich und wütend wechseln.",
     "Macht Kindern klar, dass sie nichts falsch gemacht haben, damit sich keine Schuldgefühle festsetzen.",
-    "Trauert als Familie mit Ritualen wie Erinnerungskiste, Trauertagebuch (kleine Kinder können malen), Kerzen oder bemalten Steinen; ein totes Tier im Wald kann ein erster Anlass sein, Abschied zu üben.",
+    "Trauert als Familie mit Ritualen wie Erinnerungskiste, Trauertagebuch (kleine Kinder können malen), Kerzen oder bemalten Steinen; ein totes Tier im Wald kann ein erster Anlass sein, Abschied zu üben; macht Rituale freiwillig und akzeptiert ein Nein des Kindes.",
     "Lasst Angehörige beim Abschied Zeit und kleine Aufgaben haben, etwa Beigaben zu richten oder eine Urne zu gestalten; die Hosts hören vom Bestatter, dass es vielen guttut, Verstorbene noch einmal anzuschauen.",
     "Als Paar: Sprecht miteinander und geht davon aus, dass ihr unterschiedlich trauert; jede und jeder sorgt für die eigenen Gefühle, und ihr trefft euch immer wieder, etwa an einem besonderen Ort.",
     "Als Außenstehende: Hört zu ohne zu bewerten, sagt ehrlich, dass euch die Situation überfordert, und macht konkrete Angebote wie Einkaufen oder Spazierengehen, auch Wochen später noch.",
@@ -19543,6 +22016,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts sind sich einig, dass Ehrlichkeit besser ist als Verschweigen; eine Gästin (Autorin) nennt es, Kindern die Wahrheit zuzumuten, und ordnet Reaktionen nach Alter. Eine Gästin, die als Trauerbegleiterin und Mutter spricht, beschreibt Kindertrauer als Wellen und warnt, dass Kinder ohne Antworten eigene Erklärungen suchen und sich schuldig fühlen können. Ein Gast aus dem Bestattungswesen wirbt für einen offenen, selbstbestimmten Umgang mit Abschied und Bestattung und sieht vorab bezahlte Verträge eher kritisch. Bei Eltern, die ein Kind verloren haben, betonen Gästinnen, dass jeder anders trauert, Schuldgefühle dazugehören und Wegdrücken des Schmerzes ungesund werden kann. Ein Teenager schildert als Geschwisterkind, es nerve, wenn Erwachsene vorschnell annehmen, es gehe ihr schlecht; besser sei, direkt zu fragen. Die Hosts geben zu, wenig eigene Erfahrung mit Todesfällen zu haben."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller rät, Kindern in jedem Alter ehrlich und klar zu sagen, dass jemand gestorben ist und der Körper nicht mehr funktioniert; Umschreibungen wie „entschlafen“ könnten Angst vor dem Einschlafen auslösen. Nach ihrer Einordnung haben Kinder bis etwa zwei Jahre noch kein Verständnis von Tod und reagieren auf die Trauer der Eltern, mit zwei bis vier Jahren wird Tod eher als vorübergehend erlebt, im Vorschulalter wird die Endgültigkeit begriffen. Kinder trauern minutenweise und wechseln schnell zu Spiel und Fröhlichkeit; Fragen kommen plötzlich. Bis etwa sechs Jahren fühlen sie sich oft schuldig, deshalb solle man ausdrücklich sagen, dass sie keine Schuld haben. Erwachsene dürfen Traurigkeit zeigen, ohne das Kind zu tief einzubinden, und sie müssen nicht alles richtig machen. Bei einem verlorenen Geschwisterchen in der Schwangerschaft betont sie Ehrlichkeit über die eigene Traurigkeit und dass man sich Hilfe holen darf; die Gäste kritisieren zudem, dass der Tod ein Tabuthema ist. Mit dem Rat zum Ehrlichsein stimmt sie mit der Trauerbegleiterin aus dem anderen Podcast überein."
     }
    ],
    "quellen": [
@@ -19593,6 +22070,22 @@ window.WISSEN = {
      "datum": "2019-08-13",
      "minute": "35:14",
      "thema": "Wie das Geschwisterkind den Tod erlebte, Rat an Erwachsene"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 39,
+     "titel": "#38 Wenn Papa nicht mehr wiederkommt – Verena Wriedt über Tod, Trauer und Weiterleben mit Kind",
+     "datum": "2025-07-19",
+     "minute": "06:45",
+     "thema": "Kindern ehrlich und klar vom Tod erzählen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 39,
+     "titel": "#38 Wenn Papa nicht mehr wiederkommt – Verena Wriedt über Tod, Trauer und Weiterleben mit Kind",
+     "datum": "2025-07-19",
+     "minute": "22:28",
+     "thema": "Wie Kinder je nach Alter den Tod verstehen, Schuldgefühle"
     }
    ],
    "verwandt": [
@@ -19616,7 +22109,10 @@ window.WISSEN = {
     "Trennung der Eltern",
     "Alleinerziehend",
     "Ex-Partner",
-    "Loyalitätskonflikt"
+    "Loyalitätskonflikt",
+    "zusammenbleiben wegen der Kinder",
+    "Krise nach der Geburt",
+    "Co-Parenting"
    ],
    "fragen": [
     "Wie sage ich meinem Kind, dass wir uns trennen?",
@@ -19624,7 +22120,8 @@ window.WISSEN = {
     "Schadet eine Trennung meinem Kind?",
     "Mein Kind gibt sich die Schuld an der Trennung, was tun?",
     "Mein Ex redet schlecht über mich vor den Kindern, was tun?",
-    "Wie schaffe ich den Alltag als Alleinerziehende?"
+    "Wie schaffe ich den Alltag als Alleinerziehende?",
+    "Ist es normal, dass die Beziehung nach dem ersten Kind kriselt?"
    ],
    "alter": [
     "1-3",
@@ -19652,6 +22149,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts und ihre Gäste betonen mehrfach, dass Trennung kein automatisches Trauma ist: Eine Gästin (Autorin) sagt, es gebe dafür keine Belege, eine Gästin (Familienberaterin) nennt sie Baustein der Entwicklung und Risikofaktor zugleich. Als belastend gelten laut den Gästen vor allem Dauerstreit und Loyalitätskonflikte, nicht die Trennung selbst. Mehrere Gäste raten, der Kinder wegen nicht zusammenzubleiben, wenn nur noch geschauspielert wird; Kinder merkten das ohnehin. Eine Gästin (Expertin für Trennungsbegleitung) nennt die ersten 18 bis 24 Monate als schwierigste Zeit, danach seien Trennungskinder oft nicht mehr von anderen zu unterscheiden. Uneinigkeit gibt es eher im Ton: Während die einen vor allem Struktur und Sachlichkeit betonen, legen andere mehr Wert darauf, unverarbeitete Trauer ernst zu nehmen, die bei Erwachsenen oft lange nachwirke. Auch eine polyamore Familie kommt zu Wort: Dort heiße es, Bindung, Verlässlichkeit und Ehrlichkeit zählten mehr als die Familienform. Zum Thema Unterhalt und staatliche Hilfe äußert sich eine Gästin ausdrücklich nur als Laiin und rät, sich beraten zu lassen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "In einer Gastfolge sagt ein Gast (Vater und Autor, selbst Kind getrennter Eltern), gesund getrennte Eltern, die gut miteinander umgehen, seien für Kinder besser als Eltern, die wegen der Kinder zusammenbleiben und viel streiten; sonst bekämen Kinder leicht einen Schuldrucksack. Das deckt sich mit den Wunschkind-Gästen, die Dauerstreit als das Belastende sehen. Er beschreibt auch Nachteile aus Kindersicht, etwa Überforderung oder fehlende Grenzen, und betont, sein Weg passe nicht für alle. Kinderpsychologin Claudia Schwarzlmüller weist darauf hin, dass die Elternschaft beim ersten Kind offiziell als normative Lebenskrise gilt, die zwei bis drei Jahre dauert; sie sagt ausdrücklich nicht, dass man in einer katastrophalen Beziehung zusammenbleiben soll. Neu ist dieser Blick auf die Frühphase: Weil sich viele in den ersten zwei Jahren trennen, helfe es zu wissen, dass es eine gemeinsame Krise ist. Das Thema kommt dort nur in einer Gastfolge vor."
     }
    ],
    "quellen": [
@@ -19702,6 +22203,14 @@ window.WISSEN = {
      "datum": "2025-12-16",
      "minute": "19:54",
      "thema": "Trennung, Finanzen und staatliche Unterstützung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 53,
+     "titel": "#52 Wie Väter Verantwortung übernehmen – Gast-Special mit Lukas Klaschinski",
+     "datum": "2026-02-07",
+     "minute": "06:42",
+     "thema": "Zusammenbleiben oder trennen wegen der Kinder"
     }
    ],
    "verwandt": [
@@ -19710,7 +22219,7 @@ window.WISSEN = {
     "paarstreit-vor-kindern",
     "gefuehle-begleiten",
     "eltern-psyche-hilfe",
-    "regression-rueckschritte"
+    "vaterrolle"
    ],
    "medizinisch": true,
    "einleitung": "Ihr trennt euch oder überlegt es, und du fragst dich, wie du es deinem Kind sagst und ob ihr der Kinder wegen zusammenbleiben solltet. Das sind schwere Entscheidungen, und die Sorge um die Kinder wiegt dabei besonders. Hier sprechen Gäste darüber, was Kinder in dieser Zeit brauchen. Bei rechtlichen und finanziellen Fragen hilft Fachberatung."
@@ -19729,7 +22238,10 @@ window.WISSEN = {
     "Kind vermisst Mama",
     "langer Abschied",
     "Wegschleichen",
-    "Tränen Eingewöhnung"
+    "Tränen Eingewöhnung",
+    "Kind weint in der Kita",
+    "Übergangsobjekt",
+    "Bringsituation"
    ],
    "fragen": [
     "Mein Kind weint, wenn ich zur Arbeit gehe, was tun?",
@@ -19737,7 +22249,8 @@ window.WISSEN = {
     "Mein Kind klammert sich an mich, wenn ich verreise",
     "Mein Kind vermisst abends den Papa oder die Mama, die nicht da ist",
     "Mein Kind vermisst den anderen Elternteil nach der Trennung",
-    "Darf ich mich wegschleichen, wenn mein Kind weint?"
+    "Darf ich mich wegschleichen, wenn mein Kind weint?",
+    "Mein Kind weint morgens beim Abschied in der Kita, was tun?"
    ],
    "alter": [
     "1-3",
@@ -19749,12 +22262,12 @@ window.WISSEN = {
     "gefuehle",
     "eltern"
    ],
-   "kurz": "Hier geht es um die Gefühle des Kindes beim Abschied und was Eltern dabei tun können, auch außerhalb der Kita; zum Ablauf der Eingewöhnung gibt es den Artikel „Kita-Eingewöhnung“. Kathy Weber sagt, dass Kinder traurig sein und beim Abschied weinen dürfen. Entscheidend ist für sie die Klarheit der Eltern: vorher Nähe auftanken, klar übergeben, gehen, und dem Kind Nähe-Strategien wie Kussglas oder ein getragenes T-Shirt mitgeben. Das Kind entscheidet nicht, ob ihr geht, eure Führung und Empathie helfen ihm, den Abschied zu schaffen.",
+   "kurz": "Hier geht es um die Gefühle des Kindes beim Abschied und was Eltern dabei tun können, auch außerhalb der Kita; zum Ablauf der Eingewöhnung gibt es den Artikel „Kita-Eingewöhnung“. Kathy Weber sagt, dass Kinder traurig sein und beim Abschied weinen dürfen. Entscheidend ist für sie die Klarheit der Eltern: vorher Nähe auftanken, klar übergeben, gehen, und dem Kind Nähe-Strategien wie Kussglas oder ein getragenes T-Shirt mitgeben. Das Kind entscheidet nicht, ob ihr geht, eure Führung und Empathie helfen ihm, den Abschied zu schaffen. Die Kinderpsychologin Claudia Schwarzlmüller hält Weinen beim Abschied für normal und meist schnell vorbei, ein kurzer, klarer Abschied mit sicherem Tonfall hilft meist mehr als ein langer.",
    "tipps": [
     "Klärt vorher mit dem anderen Elternteil, wie der Morgen für alle machbar abläuft, und sagt es dem Kind. Ältere Kinder können mitreden oder es im Rollenspiel durchspielen.",
     "Haltet eine klare Reihenfolge ein: Zeit und Rituale mit jedem Kind, Übergabe an den anderen Elternteil mit klaren Worten („Papa ist jetzt für dich zuständig, du hast alles, was du brauchst“), dann gehen, ohne umzukehren.",
-    "Sagt „Ich gehe jetzt“ statt zu fragen, ob es in Ordnung ist; das Kind entscheidet nicht, ob ihr geht. Schleicht euch nicht heimlich weg, denn ein klares Tschüss gibt Sicherheit.",
-    "Gebt dem Kind Nähe für die Zeit ohne euch mit: Kussglas, Foto, Kuscheltier, ein Kleidungsstück mit eurem Geruch, ein Rucksack oder Kästchen. Nehmt selbst etwas vom Kind mit.",
+    "Sagt „Ich gehe jetzt“ statt zu fragen, ob es in Ordnung ist; das Kind entscheidet nicht, ob ihr geht. Schleicht euch nicht heimlich weg, denn ein klares Tschüss gibt Sicherheit. Claudia Schwarzlmüller rät, mit sicherer, nach unten gehender Stimme zu sprechen und den Abschied kurz zu halten; kleine Kinder achten mehr auf den Tonfall als auf Worte.",
+    "Gebt dem Kind Nähe für die Zeit ohne euch mit: Kussglas, Foto, Kuscheltier, ein Kleidungsstück mit eurem Geruch, ein Rucksack oder Kästchen. Nehmt selbst etwas vom Kind mit. Auch ein Herz auf dem Handrücken oder eine Lieblingsfigur kann als Verbindungsstück dienen.",
     "Bereitet größere Kinder vor: Wann geht ihr, wie lange, wann kommt ihr wieder, welches Abschiedsritual gibt es?",
     "Klammert das Kind, umarmt es zum Abschied, löst die Hände liebevoll und nehmt es auf den Arm. Bleibt dann bei ihm, ohne Zeitdruck, und spiegelt: „Du vermisst Mama so, ich helfe dir.“",
     "Vermisst das Kind den abwesenden Elternteil am Abend oder nach einer Trennung: Richtet eine Papa- oder Mamakiste ein, lasst Kind und Gegenstände (T-Shirt, Kuscheltier) „aufladen“ und lasst es auswählen, was ihm hilft.",
@@ -19769,6 +22282,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts und ihre Gäste stimmen mit Kathy Weber (gfk) darin überein, dass ein klares, ehrliches Tschüss wichtiger ist als ein langer oder heimlicher Abschied. Ein Gast hält den Rat, sich wegzuschleichen, für einen Trugschluss: Das Kind weine dann zwar nicht, stehe aber unter hohem innerem Stress. Danielle Graf vergleicht das klare Tschüss mit einer Sirene, die Sicherheit signalisiert. Einen deutlichen Unterschied gibt es bei den Tränen: Weber lässt Traurigkeit zu und sagt, das Kind dürfe weinen. Eine Gästin (Expertin für Kita-Eingewöhnung) unterscheidet zwischen Tränen der Traurigkeit, die gut getröstet werden, und Panik oder Verzweiflung, und sagt in einer späteren Folge sogar, Tränen gehörten nicht zur Eingewöhnung dazu. Sie rät, zuerst zu atmen und zu trösten und erst danach die Abgabesituation anzupassen, und nennt einen Einbruch nach einigen Wochen normal."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller ordnet Weinen beim Abschied als normal ein, weil jeder Übergang für Kinder schmerzlich ist, und sagt, es sei meist nach wenigen Minuten vorbei, auch wenn es sich für Eltern länger anfühlt. Wie Kathy Weber (gfk) und wunschkind rät sie zu einem kurzen, klaren Abschied statt eines hinausgezögerten. Sie ergänzt, dass kleine Kinder weniger auf Worte als auf den Tonfall achten und eine nach unten gehende Stimme am Satzende sicherer wirkt. Sie empfiehlt Übergangsobjekte, feste Morgenrituale und die Rückmeldung der Erzieherinnen und nennt zu viel Mitleid eher verstärkend; Kathy Weber betont dagegen stärker Nähe-Strategien und Trauer, die sein darf. Jana Altmann berichtet, dass ihr Kind trotz guter Eingewöhnung Phasen hatte, in denen es nicht gehen wollte, was beide als normalen Verlauf sehen."
     }
    ],
    "quellen": [
@@ -19779,14 +22296,6 @@ window.WISSEN = {
      "datum": "2023-05-28",
      "minute": "17:54",
      "thema": "Den Morgenabschied klar gestalten, Übergabe an den Papa"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 83,
-     "titel": "104 A - wie Abschied: Wie du den Trennungsschmerz deines Kindes begleitest",
-     "datum": "2023-05-28",
-     "minute": "12:46",
-     "thema": "Säckchen mit Nähe für Kinder und für die Mutter"
     },
     {
      "podcast": "gfk",
@@ -19813,14 +22322,6 @@ window.WISSEN = {
      "thema": "Vermissen des anderen Elternteils, Papakiste"
     },
     {
-     "podcast": "gfk",
-     "nr": 144,
-     "titel": "Umgang mit Großeltern: Differenzen in der Kindererziehung meistern – gemeinsam, ohne Strafen und Lob",
-     "datum": "2025-01-13",
-     "minute": "26:46",
-     "thema": "Das Kind braucht das Abschiedsritual"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 69,
      "titel": "Trennungsängste mit Dr. Oliver Dierssen",
@@ -19835,6 +22336,22 @@ window.WISSEN = {
      "datum": "2025-07-15",
      "minute": "43:13",
      "thema": "Gehören Tränen dazu?"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 10,
+     "titel": "#10 Fremdbetreuung Part 2",
+     "datum": "2024-08-24",
+     "minute": "07:54",
+     "thema": "Abschied kurz und klar halten, Rückmeldung der Kita"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 10,
+     "titel": "#10 Fremdbetreuung Part 2",
+     "datum": "2024-08-24",
+     "minute": "10:14",
+     "thema": "Tonfall beim Abschied"
     }
    ],
    "verwandt": [
@@ -20005,7 +22522,11 @@ window.WISSEN = {
     "Stuhlverweigerung",
     "Bettnässen",
     "nächtliches Einnässen",
-    "Klingelhose"
+    "Klingelhose",
+    "Windelfrei",
+    "schwedische Methode",
+    "Töpfchen verweigern",
+    "Kind versteckt sich zum Kacken"
    ],
    "fragen": [
     "Wann wird ein Kind trocken?",
@@ -20014,7 +22535,9 @@ window.WISSEN = {
     "Muss das Kind die Windel von allein abgeben?",
     "Mein Kind will zum Kacken die Windel",
     "Ab wann kann mein Kind trocken werden?",
-    "Mein Kind nässt mit sieben noch nachts ein, was tun?"
+    "Mein Kind nässt mit sieben noch nachts ein, was tun?",
+    "Soll ich aktiv trainieren oder abwarten?",
+    "Mein Kind hält beim Wickeln nicht still und will ein Video"
    ],
    "alter": [
     "1-3",
@@ -20033,7 +22556,7 @@ window.WISSEN = {
     "Geht in Etappen vor: erst zu Hause ohne Windel, dann der Kita Bescheid geben, nachts zunächst noch mit Windel; ist die Windel fünf bis sieben Morgen in Folge trocken, lasst sie nachts weg.",
     "Bei älteren Kindern, die nachts noch Windeln tragen, lasst die Windel trotzdem weg und nehmt ein paar Wochen Wäschewechsel in Kauf; Einnässen lasst vorher ärztlich abklären. Bei nächtlichem Einnässen nennt Nicola Schmidt als Gast bei Danielle Graf und Katja Seide, das Kind etwa eine halbe Stunde vor der üblichen Einnässzeit sanft zur Toilette zu wecken und abends anzukündigen, dass ihr das tun werdet.",
     "Will ein Kind das große Geschäft nur in der Windel machen, macht keinen Druck, nehmt es mit aufs Klo, setzt euch notfalls mit Windel aufs Töpfchen und macht die Windel schrittweise lockerer.",
-    "Lasst das Kind den Windelinhalt selbst entsorgen, am besten spielerisch in die Toilette, und haltet es beim Wechseln nicht mit Gewalt fest.",
+    "Versteckt sich das Kind oder sperrt sich gegen das Töpfchen, sucht das Hindernis (Hocker für stabile Füße, Aufsatz mit Stufen, ruhiger Ort); bei starker Verweigerung lasst das Thema fallen, die Windel bleibt dann eine Sicherheit.",
     "Schon bei Babys könnt ihr Signale beantworten (Abhalten in Hockhaltung), aber nur, wenn das Kind mitmacht, nie mit Zwang."
    ],
    "sichtweisen": [
@@ -20048,6 +22571,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Alle drei Passagen stammen aus einer Folge, in der Nicola Schmidt bei Danielle Graf und Katja Seide zu Gast ist, und decken sich deshalb stark mit ihrer Sicht im artgerecht-Material. Sie unterscheidet zwischen trocken, mit Hilfe trocken und eigenständig trocken, rät zu Entspannung und lehnt Töpfchentraining mit festen Zeiten, Belohnung und Strafe ab; sie nennt dafür eine Langzeitstudie, deren Zahlen sie als wenig erforscht bezeichnet. Wie mutti sieht sie Windelfrei als sinnvoll, wirbt dafür, empfiehlt es aber nur, wenn es die Dinge einfacher macht, und nennt als Einstiegsfenster die ersten Monate oder etwa 14 bis 18 Monate. Ergänzend beschreibt sie einen Nass-und-kalt-Trick mit zeitweise windelfreier Zeit für Kinder, die Nässe nicht bemerken, und sagt, Rückschritte etwa bei Umzug oder Schulstart seien oft vorübergehend. Klingelhosen hält sie für unnötig; bei regelmäßigem Einnässen größerer Kinder kann nach ihr ärztliche Abklärung sinnvoll sein, ein Hormon könne beteiligt sein. Hosts und Gäste sagen, wer das erlebe, sei nicht allein."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, es gebe nicht den einen perfekten Weg, Eltern könnten hier nichts kaputt machen. Trockenwerden sei teils körperlich, zu einem großen Teil aber sozial, und moderne Windeln saugen so gut, dass Kinder kaum Nässe spüren; darin liegt sie nah bei Mutti. Anders als dort setzt sie bei den üblichen Familien auf Abwarten und Töpfchenmomente im Tempo des Kindes und neigt aktuell zum schwedischen Modell, bei dem man dem Kind liebevoll und klar sagt, dass es jetzt dran ist, und die Windel weglässt; selbst ausprobiert hat sie das nicht. Klarheit hält sie für den meistvernachlässigten Punkt, Druck sieht sie kritisch. Sich zu verstecken sei ein klassisches Signal der Bereitschaft; bei starker Verweigerung empfiehlt sie, das Thema ruhen zu lassen. Ein Belohnungs-Goodie sei im Einzelfall pragmatisch, obwohl sie Belohnungen sonst eher ablehnt. Abhalten gilt den Hosts als valider Ansatz, den sie nicht als Expertinnen vertreten. Bei Fragen zum Körper sollte ärztlicher Rat eingeholt werden."
     }
    ],
    "quellen": [
@@ -20076,14 +22603,6 @@ window.WISSEN = {
      "thema": "Babysignale und wie Abhalten funktioniert"
     },
     {
-     "podcast": "mutti",
-     "nr": 16,
-     "titel": "Müssen Kinder am Tisch still sitzen?",
-     "datum": "2025-04-09",
-     "minute": "54:12",
-     "thema": "Hörerfrage: Ohne Druck, windelfreie Situationen nutzen"
-    },
-    {
      "podcast": "artgerecht",
      "nr": 39,
      "titel": "Der geheime Trick fürs Trockenwerden",
@@ -20100,20 +22619,28 @@ window.WISSEN = {
      "thema": "Warum Kinder ohne Kontakt am Po das große Geschäft machen"
     },
     {
-     "podcast": "artgerecht",
-     "nr": 37,
-     "titel": "„Hilfe, mein Kind macht das große Geschäft nur in die Windel – was tun?“",
-     "datum": "2025-05-06",
-     "minute": "03:38",
-     "thema": "Erklären, zeigen, Töpfchen als Brücke"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 11,
      "titel": "Sauber werden, sauber bleiben: Windelfrei und Töpfchentraining",
      "datum": "2019-04-23",
      "minute": "14:18",
      "thema": "Trocken, mithilfe trocken, eigenständig; Zeitfenster zum Einstieg"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 51,
+     "titel": "#50 Wie Trockenwerden funktioniert – und wie du dein Kind entspannt begleitest",
+     "datum": "2026-01-10",
+     "minute": "13:19",
+     "thema": "Aktiv trainieren oder abwarten, schwedisches Modell"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 51,
+     "titel": "#50 Wie Trockenwerden funktioniert – und wie du dein Kind entspannt begleitest",
+     "datum": "2026-01-10",
+     "minute": "19:14",
+     "thema": "Kind versteckt sich oder verweigert das Töpfchen"
     }
    ],
    "verwandt": [
@@ -20142,7 +22669,11 @@ window.WISSEN = {
     "Kind will selbst entscheiden",
     "Wackelzahnpubertät",
     "Flügeljahre",
-    "Spurwechsel"
+    "Spurwechsel",
+    "Trotzphase oder Autonomiephase",
+    "Kind will alles alleine machen",
+    "Nein-Phase",
+    "Wutanfall wegen Brot"
    ],
    "fragen": [
     "Wie viel Selbstbestimmung braucht mein Kind?",
@@ -20151,7 +22682,9 @@ window.WISSEN = {
     "Sind zwei Pullover zur Wahl schon Autonomie?",
     "Mein Zweijähriges rennt auf der Straße weg, was tun?",
     "Kind schreit bei Zähneputzen und Anziehen, was hilft?",
-    "Was passiert in den Flügeljahren?"
+    "Was passiert in den Flügeljahren?",
+    "Warum flippt mein Kleinkind wegen eines falsch geschnittenen Brots aus?",
+    "Wann beginnt die Trotzphase?"
    ],
    "alter": [
     "1-3",
@@ -20171,8 +22704,8 @@ window.WISSEN = {
     "Entschärft Dauerkonflikte wie Anziehen, Zähneputzen oder Essen, indem ihr die Situation umgestaltet (zum Beispiel Fingerfood statt Suppe) oder spielerisch macht, etwa mit einer Anziehstraße oder einem Anziehroboter, und das Kind mitbestimmen lasst, wie etwas geschieht.",
     "Nehmt Ideen des Kindes ernst, fragt nach dem Grund und erklärt Folgen, statt sofort Nein zu sagen.",
     "Stellt Kinder nicht vor zu viele Entscheidungen: Kleine Mitbestimmung wie Einkaufswünsche, ein Lieblingsgericht pro Woche oder Ausflugsideen zählt schon. Schickt euch das Kind beim Anziehen ständig herum, legt eine Zeit lang die Kleidung klar raus und lasst später wieder mehr zu.",
-    "Bei Gesundheit und Sicherheit dürft ihr bestimmen: Nehmt ein Kind, das auf der Straße wegrennt, an die Hand oder auf den Arm, auch wenn es zieht, denn das ist keine Gewalt, solange ihr nicht wehtut. Ein schlechtes Gewissen müsst ihr dafür nicht haben.",
-    "Fragt euch bei jedem Nein, welches Bedürfnis nach Sicherheit fehlt, etwa Geborgenheit, Führung oder Orientierung. Lasst euer Kind so viel wie möglich selbst machen und helft nur so, dass es den Eindruck hat, es schafft es allein, zum Beispiel indem ihr den Marmeladendeckel nur anlöst."
+    "Bei Gesundheit und Sicherheit dürft ihr bestimmen: Nehmt ein Kind, das auf der Straße wegrennt, an die Hand oder auf den Arm, auch wenn es zieht, denn das ist keine Gewalt, solange ihr nicht wehtut. Ein schlechtes Gewissen müsst ihr dafür nicht haben. Wenn euch der Weg wirklich egal ist, lasst das Kind entscheiden; ist er es nicht, bleibt dabei und begleitet den Frust.",
+    "Fragt euch bei jedem Nein, welches Bedürfnis nach Sicherheit fehlt, etwa Geborgenheit, Führung oder Orientierung. Lasst euer Kind so viel wie möglich selbst machen und helft nur so, dass es den Eindruck hat, es schafft es allein, zum Beispiel indem ihr den Marmeladendeckel nur anlöst. Zu viel Service erzeugt laut Claudia Schwarzlmüller Frust, den das Kind nicht benennen kann: Ein falsch geschnittenes Brot oder ein hingestellter Teller ist dann oft der Anlass, weil ihm der Prozess weggenommen wurde."
    ],
    "sichtweisen": [
     {
@@ -20190,6 +22723,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "In wunschkind ist vor allem Herbert Renz-Polster zu Gast, der lieber von „Flügeljahren“ als von Autonomiephase spricht, weil Kinder in dieser Zeit an mehreren Entwicklungsbaustellen gleichzeitig arbeiten (Ich, Können, Selbstregulation, Bindung, soziale Eingewöhnung). Er beschreibt Kinder als kleine Handwerker mit viel Ehrgeiz und wenig Können, die Vorlagen von Erwachsenen brauchen; zuerst sei das Gaspedal da, die Bremse komme später. Autonomie ist für ihn ein Gemisch aus Entscheiden und Freiraum für Handlungen, und zu viel Entscheidungsautonomie führe zu Dauerfrust. Wie mutti sieht er Autonomie nicht als bloßes Wählenlassen; anders als manche Lesart der Bedürfnisorientierung hält er es für falsch, dass Eltern kein Nein sagen dürften. Seine Aussagen sind seine Einschätzung und keine Anleitung für den Einzelfall."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller hält „Trotz“ für irreführend: Das Kind handelt für sich und nicht gegen die Eltern. Laut ihr beginnt die Phase meist mit 18 Monaten bis zwei Jahren, wenn das Kind merkt, dass es ein eigenes Ich ist, und wird oft leichter, sobald es besser sprechen kann. Autonomie heißt für sie bei Kleinkindern nicht, viel zu entscheiden, sondern viele Dinge selbst zu tun; das deckt sich mit Kathy Weber (gfk), mutti und artgerecht, die ebenfalls Selbermachen und weniger Kontrolle betonen. Scheinbar absurde Wutanfälle sieht sie als Frust über weggenommene Prozesse und warnt vor zu viel Service. Wo es den Eltern egal ist, darf das Kind entscheiden, wo nicht, bleiben Eltern bei ihrem Weg und begleiten den Frust; dieses Entscheidungsprinzip ähnelt der Rahmenlogik der anderen Podcasts. Sie glaubt nicht, dass entspannte Eltern automatisch entspannte Kinder bedeuten, und meint, zufriedene Kinder führten zu zufriedenen Eltern; Jana Altmann merkt an, dass es sich trotz neuem Namen für Eltern genauso schwierig anfühlt."
     }
    ],
    "quellen": [
@@ -20250,12 +22787,12 @@ window.WISSEN = {
      "thema": "Was ist Autonomie?"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 224,
-     "titel": "Auf die Flügel kommt es an – Herbert Renz-Polster über Autonomie, Verbundenheit und fehlende Entwicklungsräume",
-     "datum": "2026-02-24",
-     "minute": "03:40",
-     "thema": "Fünf Entwicklungsbaustellen"
+     "podcast": "kinderdolmetscher",
+     "nr": 3,
+     "titel": "#3 Wutanfälle, Autonomiephase und Co: Kleine Kinder - große Gefühle Part 2",
+     "datum": "2024-05-18",
+     "minute": "37:07",
+     "thema": "Autonomie heißt selbst machen, nicht selbst entscheiden; Service erzeugt Frust"
     }
    ],
    "verwandt": [
@@ -20280,13 +22817,16 @@ window.WISSEN = {
     "Abschied vom alten Zuhause",
     "Jobwechsel Eltern",
     "Kinderzimmer neu",
-    "Kind haut nach Umzug"
+    "Kind haut nach Umzug",
+    "Umzug mit Kleinkind",
+    "Kind vermisst altes Zuhause"
    ],
    "fragen": [
     "Wie bereite ich mein Kind auf einen Umzug vor?",
     "Mein Kind haut und tritt wieder, seit sich bei uns viel verändert. Was steckt dahinter?",
     "Wie begleite ich mein Kind bei vielen Veränderungen gleichzeitig?",
-    "Darf mein Kind sein neues Zimmer mitgestalten?"
+    "Darf mein Kind sein neues Zimmer mitgestalten?",
+    "Vermisst mein Kind das alte Zuhause?"
    ],
    "alter": [
     "1-3",
@@ -20300,12 +22840,12 @@ window.WISSEN = {
    "kurz": "Für Eltern ist ein Umzug ein Wohnortwechsel, für Kinder laut Kathy Weber ein Verlust von Orientierung, der ihr Bedürfnis nach Sicherheit erschüttert. Alte Verhaltensweisen wie Hauen und Treten können dann zurückkehren. Hilfreich sind feste Rituale, früher Abschied vom Alten und kleine Entscheidungen, die das Kind schon treffen kann.",
    "tipps": [
     "Notiert euch, welche Bereiche von Sicherheit gerade wackeln (Orientierung, Autonomie, Rituale, Routine, Zuverlässigkeit), und prüft für jeden, was ihr im Alltag tun könnt.",
-    "Haltet feste Rituale morgens, mittags und abends auch während des Umzugs, in einer Zwischenwohnung und im neuen Haus aufrecht.",
-    "Beginnt früh mit dem Abschied vom Alten: Fotoalbum vom alten Zuhause, Lieblingsstellen verabschieden, Kisten gemeinsam packen und winken.",
-    "Gebt dem Kind kleine Entscheidungen, etwa welche Puppe in welche Kiste kommt, und zeigt Fotos vom neuen Haus und dem Zimmer, zu dem die Kiste gehört.",
+    "Haltet feste Rituale morgens, mittags und abends auch während des Umzugs, in einer Zwischenwohnung und im neuen Haus aufrecht; der chaotische Umzugstag selbst ist laut Claudia Schwarzlmüller ohne das Kind oft besser.",
+    "Beginnt früh mit dem Abschied vom Alten: Fotoalbum vom alten Zuhause, Lieblingsstellen verabschieden, Kisten gemeinsam packen und winken, und bereitet in kleinen Informationen vor („Hier steht dein Bett“), ohne ein Problem herbeizureden, das das Kind gar nicht hat.",
+    "Gebt dem Kind kleine Entscheidungen, etwa welche Puppe in welche Kiste kommt, und zeigt Fotos vom neuen Haus und dem Zimmer, zu dem die Kiste gehört, und lasst es wichtige Dinge wie Kuscheltier oder Bettdecke selbst einpacken.",
     "Fragt nach Farben und Gestaltung des Zimmers erst, wenn das Kind dort angekommen ist und eine Nacht geschlafen hat; vorher überfordert die Mitbestimmung.",
     "Sammelt vorab mit dem Kind Ideen für seine Ruhe-Oase und malt dazu Bilder, ohne sie als verbindlich zu verkaufen.",
-    "Bei einem Zweijährigen reicht es, es bei den Gefühlen zu begleiten, zu winken, Tschüss zu sagen und ein Bild malen zu lassen.",
+    "Bei einem Zweijährigen reicht es, es bei den Gefühlen zu begleiten, zu winken, Tschüss zu sagen und ein Bild malen zu lassen; benennt, dass man sich freuen und zugleich vermissen kann.",
     "Sagt nicht „Mama muss los“, wenn eigentlich ihr losmöchtet, damit die Verantwortung nicht beim Kind liegt.",
     "Bei jeder größeren Veränderung gilt: Orientierung, Rituale und Führung anbieten und wiederholen, und am Verhalten ablesen, ob das Kind erneut Sicherheit braucht."
    ],
@@ -20313,6 +22853,10 @@ window.WISSEN = {
     {
      "podcast": "gfk",
      "text": "Kathy Weber erklärt, dass Kinder bei einem Umzug kognitiv noch gar keine Vorstellung davon haben, was Umziehen heißt; ihr Nervensystem schlägt Alarm, weil alles neu ist. Hauen und Treten einer Vierjährigen deutet sie als Rückgriff auf eine alte Strategie, mit der das Kind schon früher auf unerfüllte Sicherheit aufmerksam gemacht hat. Sie nennt das ein Signal, das man ernst nehmen darf. Sie lehnt beides ab: Kinder in Watte zu packen und das Argument, man habe das früher auch überlebt. Sie weist darauf hin, dass in der vollen Umzugszeit oft Rituale und Auftanken wegfallen. Auch bei Übergängen wie Schulwechsel, Trennung der Eltern oder Urlaub rutschen Kinder laut ihr unabhängig vom Alter auf das Bedürfnis Sicherheit, und erst wenn Führung sie erfüllt, kommen sie in ihrer Entwicklung wieder an."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sieht den Umzug entspannter als Kathy Weber (gfk): Kleine Kinder hätten oft wenig Probleme, weil die wichtigsten Menschen mitkommen und Freundschaften vor dem Schulalter noch wandelbar sind. Man solle kein Problem herstellen, das gar nicht da ist, in kleinen Informationen vorbereiten und beim Ankommen viel zu Hause sein und zeigen, was gleich geblieben ist. Sie rät, das Kind das Zimmer im neuen Zuhause mitgestalten zu lassen, während Kathy Weber damit eher wartet, bis das Kind angekommen ist. Mit Kathy Weber trifft sie sich darin, Gefühle zu benennen und ein Abschiedsritual einzuführen; Jana Altmann berichtet, dass ihr eigener Umzug entgegen ihrer Sorge ohne Drama lief."
     }
    ],
    "quellen": [
@@ -20347,6 +22891,14 @@ window.WISSEN = {
      "datum": "2025-08-11",
      "minute": "07:31",
      "thema": "Rückfall auf Sicherheit bei großer Veränderung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 54,
+     "titel": "#53 Wie Übergänge leichter werden – und was Kinder dabei unterstützt",
+     "datum": "2026-02-21",
+     "minute": "30:52",
+     "thema": "Umzug emotional und praktisch vorbereiten"
     }
    ],
    "verwandt": [
@@ -20481,7 +23033,10 @@ window.WISSEN = {
     "Verbrühung",
     "Giftpflanzen",
     "Regentonne Gefahr",
-    "Fahrradhelm Kind"
+    "Fahrradhelm Kind",
+    "Kind rennt weg",
+    "Weglaufen Straße",
+    "Haustür sichern"
    ],
    "fragen": [
     "Wie mache ich die Wohnung kindersicher?",
@@ -20489,7 +23044,9 @@ window.WISSEN = {
     "Ab wann dürfen Kinder Nüsse essen?",
     "Ist ein Trampolin für Kinder sicher?",
     "Welche Zimmerpflanzen sind für Kinder giftig?",
-    "Soll mein Kind beim Klettern einen Fahrradhelm tragen?"
+    "Soll mein Kind beim Klettern einen Fahrradhelm tragen?",
+    "Mein Kind rennt ständig weg, was tun?",
+    "Muss ich die Haustür sichern?"
    ],
    "alter": [
     "0-1",
@@ -20502,7 +23059,7 @@ window.WISSEN = {
     "baby",
     "entwicklung"
    ],
-   "kurz": "Laut den Hosts und mehreren Gästinnen lohnt sich ein Mittelweg: Sichert, was lebensbedrohlich werden kann (Treppen, heiße Töpfe, Wasser, Gift, Verschlucken), und lasst Kinder sonst erleben, dass man sich auch mal wehtun kann. Alltagsgefahren wie Honig im ersten Jahr, ganze Nüsse, ätherische Öle, ein Trampolin oder Wasser im Garten werden deutlich unterschätzt. Alle Angaben sind Aussagen der Hosts und Gäste und ersetzen keinen ärztlichen Rat; bei Unsicherheit fragt Fachleute.",
+   "kurz": "Laut den Hosts und mehreren Gästinnen lohnt sich ein Mittelweg: Sichert, was lebensbedrohlich werden kann (Treppen, heiße Töpfe, Wasser, Gift, Verschlucken), und lasst Kinder sonst erleben, dass man sich auch mal wehtun kann. Alltagsgefahren wie Honig im ersten Jahr, ganze Nüsse, ätherische Öle, ein Trampolin oder Wasser im Garten werden deutlich unterschätzt. Alle Angaben sind Aussagen der Hosts und Gäste und ersetzen keinen ärztlichen Rat; bei Unsicherheit fragt Fachleute. Beim Weglaufen an der Straße gilt laut der Kinderpsychologin Claudia Schwarzlmüller: Sicherheit vor Pädagogik, mit fester Immer-Regel und gesicherter Umgebung.",
    "tipps": [
     "Sichert vor allem, was gefährlich werden kann: Treppen, Putz- und Waschmittel, Salz und Giftiges, und befestigt Schränke und Regale mit Winkeln an der Wand.",
     "Dreht beim Kochen Topf- und Pfannengriffe nach innen und kocht möglichst hinten; die Gefahr ist laut einer Gästin weniger die heiße Platte als kochendes Wasser, das das Kind herunterzieht. Heiße Getränke gehören nicht in Reichweite.",
@@ -20511,13 +23068,17 @@ window.WISSEN = {
     "Gebt im ersten Lebensjahr keinen Honig oder Ahornsirup, und laut den Hosts keine ganzen Nüsse, bis das Kind das Wort schreiben kann.",
     "Verzichtet laut den Hosts bei Babys auf bestimmte ätherische Öle wie Kampfer oder Eukalyptus und setzt auf feuchte Raumluft; lasst Kinder nie im geparkten Auto.",
     "Prüft Zimmer- und Gartenpflanzen auf Giftigkeit und bringt Kindern früh bei, nichts zu essen, ohne nachzufragen; hängt die Nummer des Giftnotrufs sichtbar auf.",
-    "Tragt im Straßenverkehr Helm (laut einer Gästin schon ab dem Bobbycar, auch beim Laufrad und im Anhänger), aber nicht auf dem Spielplatz, wo es zu Strangulationen kam; nutzt im Dunkeln helle Kleidung oder Warnwesten.",
+    "Tragt im Straßenverkehr Helm (laut einer Gästin schon ab dem Bobbycar, auch beim Laufrad und im Anhänger), aber nicht auf dem Spielplatz, wo es zu Strangulationen kam; nutzt im Dunkeln helle Kleidung oder Warnwesten. Rennt euer Kind gern weg, gilt an der Straße laut Claudia Schwarzlmüller eine feste Immer-Regel (Hand oder stehen bleiben, im Zweifel Buggy) ohne Ausnahmen, und die Haustür solltet ihr so sichern, dass das Kind sie nicht allein öffnen kann.",
     "Beim Trampolin gelten laut Ärzten Regeln wie allein springen und erst ab etwa fünf Jahren; verwendet statt Wärmflaschen Kirschkern- oder Dinkelkissen und zieht Kinder nicht an den Armen hoch."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Die Hosts verstehen ihre Gefahrenliste ausdrücklich als Anregung zur Information und wollen nicht dogmatisch oder angstmachend sein; Zahlen und Altersgrenzen stammen von ihnen. Eine Gästin grenzt sich ab: Weder alles abpolstern noch alles erlauben sei sinnvoll. Sie bevorzugt eine Ja-Umgebung, in der man weniger Nein sagen muss, und hält Schutzhelme zum Krabbelnlernen nicht für nötig, weil das Kind sonst die Folgen des Hinfallens nicht lernt. Ärzte nennen aus ihrer Praxis häufige Unfallquellen wie Trampolin, Glastüren, heiße Getränke und verschluckte Magnete. Eine weitere Gästin warnt vor Wärmflaschen und rät zum Helm im Verkehr, aber nicht auf dem Spielplatz. In einer anderen Folge zeigt eine Gästin, wie Kinder Feuer nur gemeinsam mit Erwachsenen und Schritt für Schritt kennenlernen sollen, damit sie nicht aus Unwissenheit gefährlich damit umgehen. Bei Notfällen betonen sie, zuerst die 112 zu rufen und bei Gefahr sich selbst zu retten."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann behandeln einen Teilbereich, den die Liste der wunschkind-Hosts nur am Rand streift: das Weglaufen, besonders an der Straße. Es beginnt laut Claudia meist zwischen eineinhalb und drei Jahren, der Entdeckerdrang ist stärker als die Fähigkeit, Gefahren einzuschätzen, und Entfernungen und Tempo von Autos kann ein Kind bis ins Schulalter nicht verlässlich beurteilen. Ihre Linie lautet: Sicherheit schlägt Pädagogik. Bei lebensgefährlichen Situationen wird nichts ausprobiert, sondern es gibt eine feste Immer-Regel (an der Straße Hand oder stehen bleiben), im Zweifel den Buggy, und die Umgebung wird gesichert, etwa die Haustür. Das ähnelt der Ja-Umgebung bei wunschkind im Gedanken, die Umgebung statt das Kind zu verändern; Anleinen halten die Hosts nur in seltenen Einzelfällen für denkbar und raten, andere Eltern nicht vorschnell zu verurteilen."
     }
    ],
    "quellen": [
@@ -20568,6 +23129,22 @@ window.WISSEN = {
      "datum": "2025-01-07",
      "minute": "43:18",
      "thema": "Fahrradhelm: wo ja, wo nein"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 69,
+     "titel": "#65 „STOPP!“ – Warum dein Kind trotzdem wegrennt",
+     "datum": "2026-08-22",
+     "minute": "17:58",
+     "thema": "Präventiv handeln und Immer-Regel"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 70,
+     "titel": "Nachgefragt #4: Stoppen, sichern & Selbstkontrolle",
+     "datum": "2026-08-29",
+     "minute": "04:45",
+     "thema": "Beides tun: Sichern und Schutzregel üben"
     }
    ],
    "verwandt": [
@@ -20858,14 +23435,20 @@ window.WISSEN = {
     "Kritik von Oma",
     "Rechtfertigungsdruck",
     "blöde Sprüche",
-    "Mommy Wars"
+    "Mommy Wars",
+    "Kinder vergleichen",
+    "Geschwister vergleichen",
+    "Glucke",
+    "Gegenwind Betreuung"
    ],
    "fragen": [
     "Warum fühle ich mich neben Instagram-Familien schlecht?",
     "Wie reagiere ich auf Kritik an meiner Erziehung?",
     "Muss ich mich vor anderen rechtfertigen?",
     "Was denken andere über mein Kind im Supermarkt?",
-    "Wie sage ich Verwandten, dass sie sich zurückhalten sollen?"
+    "Wie sage ich Verwandten, dass sie sich zurückhalten sollen?",
+    "Wie höre ich auf, mein Kind mit anderen zu vergleichen?",
+    "Was tun, wenn die Großeltern mein zurückhaltendes Kind mit dem Bruder vergleichen?"
    ],
    "alter": [
     "0-1",
@@ -20879,20 +23462,24 @@ window.WISSEN = {
    ],
    "kurz": "Laut den Hosts und ihren Gästen entsteht Druck durch geschönte Social-Media-Bilder, widersprüchliche Expertenmeinungen und Sprüche aus dem Umfeld. Sie raten, öfter bei sich zu bleiben, offen über Schwieriges zu reden und Kritik nur dort ernsthaft zu führen, wo sich das Gespräch lohnt.",
    "tipps": [
-    "Dreht das Außen bewusst herunter: Entscheidet, was ihr gerade nicht lesen oder hören wollt, und seid erst einmal bei euch.",
-    "Fragt euch bei Entscheidungen, was euch und eurer Familie guttut, statt euch mit anderen zu vergleichen.",
+    "Dreht das Außen bewusst herunter: Entscheidet, was ihr gerade nicht lesen oder hören wollt, und seid erst einmal bei euch. Fragt euch bei Entscheidungen, was euch und eurer Familie guttut, statt euch mit anderen zu vergleichen.",
     "Probiert eine Instagram-Pause, etwa vier Wochen lang, und schaut, was das mit euch macht.",
     "Fragt bei Trends und Angeboten, wer daran verdient.",
     "Wählt eure Kämpfe: Fremden müsst ihr euch nicht rechtfertigen, bei Großeltern, Freunden oder Partner lohnt sich das Gespräch.",
     "Fragt bei Kritik nach, ob Sorge, Unwissen oder ein Schutzmechanismus dahintersteckt, und sprecht die Sorge direkt an. Sagt der älteren Generation, dass euer Weg kein Vorwurf an ihr damaliges Handeln ist.",
     "Legt euch einen Satz zurecht, der sagt: Das ist unser Leben, bitte haltet euch zurück.",
     "Sprecht offen über Wäscheberge, Augenringe und Überforderung. Das entlastet oft auch andere.",
-    "Stellt euch bei Blicken im Supermarkt die Frage, was in zwei, fünf oder zehn Jahren zählt: euer Umgang mit dem Kind oder die Meinung einer fremden Person."
+    "Stellt euch bei Blicken im Supermarkt die Frage, was in zwei, fünf oder zehn Jahren zählt: euer Umgang mit dem Kind oder die Meinung einer fremden Person.",
+    "Bemerkt euer eigenes Vergleichen, schaut euer Kind wieder genau an und geht davon aus, dass ein zurückhaltendes und ein offenes Temperament gleichwertig sind; manche setzen sich abends zum schlafenden Kind und verlieben sich neu in es."
    ],
    "sichtweisen": [
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sehen den Vergleichsdruck selbstkritisch und erkennen sich darin wieder. Gäste erklären, Instagram zeige nur schöne Ausschnitte, und Eltern, die sich nach einer Entscheidung bestärken wollen, rechtfertigten sich oft in Gleichgesinnten-Gruppen, auch in der bindungsorientierten Szene. Eine Autorin sieht hinter dem Wettbewerb unter Müttern Leitbilder mit wirtschaftlichen Interessen und einen deutlich höheren Druck auf Mütter als auf Väter; Danielle Graf wirft ein, dass es auch sehr engagierte Väter gebe. Eine andere Gästin rät zu Verständnis und Dialog bei Kritik von Verwandten, eine weitere zu Gelassenheit gegenüber Fremden, weil ständiges Erklären oft mit eigener Unsicherheit zu tun habe. Uneinig zeigen sie sich nicht, sie betonen aber, dass Online-Vernetzung Vorteile hat, wenn sie zu echten Begegnungen führt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller sagt, Vergleichen sei normal, weil Menschen soziale Wesen sind, man solle es aber möglichst im Griff haben. Anders als bei wunschkind liegt der Schwerpunkt weniger auf Social-Media-Druck als auf der eigenen Haltung: Wer sein Vergleichen bemerkt, soll das eigene Kind wieder genau ansehen und Temperamente wie extrovertiert und zurückhaltend als gleichwertig sehen, auch gegenüber Großeltern, die Geschwister vergleichen. Bei Babys sei es langfristig egal, wann ein Kind etwas kann; schneller heiße nicht besser. Zu Teurem wie Urlaub und Freizeitpark sagt sie, Kleinkinder vergleichen sich noch nicht und erinnerten nur Details, nicht Kosten. Soziale Medien sieht sie als Verstärker des Drucks. In einer frühen Folge ermutigen die Hosts außerdem, die Betreuungsentscheidung, ob Kita oder zu Hause, nach dem eigenen Leben zu treffen und heftige Reaktionen anderer Eltern als deren schlechtes Gewissen zu lesen."
     }
    ],
    "quellen": [
@@ -20943,6 +23530,22 @@ window.WISSEN = {
      "datum": "2025-11-25",
      "minute": "05:38",
      "thema": "Informationsflut und Expertenmeinungen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 50,
+     "titel": "#49 Weihnachtszauber & Eltern-Learnings des Jahres: Was euch in der Erziehung wirklich hilft",
+     "datum": "2025-12-13",
+     "minute": "32:08",
+     "thema": "Es gibt kein Normal, Vergleiche loslassen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 78,
+     "titel": "Nachgefragt #7: Anderssein, Anpassen, Abgrenzen",
+     "datum": "2026-11-07",
+     "minute": "01:15",
+     "thema": "Haltung ändern, beide Kinder gleichwertig"
     }
    ],
    "verwandt": [
@@ -20950,7 +23553,8 @@ window.WISSEN = {
     "erwartungen-elternschaft",
     "social-media-kinder",
     "selbstwert-kind",
-    "grosseltern"
+    "grosseltern",
+    "geschwisterstreit"
    ],
    "medizinisch": false,
    "einleitung": "Du scrollst durch Bilder perfekter Familien und fühlst dich plötzlich schlecht. Dazu kommen Expertenmeinungen, die sich widersprechen, und gut gemeinte Sprüche von Verwandten. Hier geht es darum, wie der Druck entsteht und wie du bei dir bleibst."
@@ -21090,6 +23694,94 @@ window.WISSEN = {
    "einleitung": "Dein Schulkind sagt „Mir doch egal“, rollt die Augen und will plötzlich alles allein machen. Kathy Weber beschreibt die Pubertät als dritte und letzte Autonomiephase, die oft schon ab etwa neun Jahren beginnt. Hier steht, was dein Kind jetzt braucht, nämlich vor allem Achtung, und wie du dich schon als Eltern von Schulkindern darauf vorbereiten kannst."
   },
   {
+   "id": "kommunikation-lieb-sein",
+   "titel": "Was bedeutet „lieb sein“?",
+   "synonyme": [
+    "lieb sein",
+    "Frieden",
+    "Mama-Liebe",
+    "was ist Liebe Kind",
+    "Lösung finden",
+    "Danke sagen",
+    "Höflichkeit Kind",
+    "Kind soll grüßen",
+    "Bitte sagen"
+   ],
+   "fragen": [
+    "Was bedeutet lieb sein für mein Kind?",
+    "Wie frage ich nach, was mein Kind mit Worten meint?",
+    "Muss mein Kind Danke sagen?",
+    "Oma verlangt, dass mein Kind guten Tag sagt"
+   ],
+   "alter": [
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "gefuehle",
+    "entwicklung",
+    "familie"
+   ],
+   "kurz": "Wörter wie „lieb“ meinen für jeden etwas anderes. Kathy Weber fragt deshalb nach, was Kinder und Erwachsene darunter verstehen, und sieht in der Bereitschaft, immer eine Lösung zu finden, die Grundlage für Sicherheit. Die Kinderdolmetscher-Hosts ergänzen, dass Höflichkeit wie Danke und Bitte durch Vorbild und freundliche Erinnerung wächst, nicht durch Zwang.",
+   "tipps": [
+    "Fragt euer Kind, was für es Mama-Liebe oder lieb sein bedeutet, und gebt ihm Zeit, es zu formulieren.",
+    "Erinnert freundlich ans Danke- und Bittesagen oder macht es selbst vor, statt zu zwingen, vorzuwerfen oder zu bestrafen; Kinder lernen Höflichkeit zunächst durch Vorbild.",
+    "Fragt das Kind, ob es sich traut, selbst zu bestellen oder zu grüßen, und akzeptiert ein Nein, statt Druck aufzubauen.",
+    "Wenn Oma oder Opa Grüßen einfordern, entschärft die Situation (zum Beispiel: Du musst gerade nicht, vielleicht morgen wieder), statt Fronten aufzubauen."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "gfk",
+     "text": "Kathy Weber und ihre Gesprächspartnerin berichten, dass eine Sechsjährige lieb als freundliches Reden und gemeinsames Lösungfinden beschreibt, und eine Siebenjährige sich eine Welt ohne Belohnung und Bestrafung wünscht. Weber freut sich darüber, will die Kinder aber nicht festlegen und akzeptiert, wenn sie ihre Worte nicht ändern möchten. Entscheidend sei, ob Eltern bereit sind, immer eine Lösung zu finden. Wenn Großeltern sagen, ein Kind sei lieb gewesen, fragt sie gern nach, was gemeint ist."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann betrachten Lieb sein als Frage der Höflichkeit. Laut Claudia Schwarzlmüller erleichtert es einem Vierjährigen das Leben, wenn er Danke und Bitte sagen kann, weil es ein von allen erwartetes Muster ist. Bis etwa drei Jahre gehe das noch nicht zuverlässig, ab etwa vier sei es möglich, mit fünf oder sechs sitze das Muster. Eine Erinnerung sei in Ordnung, problematisch werde es bei Zwang, Vorwürfen oder Bestrafung. Die Hosts sind sich einig: Höflichkeit ja, aber ohne Zwang und ohne Bloßstellen. Das passt zu Kathy Webers Nachfragen, was ein Kind unter lieb versteht, setzt aber den Akzent auf Vorbild und den Umgang mit Erwartungen von Großeltern."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "gfk",
+     "nr": 104,
+     "titel": "Lieb sein und Grenzen setzen: Herzensmomente mit Kindern",
+     "datum": "2024-04-08",
+     "minute": "03:07",
+     "thema": "Was heißt lieb zueinander sein?"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 104,
+     "titel": "Lieb sein und Grenzen setzen: Herzensmomente mit Kindern",
+     "datum": "2024-04-08",
+     "minute": "04:23",
+     "thema": "Für alles eine Lösung finden und Sicherheit"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 19,
+     "titel": "#19 Konflikte im Familienumfeld",
+     "datum": "2024-12-28",
+     "minute": "04:26",
+     "thema": "Großeltern verlangen Danke und Guten Tag"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 19,
+     "titel": "#19 Konflikte im Familienumfeld",
+     "datum": "2024-12-28",
+     "minute": "06:24",
+     "thema": "Vorbild statt Zwang, Restaurant-Beispiel"
+    }
+   ],
+   "verwandt": [
+    "sprache-formulierungen",
+    "loben",
+    "strafe-konsequenz"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Was bedeutet lieb sein für mein Kind?“. Hier steht, was dahinter stecken kann und was helfen kann."
+  },
+  {
    "id": "wassersicherheit",
    "titel": "Wassersicherheit und Schwimmenlernen",
    "synonyme": [
@@ -21212,14 +23904,17 @@ window.WISSEN = {
     "Osterhase",
     "Elf on the Shelf",
     "Geschenke Weihnachten",
-    "Herzensgeschenk"
+    "Herzensgeschenk",
+    "Weihnachtsmann Kita",
+    "verkleideter Weihnachtsmann"
    ],
    "fragen": [
     "Soll ich mein Kind mit dem Weihnachtsmann anlügen?",
     "Mein Kind zweifelt am Weihnachtsmann, was sage ich?",
     "Wann und wie erkläre ich, dass es den Weihnachtsmann nicht gibt?",
     "Darf ich drohen, dass der Weihnachtsmann nicht kommt?",
-    "Wie gehe ich mit vielen Geschenken von der Verwandtschaft um?"
+    "Wie gehe ich mit vielen Geschenken von der Verwandtschaft um?",
+    "Mein Kind erkennt den verkleideten Weihnachtsmann, was tun?"
    ],
    "alter": [
     "3-6",
@@ -21233,7 +23928,7 @@ window.WISSEN = {
    "kurz": "Die Hosts sehen im Weihnachtsmann und im Christkind vor allem Magie und Kultur, ähnlich wie bei Zahnfee und Osterhase, und kein Lügen im harten Sinn, solange die Geschichte positiv bleibt. Drohen mit der Figur lehnen sie klar ab. Wenn Kinder zweifeln, müssen sie sich nicht sofort entscheiden; wer von Anfang an die Wahrheit sagt, geht laut den Hosts auch keinen schlechten Weg.",
    "tipps": [
     "Lasst die magischen Figuren positiv besetzt sein und nutzt sie nicht als Drohung oder Erziehungshelfer.",
-    "Bei ersten Zweifeln müssen sich Kinder nicht sofort entscheiden: Sagt ihnen, dass sie weiter glauben dürfen und ihr jederzeit in Ruhe darüber sprechen könnt.",
+    "Bei ersten Zweifeln müssen sich Kinder nicht sofort entscheiden: Sagt ihnen, dass sie weiter glauben dürfen und ihr jederzeit in Ruhe darüber sprechen könnt. Auch eine Rückfrage hilft: „Was glaubst du denn?“ Ihr könnt auch sagen, dass andere Familien das anders handhaben und bei euch der Weihnachtsmann eben kommt.",
     "Eine Möglichkeit aus den Folgen: Manche Kinder glauben und bekommen Geschenke vom Weihnachtsmann, bei anderen machen es die Eltern, und alle bekommen Geschenke; so entscheidet das Kind selbst.",
     "Wartet mit der Aufklärung lieber auf einen weniger aufgeladenen Moment als mitten im Advent, zum Beispiel im neuen Jahr.",
     "Erfährt ein älteres Kind die Wahrheit, könnt ihr es einweihen, damit es den jüngeren Geschwistern die Magie erhält.",
@@ -21246,6 +23941,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Die Hosts erzählen aus der eigenen Praxis und geben keine einheitliche Empfehlung. Magie, Märchen und Kultur stehen für sie im Vordergrund; Danielle Graf ist zurückhaltender und unterscheidet erkennbar ausgedachte Märchen von einer Täuschung des Kindes. Er verweist auf eine Ethikerin, die solche Täuschungen für vertrauensschädlich hält, und auf eine Studie von 1994, nach der Kinder die Wahrheit meist mit etwa sieben Jahren selbst herausfinden und überwiegend positiv reagieren, während sich Eltern überwiegend traurig beschrieben. Manche Kinder waren stolz, eingeweiht zu sein, andere weinten bitterlich oder spürten, dass ein Stück Kindheit vorbei ist. Einig sind sich die Hosts, dass Gleichbehandlung und Wertschätzung wichtiger sind als eine einheitliche Geschichte, und dass Drohungen mit Weihnachtsmann, Christkind oder Elf on the Shelf nicht bedürfnisorientiert sind. Eltern, die von Anfang an die Wahrheit sagen, haben laut ihnen keinen schlechten Weg gewählt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller überlässt die Entscheidung bewusst jeder Familie und sieht kleine Kinder in einer magischen Phase, in der Fantasiewesen selbstverständlich dazugehören. Mit den Wunschkind-Hosts ist sie sich einig, dass der Weihnachtsmann kein Druckmittel sein sollte, also keine Drohung, er komme nur zu braven Kindern. Anders als Danielle Graf, die Täuschung kritisch sieht, wertet sie das Thema nicht ethisch; sie bleibt praktisch: Zweifelt ein Kita-Kind, gibt man die Frage zurück und fragt, was es glaubt, oder sagt, dass andere Familien es anders halten. Auch einen verkleideten Weihnachtsmann kann man als Figur erklären, die für Atmosphäre und Geheimnis steht. Jana Altmann beschreibt ihre intuitive Lösung („bei uns gibt es ihn“) als Spagat."
     }
    ],
    "quellen": [
@@ -21288,13 +23987,22 @@ window.WISSEN = {
      "datum": "2023-12-12",
      "minute": "21:32",
      "thema": "Wann Kinder skeptisch werden"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 50,
+     "titel": "#49 Weihnachtszauber & Eltern-Learnings des Jahres: Was euch in der Erziehung wirklich hilft",
+     "datum": "2025-12-13",
+     "minute": "10:48",
+     "thema": "Weihnachtsmann: darf es ihn geben, Zweifel in der Kita, verkleideter Weihnachtsmann"
     }
    ],
    "verwandt": [
     "luegen",
     "geschenke-unpassend-zu-viele",
     "familien-rituale",
-    "grosseltern"
+    "grosseltern",
+    "magisches-denken-fantasie"
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind schreibt Wunschzettel, lauscht auf Glöckchen und fragt dich, wie der Weihnachtsmann in alle Häuser kommt. Spätestens dann stellt sich die Frage, ob du die Geschichte mitspielst oder die Wahrheit sagst. Hier erfährst du, wie die Hosts darüber denken und was du tun kannst, wenn dein Kind anfängt zu zweifeln."
@@ -21312,7 +24020,11 @@ window.WISSEN = {
     "Nahsignale",
     "5 S",
     "pucken",
-    "Baby allein weinen lassen"
+    "Baby allein weinen lassen",
+    "Weinen aushalten",
+    "Spiegelweinen",
+    "Erinnerungsweinen",
+    "Traumaschreien"
    ],
    "fragen": [
     "Mein Baby schreit viel, was braucht es?",
@@ -21320,7 +24032,8 @@ window.WISSEN = {
     "Was sage ich einem weinenden Baby?",
     "Was ist ein Schreibaby?",
     "Was sind die 5 S bei einem schreienden Baby?",
-    "Darf ich mein Baby schreien lassen?"
+    "Darf ich mein Baby schreien lassen?",
+    "Darf mein Baby auch mal weinen, ohne dass ich es sofort beruhige?"
    ],
    "alter": [
     "0-1"
@@ -21337,11 +24050,11 @@ window.WISSEN = {
     "Sprecht auch nonverbal: atmen, halten, auf den Arm nehmen, Nähe geben.",
     "Bittet bei Überforderung Partner oder Großeltern zu übernehmen und nehmt euch kurz Zeit, etwa auf dem Balkon; das Kind soll währenddessen versorgt sein.",
     "Benennt für euch Situation, Gefühl und Bedürfnis (Kind schreit, ich bin überfordert, ich brauche Schlaf oder Hilfe).",
-    "Betrachtet die Lage als Forschungsprojekt und erlaubt euch zu sagen \"Ich kann nicht mehr\".",
-    "Legt euch einen stützenden Satz zurecht, etwa dass das Weinen in Ordnung ist und ihr es hinbekommt.",
+    "Betrachtet die Lage als Forschungsprojekt, erlaubt euch zu sagen \"Ich kann nicht mehr\", und legt euch einen stützenden Satz zurecht, etwa dass das Weinen in Ordnung ist und ihr es hinbekommt.",
     "Achtet auf leise Nahsignale wie Schmatzen, Fäustchen-Lutschen, Wegdrehen des Kopfes oder Blick ins Leere und reagiert, bevor das Baby schreit; bei Unruhe nehmt es aus dem Trubel, wiegt es oder gebt Hautkontakt.",
     "Probiert nach Erfahrung der Hosts die 5 S: einwickeln, Seitenlage, sanft wippen, saugen lassen, weißes Rauschen; bei vorhersehbarer Abendunruhe am besten schon vor dem ersten Schreien. Tragen im Tuch oder in der Trage geht auch.",
-    "Sprecht früh mit Hebamme oder Kinderärztin, wenn das Schreien euch belastet, ohne auf eine feste Stundenzahl zu warten; bei Unsicherheit holt ärztlichen Rat ein. Probiert nicht alles gleichzeitig, sondern einen Baustein nach dem anderen."
+    "Sprecht früh mit Hebamme oder Kinderärztin, wenn das Schreien euch belastet, ohne auf eine feste Stundenzahl zu warten; bei Unsicherheit holt ärztlichen Rat ein. Probiert nicht alles gleichzeitig, sondern einen Baustein nach dem anderen.",
+    "Unterscheidet nach Erfahrung der Kinderdolmetscher-Hosts: Bei großer Verzweiflung tröstet und umarmt das Kind, bei Weinen, mit dem es sich nur mitteilen will, bleibt dabei und macht das Gefühl nicht weg. Hilfreich sind Elterngruppen, in denen ihr andere Eltern seht, die Weinen ruhig begleiten."
    ],
    "sichtweisen": [
     {
@@ -21351,6 +24064,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide stimmen mit Kathy Weber darin überein, dass Babys sich übers Schreien melden und Eltern nicht schuld sind. Laut den Hosts zeigt ein Baby aber schon etwa eine halbe Stunde vorher leise Nahsignale (Hunger, Überforderung, Unruhe), und das Schreien sei erst das Notfallprogramm. Anders als im gfk-Artikel geht es ihnen stärker um konkrete Handgriffe: Körperkontakt, Tragen, die 5 S (einwickeln, Seitenlage, wippen, saugen, rauschen) und früh Hilfe holen, wenn es belastet. Sie raten davon ab, Babys aus erzieherischen Gründen allein schreien zu lassen, betonen aber, dass niemand jedes Weinen verhindern muss und begleitetes Weinen okay ist. Eine Gästin (Autorin eines Schreibaby-Buchs) warnt davor, ständig Neues auszuprobieren, weil das viele Babys eher überflutet, und sieht Osteopathie als möglichen Baustein, ohne dass die Hosts eindeutig sagen können, ob sie wirkt."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann lehnen bewusstes Schreienlassen ab, sagen aber auch, dass Eltern nicht immer sofort können und das in Ordnung ist: Je jünger das Baby, desto weniger reicht die Stimme, später kann es kurze Wartezeiten besser überbrücken, und man kann stufenweise erst mit Stimme, dann mit Hand trösten. Ein Gast (Experte für frühe Bindung) hält es für Quatsch, dass Weinen ohne sofortiges Beruhigen ein Kind gefährdet; in sicherer Begleitung dauere es oft nur Minuten, danach wirke das Miteinander weicher. Er kritisiert die bedürfnisorientierte Elternwelle, die zu haltloser Elternschaft führen könne, und Claudia Schwarzlmüller stimmt zu. Damit setzen sie einen anderen Akzent als die Sicht, ein Baby müsse möglichst nie ohne Reaktion weinen. In einer weiteren Folge unterscheidet ein Gast drei Formen des Weinens: akute Bedürfnisse, Spiegelweinen (Aufnehmen von Spannung der Eltern) und Erinnerungs- oder Traumaschreien nach früher Not. Das sind Einschätzungen des Gastes. Zuerst sollten körperliche Ursachen auch ärztlich abgeklärt werden, bei Überforderung gibt es fachliche Begleitung, etwa Schreibaby-Ambulanzen."
     }
    ],
    "quellen": [
@@ -21379,14 +24096,6 @@ window.WISSEN = {
      "thema": "Wolfssprache und Selbstempathie"
     },
     {
-     "podcast": "gfk",
-     "nr": 4,
-     "titel": "003: P- wie Praxis: ab wann und wie kann ich die GfK mit meinem Baby praktizieren.",
-     "datum": "2019-03-03",
-     "minute": "26:12",
-     "thema": "Mit dem weinenden Baby sprechen"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 119,
      "titel": "Babys verstehen und gelassen begleiten",
@@ -21409,6 +24118,22 @@ window.WISSEN = {
      "datum": "2019-09-24",
      "minute": "04:54",
      "thema": "Die 5 S: Pucken, Seitenlage, Wippen, Saugen, Rauschen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 67,
+     "titel": "#63 Schnuller, White Noise & die Angst vorm zweiten Kind",
+     "datum": "2026-07-11",
+     "minute": "11:30",
+     "thema": "Weinen ist nicht gleich Kindeswohlgefährdung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 66,
+     "titel": "#62 High Need Babys & Trauma-Schreien: Was dein Baby dir mit seinem Weinen sagen will",
+     "datum": "2026-06-27",
+     "minute": "28:49",
+     "thema": "Drei Formen des Weinens: Bedürfnis, Spiegelweinen, Erinnerungsweinen"
     }
    ],
    "verwandt": [
@@ -21512,7 +24237,10 @@ window.WISSEN = {
     "Beziehung zu den eigenen Eltern",
     "Abgrenzung von Oma und Opa",
     "Mutter-Tochter-Beziehung",
-    "Kindheit aufarbeiten"
+    "Kindheit aufarbeiten",
+    "du warst schon immer schüchtern",
+    "Verzeihen",
+    "Kontaktabbruch"
    ],
    "fragen": [
     "Wie prägt meine eigene Kindheit meine Erziehung?",
@@ -21520,7 +24248,8 @@ window.WISSEN = {
     "Soll ich meine Eltern auf meine Kindheit ansprechen?",
     "Wie grenze ich mich gegenüber meiner Mutter ab?",
     "Was sage ich auf: Das hat dir auch nicht geschadet?",
-    "Warum kann ich schlecht Nein sagen und kümmere mich um alle?"
+    "Warum kann ich schlecht Nein sagen und kümmere mich um alle?",
+    "Wie wirken Sätze wie „du warst immer schüchtern“?"
    ],
    "alter": [
     "1-3",
@@ -21548,6 +24277,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen das Thema aus mehreren Richtungen an. Eine Gästin (Psychologin) beschreibt Parentifizierung als Rollentausch: Kinder tragen praktisch oder emotional Aufgaben, die eigentlich die Eltern tragen müssten. Betroffene Kinder fielen oft nicht auf, weil sie angepasst und hilfsbereit wirken; entscheidend seien Dauer, Ausmaß und Alter, und die Gästin betont, dass meist Überforderung und keine böse Absicht dahintersteckt. Als Erwachsene fühlten sie sich laut ihr oft nur wertvoll, wenn sie helfen, und täten sich schwer mit Grenzen. Eine andere Gästin (Coach) und ein Gast (Familienbegleiter) betonen, dass es um Eigenverantwortung statt Schuld geht und dass ein Gespräch mit den eigenen Eltern Sinn machen kann, oft aber nicht; einer von ihnen sagt radikal, niemand sei verpflichtet, eine Beziehung zu den Eltern zu haben. Eine Gästin (Autorin) hält auch einen Kontaktabbruch bei starker Belastung für eine bewusst zu prüfende Option. Eine Gästin aus der Bindungsanalyse spricht von Mustern, die über Generationen wirken sollen, räumt aber selbst ein, dass die Studienlage begrenzt ist. Beim Spruch 'Das hat dir auch nicht geschadet' rät eine Gästin eher zu Gelassenheit und Humor, während Danielle Graf berichtet, dass ein offener Widerspruch bei einem Familienmitglied den Kontakt belastet hat."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller nimmt vor allem Druck heraus: Kinder brauchten keine perfekten Eltern, sondern echte Menschen, die dazulernen. Wer sich wegen eines geringen eigenen Selbstwerts hinterfragt, sei meist schon eine sichere Bezugsperson; alte Geschichten könnten erst dann ein Thema werden, wenn sie einen völlig blockieren, und dann sei Hilfe sinnvoll. Zum Thema Familienerzählungen sagt sie, Sätze wie „du warst schon immer schüchtern“ könnten das Selbstbild prägen; besser sei, konkrete Situationen zu beschreiben. Wie man die eigene Kindheit erinnert, sei teils eine Entscheidung, und Verzeihen tue vor allem dem Verzeihenden gut. Den Trend zu schnellem Kontaktabbruch sieht sie kritisch, räumt aber ein, dass es auf den Einzelfall ankommt. Das setzt einen anderen Akzent als die Wunschkind-Gäste, die stärker auf Abgrenzung und therapeutische Aufarbeitung schauen."
     }
    ],
    "quellen": [
@@ -21598,13 +24331,31 @@ window.WISSEN = {
      "datum": "2025-12-09",
      "minute": "10:04",
      "thema": "Genogramm und transgenerationale Muster"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "30:34",
+     "thema": "Familienerzählungen und Rollenzuschreibungen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 52,
+     "titel": "#51 Wie Urvertrauen entsteht – und wie Kinder sich im Leben sicher fühlen",
+     "datum": "2026-01-24",
+     "minute": "11:44",
+     "thema": "Eigener geringer Selbstwert, Angst vor Übertragung"
     }
    ],
    "verwandt": [
     "trigger-inneres-kind",
     "frueher-nicht-geschadet",
     "grosseltern",
-    "eltern-psyche-hilfe"
+    "erziehung-geschichte",
+    "eltern-psyche-hilfe",
+    "kindheitserinnerungen"
    ],
    "medizinisch": true,
    "einleitung": "Du hörst dich plötzlich an wie deine Mutter oder dein Vater, obwohl du es ganz anders machen wolltest. Das erschrickt viele Eltern. Hier geht es darum, wie deine eigene Kindheit mitwirkt, wenn du mit deinem Kind umgehst, und wie du damit freundlich umgehen kannst."
@@ -21626,7 +24377,11 @@ window.WISSEN = {
     "Haushaltshilfe",
     "Wochenfluss",
     "Rückbildungskurs",
-    "Hebamme"
+    "Hebamme",
+    "zweites Wochenbett",
+    "Nachwehen",
+    "ambulante Geburt",
+    "Schlaf wenn das Baby schläft"
    ],
    "fragen": [
     "Muss man im Wochenbett wirklich nur liegen?",
@@ -21635,10 +24390,13 @@ window.WISSEN = {
     "Wie beuge ich einer Wochenbettdepression vor?",
     "Was ist der Babyblues?",
     "Wie lange sollen wir nach der Geburt zu Hause bleiben?",
-    "Wie bekomme ich eine Haushaltshilfe nach der Geburt?"
+    "Wie bekomme ich eine Haushaltshilfe nach der Geburt?",
+    "Wie organisiere ich das Wochenbett mit einem Kleinkind?",
+    "Sind Nachwehen beim zweiten Kind stärker?"
    ],
    "alter": [
-    "0-1"
+    "0-1",
+    "1-3"
    ],
    "bereiche": [
     "baby",
@@ -21646,15 +24404,15 @@ window.WISSEN = {
    ],
    "kurz": "Wochenbetten werden ganz unterschiedlich erlebt: Eine Mutter lag im dritten Wochenbett bewusst nicht nur, weil ihr das Liegen früher psychisch nicht guttat, und stieg nach Körpergefühl wieder ein, während Hebammen bei Danielle Graf und Katja Seide eher zu Ruhe und langsamem Aufbau raten. Unabhängig davon ist Unterstützung entscheidend, und vor Druck in beide Richtungen ist zu warnen. Es handelt sich um Erfahrungen, nicht um ärztlichen Rat; bei Unsicherheit fragt eure Hebamme oder ärztliche Fachleute.",
    "tipps": [
-    "Organisiert schon vor der Geburt Unterstützung, etwa Urlaub oder Elternzeit des Partners oder Hilfe aus der Familie, statt davon auszugehen, dass ihr alles allein schafft.",
-    "Startet in den Tag, beobachtet, wie es euch geht, und legt euch wieder hin, sobald es anstrengend wird, und steigert euch nach Körpergefühl.",
-    "Kleine Routinen können psychisch helfen, etwa morgens aufstehen, sich frisch machen, etwas anderes als Schlafkleidung anziehen und gemeinsam frühstücken, wenn euch das guttut.",
+    "Organisiert schon vor der Geburt Unterstützung, etwa Urlaub oder Elternzeit des Partners oder Hilfe aus der Familie, statt davon auszugehen, dass ihr alles allein schafft; plant lieber mehr Hilfe ein als nötig, beim zweiten Kind am besten eine Person für Mutter und Baby und eine für das ältere Kind.",
+    "Startet in den Tag, beobachtet, wie es euch geht, und legt euch wieder hin, sobald es anstrengend wird, und steigert euch nach Körpergefühl. Kleine Routinen können psychisch helfen, etwa morgens aufstehen, sich frisch machen, etwas anderes als Schlafkleidung anziehen und gemeinsam frühstücken, wenn euch das guttut.",
     "Rechnet nach der Geburt mit viel Erholungsbedarf, besonders nach Komplikationen wie einem Notkaiserschnitt, und seid dann nicht allein mit dem Baby.",
     "Wisst vorher, dass Stillen anfangs schmerzhaft sein kann und etwa fünf bis sieben Tage nach der Geburt ein Babyblues auftreten kann, damit euch das nicht überrollt.",
     "Verzichtet kurz nach der Geburt auf schweres Heben und intensiven Sport, tut aber auch nicht wochenlang gar nichts, und macht gezieltes Beckenbodentraining.",
-    "Entscheidet selbst, ob ihr Besuch möchtet, und lasst euch nicht von Vorstellungen eines optimalen Wochenbetts unter Druck setzen; schickt den Partner einkaufen, statt das Neugeborene mit in den Supermarkt zu nehmen, und plant Besuch erst nach einigen Wochen.",
-    "Erkundigt euch schon in der Schwangerschaft nach Haushaltshilfe über die Krankenkasse und ehrenamtlichen Angeboten und wünscht euch von Besuch gekochtes Essen statt Geschenken; die Voraussetzungen können je nach Kasse und Region abweichen.",
-    "Sprecht alle Beschwerden offen bei der Hebamme an, und holt euch bei dauerhafter Erschöpfung, Rückzug, Ängsten oder Antriebslosigkeit früh professionelle Hilfe, zum Beispiel über Hausärztin oder Hausarzt."
+    "Entscheidet selbst, ob ihr Besuch möchtet, und lasst euch nicht von Vorstellungen eines optimalen Wochenbetts unter Druck setzen; schickt den Partner einkaufen, statt das Neugeborene mit in den Supermarkt zu nehmen, und plant Besuch erst nach einigen Wochen; ladet vor allem Menschen ein, die unterstützen, denn die Kernfamilie entscheidet über die Regeln.",
+    "Erkundigt euch schon in der Schwangerschaft nach Haushaltshilfe über die Krankenkasse und ehrenamtlichen Angeboten und wünscht euch von Besuch gekochtes Essen statt Geschenken; die Voraussetzungen können je nach Kasse und Region abweichen; im Freundeskreis lässt sich ein Plan machen, wer wann Essen bringt.",
+    "Sprecht alle Beschwerden offen bei der Hebamme an, und holt euch bei dauerhafter Erschöpfung, Rückzug, Ängsten oder Antriebslosigkeit früh professionelle Hilfe, zum Beispiel über Hausärztin oder Hausarzt.",
+    "Legt euch tagsüber hin, wenn das Baby schläft, statt zu putzen oder zu kochen, und lasst das Baby im Tragetuch oder in der Wippe einfach mitlaufen."
    ],
    "sichtweisen": [
     {
@@ -21668,17 +24426,13 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen vor allem mit Hebammen als Gästinnen und sind damit näher an der Ruhe-Linie von Kathy Weber als an der Mutter aus dem mutti-Podcast, die früh aufstand. Eine Hebamme warnt, sich zu früh zu übernehmen, und nennt Milchstau, Brustentzündung oder eine geschwollene Kaiserschnittnarbe als mögliche Folgen. Sie sagt aber auch, wer quirlig sei, dürfe sich bewegen, wenn der Körper mitmacht, und versteht ihre Ratschläge als Blumenstrauß, nicht als Dogma. Betont werden Hilfe annehmen, dem Partner klar sagen, was man braucht, vorgekochtes Essen statt Geschenken und eine Haushaltshilfe über die Krankenkasse; deren Voraussetzungen schildert die Hebamme aus Erfahrung, sie können je nach Kasse abweichen. Eine zweite Gästin nennt Wochenbett und Erholung eher länger als sechs bis acht Wochen und rät, Beschwerden offen bei der Hebamme anzusprechen und bei Rückzug, Antriebslosigkeit oder dauerhafter Erschöpfung früh professionelle Hilfe zu suchen. Alles sind Erfahrungen und Einschätzungen, kein ärztlicher Rat."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller und Jana Altmann betonen, dass sie keine Ärztinnen sind, und geben Wissen weiter: Nach der Geburt bleibe durch die Ablösung der Plazenta eine große innere Wunde, die man nicht sieht und deshalb leicht nicht schont. Sie und eine Expertin raten, nicht den Schlaf des Babys zum Putzen zu nutzen, sondern sich hinzulegen, Hilfe konkret einzufordern und den Anspruch an Haushalt und Baby zu senken; eine Haushaltshilfe über die Krankenkasse oder ehrenamtliche Hilfe sei in schwierigen Situationen möglich. Das liegt nah an der Ruhe-Linie von gfk und den Hebammen bei wunschkind und weniger bei der mutti-Mutter, die im Liegen psychisch litt und früh aufstand; die Hosts sagen aber auch, es gebe kein Richtig oder Falsch, ob man den Anfang als kleine Familie oder mit Unterstützung gestaltet. Eine Hebamme ermutigt zur ambulanten Geburt bei gutem Verlauf, rät aber nach Kaiserschnitt oder intensiver Geburt zu längerem Klinikaufenthalt; im zweiten Wochenbett seien Nachwehen oft stärker. Das sind Einschätzungen der Hosts und Gäste, kein ärztlicher Rat."
     }
    ],
    "quellen": [
-    {
-     "podcast": "mutti",
-     "nr": 38,
-     "titel": "Unser drittes Wochenbett",
-     "datum": "2026-03-17",
-     "minute": "00:00",
-     "thema": "Zwei Typen Wochenbett, Beckenboden und Rückbildung"
-    },
     {
      "podcast": "mutti",
      "nr": 38,
@@ -21724,16 +24478,24 @@ window.WISSEN = {
      "nr": 158,
      "titel": "\"Königin im Wochenbett\"",
      "datum": "2024-11-19",
-     "minute": "01:16",
-     "thema": "Nestbautrieb und Vorbereitung auf das Wochenbett"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 158,
-     "titel": "\"Königin im Wochenbett\"",
-     "datum": "2024-11-19",
      "minute": "25:42",
      "thema": "Heultage und Wochenbettdepression erkennen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 44,
+     "titel": "#43 Stilldemenz & After-Baby-BRAIN – was im Kopf von Müttern wirklich passiert",
+     "datum": "2025-09-20",
+     "minute": "22:45",
+     "thema": "Hilfe annehmen im Wochenbett"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 73,
+     "titel": "#67 Das zweite Baby – was diesmal alles anders ist mit Hebamme Sissi Rasche",
+     "datum": "2026-09-19",
+     "minute": "53:27",
+     "thema": "Wer wird im zweiten Wochenbett gebraucht?"
     }
    ],
    "verwandt": [
@@ -21746,6 +24508,101 @@ window.WISSEN = {
    ],
    "medizinisch": true,
    "einleitung": "Nach der Geburt hört man widersprüchliche Ratschläge, ob das Wochenbett vor allem im Bett verbracht werden muss. Frauen fühlen sich dabei schnell unter Druck, es richtig zu machen."
+  },
+  {
+   "id": "kindheitserinnerungen",
+   "titel": "Woran erinnert sich mein Kind später?",
+   "synonyme": [
+    "Erinnerung Kleinkind",
+    "Infantile Amnesie",
+    "Frühe Erinnerungen",
+    "Autobiografisches Gedächtnis",
+    "Core Memories",
+    "Falsche Erinnerungen",
+    "Ab wann erinnert sich ein Kind"
+   ],
+   "fragen": [
+    "Ab wann erinnert sich mein Kind an etwas?",
+    "Woran erinnern sich Kinder später?",
+    "Vergisst mein Baby alles, was ich für es tue?",
+    "Kann mein fast Zweijähriger sich schon erinnern?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "familie"
+   ],
+   "kurz": "Schon Babys speichern Erfahrungen, doch die zusammenhängende, persönliche Erinnerung entsteht laut Claudia Schwarzlmüller erst nach und nach, ab etwa zwei bis drei Jahren und mit der Sprache. Von der Babyzeit bleibt eher das Lebensgefühl und Urvertrauen als die Geschichte. Erinnerungen lassen sich nicht planen: Oft bleiben gerade unspektakuläre Details hängen.",
+   "tipps": [
+    "Sprecht ohne Druck mit dem Kind über Erlebtes, stellt offene Fragen („Weißt du noch, als wir …?“) und ergänzt dann Details.",
+    "Fragt bei Kleinen nach zeitlicher Ordnung und Reihenfolge: War das gestern? Was passierte zuerst? Wer war dabei?",
+    "Versucht nicht, besondere Erinnerungen zu produzieren; ein normaler Dienstag darf ein normaler Dienstag sein.",
+    "Achtet beim Erzählen darauf, nichts zu verändern oder hinzuzufügen, wenn ihr echte Erinnerungen stützen wollt, denn Erzählen, Fotos und Videos können falsche Erinnerungen erzeugen.",
+    "Seht kleine Kinderzimmer gelassen: Für Kinder wirken Räume, Mauern und kleine Hunde riesig."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Claudia Schwarzlmüller betont mehrfach, dass das ein Forschungsfeld im Wandel ist und sich Aussagen künftig ändern können. Schon Babys erkennen Dinge wieder, das sei aber noch keine autobiografische Erinnerung, die ein Ich-Konzept voraussetze und frühestens mit etwa zwei Jahren entstehe. Mit fünf bis sieben Jahren erinnern Kinder noch viel aus dem Alter von drei bis vier, später verschwinde das meiste; die Hosts sagen, ein genauer Grund sei nicht bekannt. Für das Behalten zählten Aufmerksamkeit, Vorwissen, persönliche Bedeutung, Wiederholung und das Sprechen darüber, starke Gefühle garantierten aber keine perfekte Erinnerung. In einer späteren Nachfrage präzisiert sie, Erinnern sei schon lange vor dem dritten Geburtstag möglich, nur die zusammenhängende Geschichte komme später und sei kein Schalter. Eine Checkliste für eine als schön erinnerte Kindheit gebe es nicht."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "06:17",
+     "thema": "Ab wann entstehen Erinnerungen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "09:25",
+     "thema": "Infantile Amnesie"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "12:57",
+     "thema": "Warum Unspektakuläres hängen bleibt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 71,
+     "titel": "#66 Was bleibt für immer? Wie Kindheitserinnerungen entstehen",
+     "datum": "2026-09-05",
+     "minute": "19:32",
+     "thema": "Über Erlebtes sprechen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 72,
+     "titel": "Nachgefragt #5: Memories, Miteinander & Mitfahren",
+     "datum": "2026-09-12",
+     "minute": "01:11",
+     "thema": "Gedächtnis und autobiografische Erinnerung beim Zweijährigen"
+    }
+   ],
+   "verwandt": [
+    "hirnentwicklung-mythen",
+    "bindung",
+    "familien-rituale",
+    "sprachentwicklung",
+    "leichtigkeit",
+    "eigene-kindheit-praegung"
+   ],
+   "medizinisch": false,
+   "einleitung": "Viele Eltern kennen diese Situation: „Ab wann erinnert sich mein Kind an etwas?“. Hier steht, was dahinter stecken kann und was helfen kann."
   },
   {
    "id": "wutanfaelle",
@@ -21764,7 +24621,12 @@ window.WISSEN = {
     "Zusammenbruch nach der Kita",
     "Blitzableiter",
     "Ja-Brücke",
-    "Regulationskonflikt"
+    "Regulationskonflikt",
+    "Autonomiephase",
+    "Trotzphase",
+    "Wutanfall aus dem Nichts",
+    "Kind schmeißt sich auf den Boden",
+    "Wutanfall im Supermarkt"
    ],
    "fragen": [
     "Ist das ein Wutanfall oder ein Meltdown?",
@@ -21774,7 +24636,10 @@ window.WISSEN = {
     "Steckt hinter jedem Wutanfall ein Bedürfnis?",
     "Mein Kind spuckt, tritt oder haut im Wutausbruch, was tue ich?",
     "Warum rastet mein Kind nach der Kita beim Abholen aus?",
-    "Mein Kind ist wütend auf mich, was tun?"
+    "Mein Kind ist wütend auf mich, was tun?",
+    "Kündigt sich ein Wutanfall an?",
+    "Mein Kind will bei einem Wutanfall nicht in den Arm genommen werden",
+    "Wie reagiere ich bei Wutanfällen im Supermarkt?"
    ],
    "alter": [
     "1-3",
@@ -21793,7 +24658,7 @@ window.WISSEN = {
     "Bleibt im Ausbruch möglichst still und nah beim Kind, sagt höchstens „Ich bin da“ und sorgt dafür, dass alle heil bleiben. Gefühle benennen und über die Situation sprechen könnt ihr erst danach, wenn das Kind wieder erreichbar ist.",
     "Erwartet nicht, dass sich ein Kleinkind schnell selbst reguliert. Laut Nicola Schmidt braucht das Hunderte bis Tausende Erfahrungen mit Hilfe, und es genügt, wenn ihr es einmal am Tag richtig gut schafft.",
     "Bei täglichen Dauerkrisen erwischt kleine gute Momente, auch wenn sie nur 30 Sekunden dauern, und benennt sie freundlich, zum Beispiel: Danke, dass du deinen Teller weggestellt hast. Schenkt Aufmerksamkeit auch dann, wenn gerade keine Krise ist.",
-    "Seht nicht jeden Wutanfall als Fehler, manchmal muss der Druck raus. Wiederholte, lauter werdende Anweisungen erhöhen nur den Druck, gebt dem Kind lieber Orientierung.",
+    "Schaut im Wutanfall auf die Körpersprache: Zieht sich das Kind zurück, lasst es in Ruhe, und bietet Kontakt erst an, wenn es sich von sich aus wieder zuwendet. Wiederholte, lauter werdende Anweisungen erhöhen nur den Druck.",
     "Nach einem Meltdown geht auf Schadensbegrenzung: Reize runter, Ruhe, Schlaf oder ruhiges Spiel statt Ausflug. Holt Kinder möglichst rein, bevor sie kippen, und prüft, was nach der Kita hilft, etwa rausgehen, im Auto kuscheln oder Aktivitäten aufs Wochenende zu legen. Kommt es jeden Abend zum Ausbruch, prüft Schlafenszeit und Tagesbelastung und setzt bei häufigen Ausbrüchen eher bei Schlaf, Reizen und Essen an als bei der Grenze.",
     "Übt Wut-Spiele außerhalb der Krise: Wutschrei, Wutknüller aus Zeitungspapier, Wutsocken in den Eimer werfen oder ein Wutmonster aus Kissen. Das Kind darf nur mitmachen, es ist eine Erinnerung für den Ernstfall. Bei einem Streitpunkt wie den Socken helft stattdessen mit Spiel oder einem geänderten Ablauf.",
     "Verletzt sich ein Kleinkind selbst, hindert es ruhig und liebevoll daran, etwa durch In-den-Arm-Nehmen. Kathy Weber rät außerdem, Treten und Hauen nicht zu stoppen, sondern umzuleiten: Bein halten und mit der Bewegung mitgehen, beim Kopfschlagen den Kopf halten und ein Kissen unterlegen."
@@ -21814,6 +24679,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "„Das gewünschteste Wunschkind“ sieht Wutanfälle als normalen Stressabbau und Psychohygiene; Hosts und Gästinnen raten, sie auszuhalten und zu begleiten, statt sie sofort stoppen zu wollen. Anders als die mutti-Hosts empfiehlt eine Gästin das Benennen und Bestätigen von Gefühlen (zuerst da sein, benennen, bestätigen, sagen, was man selbst möchte, das Kind Lösungen vorschlagen lassen) und rät, im Gewitter selbst nicht hineinzureden; das liegt näher bei Kathy Weber. Ein Gast gibt dagegen zu bedenken, dass das Gefühle-Benennen im direkten Konflikt, wenn das Kind auf die Eltern wütend ist, oft nicht hilft; dann zähle eine Distanz, die Nähe signalisiert. Mehrere Stimmen nennen die Zeit nach der Kita als typischen Auslöser, weil die Selbstkontrolle aufgebraucht ist, und erklären den Ausbruch bei der Bindungsperson damit, dass das Kind sich dort sicher fühlt. Beim Meltdown stimmen Gäste mit den mutti-Hosts überein, dass er etwas anderes ist als Trotz (Überforderung, nicht Reden, wenig Reize); eine Gästin ordnet ihn der Neurodivergenz zu und lässt die Ja-Brücke dort weg. Bei Verdacht auf eine Diagnose sollten Eltern fachlichen Rat einholen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller nennt die Trotzphase lieber Autonomiephase: Das Kind habe nur einen Plan und keinen Plan B und kenne bisher nur das Gaspedal, die Bremse im Stirnhirn sei noch nicht entwickelt. Wutanfälle seien normal, lassen sich nicht ganz verhindern und sollen es auch nicht, weil Kinder an kleinen Frustmomenten lernen. Ein Wutanfall kündigt sich ihrer Einschätzung nach immer an, nur sehen Eltern die vielen kleinen Frustmomente des Tages nicht; hinter einem Ausraster stecken oft Überforderung und ein leerer Akku. Wie Kathy Weber und Nicola Schmidt rät sie, nah zu bleiben und wenig zu reden, anders als Weber betont sie aber, der erste Schritt müsse vom Kind kommen, und Eltern müssten nicht stundenlang Gefühle begleiten, sondern das Drama herausnehmen; je weniger man mache, desto weniger komme es vor. Beim Kopf gegen Wand schlagen berichten laut ihr mehrere Kinderärzte, dass sich dabei kein Kind ernsthaft verletzt habe; Eltern können vorsichtshalber etwas unterlegen. Sie kritisiert Social-Media-Posts, die Wutanfälle mit Katastrophen und perfekten Sätzen aufladen, und sagt, es gebe keinen einen richtigen Plan. Bei Verdacht auf gesundheitliche Ursachen ist ärztlicher Rat sinnvoll."
     }
    ],
    "quellen": [
@@ -21866,20 +24735,20 @@ window.WISSEN = {
      "thema": "Akute Wutanfälle und Meltdowns: sechs Schritte"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 163,
-     "titel": "Eltern sein leicht gemacht",
-     "datum": "2024-12-24",
-     "minute": "25:03",
-     "thema": "Beim Abholen: benennen, bestätigen, Lösung finden"
+     "podcast": "kinderdolmetscher",
+     "nr": 48,
+     "titel": "#47 Wie Kinder lernen, mit Wut umzugehen – und was du dabei tun kannst",
+     "datum": "2025-11-15",
+     "minute": "31:22",
+     "thema": "Hinschauen: Kind will Pause oder Kontakt"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 34,
-     "titel": "Mein Kind lehnt mich ab, was kann ich tun",
-     "datum": "2020-03-24",
-     "minute": "32:36",
-     "thema": "Zusammenbruch nach der Kita und Psychohygiene"
+     "podcast": "kinderdolmetscher",
+     "nr": 4,
+     "titel": "#4 Hilfe! Mein Kind haut, beißt, schlägt!",
+     "datum": "2024-06-01",
+     "minute": "10:04",
+     "thema": "Kopf gegen Wand: Kinderärzte beruhigen"
     }
    ],
    "verwandt": [
@@ -21911,7 +24780,10 @@ window.WISSEN = {
     "Safe Food",
     "Picky Eating",
     "ARFID",
-    "Neophobie"
+    "Neophobie",
+    "Gemüseverweigerung",
+    "Extra kochen",
+    "Vorbild beim Essen"
    ],
    "fragen": [
     "Soll ich für mein Kind extra kochen?",
@@ -21955,6 +24827,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Bei wunschkind gibt es dazu viele Stellen, vor allem in zwei Gastfolgen. Gäste (Fachleute) ordnen wählerisches Essen als weit verbreitet ein: Es beginne oft mit anderthalb bis zwei Jahren, habe die Hochphase zwischen zwei und vier Jahren und sei laut ihnen auch genetisch mitbedingt, mit einer Schutzfunktion gegenüber Neuem. Das entlastet Eltern und widerspricht der mutti-Sicht, es sei teilweise hausgemacht. Wie mutti und gfk lehnen sie Druck, Belohnung und Drohungen beim Probieren ab und nennen die Aufteilung: Eltern entscheiden, was und wann, das Kind, ob und wie viel. Anders als die mutti-Hosts empfehlen sie, immer ein sicheres Lieblingsessen (Safe Food) auf den Tisch zu stellen. Eine Ernährungspsychologin sagt, Nährstoffmangel sei bei Kindern sehr selten, und wochenlanges Immer-Gleiches kann ein Hinweis auf Neurodivergenz sein. Bei Warnzeichen wie Gewichtsverlust oder starkem Leiden im Alltag raten die Gäste zuerst zur Kinderarztpraxis; das sind Aussagen der Gäste, kein ärztlicher Rat."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, es gebe beim Essen weltweit keine einzige Regel, und rät zum Loslassen. Mit mutti ist sie sich einig, dass Extra-Kochen schnell zu viel Arbeit wird und dem Kind den Eindruck gibt, die Eltern seien dafür zuständig, dass es isst. Sie empfiehlt eine Alternative wie Obst oder Brot statt eines zweiten Gerichts, und im Urlaub oder in fremder Umgebung sind sichere Bank-Essen für sie in Ordnung, was an Safe Food bei wunschkind erinnert. Anders als bei mutti steht bei ihr das Vorbild im Mittelpunkt: Das Einzige, was wirklich wirke, sei vorzuleben, Neues zu probieren, und das zeige sich eher langfristig. Wie gfk nennt sie wiederholtes Anbieten (sieben bis zehn Mal) und vertraut auf das Sättigungsgefühl der Kinder, sagt aber auch, Eltern überschätzten oft, wie viel Kinder brauchen. Die Hosts stellen klar, dass sie kein medizinischer Podcast sind."
     }
    ],
    "quellen": [
@@ -21973,14 +24849,6 @@ window.WISSEN = {
      "datum": "2025-04-09",
      "minute": "24:12",
      "thema": "Vertrauen in den Hunger des Kindes, Nörgeln aushalten"
-    },
-    {
-     "podcast": "mutti",
-     "nr": 22,
-     "titel": "Life Hack Spielen - den Alltag mit Kindern spielerisch meistern",
-     "datum": "2025-05-20",
-     "minute": "37:35",
-     "thema": "Gummibärchen gegen Karotten, Vesperbox"
     },
     {
      "podcast": "gfk",
@@ -22015,12 +24883,20 @@ window.WISSEN = {
      "thema": "Entspannte Mahlzeiten und Verantwortungsaufteilung nach Ellyn Satter"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 246,
-     "titel": "Mehr Entspannung am Familientisch - kindliches Essverhalten besser verstehen",
-     "datum": "2026-07-28",
-     "minute": "26:37",
-     "thema": "Phasen mit gleichem Essen und Safe Food"
+     "podcast": "kinderdolmetscher",
+     "nr": 17,
+     "titel": "#17 Süßigkeiten, Gemüseverweigerung und Extra-Kochen fürs Kind",
+     "datum": "2024-11-30",
+     "minute": "12:09",
+     "thema": "Kind will nicht probieren, Alternativen statt Extra-Kochen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 17,
+     "titel": "#17 Süßigkeiten, Gemüseverweigerung und Extra-Kochen fürs Kind",
+     "datum": "2024-11-30",
+     "minute": "13:39",
+     "thema": "Vorbild, immer wieder probieren"
     }
    ],
    "verwandt": [
@@ -22156,7 +25032,11 @@ window.WISSEN = {
     "Achtsamkeit Eltern",
     "Mikropause",
     "Gemeinfürsorge",
-    "Tut-mir-gut-Liste"
+    "Tut-mir-gut-Liste",
+    "Auszeit Eltern",
+    "Mama-Auszeit",
+    "schlechtes Gewissen Auszeit",
+    "Wochenende ohne Kind"
    ],
    "fragen": [
     "Wie bekomme ich als Mama mehr Zeit für mich?",
@@ -22165,7 +25045,8 @@ window.WISSEN = {
     "Muss ich mein Kind den ganzen Tag beschäftigen?",
     "Wie schaffen wir Paarzeit mit Kindern?",
     "Wie sorge ich für mich, wenn nur Minuten bleiben?",
-    "Was hilft, wenn Selbstfürsorge-Tipps mich zusätzlich unter Druck setzen?"
+    "Was hilft, wenn Selbstfürsorge-Tipps mich zusätzlich unter Druck setzen?",
+    "Ich habe ein schlechtes Gewissen, wenn ich abends ausgehe"
    ],
    "alter": [
     "1-3",
@@ -22201,6 +25082,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sprechen in mehreren Folgen mit Gästinnen und Gästen über Selbstfürsorge und kommen zum Ergebnis: Sie darf klein sein, etwa Mikropausen von ein bis zehn Minuten, und soll nicht zur zusätzlichen To-do-Pflicht werden. Das deckt sich mit Mutti und Kathy Weber. Abweichend gibt es mehr Differenzierung: Ein Gast mit eigener Depressionserfahrung warnt, dass Tipps wie Sport und Achtsamkeit Betroffene zusätzlich unter Druck setzen können. Eine weitere Gästin meint, kurze Pausen reichten nicht, es gehe auch um Freude, Sinn und aufgeschobene Wünsche. Renz-Polster widerspricht einer Verengung auf Ich-Zeit in Abgrenzung vom Kind und spricht von Gemeinfürsorge: Dinge tun, die Freude machen und mit den Kindern gehen. Mehrere Gäste und Hosts sagen offen, dass sie selbst oft am Handy landen."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann ermutigen Eltern ausdrücklich zu Auszeiten: Wer ausgeruht sei, erlebe schöne Momente mit dem Kind schöner und schwierige leichter, und Eltern dürften sich auch wünschen, mal nicht Mutter zu sein. Schuldgefühle sehen sie als erlernt und veränderbar; je öfter man trotz schlechten Gewissens losgehe, desto leichter werde es, und wenn der Partner allein mit dem Kind ist, sei das kein Notfall, er mache es nur anders. Konkret schlagen sie vor, Auszeiten früh im Jahr im gemeinsamen Kalender zu planen und eine Viertelstunde allein ohne Handy oder Podcast spazieren zu gehen. Das deckt sich mit Mutti, Kathy Weber und Wunschkind, dass es klein beginnen darf; zusätzlich betonen sie den Blick auf das schlechte Gewissen und auf größere Auszeiten wie ein freies Wochenende. Sie beobachten, dass viele sich kindfreie Zeit nur mit Haushalt nebenbei erlauben, statt sie zu genießen."
     }
    ],
    "quellen": [
@@ -22229,14 +25114,6 @@ window.WISSEN = {
      "thema": "Spielzeug im Kinderzimmer, Erwachsenenzeit, Paarzeit im Alltag"
     },
     {
-     "podcast": "mutti",
-     "nr": 34,
-     "titel": "Kinder auf ein Baby vorbereiten",
-     "datum": "2025-09-30",
-     "minute": "33:08",
-     "thema": "Ruhe schon im entspannten Alltag etablieren"
-    },
-    {
      "podcast": "gfk",
      "nr": 140,
      "titel": "Herausforderung Familie: Wie du mithilfe von Gewaltfreier Kommunikation deine und die Bedürfnisse deiner Kinder erfüllst",
@@ -22254,19 +25131,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 190,
-     "titel": "Von Schuldgefühlen, Stress und Überforderung zu mehr Gelassenheit und Selbstfürsorge",
-     "datum": "2025-07-01",
-     "minute": "20:17",
-     "thema": "Mikropausen und Wasserkocheratmung"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 141,
      "titel": "Wie Erziehung heute gelingt mit Herbert Renz-Polster",
      "datum": "2024-06-11",
      "minute": "22:43",
      "thema": "Selbstfürsorge, die nicht immer Abgrenzung vom Kind heißt"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 58,
+     "titel": "#57 Schuldgefühle als Eltern: Wie du die Balance zwischen Anspruch und Alltag schaffst",
+     "datum": "2026-04-18",
+     "minute": "36:08",
+     "thema": "Schuld, wenn der Partner allein mit den Kindern ist"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 44,
+     "titel": "#43 Stilldemenz & After-Baby-BRAIN – was im Kopf von Müttern wirklich passiert",
+     "datum": "2025-09-20",
+     "minute": "42:16",
+     "thema": "Eine Viertelstunde spazieren ohne Ablenkung"
     }
    ],
    "verwandt": [
@@ -22291,7 +25176,9 @@ window.WISSEN = {
     "Eile",
     "Morgenstress",
     "Kind trödelt",
-    "Zeitmanagement Familie"
+    "Zeitmanagement Familie",
+    "Pyjama-Tag",
+    "Zuspätkommen"
    ],
    "fragen": [
     "Wie gehe ich mit Zeitdruck um, wenn mein Kind trödelt?",
@@ -22329,6 +25216,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sehen Zeitdruck nicht nur als Frage der inneren Haltung, sondern auch als strukturelles Problem. Eine Journalistin als Gästin erklärt, die Zeit reiche bei Eltern real nicht, weil Beruf und Sorgearbeit den Tag sprengen. Sie nennt Zeitstress nicht normal, sondern durch Politik und Arbeitsstrukturen gewachsen und veränderbar. Das widerspricht dem gfk-Ansatz teilweise, der den Zeitdruck als eigenen Gedanken versteht, trifft sich aber mit dem Rat, die eigenen Standards zu hinterfragen. Für den Alltag raten Gäste, Kindern beim Trödeln als Erwachsene mehr Zeit einzuplanen statt Eile abzuverlangen, und einen Realitätscheck mit Schlaf, Ruhezeit und Fahrtwegen zu machen. Eine Gästin räumt selbst ein, dass ihr Weg, aufs Dorf zu ziehen, kein Rezept für alle sei."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann gehen das Thema leichter und pragmatischer an als Kathy Weber (gfk) mit ihrer Gedankenarbeit: Sie raten, sich zu fragen, wie wichtig ein Termin wirklich ist. Es gibt Termine, bei denen Pünktlichkeit zählt (zum Beispiel beim Kinderarzt), und freiwillige, bei denen ein paar Minuten egal sind; in der Kita stört Zuspätkommen, weil es die Gruppe unterbricht. Die Psychologin sieht Terminkalender als moderne Erfindung und meint, Kinder wie Eltern bräuchten zu wenig Zeit zum Treibenlassen; sie ist Fan von Pyjama-Tagen ohne Programm. Hier treffen sich die Hosts mit der Kritik von wunschkind an strukturellem Zeitstress. Persönliche Vorlieben unterscheiden sich dabei bewusst: Jana Altmann mag Wochenenden mit Verabredungen, die Psychologin hat als Familie um freie Zeit gekämpft."
     }
    ],
    "quellen": [
@@ -22387,6 +25278,14 @@ window.WISSEN = {
      "datum": "2023-09-05",
      "minute": "29:19",
      "thema": "Trödeln und Zeitdruck"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 13,
+     "titel": "#13 Alltags-Stress-Situationen mit Kind",
+     "datum": "2024-10-05",
+     "minute": "09:24",
+     "thema": "Zuspätkommen einschätzen, Zeit zum Treibenlassen und Pyjama-Tage"
     }
    ],
    "verwandt": [
@@ -22516,7 +25415,10 @@ window.WISSEN = {
     "Zähneputzen Bedürfnisse",
     "Nachputzen",
     "Kreidezähne",
-    "Fluorid Kind"
+    "Fluorid Kind",
+    "Saubermachen statt Putzen",
+    "Zahnputzbesen",
+    "Handpuppe Zähne"
    ],
    "fragen": [
     "Mein Kind will keine Zähne putzen, was tun?",
@@ -22525,7 +25427,8 @@ window.WISSEN = {
     "Ist es schlimm, wenn Zähneputzen mal ausfällt?",
     "Mein Kleinkind lässt sich nicht die Zähne putzen",
     "Soll jemand anderes meinem Kind die Zähne putzen?",
-    "Bis zu welchem Alter muss ich nachputzen?"
+    "Bis zu welchem Alter muss ich nachputzen?",
+    "Darf mein Kind beim Zähneputzen Medien schauen?"
    ],
    "alter": [
     "1-3",
@@ -22539,7 +25442,7 @@ window.WISSEN = {
    "kurz": "Bei Milchzähnen geht es zuerst darum, eine positive Gewohnheit aufzubauen, nicht darum, dass jeder Zahn perfekt sauber wird. Alle Podcasts lehnen Zwang ab: Druck, Drohungen und Festhalten führen eher zu Vermeidung. Helfen sollen Spiele, ein günstiger Zeitpunkt, weniger Machtkampf und bei älteren Kindern eine klare Abmachung rund ums Essen. Zahn- und Fluoridfragen sind Sache eurer Zahnärztin oder eures Zahnarztes; die Aussagen hier sind Erfahrungen der Hosts und Gäste.",
    "tipps": [
     "Nehmt den Druck raus, denn Hauptziel ist die Routine am Morgen und Abend, und schon 20 Sekunden Zahnbürste im Mund sind ein erster Schritt. Geht möglichst entspannt ans Putzen, denn euer Stress überträgt sich.",
-    "Startet mit einem Spiel statt mit „schnell noch Zähne putzen“, zum Beispiel mit einer Zahnbürste mit lustiger Stimme, einer Zahnputzpolizei, die Bakterien jagt, oder einem Monster, das Angst vor putzenden Kindern hat.",
+    "Startet mit einem Spiel statt mit „schnell noch Zähne putzen“, zum Beispiel mit einer Zahnbürste mit lustiger Stimme, einer Zahnputzpolizei, die Bakterien jagt, oder einem Monster, das Angst vor putzenden Kindern hat, oder nennt es Saubermachen und lasst das Kind aufzählen, was es gegessen hat, das ihr dann vom Zahn wegputzt. Hilft nichts anderes, darf laut den Hosts vorübergehend auch Medienzeit dabei helfen, ohne schlechtes Gewissen.",
     "Steigt aus dem Machtkampf aus, indem ihr kurz weggeht, euch beruhigt und mit der Zahnbürste in der Hand wartet, denn viele Kinder kommen von selbst.",
     "Bei Kindern, die den Zusammenhang schon verstehen: Zahnschädigendes wie Eis oder Nudeln gibt es nur, wenn vorher geputzt wird. Die Host berichtet, dass ihr Kind nach etwa zweieinhalb Wochen von selbst putzen wollte.",
     "Bietet ein klares Zeitfenster an, in dem nicht geputzt wird, wer nicht mitmacht, und verhandelt nicht nach.",
@@ -22564,6 +25467,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sehen den Anfang als den schwersten Teil: Wenn Kinder merken, dass beim Putzen nichts Schlimmes passiert, wird es Teil des Tages. Katja Seide sagt am deutlichsten, dass man ein Kind nie mit körperlicher Gewalt festhalten dürfe; das deckt sich mit den anderen Podcasts. Sie erlebte, dass ihre Kinder besonders dann verweigerten, wenn ein neuer Zahn durchbrach, und putzte dann sehr zart; eine Phase zu erkennen half ihr gelassen zu bleiben. Praktisch sind die Hosts pragmatisch (\"no shame\") bei kleinen Helfern wie Handyvideo, App oder elektrischer Zahnbürste, und Katja Seide hat einem Kind sachlich Bilder von Karies gezeigt, was sie selbst als ein bisschen gemein einordnet. Ein als Gast eingeladener Zahnarzt rät zu Ritual, Nachputzen bis ins Grundschulalter und nur einer Fluoridquelle; Zahnpasta-Fragen klärt am besten euer Zahnarzt. In einer Folge ist Nicola Schmidt zu Gast, die ihre Haltung selbst radikal nennt und Zahnärzte anders sehen würden. Sie stellt in Frage, dass abends der beste Zeitpunkt ist, und wiederholt den Deal ohne Putzen kein Zucker. Als Notlösung nennen die Hosts Hartkäse, aber ausdrücklich nicht als Ersatz."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller setzt auf Spiel statt Predigt: Eine Spielfigur oder Handpuppe, die putzt, sei das perfekte Medium, weil Spielen die Sprache des Kindes ist, und wer kreativ wird, kann nicht zugleich gestresst sein. Wichtig sind für sie Ton, Haltung und Nähe: Ein „Wollen wir jetzt Zähne putzen?“ aus drei Metern Entfernung wirkt wie eine Frage mit Verhandlungsspielraum, besser sei eine eindeutige, nicht grobe Ansage in sehr kleinen Schritten. Die Hosts sammeln außerdem Ideen aus ihrem Club (Monster mit Flecken zum Wegwischen, blinkende Zahnbürste, Zahnputzlieder) und einen Hörertipp, statt Putzen Saubermachen zu sagen; nichts funktioniere immer oder für ewig. Anders als in den anderen Podcasts erlauben sie hier ausdrücklich zeitlich begrenzte Medien beim Putzen, wenn alles andere versucht wurde. Zu Festhalten oder Zwang äußern sie sich an diesen Stellen nicht."
     }
    ],
    "quellen": [
@@ -22609,27 +25516,27 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 56,
-     "titel": "Alles rund um Zähne und Zähneputzen",
-     "datum": "2021-02-09",
-     "minute": "22:24",
-     "thema": "Tipps und Tricks gegen Zahnputzverweigerung"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 108,
-     "titel": "Wie Zähne stark und gesund bleiben",
-     "datum": "2023-03-07",
-     "minute": "20:10",
-     "thema": "Zahnputzverweigerung: Rituale und einmal gründlich"
-    },
-    {
-     "podcast": "wunschkind",
      "nr": 79,
      "titel": "Grenzen setzen in der bedürfnisorientierten Erziehung",
      "datum": "2022-01-28",
      "minute": "30:06",
      "thema": "Zähneputzen ohne Festhalten, Zeiten und Personen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 6,
+     "titel": "#6 Von Zähneputz-Drama bis Alleine-Mach-Erfolge",
+     "datum": "2024-06-29",
+     "minute": "17:42",
+     "thema": "Ton, Haltung, kleine Schritte, Spielfigur"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 47,
+     "titel": "#46 Wie der Schnuller gehen kann – und was für die kindliche Selbstregulation wichtig ist",
+     "datum": "2025-11-01",
+     "minute": "08:30",
+     "thema": "Zahnputz-Tricks aus dem Club, Medien ohne schlechtes Gewissen"
     }
    ],
    "verwandt": [
@@ -22656,7 +25563,11 @@ window.WISSEN = {
     "noch fünf Minuten",
     "Spiel beenden",
     "Kind weint vor der Schule",
-    "Flow unterbrechen"
+    "Flow unterbrechen",
+    "Verbindungsstück",
+    "Sanduhr",
+    "Kind rennt weg beim Gehen",
+    "Aufbruch Spielplatz"
    ],
    "fragen": [
     "Warum fallen meinem Kind Übergänge so schwer?",
@@ -22664,7 +25575,9 @@ window.WISSEN = {
     "Kind will nicht aufhören zu spielen, wie beende ich es?",
     "Besuchskind will nicht gehen, was tun?",
     "Mein Kind will nach dem Wochenende nicht in die Kita, was tun?",
-    "Mein Kind weint morgens vor der Schule, was hilft?"
+    "Mein Kind weint morgens vor der Schule, was hilft?",
+    "Helfen Sanduhr und Ankündigung wirklich?",
+    "Mein Kind rennt weg, wenn wir gehen müssen, was tun?"
    ],
    "alter": [
     "1-3",
@@ -22678,15 +25591,15 @@ window.WISSEN = {
    ],
    "kurz": "Laut Kathy Weber besteht der Familienalltag fast nur aus Übergängen, etwa vom Spiel zum Essen oder vom Spielplatz nach Hause, und Kinder sagen dazu oft Nein, weil sie ihnen schwerfallen. Sie sieht die Verantwortung bei den Eltern: erst schauen, was das Kind braucht, um mitzumachen, konkret ankündigen und Gefühle begleiten. Reicht Empathie nicht, übernehmen Eltern liebevoll die Führung.",
    "tipps": [
-    "Fragt euch zuerst selbst, ob ihr gerade bereit seid zu kooperieren und was ihr dafür braucht. Kathy Weber nennt das ihren wichtigsten Tipp.",
-    "Beobachtet, was euer Kind braucht (Nähe, Orientierung, Autonomie), und erfüllt das, bevor ihr Mitmachen erwartet.",
-    "Kündigt konkret an statt vage: „Noch dreimal rutschen, dann gehen wir“ ist für kleine Kinder greifbar, „in fünf Minuten“ nicht.",
+    "Fragt euch zuerst selbst, ob ihr gerade bereit seid zu kooperieren (laut Kathy Weber ihr wichtigster Tipp), und beobachtet, was euer Kind braucht (Nähe, Orientierung, Autonomie), bevor ihr Mitmachen erwartet.",
+    "Kündigt konkret an statt vage: „Noch dreimal rutschen, dann gehen wir“ ist für kleine Kinder greifbar, „in fünf Minuten“ nicht; eine Sanduhr oder ein Lied bis zum Ende macht die Zeit sichtbar, und Zeitangaben verstehen Kinder laut Claudia Schwarzlmüller erst ab etwa vier Jahren.",
     "Gebt Wahlmöglichkeiten innerhalb eures Rahmens, etwa wie oft das Kind noch schaukelt oder welchen Pulli es anzieht, nicht ob ihr gehen wollt.",
     "Hilft das Kind beim Abschied vom Spiel: Beendet es gemeinsam (letzte Puppe zudecken, dem Zimmer zuwinken) und geht dann Hand in Hand weiter. Erkennt den Spaß an und sagt klar, dass ihr trotzdem geht. Fragt das Kind nach einer Idee, wie es spielerisch nach Hause kommt.",
     "Plant Zeit für Gefühle ein und beginnt früher mit dem Gehen, bevor Hunger und Müdigkeit dazukommen.",
-    "Geht Empathie nicht an, entscheidet ihr, dass es geschieht, und führt das Kind liebevoll durch.",
+    "Geht Empathie nicht an, entscheidet ihr, dass es geschieht, und führt das Kind liebevoll durch; laut Claudia Schwarzlmüller gilt hier leiten statt verhandeln, denn zu viele Entscheidungen überfordern Kinder.",
     "Gebt nach Wochenenden oder Reisen Zeit zum Ankommen und spielt Erlebtes vorab nach.",
-    "Weint euer Schulkind morgens beim Abschied, fragt die Lehrkraft, ob ihr länger mitkommen dürft, oder gebt einen Stellvertreter mit (Kuscheltier, Glücksstein, Brief) und vereinbart ein Geheimzeichen, wenn es bereit ist. Hört das Weinen nicht auf, klärt mit der Lehrkraft individuell, ob mehr dahintersteckt."
+    "Weint euer Schulkind morgens beim Abschied, fragt die Lehrkraft, ob ihr länger mitkommen dürft, oder gebt einen Stellvertreter mit (Kuscheltier, Glücksstein, Brief) und vereinbart ein Geheimzeichen, wenn es bereit ist. Hört das Weinen nicht auf, klärt mit der Lehrkraft individuell, ob mehr dahintersteckt.",
+    "Geht kurz in das Spiel eures Kindes ein, findet dort einen Abschluss und lasst es etwas zum nächsten Ort mitnehmen, etwa einen Stock, ein Buch oder eine Spielfigur."
    ],
    "sichtweisen": [
     {
@@ -22696,6 +25609,10 @@ window.WISSEN = {
     {
      "podcast": "wunschkind",
      "text": "Danielle Graf und Katja Seide sind sich mit Kathy Weber einig, dass Übergänge Kindern schwerfallen und Eltern sie begleiten sollten. Laut den Hosts sollte man Wechsel rechtzeitig ankündigen und Zeit lassen, etwa bis die Folge oder das Level zu Ende ist, weil Selbstbestimmung die Kooperation erleichtert. Eine Gästin sagt, Kinder lebten im Moment und seien im Flow, deshalb falle der Abbruch von etwas Schönem schwer, und Müdigkeit oder ein vollgestopfter Alltag verschärften das; je jünger, desto mehr Begleitung. Anders als Kathy Weber, die bei fehlender Kooperation liebevoll die Führung betont, bleiben sie eher bei Zeit, Tempo und Entschleunigung. Eine Lehrerin (Gästin) erklärt den morgendlichen Abschied vor der Schule als Bruch, den ein Stellvertreter, ein Geheimzeichen oder etwas Kontrolle für das Kind abfedern können."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller sagt, Übergänge seien für alle Menschen anstrengend, nur hätten Erwachsene gelernt, sie besser zu managen. Beim Kind breche ein innerer Zustand ab, das Umschalten sei noch unreif, und deshalb passe das Ja im Kopf oft nicht zur Körperregulation im Moment des Gehens. Wie gfk und wunschkind sieht sie die Eltern in der Begleitung, ist aber skeptischer gegenüber Ankündigungen: Sie schützten nicht sicher vor Tränen, und wer weine, hätte auch ohne Ankündigung geweint. Statt Verhandlungen rät sie, mehr zu leiten, wie ein ruhiger Pilot, und widerspricht damit der Idee, Kinder sehr viel mitentscheiden zu lassen. Sie ergänzt Verbindungsstücke zum Mitnehmen und den Hinweis, dass der Aufbruch meist länger dauert als gedacht."
     }
    ],
    "quellen": [
@@ -22725,22 +25642,6 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 28,
-     "titel": "038: S- wie Spielplatzkonflikte friedvoll lösen Teil 5: was tun, wenn sich Kinder asozial verhalten?",
-     "datum": "2020-08-23",
-     "minute": "20:29",
-     "thema": "Eltern entscheiden, wann ihr geht, und kündigen konkret an"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 67,
-     "titel": "88 B – wie ins Bett gehen: Was du tun kannst, wenn dein Kind nicht schlafen will",
-     "datum": "2022-10-09",
-     "minute": "11:14",
-     "thema": "Fünf Minuten und Zeitgefühl, Spiel gemeinsam beenden"
-    },
-    {
-     "podcast": "gfk",
      "nr": 112,
      "titel": "Unperfekte Mama und Angst im Bauch: Herzensmomente mit Kindern",
      "datum": "2024-06-03",
@@ -22762,6 +25663,22 @@ window.WISSEN = {
      "datum": "2020-11-17",
      "minute": "25:00",
      "thema": "Konstante schaffen, Stellvertreter, Geheimzeichen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 54,
+     "titel": "#53 Wie Übergänge leichter werden – und was Kinder dabei unterstützt",
+     "datum": "2026-02-21",
+     "minute": "05:23",
+     "thema": "Was im Kind passiert: Zustimmung und Umsetzung"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 54,
+     "titel": "#53 Wie Übergänge leichter werden – und was Kinder dabei unterstützt",
+     "datum": "2026-02-21",
+     "minute": "11:52",
+     "thema": "Ins Spiel gehen, Dinge mitnehmen"
     }
    ],
    "verwandt": [
