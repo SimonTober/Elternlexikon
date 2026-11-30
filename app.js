@@ -1417,9 +1417,17 @@
     route();
     if (fn) fn();
   }
-  // Nach dem Zurückwischen: neue Seite ohne zweite Animation hereinholen
-  var perWisch = false;
-  function wischFertig() { perWisch = false; view.style.transition = "none"; view.style.transform = ""; }
+  // Zurück und Vor: jede Seite merkt sich, wie weit man gescrollt hatte
+  var zurueckY = null;
+  window.addEventListener("popstate", function (e) { zurueckY = e.state && typeof e.state.y === "number" ? e.state.y : null; });
+  var scrollMerkTimer;
+  window.addEventListener("scroll", function () {
+    clearTimeout(scrollMerkTimer);
+    scrollMerkTimer = setTimeout(function () {
+      try { history.replaceState(Object.assign({}, history.state, { y: Math.round(window.scrollY) }), ""); } catch (e) {}
+    }, 120);
+  }, { passive: true });
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   function zurueck() {
     if (stapel.length > 1) history.back();
     else gehe(elternSeite(location.hash || "#/"));
@@ -1434,7 +1442,7 @@
       bk === "a-z" ? "A bis Z" : bk && W.bereiche[bk] ? W.bereiche[bk] : "";
     // Seitenwechsel: tiefer = von rechts herein, zurück = von links
     if (vorher == null) return;
-    var r = tiefe(h) - tiefe(vorher), klasse = perWisch ? "" : r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
+    var r = tiefe(h) - tiefe(vorher), klasse = r > 0 ? "rein-rechts" : r < 0 ? "rein-links" : "";
     view.classList.remove("rein-rechts", "rein-links");
     if (klasse) { void view.offsetWidth; view.classList.add(klasse); }
   }
@@ -1443,10 +1451,10 @@
     if (stapel.length > 1 && stapel[stapel.length - 2] === h) stapel.pop();
     else if (vorher !== h) stapel.push(h);
     if (stapel.length > 30) stapel.splice(0, stapel.length - 30);
-    view.classList.toggle("ohne-anim", perWisch);
+    var y = zurueckY; zurueckY = null;
     navKopf(h, vorher === h ? null : vorher);
     routeInhalt(h);
-    if (perWisch) wischFertig();
+    if (y != null) { window.scrollTo(0, y); requestAnimationFrame(function () { window.scrollTo(0, y); }); }
   }
   function routeInhalt(h) {
     var azAlt = $("#az-index"); if (azAlt) azAlt.remove();
@@ -1766,44 +1774,8 @@
     route();
   });
 
-  // Wischen vom linken Rand geht eine Seite zurück (in der installierten App; Safari hat das selbst)
-  (function () {
-    if (!(istApp() || !/iphone|ipad|ipod/i.test(navigator.userAgent))) return;
-    var x0 = null, y0 = 0, dx = 0, aktiv = false;
-    document.addEventListener("touchstart", function (e) {
-      if (!document.body.classList.contains("unterseite") || e.touches.length !== 1 || !$("#wk").hidden || document.body.classList.contains("sheet-open")) return;
-      var t = e.touches[0];
-      if (t.clientX > 24) return;
-      x0 = t.clientX; y0 = t.clientY; dx = 0; aktiv = false;
-    }, { passive: true });
-    document.addEventListener("touchmove", function (e) {
-      if (x0 == null) return;
-      var t = e.touches[0]; dx = t.clientX - x0;
-      if (!aktiv) {
-        if (Math.abs(t.clientY - y0) > Math.abs(dx)) { x0 = null; return; }
-        if (dx > 10) aktiv = true; else return;
-      }
-      view.style.transition = "none";
-      view.style.transform = "translateX(" + Math.max(0, dx) + "px)";
-    }, { passive: true });
-    document.addEventListener("touchend", function () {
-      if (x0 == null) return;
-      x0 = null;
-      if (!aktiv) return;
-      view.style.transition = "transform .25s ease";
-      if (dx > 90) {
-        view.style.transform = "translateX(100%)";
-        // Die alte Seite bleibt draußen, bis die neue gezeichnet ist – sonst blitzt sie kurz auf
-        setTimeout(function () {
-          perWisch = true; zurueck();
-          setTimeout(function () { if (perWisch) wischFertig(); }, 700); // falls kein Seitenwechsel kommt
-        }, 200);
-      } else {
-        view.style.transform = "";
-        setTimeout(function () { view.style.transition = ""; }, 260);
-      }
-    });
-  })();
+  // Zurückwischen macht das Gerät selbst (iOS, Android). Ein eigenes Wischen hier führte
+  // zu doppeltem Zurückspringen (Artikel → Themen → Start) und zum Aufblitzen.
   window.addEventListener("scroll", function () {
     $(".top").classList.toggle("scrolled", window.scrollY > 4);
     document.body.classList.toggle("titel-zeigen", window.scrollY > 240);
@@ -1848,24 +1820,22 @@
       return '<button type="button" role="radio" aria-label="Schrift ' + n + '" aria-checked="' + (stufe === i) + '" data-schrift="' + i + '"><span style="font-size:' + (15 + i * 5) + 'px">A</span><span class="schrift-name">' + (i ? "Groß" : "Normal") + "</span></button>";
     }).join("") + "</div>";
   }
-  /* ---------- Glas-Effekt: automatisch wie am Gerät, an oder aus ---------- */
+  /* ---------- Glas-Effekt: ein Schalter an/aus. Ohne eigene Wahl gilt die Einstellung am Gerät („Transparenz reduzieren“) ---------- */
   var WENIG_TRANSPARENZ = matchMedia("(prefers-reduced-transparency: reduce)");
   function glasModus() { try { return localStorage.getItem("glas") || "auto"; } catch (e) { return "auto"; } }
+  function glasAn() { return document.documentElement.dataset.glas !== "aus"; }
   function setzeGlas(m) {
     try { if (m === "auto") localStorage.removeItem("glas"); else localStorage.setItem("glas", m); } catch (e) {}
     document.documentElement.dataset.glas = m === "auto" ? (WENIG_TRANSPARENZ.matches ? "aus" : "an") : m;
-    document.querySelectorAll("[data-glas-wahl]").forEach(function (b) { b.setAttribute("aria-checked", b.dataset.glasWahl === m ? "true" : "false"); });
+    document.querySelectorAll("[data-glas-schalter]").forEach(function (b) { b.setAttribute("aria-checked", glasAn() ? "true" : "false"); });
   }
   if (WENIG_TRANSPARENZ.addEventListener) WENIG_TRANSPARENZ.addEventListener("change", function () { if (glasModus() === "auto") setzeGlas("auto"); });
-  function glasWahl() {
-    var m = glasModus();
-    return '<div class="segment" role="radiogroup" aria-label="Glas-Effekt">' + [["auto", "Wie iPhone"], ["an", "An"], ["aus", "Aus"]].map(function (t) {
-      return '<button type="button" role="radio" aria-checked="' + (m === t[0]) + '" data-glas-wahl="' + t[0] + '"><span>' + t[1] + "</span></button>";
-    }).join("") + "</div>";
+  function glasSchalter(text) {
+    return '<button type="button" class="schalter-zeile" role="switch" aria-checked="' + glasAn() + '" data-glas-schalter><span>' + text + '</span><span class="schalter" aria-hidden="true"><i></i></span></button>';
   }
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-glas-wahl]");
-    if (t) { setzeGlas(t.dataset.glasWahl); return; }
+    var t = e.target.closest("[data-glas-schalter]");
+    if (t) { setzeGlas(glasAn() ? "aus" : "an"); return; }
     t = e.target.closest("[data-thema]");
     if (t) { setzeThema(t.dataset.thema); return; }
     if ((t = e.target.closest("[data-schrift]"))) {
@@ -1907,8 +1877,8 @@
       '<h2 class="section-title">Darstellung</h2><div class="konto-karte">' +
       '<div class="konto-einstellung"><span>Farbschema</span>' + themaWahl() + "</div>" +
       '<div class="konto-einstellung"><span>Schriftgröße</span>' + schriftWahl() + "</div>" +
-      '<div class="konto-einstellung"><span>Glas-Effekt</span>' + glasWahl() +
-      '<small class="konto-hinweis">„Wie iPhone“ schaltet das Glas aus, wenn am Gerät „Transparenz reduzieren“ an ist (Bedienungshilfen › Anzeige &amp; Textgröße).</small></div></div>' +
+      '<div class="konto-einstellung">' + glasSchalter("Glas-Effekt") +
+      '<small class="konto-hinweis">Durchscheinende Kopf- und Menüleiste wie bei iOS.</small></div></div>' +
 
       '<h2 class="section-title">Dein Eli</h2><ul class="konto-liste">' +
       zeile('<circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c.9-4 4-6 7.5-6s6.6 2 7.5 6"/>', name || ks.length ? "Name und Kinder" : "Profil anlegen", name || ks.length ? kinder : "Für passende Themen auf der Startseite", 'data-konto="bearbeiten"') +
@@ -2061,8 +2031,8 @@
       '<h2 id="wk-titel">Wie soll Eli aussehen?</h2>' +
       "<p>Hell, dunkel oder automatisch wie dein Handy. Das kannst du später jederzeit im Profil ändern.</p>" +
       themaKarten() +
-      '<span class="wk-feld">Liquid Glass</span>' + glasWahl() +
-      '<p class="wk-klein-text">Durchscheinende Leisten wie bei iOS. „Wie iPhone“ richtet sich nach deinen Bedienungshilfen.</p>' +
+      glasSchalter("Glas-Effekt") +
+      '<p class="wk-klein-text">Durchscheinende Kopf- und Menüleiste wie bei iOS.</p>' +
       '<span class="wk-feld">Schriftgröße</span>' + schriftWahl() +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="interessen">Weiter</button></div>' +
       wkPunkte(1);

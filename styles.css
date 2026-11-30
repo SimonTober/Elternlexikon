@@ -494,7 +494,6 @@ details.mehr h3:first-of-type { margin-top: 4px; }
 #view > *:nth-child(3) { animation-delay: .08s; }
 #view > *:nth-child(n+4) { animation-delay: .12s; }
 @media (prefers-reduced-motion: reduce) { #view > * { animation: none; } }
-#view.ohne-anim > * { animation: none; }
 
 /* Mobil: Tab-Leiste als Glas, Blatt gleitet hoch */
 @media (max-width: 999px) {
@@ -1569,8 +1568,16 @@ body.install-pfeil::after { content: "↓"; position: fixed; left: 50%; bottom: 
 .fp-eli a span { color: var(--muted); font-size: 20px; }
 
 /* Große Schrift: Auswahlknöpfe dürfen schrumpfen, Symbole weichen dem Text */
-.segment button { min-width: 0; }
-.segment button span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html.schrift-gross .segment button { min-width: 0; }
+html.schrift-gross .segment button span { min-width: 0; }
 html.schrift-gross .segment button svg { display: none; }
 html.schrift-gross .segment button { padding: 0 4px; font-size: 13.5px; }
 html.schrift-gross .segment button span { white-space: normal; overflow: visible; text-align: center; line-height: 1.15; hyphens: auto; -webkit-hyphens: auto; }
+
+/* An/Aus-Schalter wie in iOS */
+.schalter-zeile { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 48px; padding: 0; border: 0; background: none; color: var(--text); font: 600 15px/1.2 var(--sans); text-align: left; cursor: pointer; }
+.schalter { flex: none; position: relative; width: 51px; height: 31px; border-radius: 999px; background: var(--line); transition: background-color .2s ease; }
+.schalter i { position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .25); transition: transform .2s var(--ease, ease); }
+.schalter-zeile[aria-checked="true"] .schalter { background: var(--accent); }
+.schalter-zeile[aria-checked="true"] .schalter i { transform: translateX(20px); }
+.wk-box .schalter-zeile { margin-top: 14px; }
