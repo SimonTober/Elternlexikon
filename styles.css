@@ -1443,3 +1443,6 @@ body.install-pfeil::after { content: "↓"; position: fixed; left: 50%; bottom: 
   display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 700 26px/1 var(--sans);
   box-shadow: 0 8px 24px rgba(40, 20, 120, .35); animation: installHuepf 1.2s ease-in-out infinite; }
 @keyframes installHuepf { 50% { transform: translate(-50%, 8px); } }
+
+.feedback-zeile { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.feedback-zeile a { color: var(--accent); font-weight: 600; }

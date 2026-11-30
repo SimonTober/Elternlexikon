@@ -1268,7 +1268,8 @@
     }
     var aktionen = '<section class="art-aktionen"><p>Hat dir das geholfen? Teil es mit anderen Eltern.</p><div class="actions">' +
       '<button type="button" class="act-btn" data-share-art>Teilen</button><button type="button" class="act-btn" data-print>Drucken</button>' +
-      '<button type="button" class="act-btn act-merken" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '">Merken</button></div></section>';
+      '<button type="button" class="act-btn act-merken" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '">Merken</button></div>' +
+      '<p class="feedback-zeile">Fehlt dir etwas oder stimmt etwas nicht? <a href="' + esc(feedbackMail(a.titel)) + '">Schreib Eli eine Nachricht</a></p></section>';
     html += stimmen + nachhoeren + aktionen + verwandtHtml + weiter;
     if (mehr) {
       html += '<details class="mehr"><summary><span>Mehr dazu<small>Weitere Hinweise</small></span></summary>' + mehr + "</details>";
@@ -1599,6 +1600,13 @@
     document.body.appendChild(t);
     setTimeout(function () { t.remove(); }, 2200);
   }
+  var FEEDBACK_MAIL = "eli.elternlexikon@gmail.com";
+  function feedbackMail(artikelTitel) {
+    var betreff = artikelTitel ? "Feedback zu „" + artikelTitel + "“" : "Feedback zu Eli";
+    var text = "Hallo Eli,\n\n(Was gefällt dir? Was fehlt dir? Was stimmt nicht?)\n\n" +
+      (artikelTitel ? "---\nArtikel: " + artikelTitel + "\n" + location.href + "\n" : "");
+    return "mailto:" + FEEDBACK_MAIL + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text);
+  }
   function teilen(titel, text, url) {
     if (navigator.share) { navigator.share({ title: titel, text: text, url: url }).catch(function () {}); return; }
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1821,6 +1829,7 @@
       zeile('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>', "Notfall-Nummern", "Notruf, Giftinformation, Elterntelefon", 'href="#/notfall"') +
       zeile('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>', "Über Eli", "Was Eli ist und woher das Wissen kommt", 'data-konto="ueber"') +
       zeile('<path d="M12 3v12M8 7l4-4 4 4M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>', "Eli weitersagen", "An andere Eltern schicken", "data-share-app") +
+      zeile('<path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/>', "Feedback geben", "Lob, Wünsche oder Fehler per E-Mail", 'href="' + esc(feedbackMail()) + '"') +
       "</ul>" +
 
       '<h2 class="section-title">Daten und Rechtliches</h2><ul class="konto-liste">' +
