@@ -2,7 +2,7 @@
  * Format der Artikel: siehe arbeit/ANLEITUNG_ARTIKEL.md */
 window.WISSEN = {
  "meta": {
-  "stand": "2026-11-29",
+  "stand": "2026-11-30",
   "hinweis": "Testversion: ausgewertet sind „Mutti ist die Beste“, „artgerecht“, „Familie Verstehen“ und „Das gewünschteste Wunschkind“. Gesundheits- und Rechtsthemen sind noch nicht fachlich geprüft."
  },
  "podcasts": {
@@ -29,6 +29,12 @@ window.WISSEN = {
    "hosts": "Danielle Graf & Katja Seide",
    "spotify": "https://open.spotify.com/show/5JGtseedumnUHh7Ack1g47",
    "apple": "https://podcasts.apple.com/de/podcast/id1445535932"
+  },
+  "kinderdolmetscher": {
+   "name": "Die Kinderdolmetscher – dein Kind verstehen",
+   "hosts": "Claudia Schwarzlmüller & Jana Altmann",
+   "spotify": "https://open.spotify.com/show/13ldqfQzlnf2DLRv8IthPT",
+   "apple": "https://podcasts.apple.com/de/podcast/id1744579261"
   }
  },
  "alter": {

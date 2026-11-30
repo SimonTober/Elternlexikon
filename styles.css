@@ -23,6 +23,7 @@
   --p-artgerecht: #8fbac2;
   --p-gfk: #c3b5fb;
   --p-wunschkind: #ffee03;
+  --p-kinderdolmetscher: #d6b97c;
 
   --serif: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -51,6 +52,7 @@
     --p-artgerecht: #8fbac2;
     --p-gfk: #c3b5fb;
     --p-wunschkind: #ffee03;
+  --p-kinderdolmetscher: #d6b97c;
     color-scheme: dark;
   }
 }
@@ -72,6 +74,7 @@
   --p-artgerecht: #8fbac2;
   --p-gfk: #c3b5fb;
   --p-wunschkind: #ffee03;
+  --p-kinderdolmetscher: #d6b97c;
   color-scheme: dark;
 }
 
@@ -185,6 +188,7 @@ mark { background: var(--warm-soft); color: inherit; border-radius: 3px; padding
 .pod-artgerecht { --pc: var(--p-artgerecht); --pi: #14343a; --cover: url(cover/artgerecht.webp); }
 .pod-gfk { --pc: var(--p-gfk); --pi: #2b2250; --cover: url(cover/gfk.jpg); }
 .pod-wunschkind { --pc: var(--p-wunschkind); --pi: #2a2500; --cover: url(cover/wunschkind.jpg); }
+.pod-kinderdolmetscher { --pc: var(--p-kinderdolmetscher); --pi: #3a2c0a; --cover: url(cover/kinderdolmetscher.jpg); }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
 
 .grid-areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
@@ -904,6 +908,7 @@ body.fp-offen { overflow: hidden; }
 .player[data-pod="artgerecht"] { --cover: url(cover/artgerecht.webp); --pc: var(--p-artgerecht); }
 .player[data-pod="gfk"] { --cover: url(cover/gfk.jpg); --pc: var(--p-gfk); }
 .player[data-pod="wunschkind"] { --cover: url(cover/wunschkind.jpg); --pc: var(--p-wunschkind); }
+.player[data-pod="kinderdolmetscher"] { --cover: url(cover/kinderdolmetscher.jpg); --pc: var(--p-kinderdolmetscher); }
 
 /* ---- Start: Suche im Fokus, kurzer Einleitungssatz (24.11.) ---- */
 .hero-sub { margin: -8px 0 18px; color: var(--muted); font-size: 16px; line-height: 1.5; max-width: 52ch; }

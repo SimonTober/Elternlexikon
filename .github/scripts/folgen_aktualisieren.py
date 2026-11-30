@@ -28,6 +28,7 @@ FEEDS = {
     "artgerecht": "https://anchor.fm/s/e6d7a140/podcast/rss",
     "gfk": "https://feeds.megaphone.fm/MMG7453093230",
     "wunschkind": "https://cdn.audiorella.com/podcasts/1755-das-gewunschteste-wunschkind/feed.rss",
+    "kinderdolmetscher": "https://die-kinderdolmetscher.podigee.io/feed/mp3",
 }
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 ZIEL = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "folgen.js")

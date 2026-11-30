@@ -71,7 +71,7 @@
     (a.quellen || []).forEach(function (x) { s.add(x.podcast); });
     return Array.from(s).filter(function (p) { return W.podcasts[p]; });
   }
-  var MONOGRAMM = { mutti: "M", artgerecht: "a", gfk: "F", wunschkind: "W" };
+  var MONOGRAMM = { mutti: "M", artgerecht: "a", gfk: "F", wunschkind: "W", kinderdolmetscher: "K" };
   function monogramm(key) { return '<span class="pod-mark" aria-hidden="true">' + esc(MONOGRAMM[key] || "?") + "</span>"; }
   function podLabel(key, kurz) {
     var p = W.podcasts[key];
@@ -79,7 +79,7 @@
     return '<span class="pod pod-' + esc(key) + '">' + monogramm(key) + esc(kurz ? kurzName(key) : p.name) + "</span>";
   }
   function kurzName(key) {
-    return { mutti: "Mutti ist die Beste", artgerecht: "artgerecht", gfk: "Familie Verstehen", wunschkind: "Wunschkind" }[key] || W.podcasts[key].name;
+    return { mutti: "Mutti ist die Beste", artgerecht: "artgerecht", gfk: "Familie Verstehen", wunschkind: "Wunschkind", kinderdolmetscher: "Kinderdolmetscher" }[key] || W.podcasts[key].name;
   }
   /* ---------- Plattform-Buttons ---------- */
   var LOGOS = {
@@ -114,7 +114,7 @@
   }
 
   // Cover der Podcasts (liegen in cover/, gehören den jeweiligen Podcasts)
-  var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 } };
+  var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 }, kinderdolmetscher: { src: "cover/kinderdolmetscher.jpg", w: 600 } };
   var TEMPOS = [1, 1.25, 1.5, 2];
   var gehoert = lies("gehoert", {});
   function istGehoert(k) { return !!gehoert[k]; }
