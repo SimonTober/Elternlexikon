@@ -947,12 +947,7 @@
     }
     html += '<h2 class="section-title">Häufige Fragen</h2><div class="suggestions">' +
       BEISPIELE.map(function (b) { return '<button type="button" class="suggestion" data-q="' + esc(b) + '">' + esc(b) + "</button>"; }).join("") + "</div>";
-    html += '<h2 class="section-title" id="bereiche">Stöbern nach Bereich</h2><div class="grid-areas such-bereiche">' +
-      Object.keys(W.bereiche).map(function (k) {
-        var n = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; }).length;
-        return '<button type="button" class="area-tile" data-bereich="' + esc(k) + '">' + bereichIcon(k) + "<strong>" + esc(W.bereiche[k]) +
-          "</strong><span>" + n + (n === 1 ? " Thema" : " Themen") + "</span></button>";
-      }).join("") + "</div>";
+    html += '<h2 class="section-title" id="bereiche">Stöbern nach Bereich</h2>' + themenKacheln(true);
     if (verlauf.length) html += '<h2 class="section-title">Zuletzt angesehen</h2>' + kartenListe(verlauf.map(function (id) { return NACH_ID[id]; }).slice(0, 4));
     var az = W.artikel.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
     html += '<details class="alle" id="az"><summary>Alle ' + az.length + " Themen von A bis Z</summary>" + kartenListe(az) + "</details>";
@@ -1085,6 +1080,17 @@
 
   /* ---------- Themen: alle Bereiche auf einer eigenen Seite ---------- */
   function zaehleImBereich(k) { return W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; }).length; }
+  // Eine Kachel-Form für alle Bereichs-Übersichten (Themen-Seite und Suche)
+  function themenKacheln(alsKnopf) {
+    return '<ul class="themen-liste">' + Object.keys(W.bereiche).map(function (k) {
+      var n = zaehleImBereich(k);
+      var innen = bereichIcon(k) + '<span class="themen-text"><strong>' + esc(W.bereiche[k]) + "</strong>" +
+        "<small>" + esc(BEREICH_TEXT[k] || "") + '</small><em class="themen-anzahl">' + n + (n === 1 ? " Thema" : " Themen") + "</em></span>";
+      return "<li>" + (alsKnopf
+        ? '<button type="button" class="themen-karte" data-bereich="' + esc(k) + '">' + innen + "</button>"
+        : '<a class="themen-karte" href="#/themen/' + encodeURIComponent(k) + '">' + innen + "</a>") + "</li>";
+    }).join("") + "</ul>";
+  }
   function zeigeThemen() {
     document.body.classList.add("compact");
     $("#search-area").hidden = true;
@@ -1094,11 +1100,7 @@
       "Jedes Thema erklärt kurz, was hilft, gibt Tipps zum Ausprobieren und zeigt die Stelle in der Folge zum Nachhören.</p>" +
       '<a class="themen-az themen-az-oben" href="#/themen/a-z"><strong>Alle ' + W.artikel.length + " Themen von A bis Z</strong><span>Die komplette Liste, alphabetisch</span></a>" +
       '<p class="themen-hinweis">Viele Themen passen in mehrere Bereiche, zum Beispiel „Wutanfall“ zu Gefühle und zu Grenzen. Sie stehen dann in jedem passenden Bereich.</p>' +
-      '<ul class="themen-liste">' + Object.keys(W.bereiche).map(function (k) {
-        var n = zaehleImBereich(k);
-        return '<li><a class="themen-karte" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) +
-          '<span class="themen-text"><strong>' + esc(W.bereiche[k]) + "</strong><small>" + esc(BEREICH_TEXT[k] || "") + "</small><em class=\"themen-anzahl\">" + n + " Themen</em></span></a></li>";
-      }).join("") + "</ul>" +
+      themenKacheln(false) +
       '<a class="themen-az" href="#/themen/a-z"><strong>Alle ' + W.artikel.length + " Themen von A bis Z</strong><span>Die komplette Liste zum Durchblättern</span></a>";
     window.scrollTo(0, 0);
     document.title = "Themen · Eli";
