@@ -1584,3 +1584,39 @@ html.schrift-gross .segment button span { white-space: normal; overflow: visible
 .schalter-zeile[aria-checked="true"] .schalter { background: var(--accent); }
 .schalter-zeile[aria-checked="true"] .schalter i { transform: translateX(20px); }
 .wk-box .schalter-zeile { margin-top: 14px; }
+
+/* ---------- Desktop wie eine Webseite (30.11.2026) ----------
+   Inhalt mittig statt links angeklebt, Breite genutzt, Maus statt Wischen. */
+@media (min-width: 1000px) {
+  main { width: 100%; max-width: 1120px; margin: 0 auto; }
+  .foot { width: 100%; max-width: 1120px; margin: 0 auto; box-sizing: border-box; }
+  .search { max-width: none; }
+
+  /* Lesen: angenehme Zeilenlänge, mittig */
+  .article { max-width: 780px; margin-inline: auto; }
+
+  /* Schnell-Chips umbrechen statt seitlich wischen */
+  .akut-reihe { flex-wrap: wrap; overflow: visible; margin: 0; padding: 2px 0 8px; }
+
+  /* Überblick: drei Spalten, breite Kacheln über zwei */
+  .dashboard { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .dashboard .kachel-breit { grid-column: span 2; }
+  .dashboard:not(:has(> :nth-child(4))) .kachel-breit { grid-column: auto; }
+
+  /* Entdecken: Raster statt Wischreihe */
+  .entdecken-reihe { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; overflow: visible; padding: 4px 0 12px; }
+  .entdecken-karte { flex: none; min-height: 120px; }
+
+  .themen-liste { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1000px) and (max-width: 1279px) {
+  .themen-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .entdecken-reihe { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* Maus: sichtbare Rückmeldung beim Überfahren */
+@media (hover: hover) and (pointer: fine) {
+  .kachel, .entdecken-karte, .themen-karte, .area-tile, .feedback-kasten { transition: transform .15s var(--ease), box-shadow .2s var(--ease), background-color .15s; }
+  .kachel:hover, .entdecken-karte:hover, .themen-karte:hover, .area-tile:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(30, 20, 60, .14); }
+  .feedback-kasten:hover { background: var(--accent-soft); }
+  .akut-chip:hover { filter: brightness(1.08); }
+}
