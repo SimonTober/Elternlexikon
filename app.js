@@ -124,6 +124,79 @@
     var tage = Math.round((new Date(new Date().toDateString()) - new Date(d + "T00:00:00")) / 864e5);
     return tage <= 0 ? "Heute" : tage === 1 ? "Gestern" : "Vor " + tage + " Tagen";
   }
+  /* ---------- Im großen Player: Shownotes und Eli-Themen zur Folge ---------- */
+  var NOTIZ_CACHE = {}, QUELLEN_NACH_FOLGE = null;
+  function quellenZurFolge(p, nr) {
+    if (!QUELLEN_NACH_FOLGE) {
+      QUELLEN_NACH_FOLGE = {};
+      W.artikel.forEach(function (a) {
+        (a.quellen || []).forEach(function (q) {
+          var k = q.podcast + "|" + q.nr, l = QUELLEN_NACH_FOLGE[k] || (QUELLEN_NACH_FOLGE[k] = []);
+          var e = l.filter(function (x) { return x.a === a; })[0];
+          if (!e) l.push(e = { a: a, min: [] });
+          if (q.minute && e.min.indexOf(q.minute) < 0) e.min.push(q.minute);
+        });
+      });
+      Object.keys(QUELLEN_NACH_FOLGE).forEach(function (k) {
+        QUELLEN_NACH_FOLGE[k].forEach(function (e) { e.min.sort(function (x, y) { return sekunden(x) - sekunden(y); }); });
+        QUELLEN_NACH_FOLGE[k].sort(function (x, y) { return sekunden(x.min[0] || "99:00:00") - sekunden(y.min[0] || "99:00:00"); });
+      });
+    }
+    return QUELLEN_NACH_FOLGE[p + "|" + nr] || [];
+  }
+  function ladeNotizen(p) {
+    if (!NOTIZ_CACHE[p]) NOTIZ_CACHE[p] = fetch("shownotes/" + encodeURIComponent(p) + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function () { delete NOTIZ_CACHE[p]; return {}; });
+    return NOTIZ_CACHE[p];
+  }
+  var URL_RE = /(https?:\/\/[^\s<>"')\]]+|www\.[^\s<>"')\]]+)/gi;
+  function mitLinks(text) {
+    return String(text).split(URL_RE).map(function (teil, i) {
+      if (i % 2 === 0) return esc(teil);
+      var nach = /[.,;:!?]+$/.exec(teil), rest = nach ? nach[0] : "", url = rest ? teil.slice(0, -rest.length) : teil;
+      var href = sicherUrl(/^www\./i.test(url) ? "https://" + url : url);
+      if (!href) return esc(teil);
+      var zeig = url.replace(/^https?:\/\//i, "").replace(/^www\./i, "").replace(/\/$/, "");
+      if (zeig.length > 42) zeig = zeig.slice(0, 40) + "…";
+      return '<a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(zeig) + "</a>" + esc(rest);
+    }).join("");
+  }
+  function norm(t) { return String(t).toLowerCase().replace(/[^a-z0-9äöüß]+/g, " ").trim(); }
+  function folgeNotizen(p, nr) {
+    var box = $("#fp-notizen"), key = p + "|" + nr;
+    box.dataset.folge = key;
+    var themen = quellenZurFolge(p, nr);
+    var eli = themen.length ? '<h3>Darum geht’s in Eli</h3><ul class="fp-eli">' + themen.slice(0, 12).map(function (e) {
+      return '<li>' + (e.min[0] ? '<button type="button" class="fp-minute" data-fp-minute="' + esc(e.min[0]) + '" aria-label="Zu Minute ' + esc(e.min[0]) + ' springen">' + esc(e.min[0]) + "</button>" : "") +
+        '<a href="#/artikel/' + encodeURIComponent(e.a.id) + '" data-fp-artikel>' + esc(e.a.titel) + '<span aria-hidden="true">›</span></a></li>';
+    }).join("") + "</ul>" : "";
+    box.innerHTML = '<div class="fp-shownotes" aria-busy="true"></div>' + eli;
+    ladeNotizen(p).then(function (alle) {
+      if (box.dataset.folge !== key) return;
+      var text = alle[String(nr)], ziel = box.querySelector(".fp-shownotes");
+      ziel.removeAttribute("aria-busy");
+      if (!text) { ziel.remove(); return; }
+      var absaetze = text.split(/\n\s*\n/), titel = norm((folgeInfo(p, nr) || {}).t || "");
+      // Erste Zeile weglassen, wenn sie nur den Titel wiederholt
+      if (absaetze.length > 1 && titel && titel.indexOf(norm(absaetze[0])) >= 0) absaetze.shift();
+      ziel.innerHTML = "<h3>Über diese Folge</h3>" + '<div class="fp-text">' + absaetze.map(function (a) { return "<p>" + mitLinks(a).replace(/\n/g, "<br>") + "</p>"; }).join("") + "</div>" +
+        (text.length > 420 ? '<button type="button" class="link-btn fp-mehr" data-fp-mehr aria-expanded="false">Weiterlesen</button>' : "");
+      if (text.length <= 420) ziel.querySelector(".fp-text").classList.add("offen");
+    });
+  }
+  $("#fp-notizen").addEventListener("click", function (e) {
+    var t;
+    if ((t = e.target.closest("[data-fp-mehr]"))) {
+      var offen = $("#fp-notizen .fp-text").classList.toggle("offen");
+      t.textContent = offen ? "Weniger" : "Weiterlesen"; t.setAttribute("aria-expanded", String(offen)); return;
+    }
+    if ((t = e.target.closest("[data-fp-minute]"))) {
+      var a = player.audio, s = sekunden(t.dataset.fpMinute);
+      if (isFinite(s)) { a.currentTime = s; if (a.paused) a.play().catch(function () {}); }
+      return;
+    }
+    if (e.target.closest("[data-fp-artikel]")) player.schliesseVoll();
+  });
+
   var player = {
     el: null, audio: null, aktuell: null, queue: [], qi: -1, info: null, tempo: Number(lies("tempo", 1)) || 1,
     init: function () {
@@ -315,6 +388,7 @@
       var art = $("#fp-art"); art.className = "fp-art pod-" + podcast; $("#fp-mark").textContent = MONOGRAMM[podcast] || "♪";
       if (COVER[podcast]) { art.classList.add("hat-cover"); art.style.backgroundImage = 'url("' + COVER[podcast].src + '")'; } else { art.style.backgroundImage = ""; }
       this.gehoertAnzeige();
+      folgeNotizen(podcast, nr);
       var link = $("#fp-link"), w = sicherUrl(f.w); link.hidden = !w; if (w) link.href = w;
       $("#fp-heading").textContent = this.qi >= 0 ? "Wiedergabeliste · " + (this.qi + 1) + " von " + this.queue.length : "Es läuft";
       var q = $("#fp-queue"), next = this.qi >= 0 ? this.queue.slice(this.qi + 1, this.qi + 6) : [];
@@ -707,38 +781,8 @@
       ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
         ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
       : "Kurze Antworten auf Erziehungsfragen, aus ausgewählten Eltern-Podcasts.";
-    return '<div class="start-kopf">' + eliLogo("start-eli") + '<div class="start-kopf-text"><h1>' + esc(tageszeitGruss()) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + "</h1><p>" + fuer + "</p></div></div>" +
+    return '<div class="start-kopf"><div class="start-kopf-text"><h1>' + esc(tageszeitGruss()) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + "</h1><p>" + fuer + "</p></div></div>" +
       '<a class="such-knopf" href="#/suche" data-zur-suche><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Was beschäftigt euch gerade?</span></a>';
-  }
-  function weitermachen() {
-    var karten = "", z = lies("zuletzt", null);
-    if (z && z.p && FOLGEN[z.p] && FOLGEN[z.p][z.n] && sicherUrl(FOLGEN[z.p][z.n].a) && z.pos >= 10) {
-      var f = FOLGEN[z.p][z.n], rest = Math.max(0, z.dur - z.pos), pro = z.dur ? Math.min(100, Math.round(z.pos / z.dur * 100)) : 0;
-      karten += '<button type="button" class="weiter-karte" data-weiterhoeren="' + esc(z.p + "|" + z.n + "|" + z.pos) + '">' +
-        (COVER[z.p] ? '<img src="' + COVER[z.p].src + '" alt="" width="72" height="72">' : '<span class="weiter-icon">' + PLAY_SVG + "</span>") +
-        '<span class="weiter-text"><small>Weiterhören</small><strong>' + esc(f.t) + '</strong><span class="weiter-balken"><i style="width:' + pro + '%"></i></span>' +
-        "<small>" + esc(kurzName(z.p)) + " · noch " + Math.max(1, Math.round(rest / 60)) + " Min.</small></span></button>";
-    }
-    var a = verlauf.length ? NACH_ID[verlauf[0]] : null;
-    if (a) {
-      var erl = (lies("erledigt", {})[a.id] || []).length, n = (a.tipps || []).length;
-      karten += '<a class="weiter-karte" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="weiter-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span>' +
-        '<span class="weiter-text"><small>Weiterlesen</small><strong>' + esc(a.titel) + "</strong><small>" +
-        (n ? erl + " von " + n + " Tipps ausprobiert" : esc(lesedauer(a, true))) + "</small></span></a>";
-    }
-    return karten ? '<h2 class="section-title">Weitermachen</h2><div class="weiter-reihe">' + karten + "</div>" : "";
-  }
-  // Neu erschienene, noch nicht gehörte Folgen ganz oben zeigen
-  function neuErschienen() {
-    var neu = folgenListe("alle", true).filter(function (x) { return istNeu(x.d) && !istGehoert(x.p + "|" + x.n); }).slice(0, 6);
-    if (!neu.length) return "";
-    return '<h2 class="section-title">Neu erschienen</h2><div class="weiter-reihe neu-reihe">' + neu.map(function (x) {
-      var f = FOLGEN[x.p][x.n];
-      return '<button type="button" class="weiter-karte neu-karte" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Neue Folge abspielen: ' + esc(f.t) + '">' +
-        '<span class="neu-cover">' + (COVER[x.p] ? '<img src="' + COVER[x.p].src + '" alt="" width="72" height="72">' : "") + '<span class="neu-play">' + PLAY_SVG + "</span></span>" +
-        '<span class="weiter-text"><small><span class="neu-marke">Neu</span>' + esc(kurzName(x.p)) + "</small><strong>" + esc(f.t) + "</strong><small>" +
-        esc(wannText(f.d)) + (f.l ? " · " + Math.max(1, Math.round(sekunden(f.l) / 60)) + " Min." : "") + "</small></span></button>";
-    }).join("") + "</div>";
   }
   // Impuls für heute: jeden Tag ein anderes Thema, passend zum Alter des Kindes
   function impulsHeute() {
@@ -766,26 +810,103 @@
         return (x.medizinisch ? 1 : 0) - (y.medizinisch ? 1 : 0) || bx - by || ax - ay || (mon != null ? altersNaehe(x, mon) - altersNaehe(y, mon) : 0) || ((x.alter || []).length - (y.alter || []).length) || kernRang(x) - kernRang(y) || relevanz(x, y);
       });
   }
-  // "Das ist jetzt dran": für ein Kind, oder (bei "Beide/Alle") gemischt für alle Kinder
-  function dranBlock() {
-    var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1;
-    var html = '<h2 class="section-title">' + (kindalter || alle ? "Das ist jetzt dran" : "Wie alt ist dein Kind?") + "</h2>" + kinderWahl();
+  /* ---------- Startseite: Überblick in Kacheln ---------- */
+  function neueFolgen() { return folgenListe("alle", true).filter(function (x) { return istNeu(x.d); }); }
+  function minuten(l) { return l ? Math.max(1, Math.round(sekunden(l) / 60)) + " Min." : ""; }
+  function coverImg(p, groesse) {
+    return COVER[p] ? '<img src="' + COVER[p].src + '" alt="" width="' + groesse + '" height="' + groesse + '" loading="lazy">' : '<span class="kachel-mono pod-' + esc(p) + '">' + esc(MONOGRAMM[p] || "♪") + "</span>";
+  }
+  // Breite Kachel oben: Weiterhören, sonst Weiterlesen, sonst die neueste Folge
+  function kachelWeiter() {
+    var z = lies("zuletzt", null);
+    if (z && z.p && FOLGEN[z.p] && FOLGEN[z.p][z.n] && sicherUrl(FOLGEN[z.p][z.n].a) && z.pos >= 10) {
+      var f = FOLGEN[z.p][z.n], rest = Math.max(0, z.dur - z.pos), pro = z.dur ? Math.min(100, Math.round(z.pos / z.dur * 100)) : 0;
+      return '<button type="button" class="kachel kachel-breit kachel-hoeren" data-weiterhoeren="' + esc(z.p + "|" + z.n + "|" + z.pos) + '" aria-label="Weiterhören: ' + esc(f.t) + '">' +
+        '<span class="kachel-cover">' + coverImg(z.p, 60) + "</span>" +
+        '<span class="kachel-text"><small>Weiterhören</small><strong>' + esc(f.t) + '</strong><span class="weiter-balken"><i style="width:' + pro + '%"></i></span>' +
+        "<small class=\"kachel-meta\">" + esc(kurzName(z.p)) + " · noch " + Math.max(1, Math.round(rest / 60)) + " Min.</small></span>" +
+        '<span class="kachel-play" aria-hidden="true">' + PLAY_SVG + "</span></button>";
+    }
+    var a = verlauf.length ? NACH_ID[verlauf[0]] : null;
+    if (a) {
+      var erl = (lies("erledigt", {})[a.id] || []).length, n = (a.tipps || []).length;
+      return '<a class="kachel kachel-breit" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="kachel-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span>' +
+        '<span class="kachel-text"><small>Weiterlesen</small><strong>' + esc(a.titel) + '</strong><small class="kachel-meta">' +
+        (n ? erl + " von " + n + " Tipps ausprobiert" : esc(lesedauer(a, true))) + '</small></span><span class="kachel-pfeil" aria-hidden="true">›</span></a>';
+    }
+    var x = folgenListe("alle", true)[0];
+    if (!x) return "";
+    var fn = FOLGEN[x.p][x.n];
+    return '<button type="button" class="kachel kachel-breit kachel-hoeren" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Neueste Folge abspielen: ' + esc(fn.t) + '">' +
+      '<span class="kachel-cover">' + coverImg(x.p, 60) + "</span>" +
+      '<span class="kachel-text"><small>Neueste Folge</small><strong>' + esc(fn.t) + '</strong><small class="kachel-meta">' + esc(kurzName(x.p)) + " · " + esc(wannText(fn.d)) + "</small></span>" +
+      '<span class="kachel-play" aria-hidden="true">' + PLAY_SVG + "</span></button>";
+  }
+  function kachelNeu() {
+    var neu = neueFolgen(), liste = neu.length ? neu : folgenListe("alle", true).slice(0, 5), pods = [];
+    liste.forEach(function (x) { if (pods.indexOf(x.p) < 0) pods.push(x.p); });
+    var offen = neu.filter(function (x) { return !istGehoert(x.p + "|" + x.n); }).length;
+    return '<button type="button" class="kachel" data-neue-folgen>' +
+      "<small>" + (neu.length ? "Neue Folgen" : "Neueste Folgen") + "</small>" +
+      (neu.length ? '<span class="kachel-zahl">' + neu.length + "</span><span class=\"kachel-meta\">" + (offen && offen < neu.length ? offen + " davon ungehört" : "seit letzter Woche") + "</span>"
+        : '<span class="kachel-meta">Zuletzt ' + esc(wannText(liste[0] ? liste[0].d : "")) + "</span>") +
+      '<span class="kachel-stapel" aria-hidden="true">' + pods.slice(0, 5).map(function (p) { return coverImg(p, 30); }).join("") + "</span></button>";
+  }
+  function kachelDran() {
+    var ks = kinderProfil().filter(function (k) { return k.alter; }).slice(0, 3), zeilen = [], schon = [];
+    ks.forEach(function (k, i) {
+      var a = passendFuer(k.alter, kindMonate(k)).filter(function (x) { return schon.indexOf(x) < 0 && !x.medizinisch; })[0];
+      if (!a) return; schon.push(a);
+      var name = k.name || (ks.length > 1 ? "Kind " + (i + 1) : "Dein Kind");
+      zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-' + (i % 3) + '" aria-hidden="true">' + esc(name.charAt(0).toUpperCase()) + "</span>" +
+        '<span class="dran-text"><b>' + esc(name) + "</b><span>" + esc(a.titel) + "</span></span></a>");
+    });
+    if (!zeilen.length && kindalter) {
+      var b = passendFuer(kindalter, null).filter(function (x) { return !x.medizinisch; })[0];
+      if (b) zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(b.id) + '"><span class="dran-av av-0" aria-hidden="true">' + esc(W.alter[kindalter].charAt(0)) + "</span>" +
+        '<span class="dran-text"><b>' + esc(W.alter[kindalter]) + "</b><span>" + esc(b.titel) + "</span></span></a>");
+    }
+    if (!zeilen.length) return '<button type="button" class="kachel" data-profil-oeffnen><small>Jetzt dran</small><span class="kachel-leer">Wie alt ist dein Kind? Dann zeigen wir, was gerade passt.</span><span class="kachel-link">Kind eintragen ›</span></button>';
+    return '<div class="kachel kachel-dran"><small>Jetzt dran</small>' + zeilen.join("") + "</div>";
+  }
+  function kachelImpuls() {
+    var h = impulsHeute();
+    if (!h) return "";
+    return h.replace('class="impuls"', 'class="kachel kachel-breit kachel-impuls"').replace("</a>", '<span class="kachel-pfeil" aria-hidden="true">›</span></a>');
+  }
+  // Unten: Themen zum Entdecken, passend zu den Kindern (wischbare Karten)
+  function entdecken() {
+    var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1, wahl = [], etikett = {};
+    var html = '<h2 class="section-title">' + (kindalter || alle ? "Für euch entdecken" : "Wie alt ist dein Kind?") + "</h2>" + kinderWahl();
     if (alle) {
-      var listen = ks.filter(function (k) { return k.alter; }).map(function (k) { return passendFuer(k.alter, kindMonate(k)); });
-      var gemeinsam = (listen[0] || []).filter(function (a) { return listen.every(function (l) { return l.indexOf(a) >= 0; }) && (a.alter || []).length < 4; });
-      var wahl = gemeinsam.slice(0, 1);
-      for (var r = 0; wahl.length < 3 && r < 20; r++) listen.forEach(function (l) { if (wahl.length < 3 && l[r] && wahl.indexOf(l[r]) < 0) wahl.push(l[r]); });
-      return html + kartenListe(wahl);
+      var mitAlter = ks.filter(function (k) { return k.alter; });
+      var listen = mitAlter.map(function (k) { return passendFuer(k.alter, kindMonate(k)); });
+      for (var r = 0; wahl.length < 8 && r < 30; r++) listen.forEach(function (l, i) {
+        if (wahl.length < 8 && l[r] && wahl.indexOf(l[r]) < 0) { wahl.push(l[r]); etikett[l[r].id] = (mitAlter[i].name || "Kind " + (i + 1)) + (mitAlter[i].geb ? " · " + alterText(kindMonate(mitAlter[i]), true) : ""); }
+      });
+    } else {
+      if (!kinderMitAlter()) {
+        html += '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' + Object.keys(W.alter).map(function (k) {
+          return '<button type="button" class="alter-chip" data-kindalter="' + k + '" aria-pressed="' + (kindalter === k) + '">' + esc(W.alter[k]) + "</button>";
+        }).join("") + "</div>";
+      }
+      if (!kindalter) return html;
+      var k = aktivesKind(), mon = kindMonate(k);
+      wahl = passendFuer(kindalter, mon).slice(0, 8);
+      var et = k && k.name ? k.name + (mon != null ? " · " + alterText(mon, true) : "") : W.alter[kindalter];
+      wahl.forEach(function (a) { etikett[a.id] = et; });
     }
-    if (!kinderMitAlter()) {
-      html += '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' + Object.keys(W.alter).map(function (k) {
-        return '<button type="button" class="alter-chip" data-kindalter="' + k + '" aria-pressed="' + (kindalter === k) + '">' + esc(W.alter[k]) + "</button>";
-      }).join("") + "</div>";
-    }
-    if (!kindalter) return html;
-    var passend = passendFuer(kindalter, kindMonate(aktivesKind()));
-    return html + kartenListe(passend.slice(0, 3)) +
-      '<button type="button" class="alle-btn" data-alle-alter>Alle ' + passend.length + " Themen für " + esc(W.alter[kindalter]) + "</button>";
+    html += '<div class="entdecken-reihe">' + wahl.map(function (a) {
+      var pods = podcastsVon(a).length, n = (a.tipps || []).length;
+      return '<a class="entdecken-karte" href="#/artikel/' + encodeURIComponent(a.id) + '"><small>' + esc(etikett[a.id] || "") + "</small><strong>" + esc(a.titel) + "</strong>" +
+        '<span class="kachel-meta">' + (n ? n + " Tipps" : esc(lesedauer(a, true))) + (pods ? " · " + pods + (pods === 1 ? " Podcast" : " Podcasts") : "") + "</span></a>";
+    }).join("") + "</div>";
+    if (!alle) html += '<button type="button" class="alle-btn" data-alle-alter>Alle ' + passendFuer(kindalter, null).length + " Themen für " + esc(W.alter[kindalter]) + "</button>";
+    return html;
+  }
+  function feedbackKasten() {
+    return '<button type="button" class="feedback-kasten" data-beta><span class="fb-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span>' +
+      '<span class="fb-text"><strong>Eli ist noch in Arbeit</strong><span>Was fehlt dir, was stört dich? Schreib uns.</span></span><span class="kachel-pfeil" aria-hidden="true">›</span></button>';
   }
   function zeigeStart() {
     // Schnellzugriff: akute Situationen und die eigenen Themen in einer Reihe
@@ -798,13 +919,11 @@
         return '<a class="akut-chip deine-chip" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) + esc(W.bereiche[k]) + "</a>";
       }).join("") +
       '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>' + (ints.length ? "+ Ändern" : "+ Deine Themen") + "</button></div>";
-    // Weitermachen und neue Folgen in einer Reihe
-    var weiter = weitermachen(), neu = neuErschienen();
-    var reihe = (weiter + neu).replace(/<h2[^>]*>.*?<\/h2>/g, "").replace(/<\/div><div class="weiter-reihe[^"]*">/, "");
     var html = startKopf() + schnell + installHinweis() +
-      (reihe ? '<h2 class="section-title">' + (weiter ? "Weitermachen" : "Neu erschienen") + "</h2>" + reihe : "") +
-      dranBlock() + impulsHeute();
+      '<h2 class="section-title">Dein Überblick</h2><div class="dashboard">' + kachelWeiter() + kachelNeu() + kachelDran() + kachelImpuls() + "</div>" +
+      entdecken();
     html += '<a class="check-card" href="#/check"><strong>Eltern-Check</strong><span>Was kostet euch gerade am meisten Kraft? Wählt aus, wir zeigen passende Themen.</span></a>';
+    html += feedbackKasten();
     html += '<aside class="notfall notfall-kurz" id="hilfe"><strong>Akute Sorge?</strong> Im Notfall <a href="tel:112">112</a>, Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>. <a href="#/notfall">Alle Nummern</a></aside>';
     view.innerHTML = html;
     document.title = "Eli – Antworten aus Eltern-Podcasts";
@@ -1602,11 +1721,77 @@
     document.body.appendChild(t);
     setTimeout(function () { t.remove(); }, 2200);
   }
+  /* ---------- Blatt von unten: neue Folgen, Beta-Hinweis ---------- */
+  var blatt2 = $("#blatt"), blatt2Hinter = $("#blatt-hinter"), blatt2Fokus = null, blatt2Liste = [];
+  function oeffneBlatt2(html) {
+    blatt2Fokus = document.activeElement;
+    $("#blatt-inhalt").innerHTML = html;
+    blatt2.style.transform = "";
+    blatt2.hidden = false; blatt2Hinter.hidden = false;
+    document.body.classList.add("sheet-open");
+    blatt2.focus();
+  }
+  function schliesseBlatt2() {
+    if (blatt2.hidden) return;
+    blatt2.hidden = true; blatt2Hinter.hidden = true;
+    document.body.classList.remove("sheet-open");
+    if (blatt2Fokus && blatt2Fokus.focus && document.contains(blatt2Fokus)) blatt2Fokus.focus();
+  }
+  function zeigeNeueFolgen() {
+    var neu = neueFolgen();
+    blatt2Liste = (neu.length ? neu : folgenListe("alle", true)).slice(0, 12);
+    oeffneBlatt2('<div class="blatt-kopf"><h2 id="blatt-titel">' + (neu.length ? "Neue Folgen" : "Neueste Folgen") + '</h2><button type="button" class="icon-btn" data-blatt-zu aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
+      '<p class="blatt-sub">' + (neu.length ? neu.length + (neu.length === 1 ? " Folge" : " Folgen") + " seit letzter Woche" : "Diese Woche ist noch nichts Neues erschienen") + " · aus deinen Podcasts</p>" +
+      '<ul class="blatt-folgen">' + blatt2Liste.map(function (x, i) {
+        var f = FOLGEN[x.p][x.n], gehoert = istGehoert(x.p + "|" + x.n);
+        return '<li><button type="button" class="bf-zeile" data-blatt-oeffnen="' + i + '"><span class="bf-cover">' + coverImg(x.p, 52) + "</span>" +
+          '<span class="bf-text"><strong>' + (istNeu(x.d) && !gehoert ? '<span class="neu-marke">Neu</span>' : "") + esc(f.t) + "</strong>" +
+          "<small>" + esc(kurzName(x.p)) + " · " + esc(wannText(f.d)) + (f.l ? " · " + minuten(f.l) : "") + (gehoert ? " · gehört" : "") + "</small></span></button>" +
+          '<button type="button" class="bf-play" data-blatt-play="' + i + '" aria-label="Abspielen: ' + esc(f.t) + '">' + PLAY_SVG + "</button></li>";
+      }).join("") + "</ul>" +
+      '<a class="alle-btn blatt-alle" href="#/podcasts" data-blatt-zu>Alle Podcasts und Folgen</a>');
+  }
+  function zeigeBeta() {
+    oeffneBlatt2('<span class="beta-marke beta-gross">Beta</span><div class="blatt-kopf"><h2 id="blatt-titel">Eli ist noch in Arbeit</h2><button type="button" class="icon-btn" data-blatt-zu aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
+      "<p>Wir bauen jede Woche weiter: neue Themen, neue Folgen, Verbesserungen. Manches ist noch nicht fertig oder fachlich geprüft.</p>" +
+      "<p>Was fehlt dir? Was stört dich? Jede Rückmeldung hilft.</p>" +
+      '<a class="primary-btn blatt-btn" href="' + esc(feedbackMail(null, true)) + '">Feedback schreiben</a>' +
+      '<button type="button" class="alle-btn blatt-btn" data-blatt-zu>Schließen</button>' +
+      '<p class="blatt-klein">Die Mail geht an ' + esc(FEEDBACK_MAIL) + ". Die Seite, auf der du gerade bist, steht schon drin.</p>");
+  }
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("[data-beta]")) { e.preventDefault(); zeigeBeta(); return; }
+    if (e.target.closest("[data-neue-folgen]")) { e.preventDefault(); zeigeNeueFolgen(); return; }
+  });
+  blatt2Hinter.addEventListener("click", schliesseBlatt2);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") schliesseBlatt2(); });
+  blatt2.addEventListener("click", function (e) {
+    var t;
+    if (e.target.closest("[data-blatt-zu]")) { schliesseBlatt2(); return; }
+    if ((t = e.target.closest("[data-blatt-play]"))) { player.startListe(blatt2Liste, Number(t.dataset.blattPlay)); schliesseBlatt2(); return; }
+    if ((t = e.target.closest("[data-blatt-oeffnen]"))) { player.startListe(blatt2Liste, Number(t.dataset.blattOeffnen)); schliesseBlatt2(); player.oeffneVoll(); return; }
+  });
+  // Nach unten wischen schließt das Blatt
+  (function () {
+    var y0 = null, dy = 0;
+    blatt2.addEventListener("touchstart", function (e) { y0 = blatt2.scrollTop <= 0 ? e.touches[0].clientY : null; dy = 0; }, { passive: true });
+    blatt2.addEventListener("touchmove", function (e) {
+      if (y0 == null) return;
+      dy = Math.max(0, e.touches[0].clientY - y0);
+      blatt2.style.transform = dy ? "translateY(" + dy + "px)" : "";
+    }, { passive: true });
+    blatt2.addEventListener("touchend", function () {
+      if (y0 != null && dy > 90) schliesseBlatt2(); else blatt2.style.transform = "";
+      y0 = null; dy = 0;
+    });
+  })();
+
   var FEEDBACK_MAIL = "eli.elternlexikon@gmail.com";
-  function feedbackMail(artikelTitel) {
-    var betreff = artikelTitel ? "Feedback zu „" + artikelTitel + "“" : "Feedback zu Eli";
+  function feedbackMail(artikelTitel, mitSeite) {
+    var betreff = artikelTitel ? "Feedback zu „" + artikelTitel + "“" : "Feedback zu Eli (Beta)";
     var text = "Hallo Eli,\n\n(Was gefällt dir? Was fehlt dir? Was stimmt nicht?)\n\n" +
-      (artikelTitel ? "---\nArtikel: " + artikelTitel + "\n" + location.href + "\n" : "");
+      (artikelTitel ? "---\nArtikel: " + artikelTitel + "\n" + location.href + "\n"
+        : mitSeite ? "---\nSeite: " + document.title + "\n" + location.href + "\n" : "");
     return "mailto:" + FEEDBACK_MAIL + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text);
   }
   function teilen(titel, text, url) {
