@@ -1681,7 +1681,7 @@ html.schrift-gross .segment button span { white-space: normal; overflow: visible
 .heikel-box p a { color: var(--text); font-weight: 700; }
 .heikel-box .notfall-knopf { margin-top: 10px; }
 /* Onboarding: Notfallnummern direkt sichtbar */
-.wk-box .wk-blase .wk-notfall a { color: var(--text); font-weight: 700; white-space: nowrap; }
+.wk-box .wk-blase .wk-notfall a { color: #fff; font-weight: 700; white-space: nowrap; }
 /* Rolle: Mama, Papa, Oma, Opa */
 .rollen-wahl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 6px 0 14px; }
 .rollen-wahl .alter-chip { width: 100%; justify-content: center; text-align: center; padding-left: 4px; padding-right: 4px; }
