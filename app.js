@@ -964,24 +964,30 @@
         : '<span class="kachel-meta">Zuletzt ' + esc(wannText(liste[0] ? liste[0].d : "")) + "</span>") +
       '<span class="kachel-stapel" aria-hidden="true">' + pods.slice(0, 5).map(function (p) { return coverImg(p, 30); }).join("") + "</span></button>";
   }
+  // „Jetzt dran“ lässt sich mit dem Pfeil weiterdrehen: jede Runde das nächste passende Thema je Kind
+  var dranRunde = 0, DRAN_AUSWAHL = 15;
   function kachelDran() {
     var ks = kinderProfil().filter(function (k) { return k.alter; }).slice(0, 3), zeilen = [], schon = [];
     ks.forEach(function (k, i) {
       var kand = themenFuerKind(k).filter(function (x) { return schon.indexOf(x) < 0; });
-      var a = kindErwartet(k) ? kand[0] : kand.filter(function (x) { return !x.medizinisch; })[0];
+      if (!kindErwartet(k)) kand = kand.filter(function (x) { return !x.medizinisch; });
+      kand = kand.slice(0, DRAN_AUSWAHL); // nur die am besten passenden Themen kommen dran
+      var a = kand.length ? kand[dranRunde % kand.length] : null;
       if (!a) return; schon.push(a);
       var name = k.name || (ks.length > 1 ? kindWort() + " " + (i + 1) : kindErwartet(k) ? (istGrosseltern() ? "Enkelkind unterwegs" : "Baby unterwegs") : istGrosseltern() ? "Dein Enkelkind" : "Dein Kind");
       zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-' + (i % 3) + '" aria-hidden="true">' + esc(name.charAt(0).toUpperCase()) + "</span>" +
         '<span class="dran-text"><b>' + esc(name) + "</b><span>" + esc(a.titel) + "</span></span></a>");
     });
     if (!zeilen.length && kindalter) {
-      var b = passendFuer(kindalter, null).filter(function (x) { return !x.medizinisch; })[0];
+      var bl = passendFuer(kindalter, null).filter(function (x) { return !x.medizinisch; }).slice(0, DRAN_AUSWAHL), b = bl.length ? bl[dranRunde % bl.length] : null;
       if (b) zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(b.id) + '"><span class="dran-av av-0" aria-hidden="true">' + esc(W.alter[kindalter].charAt(0)) + "</span>" +
         '<span class="dran-text"><b>' + esc(W.alter[kindalter]) + "</b><span>" + esc(b.titel) + "</span></span></a>");
     }
     if (!zeilen.length) return '<button type="button" class="kachel" data-profil-oeffnen><small>Jetzt dran</small><span class="kachel-leer">Wie alt ist dein ' + kindWort() + "? Oder ist ein Baby unterwegs? Dann zeigen wir, was gerade passt.</span>" +
       '<span class="kachel-link">' + kindWort() + " eintragen ›</span></button>";
-    return '<div class="kachel kachel-dran"><small>Jetzt dran</small>' + zeilen.join("") + "</div>";
+    return '<div class="kachel kachel-dran"><div class="dran-kopf"><small>Jetzt dran</small>' +
+      '<button type="button" class="dran-neu" data-dran-neu aria-label="Andere passende Themen zeigen" title="Andere Themen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button></div>' +
+      zeilen.join("") + "</div>";
   }
   function kachelImpuls() {
     var h = impulsHeute();
@@ -1669,6 +1675,13 @@
       return;
     }
     if ((t = e.target.closest("[data-back]"))) { zurueck(); return; }
+    if ((t = e.target.closest("[data-dran-neu]"))) {
+      dranRunde++;
+      var alt = t.closest(".kachel-dran"), box = document.createElement("div");
+      box.innerHTML = kachelDran(); var neu = box.firstElementChild;
+      if (alt && neu) { alt.replaceWith(neu); var nb = neu.querySelector("[data-dran-neu]"); if (nb) { nb.classList.add("dreht"); nb.focus({ preventScroll: true }); } }
+      return;
+    }
     if ((t = e.target.closest("[data-aktivkind]"))) {
       var ziel = Number(t.dataset.aktivkind);
       // Nochmal auf das gewählte Kind tippen hebt die Auswahl auf

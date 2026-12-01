@@ -1488,6 +1488,13 @@ body.install-pfeil::after { content: "↓"; position: fixed; left: 50%; bottom: 
 .kachel-leer { font-size: 14px; line-height: 1.35; color: var(--text); }
 .kachel-link { margin-top: auto; font-size: 14px; font-weight: 600; color: var(--accent); }
 .kachel-dran { cursor: default; gap: 2px; }
+.dran-kopf { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+.dran-neu { flex: none; width: 44px; height: 44px; margin: -14px -12px -12px 0; display: grid; place-items: center; border: 0; border-radius: 50%; background: transparent; color: var(--accent); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.dran-neu svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.dran-neu:active { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.dran-neu.dreht svg { animation: dranDreh .45s cubic-bezier(.3,.7,.3,1); }
+@keyframes dranDreh { from { transform: rotate(-360deg); } to { transform: rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .dran-neu.dreht svg { animation: none; } }
 .dran-zeile { display: flex; align-items: center; gap: 8px; width: 100%; padding: 6px 0; text-decoration: none; color: var(--text); min-height: 44px; }
 .dran-zeile + .dran-zeile { border-top: 1px solid var(--line); }
 .dran-av { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: #fff; font: 700 12px/1 var(--sans); background: var(--accent); }
