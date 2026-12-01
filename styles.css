@@ -1336,6 +1336,8 @@ body.titel-zeigen.unterseite #nav-back-text { display: none; }
   box-shadow: 0 10px 24px rgba(60, 40, 140, .28), 0 2px 6px rgba(60, 40, 140, .15); }
 .wk-blase { background: #2f2660; color: #fff; }
 .wk-blase::before { border-bottom-color: #2f2660; left: 33px; }
+/* Links in der dunklen Blase (z. B. Notfall-Nummern) hell und gut lesbar */
+.wk-blase a { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: #f2b84b; text-decoration-thickness: 2px; text-underline-offset: 3px; white-space: nowrap; }
 .wk-box .wk-blase strong { color: #fff; }
 :root[data-theme="dark"] .wk-blase { background: #2d2852; color: #eae7f4; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
 :root[data-theme="dark"] .wk-blase::before { border-bottom-color: #2d2852; }
