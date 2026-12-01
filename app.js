@@ -2257,7 +2257,11 @@
   }
   function einrichtungEnde() {
     document.body.classList.remove("install-pfeil");
-    schreib("einrichtung", true); wkSchliessen(); wkNeuZeichnen();
+    // Nach der Einrichtung immer oben auf der Startseite landen (nicht dort, wo vorher gescrollt war)
+    wkFokusZurueck = null;
+    schreib("einrichtung", true); wkSchliessen();
+    function nachOben() { window.scrollTo(0, 0); requestAnimationFrame(function () { window.scrollTo(0, 0); }); }
+    if (location.hash && location.hash !== "#/") gehe("#/", nachOben); else { wkNeuZeichnen(); nachOben(); }
     toast(profilName() ? "Schön, dass du da bist, " + profilName() + "!" : "Schön, dass du da bist!");
   }
   function interessen() { var l = lies("interessen", []); return Array.isArray(l) ? l.filter(function (k) { return W.bereiche[k]; }) : []; }
@@ -2279,7 +2283,7 @@
     else if (!lies("willkommen_gesehen", false)) schreib("willkommen_aus", true); // Profil gespeichert: kein erneutes Pop-up
     schreib("willkommen_gesehen", true);
     wk.hidden = true; document.body.classList.remove("sheet-open", "install-pfeil");
-    if (wkFokusZurueck && wkFokusZurueck.focus) wkFokusZurueck.focus();
+    if (wkFokusZurueck && wkFokusZurueck.focus) { try { wkFokusZurueck.focus({ preventScroll: true }); } catch (e) { wkFokusZurueck.focus(); } }
   }
   function wkNeuZeichnen() {
     if (location.hash === "#/profil") return zeigeProfil();
