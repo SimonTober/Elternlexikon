@@ -806,6 +806,19 @@
   }
   function kindMonate(k) { return k ? monateAus(k.geb) : null; }
   function aktivesKind() { return kinderProfil()[profil.aktiv || 0]; }
+  // Altersgruppen der Kinder, für die gerade Inhalte gezeigt werden (gewähltes Kind oder alle).
+  // Genaues Alter aus dem Geburtsmonat geht vor, weil die gespeicherte Gruppe mit der Zeit veraltet.
+  function kinderAlterGruppen() {
+    var ks = kinderProfil(), akt = profil && profil.aktiv, g = [];
+    var wahl = typeof akt === "number" && akt >= 0 && ks[akt] ? [ks[akt]] : ks;
+    wahl.forEach(function (k) {
+      var mo = kindMonate(k), a = kindErwartet(k) ? "0-1" : mo != null ? bereichAus(mo) : k.alter;
+      if (W.alter[a] && g.indexOf(a) < 0) g.push(a);
+    });
+    if (!g.length && kindalter) g.push(kindalter);
+    return g;
+  }
+  function passtZuAlter(a, g) { return !g.length || (a.alter || []).some(function (x) { return g.indexOf(x) >= 0; }); }
   function kinderMitAlter() { return kinderProfil().some(function (k) { return k.geb || k.alter; }); }
   // Wie gut passt ein Thema zu einem genauen Alter? (0 = mittig in seiner Altersspanne)
   var SPANNEN = { "0-1": [0, 12], "1-3": [12, 36], "3-6": [36, 72], "6-10": [72, 120] };
@@ -868,7 +881,16 @@
       aus.sort(function (x, y) { return kernRang(x) - kernRang(y) || x.id.localeCompare(y.id); });
       if (aus.length > 3) liste = aus;
     }
-    if (kindalter) { var p = liste.filter(function (a) { return (a.alter || []).indexOf(kindalter) >= 0; }); if (p.length > 4) liste = p; }
+    // Harter Altersfilter: nur Themen, die zu mindestens einem Kind passen (kein „Schule“ für Kleinkinder)
+    var gruppen = kinderAlterGruppen();
+    if (gruppen.length) {
+      var p = liste.filter(function (a) { return passtZuAlter(a, gruppen); });
+      if (p.length < 3) {
+        p = W.artikel.filter(function (a) { return (a.tipps || []).length && !a.medizinisch && passtZuAlter(a, gruppen); });
+        p.sort(function (x, y) { return kernRang(x) - kernRang(y) || x.id.localeCompare(y.id); });
+      }
+      liste = p;
+    }
     var ks = kinderProfil(), alleErwartet = ks.length && ks.every(kindErwartet);
     if (alleErwartet) { // Baby unterwegs: Schwangerschaft, Geburt, erste Zeit
       var sw = themenFuerKind(ks[0]).slice(0, 12).filter(function (a) { return (a.tipps || []).length; });
@@ -915,7 +937,9 @@
         "<small class=\"kachel-meta\">" + esc(kurzName(z.p)) + " · noch " + Math.max(1, Math.round(rest / 60)) + " Min.</small></span>" +
         '<span class="kachel-play" aria-hidden="true">' + PLAY_SVG + "</span></button>";
     }
-    var a = verlauf.length ? NACH_ID[verlauf[0]] : null;
+    // Weiterlesen nur mit einem zuletzt geöffneten Thema, das zum Alter der Kinder passt
+    var gw = kinderAlterGruppen(), a = null;
+    verlauf.some(function (id) { var x = NACH_ID[id]; if (x && passtZuAlter(x, gw)) { a = x; return true; } return false; });
     if (a) {
       var erl = (lies("erledigt", {})[a.id] || []).length, n = (a.tipps || []).length;
       return '<a class="kachel kachel-breit" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="kachel-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span>' +
