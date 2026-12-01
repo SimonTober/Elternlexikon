@@ -101,7 +101,7 @@ svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-widt
 main { flex: 1; width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 16px 48px; outline: none; }
 
 /* ---------- Kopfzeile ---------- */
-.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid transparent; }
+.top { position: sticky; top: 0; z-index: 5; padding-top: env(safe-area-inset-top); background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid transparent; }
 .top.scrolled { border-bottom-color: var(--line); }
 .top-inner { max-width: var(--max); margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font: 600 20px/1 var(--serif); letter-spacing: .01em; }
