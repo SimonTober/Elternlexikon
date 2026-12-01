@@ -1930,9 +1930,20 @@
   // zu doppeltem Zurückspringen (Artikel → Themen → Start) und zum Aufblitzen.
   window.addEventListener("scroll", function () {
     $(".top").classList.toggle("scrolled", window.scrollY > 4);
+    topGlasHoehe();
     document.body.classList.toggle("titel-zeigen", window.scrollY > 240);
   }, { passive: true });
 
+  // Glasfläche hinter der Kopfzeile genauso hoch wie die Kopfzeile halten (sie liegt bewusst außerhalb, damit Logo und Text scharf bleiben)
+  var topGlasH = -1;
+  function topGlasHoehe() {
+    var t = $(".top"); if (!t) return;
+    var b = Math.max(0, Math.round(t.getBoundingClientRect().bottom));
+    if (b !== topGlasH) { topGlasH = b; document.documentElement.style.setProperty("--top-h", b + "px"); }
+  }
+  topGlasHoehe();
+  window.addEventListener("resize", topGlasHoehe);
+  if (window.ResizeObserver) new ResizeObserver(topGlasHoehe).observe($(".top"));
   // Dunkelmodus: folgt dem System, bis man selbst umschaltet
   $("#theme-btn").addEventListener("click", function () {
     var root = document.documentElement;
