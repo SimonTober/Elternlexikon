@@ -1926,14 +1926,21 @@
     var dunkel = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
     root.dataset.theme = dunkel ? "light" : "dark";
     try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    statusFarbe();
   });
 
+  // Statusleiste passend zum App-Schema (iOS übernimmt es meist erst beim nächsten Start)
+  function statusFarbe() {
+    var c = document.documentElement.dataset.theme === "dark" ? "#16141f" : "#f5f3fa";
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.content = c; });
+  }
   /* ---------- Farbschema: hell, dunkel oder automatisch wie das Gerät ---------- */
   var DUNKEL = matchMedia("(prefers-color-scheme: dark)");
   function themaModus() { try { return localStorage.getItem("theme") || "auto"; } catch (e) { return "auto"; } }
   function setzeThema(m) {
     try { if (m === "auto") localStorage.removeItem("theme"); else localStorage.setItem("theme", m); } catch (e) {}
     document.documentElement.dataset.theme = m === "auto" ? (DUNKEL.matches ? "dark" : "light") : m;
+    statusFarbe();
     document.querySelectorAll("[data-thema]").forEach(function (b) { b.setAttribute("aria-checked", b.dataset.thema === m ? "true" : "false"); });
   }
   if (DUNKEL.addEventListener) DUNKEL.addEventListener("change", function () { if (themaModus() === "auto") setzeThema("auto"); });
