@@ -1084,6 +1084,27 @@ html, body { overflow-x: clip; }
 }
 .top { border-width: 0 0 1px !important; box-shadow: inset 0 -1px 0 var(--glass-rim); }
 .wk-backdrop, .sheet-backdrop { -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+/* Kopfzeile am Handy wie bei WhatsApp: dichter, stark weichgezeichnet, ohne grelle Farbflecken
+   (bunte Cover leuchteten sonst durch) und mit weichem Auslauf statt harter Linie */
+@media (max-width: 999px) {
+  /* Das Glas liegt auf einer eigenen Ebene hinter Logo, Text und Knöpfen: die bleiben immer gestochen scharf */
+  :root:not([data-glas="aus"]) .top {
+    background: transparent !important;
+    -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    border-bottom: 0 !important; box-shadow: none !important;
+  }
+  :root:not([data-glas="aus"]) .top::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: color-mix(in srgb, var(--bg) 80%, transparent);
+    -webkit-backdrop-filter: blur(28px) saturate(120%); backdrop-filter: blur(28px) saturate(120%);
+  }
+  :root:not([data-glas="aus"]) .top::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 14px; pointer-events: none;
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 60%, transparent), transparent);
+    opacity: 0; transition: opacity .2s;
+  }
+  :root:not([data-glas="aus"]) .top.scrolled::after { opacity: 1; }
+}
 
 /* ---------- Kopfzeile: Zurück-Knopf und Titel auf Unterseiten ---------- */
 .top-inner { position: relative; }
