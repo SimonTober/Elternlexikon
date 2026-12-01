@@ -1673,7 +1673,7 @@ body.audio-laedt .play-big.playing .i-pause, body.audio-laedt .fz-play.playing .
 html[data-start="an"] .startanim { display: grid; place-items: center; position: fixed; inset: 0; z-index: 1000; overflow: hidden;
   background: radial-gradient(120% 80% at 50% 44%, #6a58c4 0%, #5a49b0 55%, #44358c 100%);
   animation: startRaus 3.4s cubic-bezier(.6,0,.2,1) forwards; }
-html[data-start="an"] { overflow: hidden; }
+html[data-start="an"], html[data-start="an"] body { overflow: hidden; background: #5a49b0; }
 .startanim.weg { animation: startWeg .26s ease-out forwards !important; }
 .start-atem { position: absolute; left: 50%; top: 46%; width: 260px; height: 260px; margin: -130px 0 0 -130px; border-radius: 50%;
   background: radial-gradient(circle, rgba(255,255,255,.22) 0%, rgba(255,255,255,.08) 55%, rgba(255,255,255,0) 72%);
