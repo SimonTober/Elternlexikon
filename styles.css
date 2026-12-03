@@ -1682,8 +1682,9 @@ html.schrift-gross .segment button span { white-space: normal; overflow: visible
 .heikel-box .notfall-knopf { margin-top: 10px; }
 /* Onboarding: Notfallnummern direkt sichtbar */
 .wk-box .wk-blase .wk-notfall a { color: #fff; font-weight: 700; white-space: nowrap; }
-/* Rolle: Mama, Papa, Oma, Opa */
+/* Rolle: Mama, Papa, Oma, Opa, Bezugsperson (volle Breite) */
 .rollen-wahl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 6px 0 14px; }
+.rollen-wahl .alter-chip:nth-child(5) { grid-column: 1 / -1; }
 .rollen-wahl .alter-chip { width: 100%; justify-content: center; text-align: center; padding-left: 4px; padding-right: 4px; }
 /* Willkommensseiten: Sprechblase nur so groß wie ihr Text, Knopf bleibt unten; zweite Seite erscheint schneller */
 .wk-slide .wk-blase { flex: 0 0 auto; }
