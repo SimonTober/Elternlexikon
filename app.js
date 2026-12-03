@@ -616,7 +616,7 @@
   /* Heikle Suchen: erst Hilfe zeigen, dann die Themen, die wirklich passen */
   var HEIKEL = [
     { re: /kindstod|kindtod|sids|atmet nicht|atemaussetz|blau an|keine luft|erstick/, titel: "Wenn dein Kind nicht atmet: sofort 112 anrufen.",
-      text: 'Für sicheren Babyschlaf gilt: auf dem Rücken, im eigenen Schlafsack, ohne Kissen, Decke und Kuscheltiere im Bett, rauchfreie Umgebung, nicht zu warm. Frag deine Hebamme oder Kinderärztin, wenn du unsicher bist.',
+      text: 'Für sicheren Babyschlaf gilt: auf dem Rücken, im eigenen Schlafsack, ohne Kissen, Decke und Kuscheltiere im Bett, rauchfreie Umgebung, nicht zu warm. Frag deine Hebamme, deine Kinderärztin oder deinen Kinderarzt, wenn du unsicher bist.',
       ids: ["familienbett", "unfaelle-vorbeugen", "erste-hilfe"] },
     { re: /vergift|giftig|verschluck|geschluckt|tablette|putzmittel|batterie/, titel: "Etwas verschluckt? Giftnotruf oder 112.",
       text: 'Bei Atemnot, Bewusstlosigkeit oder Krämpfen sofort <a href="tel:112">112</a>. Sonst hilft der Giftnotruf deines Bundeslandes, die Nummer steht auf der Notfall-Seite.',
@@ -2121,8 +2121,8 @@
     if (ks.length) { var ak = ks[profil.aktiv || 0]; if (ak && ak.alter && ak.alter !== kindalter) { kindalter = ak.alter; schreib("kindalter", kindalter); } }
   })();
   function profilName() { return String(profil.name || "").trim(); }
-  // Rolle: Mama, Papa, Oma oder Opa. Großeltern lesen „Enkelkind“ statt „Kind“.
-  var ROLLEN = { mama: "Mama", papa: "Papa", oma: "Oma", opa: "Opa" };
+  // Rolle: Mama, Papa, Oma, Opa oder (geschlechtsneutral) Bezugsperson. Großeltern lesen „Enkelkind“ statt „Kind“.
+  var ROLLEN = { mama: "Mama", papa: "Papa", oma: "Oma", opa: "Opa", bezug: "Bezugsperson" };
   function rolle() { return ROLLEN[profil.rolle] ? profil.rolle : ""; }
   function istGrosseltern(r) { r = r === undefined ? rolle() : r; return r === "oma" || r === "opa"; }
   function kindWort(r) { return istGrosseltern(r) ? "Enkelkind" : "Kind"; }
@@ -2148,7 +2148,7 @@
       '<section class="wk-slide" id="wk-s2" aria-label="Seite 2 von 2" inert>' +
       eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
-      '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Mediziner.</p>' +
+      '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Ärzte.</p>' +
       '<p style="--i:0" class="wk-notfall"><strong>Im Notfall:</strong> <a href="tel:112">112</a> · Elterntelefon <a href="tel:08001110550">0800 111 0 550</a> (kostenlos). Alle Nummern findest du jederzeit im Profil unter „Notfall-Nummern“.</p>' +
       '<p style="--i:1">Die Suche läuft nur auf deinem Gerät, ohne KI. Beim Zusammenfassen haben wir KI als Werkzeug genutzt.</p>' +
       '<p style="--i:2">Profil und Merkliste bleiben bei dir. Etwa alle zwei Wochen kommen neue Folgen dazu.</p></div>' +
