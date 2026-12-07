@@ -1732,3 +1732,19 @@ html[data-start="an"] { overflow: hidden; }
 @keyframes startHerz { 0%, 60% { opacity: 0; transform: scale(0); } 70% { opacity: 1; transform: scale(1.25); } 76%, 100% { opacity: 1; transform: none; } }
 @keyframes startRaus { 0%, 82% { opacity: 1; transform: none; filter: blur(0); } 100% { opacity: 0; transform: scale(1.08); filter: blur(6px); } }
 @keyframes startWeg { to { opacity: 0; } }
+
+/* ---------- Versteckte Vorschau: Schwangerschaft & Geburt (#/vorschau/geburt) ---------- */
+.vg-hinweis { margin: 4px 0 6px; padding: 10px 14px; border-radius: 14px; font-size: 14px; line-height: 1.4;
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 1px dashed color-mix(in srgb, var(--accent) 45%, transparent); }
+.vg-fortschritt { margin: 22px 0 8px; padding: 16px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); }
+.vg-fortschritt-text { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 15px; margin-bottom: 10px; }
+.vg-fortschritt-text span { color: var(--muted); }
+.vg-balken { height: 8px; border-radius: 999px; background: color-mix(in srgb, var(--text) 10%, transparent); overflow: hidden; }
+.vg-balken span { display: block; height: 100%; min-width: 4px; border-radius: inherit; background: var(--accent); }
+.vg-fortschritt .muted { margin: 10px 0 0; font-size: 13.5px; line-height: 1.45; }
+.vg-h2 { font: 700 20px/1.2 var(--serif); margin: 26px 0 10px; }
+.vg-chips { margin-bottom: 14px; }
+.vg-zahl { margin-left: 4px; color: var(--muted); font-weight: 500; font-size: 13px; }
+.vg-treffer { margin: 14px 0 4px; font-size: 13.5px; }
+.vg-b { margin-top: 4px; font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+.vg-tx { color: var(--accent); font-weight: 600; }

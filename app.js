@@ -77,7 +77,7 @@
     (a.quellen || []).forEach(function (x) { s.add(x.podcast); });
     return Array.from(s).filter(function (p) { return W.podcasts[p]; });
   }
-  var MONOGRAMM = { mutti: "M", artgerecht: "a", gfk: "F", wunschkind: "W", kinderdolmetscher: "K" };
+  var MONOGRAMM = { mutti: "M", artgerecht: "a", gfk: "F", wunschkind: "W", kinderdolmetscher: "K", friedlichegeburt: "G" };
   function monogramm(key) { return '<span class="pod-mark" aria-hidden="true">' + esc(MONOGRAMM[key] || "?") + "</span>"; }
   function podLabel(key, kurz) {
     var p = W.podcasts[key];
@@ -85,7 +85,7 @@
     return '<span class="pod pod-' + esc(key) + '">' + monogramm(key) + esc(kurz ? kurzName(key) : p.name) + "</span>";
   }
   function kurzName(key) {
-    return { mutti: "Mutti ist die Beste", artgerecht: "artgerecht", gfk: "Familie Verstehen", wunschkind: "Wunschkind", kinderdolmetscher: "Kinderdolmetscher" }[key] || W.podcasts[key].name;
+    return { mutti: "Mutti ist die Beste", artgerecht: "artgerecht", gfk: "Familie Verstehen", wunschkind: "Wunschkind", kinderdolmetscher: "Kinderdolmetscher", friedlichegeburt: "Friedliche Geburt" }[key] || (W.podcasts[key] || {}).name || key;
   }
   /* ---------- Plattform-Buttons ---------- */
   var LOGOS = {
@@ -120,7 +120,7 @@
   }
 
   // Cover der Podcasts (liegen in cover/, gehören den jeweiligen Podcasts)
-  var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 }, kinderdolmetscher: { src: "cover/kinderdolmetscher.jpg", w: 600 } };
+  var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 }, kinderdolmetscher: { src: "cover/kinderdolmetscher.jpg", w: 600 }, friedlichegeburt: { src: "cover/friedlichegeburt.jpg", w: 600 } };
   var TEMPOS = [1, 1.25, 1.5, 2];
   var gehoert = lies("gehoert", {});
   function istGehoert(k) { return !!gehoert[k]; }
@@ -351,7 +351,7 @@
       if (!("mediaSession" in navigator) || !window.MediaMetadata) return;
       var ms = navigator.mediaSession, self = this;
       ms.metadata = new MediaMetadata({
-        title: f.t, artist: W.podcasts[podcast].name, album: "Eli – Antworten aus Eltern-Podcasts",
+        title: f.t, artist: (W.podcasts[podcast] || {}).name || kurzName(podcast), album: "Eli – Antworten aus Eltern-Podcasts",
         artwork: (COVER[podcast] ? [{ src: COVER[podcast].src, sizes: COVER[podcast].w + "x" + COVER[podcast].w, type: COVER[podcast].t || "image/jpeg" }] : [])
           .concat([{ src: "icon-512.png", sizes: "512x512", type: "image/png" }, { src: "icon-192.png", sizes: "192x192", type: "image/png" }])
       });
@@ -1153,6 +1153,7 @@
     var out = [];
     Object.keys(FOLGEN).forEach(function (p) {
       if (filter !== "alle" && p !== filter) return;
+      if (!W.podcasts[p] && p !== filter) return; // Vorschau-Podcasts nicht in die normalen Listen mischen
       Object.keys(FOLGEN[p]).forEach(function (n) {
         var f = FOLGEN[p][n];
         if (f && sicherUrl(f.a)) out.push({ p: p, n: n, d: f.d || "" });
@@ -1606,6 +1607,7 @@
     if ((m = /^#\/podcast\/(.+)$/.exec(h))) return zeigePodcast(decodeURIComponent(m[1]));
     if (h === "#/notfall") return zeigeNotfall();
     if (h === "#/profil") return zeigeProfil();
+    if (h === "#/vorschau/geburt") return zeigeVorschauGeburt();
     if ((m = /^#\/soforthilfe\/(.+)$/.exec(h))) return zeigeSoforthilfe(decodeURIComponent(m[1]));
     // Unbekannte Adressen (alte Links, Tippfehler) nicht still als Startseite zeigen
     var ALIAS = { "#/merkliste": "#/favoriten", "#/merken": "#/favoriten", "#/start": "#/", "#/home": "#/", "#/hilfe": "#/notfall", "#/einstellungen": "#/profil" };
@@ -1855,6 +1857,88 @@
     document.body.classList.remove("sheet-open");
     if (blatt2Fokus && blatt2Fokus.focus && document.contains(blatt2Fokus)) blatt2Fokus.focus();
   }
+  /* ---------- Versteckte Vorschau: Schwangerschaft & Geburt ----------
+   * Nur über den direkten Link #/vorschau/geburt erreichbar, nirgends verlinkt.
+   * Daten: vorschau/geburt.js (werkzeuge/vorschau_geburt.py), werden erst hier nachgeladen. */
+  var vgThema = "alle", vgQ = "", vgAnzahl = 20;
+  function ladeVorschauGeburt(fertig) {
+    if (window.VORSCHAU_GEBURT) return fertig();
+    var sc = document.createElement("script");
+    sc.src = "vorschau/geburt.js?v=1";
+    sc.onload = fertig;
+    sc.onerror = function () { view.innerHTML = '<p class="muted">Die Vorschau konnte nicht geladen werden.</p>'; };
+    document.head.appendChild(sc);
+  }
+  function vgListe() {
+    var V = window.VORSCHAU_GEBURT, q = Suche.falte(vgQ).trim(), woerter = q ? q.split(/\s+/) : [];
+    return Object.keys(V.folgen).map(function (n) { return { p: "friedlichegeburt", n: n, d: V.folgen[n].d }; }).filter(function (x) {
+      var f = V.folgen[x.n];
+      if (vgThema === "ohne" ? f.k.length : vgThema !== "alle" && f.k.indexOf(vgThema) < 0) return false;
+      if (!woerter.length) return true;
+      var text = Suche.falte(f.t + " " + (f.b || ""));
+      return woerter.every(function (w) { return text.indexOf(w) >= 0; });
+    }).sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : Number(b.n) - Number(a.n); });
+  }
+  function vgZeile(x) {
+    var f = window.VORSCHAU_GEBURT.folgen[x.n], gh = istGehoert(x.p + "|" + x.n);
+    return '<li class="folge-zeile pod-friedlichegeburt' + (gh ? " gehoert" : "") + '"><button type="button" class="fz-play" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Folge abspielen: ' + esc(f.t) + '">' + PLAY_SVG + "</button>" +
+      '<div class="fz-body"><div class="fz-t">' + esc(f.t) + '</div><div class="fz-m"><span class="gehoert-marke">✓ Gehört · </span>Folge ' + esc(x.n) +
+      (f.d ? " · " + datumDe(f.d) : "") + (f.l ? " · " + minuten(f.l) : "") + (f.x ? ' · <span class="vg-tx">Transkript ✓</span>' : "") + "</div>" +
+      (f.b ? '<div class="vg-b">' + esc(f.b) + "</div>" : "") + "</div></li>";
+  }
+  function rendereVgListe() {
+    var box = $("#vg-liste");
+    if (!box) return;
+    var liste = vgListe(), zeigen = liste.slice(0, vgAnzahl);
+    box.innerHTML = '<p class="muted vg-treffer">' + liste.length + (liste.length === 1 ? " Folge" : " Folgen") + "</p>" +
+      (liste.length ? '<ol class="folgen-liste" data-folgenliste="friedlichegeburt">' + zeigen.map(vgZeile).join("") + "</ol>" : '<p class="muted pf-leer">Keine passende Folge gefunden.</p>') +
+      (liste.length > zeigen.length ? '<button type="button" class="alle-btn" data-vg-mehr>Mehr Folgen zeigen (' + (liste.length - zeigen.length) + " weitere)</button>" : "");
+    document.querySelectorAll("[data-vg-thema]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.vgThema === vgThema)); });
+    player.markiere();
+  }
+  function zeigeVorschauGeburt() {
+    document.body.classList.add("compact");
+    $("#search-area").hidden = true;
+    setzeNav(null);
+    view.innerHTML = '<p class="muted">Lade Vorschau …</p>';
+    ladeVorschauGeburt(function () {
+      if (location.hash !== "#/vorschau/geburt") return;
+      var V = window.VORSCHAU_GEBURT, P = V.podcast, st = V.statistik;
+      FOLGEN.friedlichegeburt = FOLGEN.friedlichegeburt || V.folgen; // damit der Player die Folgen kennt
+      var pro = st.folgen ? Math.round(st.transkribiert / st.folgen * 100) : 0;
+      var links = [];
+      if (sicherUrl(P.spotify)) links.push(plattformBtn("spotify", P.spotify, "Spotify"));
+      if (sicherUrl(P.apple)) links.push(plattformBtn("apple", P.apple, "Apple Podcasts"));
+      var chips = [{ id: "alle", name: "Alle", anzahl: st.folgen }].concat(V.themen, st.ohne_thema ? [{ id: "ohne", name: "Weitere", anzahl: st.ohne_thema }] : []).map(function (t) {
+        return '<button type="button" class="pf-chip" data-vg-thema="' + esc(t.id) + '" aria-pressed="' + (t.id === vgThema) + '"' + (t.sub ? ' title="' + esc(t.sub) + '"' : "") + ">" + esc(t.name) + ' <span class="vg-zahl">' + t.anzahl + "</span></button>";
+      }).join("");
+      view.innerHTML = '<div class="pod-seite vg-seite pod-friedlichegeburt">' +
+        '<div class="vg-hinweis" role="note"><strong>Vorschau</strong> · nur über diesen Link erreichbar, in der App nirgends verlinkt.</div>' +
+        '<div class="pod-seite-kopf"><img src="' + esc(P.cover) + '" alt="" width="220" height="220">' +
+        "<h1>Schwangerschaft &amp; Geburt</h1>" +
+        '<div class="pod-hosts">mit „' + esc(P.lang) + "“ von " + esc(P.hosts) + "</div>" +
+        '<div class="pod-meta">' + st.folgen + " Folgen · " + st.stunden + " Stunden · Stand " + datumDe(V.stand) + "</div></div>" +
+        '<div class="pod-aktionen">' + links.join("") + "</div>" +
+        '<div class="vg-fortschritt"><div class="vg-fortschritt-text"><strong>Transkription</strong><span>' + st.transkribiert + " von " + st.folgen + " Folgen (" + pro + " %)</span></div>" +
+        '<div class="vg-balken" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pro + '"><span style="width:' + pro + '%"></span></div>' +
+        '<p class="muted">Aus den Transkripten entstehen danach die Lexikon-Artikel. Bis dahin sind die Folgen hier grob nach Stichwörtern im Titel sortiert.</p></div>' +
+        '<h2 class="vg-h2">Themen</h2><div class="pf-chips vg-chips" role="group" aria-label="Thema wählen">' + chips + "</div>" +
+        '<input type="search" id="vg-suche" class="pf-suche" placeholder="Folge suchen, zum Beispiel „Wehen“ oder „Stillen“" aria-label="Folgen durchsuchen" autocomplete="off" value="' + esc(vgQ) + '">' +
+        '<section id="vg-liste"></section></div>';
+      rendereVgListe();
+      document.title = "Vorschau: Schwangerschaft & Geburt · Eli";
+    });
+    window.scrollTo(0, 0);
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-vg-thema]");
+    if (t) { vgThema = t.dataset.vgThema; vgAnzahl = 20; rendereVgListe(); return; }
+    if (e.target.closest("[data-vg-mehr]")) { vgAnzahl += 20; rendereVgListe(); }
+  });
+  document.addEventListener("input", function (e) {
+    if (e.target.id === "vg-suche") { vgQ = e.target.value; vgAnzahl = 20; rendereVgListe(); }
+  });
+
   function zeigeNeueFolgen() {
     var neu = neueFolgen();
     blatt2Liste = (neu.length ? neu : folgenListe("alle", true)).slice(0, 12);
