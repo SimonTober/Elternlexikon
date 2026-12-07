@@ -1864,7 +1864,7 @@
   function ladeVorschauGeburt(fertig) {
     if (window.VORSCHAU_GEBURT) return fertig();
     var sc = document.createElement("script");
-    sc.src = "vorschau/geburt.js?v=2";
+    sc.src = "vorschau/geburt.js?v=3";
     sc.onload = fertig;
     sc.onerror = function () { view.innerHTML = '<p class="muted">Die Vorschau konnte nicht geladen werden.</p>'; };
     document.head.appendChild(sc);
@@ -1882,8 +1882,8 @@
   function vgZeile(x) {
     var f = window.VORSCHAU_GEBURT.folgen[x.n], gh = istGehoert(x.p + "|" + x.n);
     return '<li class="folge-zeile pod-friedlichegeburt' + (gh ? " gehoert" : "") + '"><button type="button" class="fz-play" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Folge abspielen: ' + esc(f.t) + '">' + PLAY_SVG + "</button>" +
-      '<div class="fz-body"><div class="fz-t">' + esc(f.t) + '</div><div class="fz-m"><span class="gehoert-marke">✓ Gehört · </span>Folge ' + esc(f.e || x.n) +
-      (f.d ? " · " + datumDe(f.d) : "") + (f.l ? " · " + minuten(f.l) : "") + (f.x ? ' · <span class="vg-tx">Transkript ✓</span>' : "") + "</div>" +
+      '<div class="fz-body"><div class="fz-t">' + esc(f.t) + '</div><div class="fz-m"><span class="gehoert-marke">✓ Gehört · </span>' +
+      (f.d ? datumDe(f.d) : "") + (f.l ? " · " + minuten(f.l) : "") + (f.x ? ' · <span class="vg-tx">Transkript ✓</span>' : "") + "</div>" +
       (f.b ? '<div class="vg-b">' + esc(f.b) + "</div>" : "") + "</div></li>";
   }
   function rendereVgListe() {
