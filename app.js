@@ -1947,7 +1947,7 @@
     W.bereiche = bereiche;
     BEREICH_TEXT["schwangerschaft-geburt"] = "Die Zeit vor der Geburt: Schwangerschaft, Vorbereitung, die Geburt selbst und die ersten Tage danach.";
     window.PODCAST_TEXTE = window.PODCAST_TEXTE || {};
-    window.PODCAST_TEXTE.friedlichegeburt = window.PODCAST_TEXTE.friedlichegeburt || "Kristin Graf begleitet werdende Eltern in der mentalen Geburtsvorbereitung. In Gesprächen mit Hebammen, Ärztinnen, Fachleuten und Eltern geht es um Schwangerschaft, Ängste und Vertrauen, eine selbstbestimmte Geburt und die erste Zeit mit Baby.";
+    // Beschreibung von „Die Friedliche Geburt“ kommt wörtlich aus dem Feed, sobald vorhanden (keine eigene Umschreibung)
     BEREICH_ICON["schwangerschaft-geburt"] = BEREICH_ICON["schwangerschaft-geburt"] || '<path d="M12 21c4.5 0 7-3 7-6.5S16.5 8 13 8c0-2.200-1-4-3-5-1 2-1 4 .5 5.200C7.500 9 5 11.500 5 14.500S7.500 21 12 21z"/>';
     var pos = {}; W.artikel.forEach(function (a, i) { pos[a.id] = i; });
     A.artikel.forEach(function (a) { if (pos[a.id] != null) W.artikel[pos[a.id]] = a; else W.artikel.push(a); });
