@@ -32,7 +32,10 @@ FEEDS = {
     "gfk": "https://feeds.megaphone.fm/MMG7453093230",
     "wunschkind": "https://cdn.audiorella.com/podcasts/1755-das-gewunschteste-wunschkind/feed.rss",
     "kinderdolmetscher": "https://die-kinderdolmetscher.podigee.io/feed/mp3",
+    "friedlichegeburt": "https://diefriedlichegeburt.podigee.io/feed/mp3",
 }
+# Diese Vorstellungstexte hat Simon von Hand freigegeben (wörtlich, aber ohne Kurs-Werbung): nicht automatisch überschreiben
+FESTE_TEXTE = {"friedlichegeburt"}
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 APP = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -252,7 +255,7 @@ def main():
             if schreibe_shownotes(p, daten, feed):
                 notizen_neu.append(p)
             continue
-        if beschreibung:
+        if beschreibung and p not in FESTE_TEXTE:
             texte[p] = beschreibung
         vorhanden = daten.setdefault(p, {})
         bekannt = {schluessel(f) for f in vorhanden.values()} | {audio_pfad(f) for f in vorhanden.values()}
