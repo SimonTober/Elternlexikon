@@ -659,19 +659,19 @@
   var BEREICH_TEXT = {
     schlaf: "Einschlafen, Durchschlafen, Mittagsschlaf und das Familienbett.",
     essen: "Beikost, wählerisches Essen, Süßes und Mahlzeiten ohne Streit.",
-    gefuehle: "Wut, Angst, Trotz und große Gefühle begleiten, bei Kindern und bei euch.",
+    gefuehle: "Wut, Angst, Trotz und große Gefühle begleiten, bei Kindern und bei dir.",
     geschwister: "Streit, Eifersucht und Bindung zwischen Geschwistern.",
     kita: "Eingewöhnung, Kita-Alltag, Schulstart und Hausaufgaben.",
     medien: "Bildschirmzeit, Handy und Medienerziehung.",
     sauberkeit: "Trocken werden und Töpfchen.",
     grenzen: "Regeln, Konsequenzen und klare Führung, ohne zu schimpfen.",
     routinen: "Morgen, Anziehen, Aufräumen und feste Abläufe, die den Alltag leichter machen.",
-    familie: "Partnerschaft, Großeltern, Patchwork und alles, was eure Familie als Ganzes betrifft.",
+    familie: "Partnerschaft, Großeltern, Patchwork und alles, was deine Familie als Ganzes betrifft.",
     spielen: "Spielen, Kreativität, Draußensein und Lernen in Kita und Schule.",
     gesundheit: "Erste Hilfe, Fieber, Unfälle vorbeugen und Sicherheit im Alltag.",
     baby: "Schwangerschaft, Geburt, Stillen und die ersten Monate.",
     entwicklung: "Was Kinder wann können, Besonderheiten und Gesundheit.",
-    eltern: "Erschöpfung, Wut, Mental Load und Zeit für euch."
+    eltern: "Erschöpfung, Wut, Mental Load und Zeit für dich."
   };
 
   var SOFORT = [
@@ -893,9 +893,9 @@
     if (ks.length > 1) k = null;
     var ew = k ? erwartetIn(k.geb) : null, gr = istGrosseltern();
     var fuer = ks.length > 1
-      ? (namen.length ? "Für " + namen.map(function (n) { return "<strong>" + esc(n) + "</strong>"; }).join(namen.length === 2 ? " und " : ", ") : gr ? "Für eure Enkelkinder" : "Für eure Kinder")
+      ? (namen.length ? "Für " + namen.map(function (n) { return "<strong>" + esc(n) + "</strong>"; }).join(namen.length === 2 ? " und " : ", ") : gr ? "Für deine Enkelkinder" : "Für deine Kinder")
       : ew != null
-      ? (k.name ? "<strong>" + esc(k.name) + "</strong> " : gr ? "Euer Enkelkind " : "Euer Baby ") + esc(erwartetText(ew)) + ". Schön, dass du dich vorbereitest." +
+      ? (k.name ? "<strong>" + esc(k.name) + "</strong> " : gr ? "Dein Enkelkind " : "Dein Baby ") + esc(erwartetText(ew)) + ". Schön, dass du dich vorbereitest." +
         ' · <button type="button" class="link-btn" data-profil-oeffnen>Ändern</button>'
       : k && (k.name || mon != null || k.alter)
       ? "Für " + (k.name ? "<strong>" + esc(k.name) + "</strong>" : gr ? "dein Enkelkind" : "dein Kind") + (mon != null ? ", " + esc(alterText(mon)) : k.alter ? ", " + esc(W.alter[k.alter]) : "") +
@@ -903,7 +903,7 @@
       : "Kurze Antworten auf Erziehungsfragen, aus ausgewählten Eltern-Podcasts.";
     var tg = tageszeitGruss();
     return '<div class="start-kopf"><div class="start-kopf-text"><h1>' + esc(tg) + (name ? ', <span class="gruss-name">' + esc(name) + "</span>" : "") + (tg === "Noch wach" ? "?" : "") + "</h1><p>" + fuer + "</p></div></div>" +
-      '<a class="such-knopf" href="#/suche" data-zur-suche><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Was beschäftigt euch gerade?</span></a>';
+      '<a class="such-knopf" href="#/suche" data-zur-suche><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Was beschäftigt dich gerade?</span></a>';
   }
   // Impuls für heute: jeden Tag ein anderes Thema, passend zum Alter des Kindes
   function impulsHeute() {
@@ -1039,7 +1039,7 @@
   function sswZeile(x) {
     var g = VG_GEWICHT[Math.min(40, x.w)];
     return '<div class="ssw-box"><div class="ssw-kopf"><span class="ssw-zahl">' + (x.w + 1) + '.</span><span><strong>Schwangerschaftswoche</strong><small>' + x.w + "+" + x.d + "</small></span></div>" +
-      (g ? '<p class="ssw-text"><strong>Ungefähr ' + g.toLocaleString("de-DE") + " g.</strong> Euer Baby ist jetzt " + esc(gewichtVergleich(g)) + ".</p>" +
+      (g ? '<p class="ssw-text"><strong>Ungefähr ' + g.toLocaleString("de-DE") + " g.</strong> Dein Baby ist jetzt " + esc(gewichtVergleich(g)) + ".</p>" +
         '<p class="ssw-hinweis">Mittelwert laut WHO-Wachstumskurven (Kiserud u. a., 2017). Jedes Baby wächst anders. Fragen besprichst du mit deiner Hebamme oder Ärztin.</p>'
         : '<p class="ssw-hinweis">Gewichtsangaben gibt es ab der 15. Schwangerschaftswoche.</p>') + "</div>";
   }
@@ -1067,7 +1067,7 @@
   // Unten: Themen zum Entdecken, passend zu den Kindern (wischbare Karten)
   function entdecken() {
     var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1, wahl = [], etikett = {};
-    var html = '<h2 class="section-title">' + (kindalter || alle ? "Für euch entdecken" : "Wie alt ist dein " + kindWort() + "?") + "</h2>" + kinderWahl();
+    var html = '<h2 class="section-title">' + (kindalter || alle ? "Für dich entdecken" : "Wie alt ist dein " + kindWort() + "?") + "</h2>" + kinderWahl();
     if (alle) {
       var mitAlter = ks.filter(function (k) { return k.alter; });
       var listen = mitAlter.map(themenFuerKind);
@@ -1172,15 +1172,15 @@
     $("#search-area").hidden = true;
     setzeNav("");
     var nummern = [
-      ["112", "tel:112", "Notruf", "Bei Atemnot, Bewusstlosigkeit, Krampfanfall, schweren Verletzungen oder wenn ihr euch große Sorgen macht. Sofort anrufen, nicht erst nachlesen."],
+      ["112", "tel:112", "Notruf", "Bei Atemnot, Bewusstlosigkeit, Krampfanfall, schweren Verletzungen oder wenn du dir große Sorgen machst. Sofort anrufen, nicht erst nachlesen."],
       ["116 117", "tel:116117", "Ärztlicher Bereitschaftsdienst", "Wenn die Praxis geschlossen ist und es nicht lebensbedrohlich wirkt, zum Beispiel nachts oder am Wochenende."],
-      ["Giftinformation", "", "Giftnotruf", "Bei Verdacht auf verschluckte Reinigungsmittel, Medikamente oder Pflanzen: Die Nummer des Giftinformationszentrums eurer Region am besten schon jetzt ins Handy speichern."],
-      ["0800 111 0 550", "tel:08001110550", "Elterntelefon", "Kostenlos und anonym, wenn ihr am Ende eurer Kräfte seid oder jemanden zum Reden braucht."]
+      ["Giftinformation", "", "Giftnotruf", "Bei Verdacht auf verschluckte Reinigungsmittel, Medikamente oder Pflanzen: Die Nummer des Giftinformationszentrums deiner Region am besten schon jetzt ins Handy speichern."],
+      ["0800 111 0 550", "tel:08001110550", "Elterntelefon", "Kostenlos und anonym, wenn du am Ende deiner Kräfte bist oder jemanden zum Reden braucht."]
     ];
     var themen = [["erste-hilfe", "Erste Hilfe bei Kindern"], ["fieber", "Fieber beim Kind"], ["baby-hitze", "Hitze beim Baby"], ["unfaelle-vorbeugen", "Unfälle vorbeugen"], ["wassersicherheit", "Wassersicherheit"], ["kindersitz", "Kindersitz im Auto"]]
       .filter(function (t) { return NACH_ID[t[0]]; });
     view.innerHTML = '<article class="article notfall-seite"><button type="button" class="back" data-back>← Zurück</button>' +
-      '<p class="sos-label">Notfall</p><h1>Wen ihr jetzt anrufen könnt</h1>' +
+      '<p class="sos-label">Notfall</p><h1>Wen du jetzt anrufen kannst</h1>' +
       '<ul class="nummern">' + nummern.map(function (n) {
         return "<li>" + (n[1] ? '<a class="nummer" href="' + n[1] + '">' + esc(n[0]) + "</a>" : '<span class="nummer ohne">' + esc(n[0]) + "</span>") +
           "<div><strong>" + esc(n[2]) + "</strong><span>" + esc(n[3]) + "</span></div></li>";
@@ -1497,7 +1497,7 @@
 
     if ((a.tipps || []).length) {
       var erledigt = (lies("erledigt", {})[a.id]) || [];
-      html += "<h2>Was ihr konkret tun könnt</h2><p class=\"tip-hint\">Tippt einen Tipp an, wenn ihr ihn ausprobiert habt.</p><ol class=\"tips\" data-art=\"" + esc(a.id) + "\">" +
+      html += "<h2>Was du konkret tun kannst</h2><p class=\"tip-hint\">Tipp einen Tipp an, wenn du ihn ausprobiert hast.</p><ol class=\"tips\" data-art=\"" + esc(a.id) + "\">" +
         a.tipps.map(function (t, i) {
           var d = erledigt.indexOf(i) >= 0;
           return '<li role="checkbox" tabindex="0" data-tip="' + i + '" aria-checked="' + d + '"' + (d ? ' class="done"' : "") + ">" + esc(t) + "</li>";
@@ -1589,7 +1589,7 @@
     var liste = favoriten.map(function (id) { return NACH_ID[id]; }).filter(Boolean);
     view.innerHTML = '<h1 class="gross-titel">Merkliste</h1>' + (liste.length
       ? '<p class="result-meta">' + liste.length + " gemerkt</p>" + kartenListe(liste)
-      : '<div class="empty">' + eliLogo("empty-eli") + '<strong>Noch nichts gemerkt</strong>Tippt in einem Artikel auf das Herz, dann merkt Eli sich das Thema hier für euch.<a class="primary-btn empty-btn" href="#/themen">Themen entdecken</a></div>');
+      : '<div class="empty">' + eliLogo("empty-eli") + '<strong>Noch nichts gemerkt</strong>Tipp in einem Artikel auf das Herz, dann merkt Eli sich das Thema hier für dich.<a class="primary-btn empty-btn" href="#/themen">Themen entdecken</a></div>');
     // Ausprobierte Tipps: alles, was in Artikeln abgehakt wurde, an einem Ort
     var erl = lies("erledigt", {}), zeilen = "", anzahl = 0;
     Object.keys(erl).forEach(function (id) {
@@ -1603,7 +1603,7 @@
     });
     if (anzahl) {
       view.innerHTML += '<section class="ausprobiert"><h2>Ausprobierte Tipps</h2><p class="muted">' + anzahl + (anzahl === 1 ? " Tipp" : " Tipps") +
-        ' habt ihr schon ausprobiert. Mit × nehmt ihr einen Tipp wieder aus der Liste.</p><ul class="ausprobiert-liste">' + zeilen + "</ul></section>";
+        ' hast du schon ausprobiert. Mit × nimmst du einen Tipp wieder aus der Liste.</p><ul class="ausprobiert-liste">' + zeilen + "</ul></section>";
     }
     window.scrollTo(0, 0);
   }
@@ -2363,8 +2363,8 @@
     if (ks.length) { var ak = ks[profil.aktiv || 0]; if (ak && ak.alter && ak.alter !== kindalter) { kindalter = ak.alter; schreib("kindalter", kindalter); } }
   })();
   function profilName() { return String(profil.name || "").trim(); }
-  // Rolle: Mama, Papa, Oma oder Opa. Großeltern lesen „Enkelkind“ statt „Kind“.
-  var ROLLEN = { mama: "Mama", papa: "Papa", oma: "Oma", opa: "Opa" };
+  // Rolle: Mama, Papa, Oma, Opa oder andere Bezugsperson. Großeltern lesen „Enkelkind“ statt „Kind“.
+  var ROLLEN = { mama: "Mama", papa: "Papa", oma: "Oma", opa: "Opa", andere: "Andere Bezugsperson" };
   function rolle() { return ROLLEN[profil.rolle] ? profil.rolle : ""; }
   function istGrosseltern(r) { r = r === undefined ? rolle() : r; return r === "oma" || r === "opa"; }
   function kindWort(r) { return istGrosseltern(r) ? "Enkelkind" : "Kind"; }
@@ -2382,7 +2382,7 @@
       eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
       '<p style="--i:0"><strong id="wk-titel">Hallo, schön, dass du da bist!</strong> Ich bin Eli und finde für dich Antworten aus Eltern-Podcasts.</p>' +
-      '<p style="--i:1">Ich sammle das Wissen aus ausgewählten Eltern-Podcasts und sortiere es nach Themen: von der Schwangerschaft über die Babyzeit bis ins Grundschulalter. Für Mamas, Papas, Omas und Opas.</p>' +
+      '<p style="--i:1">Ich sammle das Wissen aus ausgewählten Eltern-Podcasts und sortiere es nach Themen: von der Schwangerschaft über die Babyzeit bis ins Grundschulalter. Für Eltern, Großeltern und alle, die Kinder begleiten.</p>' +
       '<p style="--i:2">Stell mir deine Frage in eigenen Worten, stöbere nach Alter oder Bereich, oder hör direkt an der passenden Stelle in die Folge rein.</p>' +
       '<p style="--i:3">Und was dir gefällt, merke ich mir gern für dich.</p></div>' +
       '<div class="wk-aktionen"><button type="button" class="primary-btn" data-wk="weiter">Weiter</button></div>' +
@@ -2390,7 +2390,7 @@
       '<section class="wk-slide" id="wk-s2" aria-label="Seite 2 von 2" inert>' +
       eliLogo("wk-eulen") +
       '<div class="wk-blase">' +
-      '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Mediziner.</p>' +
+      '<p style="--i:0"><strong>Gut zu wissen:</strong> Hier stehen Erfahrungen und Meinungen aus den Podcasts, keine wissenschaftlichen Belege. Wir sind keine Ärztinnen oder Ärzte.</p>' +
       '<p style="--i:0" class="wk-notfall"><strong>Im Notfall:</strong> <a href="tel:112">112</a> · Elterntelefon <a href="tel:08001110550">0800 111 0 550</a> (kostenlos). Alle Nummern findest du jederzeit im Profil unter „Notfall-Nummern“.</p>' +
       '<p style="--i:1">Die Suche läuft nur auf deinem Gerät, ohne KI. Beim Zusammenfassen haben wir KI als Werkzeug genutzt.</p>' +
       '<p style="--i:2">Profil und Merkliste bleiben bei dir. Etwa alle zwei Wochen kommen neue Folgen dazu.</p></div>' +
@@ -2424,7 +2424,7 @@
   function wkAlterInfo(c) {
     var mo = monateAus(c.geb), ew = erwartetIn(c.geb);
     var sw = sswAus(c.geb);
-    if (ew != null) return "Schön! " + (sw ? "Du bist in der " + (sw.w + 1) + ". Schwangerschaftswoche (" + sw.w + "+" + sw.d + "). " : "") + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Euer Baby ") + erwartetText(ew) + ". " + (vgAktiv ? "Bis dahin begleitet dich Eli mit dem Bereich „Vor der Geburt“: Schwangerschaft, Geburt und die ersten Tage." : "Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.");
+    if (ew != null) return "Schön! " + (sw ? "Das ist die " + (sw.w + 1) + ". Schwangerschaftswoche (" + sw.w + "+" + sw.d + "). " : "") + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Dein Baby ") + erwartetText(ew) + ". " + (vgAktiv ? "Bis dahin begleitet dich Eli mit dem Bereich „Vor der Geburt“: Schwangerschaft, Geburt und die ersten Tage." : "Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.");
     if (mo != null) return "Jetzt " + alterText(mo) + ". Das Alter rechnet sich automatisch weiter.";
     if (c.alter) return "Bisher: " + W.alter[c.alter] + ". Mit dem Geburtsmonat werden die Themen genauer.";
     return "Daraus berechnen wir das genaue Alter. Ist das Baby noch unterwegs? Dann trag einfach den Geburtstermin ein.";
@@ -2483,7 +2483,7 @@
     var gewaehlt = interessen();
     wkBox.innerHTML = (wkEinrichtung ? "" : '<button type="button" class="icon-btn wk-x" data-wk="zu" aria-label="Schließen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>') +
       eliLogo("wk-eulen") +
-      '<h2 id="wk-titel">Was beschäftigt euch gerade?</h2>' +
+      '<h2 id="wk-titel">Was beschäftigt dich gerade?</h2>' +
       "<p>Tipp an, was dich interessiert. Eli zeigt dir diese Themen dann zuerst. Mehrere sind möglich.</p>" +
       '<div class="interessen-wahl" role="group" aria-label="Themen auswählen">' + Object.keys(W.bereiche).map(function (k) {
         return '<button type="button" class="interesse" data-wk-interesse="' + esc(k) + '" aria-pressed="' + (gewaehlt.indexOf(k) >= 0) + '">' + bereichIcon(k) + "<span>" + esc(W.bereiche[k]) + "</span></button>";
