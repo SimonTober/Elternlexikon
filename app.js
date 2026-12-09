@@ -784,13 +784,27 @@
 
   function kinderProfil() { return (profil && profil.kinder) || []; }
   /* Genaues Alter aus dem Geburtsmonat (JJJJ-MM), nur auf dem Gerät gespeichert */
+  // Geburtstermin als genaues Datum (JJJJ-MM-TT, Vorschau) oder als Monat (JJJJ-MM)
+  function tageBis(geb) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(geb || ""); if (!m) return null;
+    var h = new Date(); h.setHours(0, 0, 0, 0);
+    return Math.round((new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) - h) / 864e5);
+  }
+  // Schwangerschaftswoche aus dem genauen Termin: 28+3 heißt 28 volle Wochen und 3 Tage, also die 29. Woche
+  function sswAus(geb) {
+    var t = tageBis(geb); if (t == null || t <= 0 || t > 294) return null;
+    var tage = Math.max(0, 280 - t);
+    return { w: Math.floor(tage / 7), d: tage % 7, rest: Math.ceil(t / 7) };
+  }
   function monateAus(geb) {
-    var m = /^(\d{4})-(\d{2})$/.exec(geb || ""); if (!m) return null;
+    var tb = tageBis(geb); if (tb != null && tb > 0) return null;
+    var m = /^(\d{4})-(\d{2})(?:-\d{2})?$/.exec(geb || ""); if (!m) return null;
     var h = new Date(), n = (h.getFullYear() - Number(m[1])) * 12 + (h.getMonth() + 1 - Number(m[2]));
     return n >= 0 && n < 240 ? n : null;
   }
   // Geburtstermin in der Zukunft: Baby ist unterwegs. Gibt die Monate bis zur Geburt zurück (0–10), sonst null
   function erwartetIn(geb) {
+    var tb = tageBis(geb); if (tb != null) return tb > 0 && tb <= 300 ? Math.max(1, Math.round(tb / 30.44)) : null;
     var m = /^(\d{4})-(\d{2})$/.exec(geb || ""); if (!m) return null;
     var h = new Date(), n = (Number(m[1]) - h.getFullYear()) * 12 + (Number(m[2]) - h.getMonth() - 1);
     return n > 0 && n <= 10 ? n : null;
@@ -1007,6 +1021,13 @@
       '<button type="button" class="dran-neu" data-dran-neu aria-label="Andere passende Themen zeigen" title="Andere Themen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button></div>' +
       zeilen.join("") + "</div>";
   }
+  // Woche für Woche (Vorschau): Texte je Schwangerschaftswoche, siehe VG_WOCHEN
+  var VG_WOCHEN = {};
+  function sswZeile(x) {
+    var t = VG_WOCHEN[x.w + 1];
+    return '<div class="ssw-box"><div class="ssw-kopf"><span class="ssw-zahl">' + (x.w + 1) + '.</span><span><strong>Schwangerschaftswoche</strong><small>' + x.w + "+" + x.d + "</small></span></div>" +
+      (t ? '<p class="ssw-text">' + (t.groesse ? "<strong>" + esc(t.groesse) + "</strong> " : "") + esc(t.text || "") + '</p><p class="ssw-hinweis">Allgemeine Richtwerte, jedes Baby wächst anders. Fragen gehören zu deiner Hebamme oder Ärztin.</p>' : "") + "</div>";
+  }
   // Vorschau: „Schwangerschaft & Geburt“ oben auf der Startseite, sobald ein Baby unterwegs ist
   function kachelGeburt() {
     if (!vgAktiv) return "";
@@ -1017,7 +1038,8 @@
     for (var i = 0; i < Math.min(3, liste.length); i++) drei.push(liste[(start + i) % liste.length]);
     var anzahl = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf("schwangerschaft-geburt") >= 0; }).length;
     return '<div class="kachel kachel-breit kachel-dran kachel-geburt"><div class="dran-kopf"><small>Vor der Geburt</small></div>' +
-      '<p class="geburt-phase"><strong>' + esc(ew <= 1 ? "Die Geburt ist bald" : "Noch etwa " + ew + " Monate") + "</strong> " +
+      (sswAus(k.geb) ? sswZeile(sswAus(k.geb)) : "") +
+      '<p class="geburt-phase"><strong>' + esc(sswAus(k.geb) ? (sswAus(k.geb).rest <= 1 ? "Der Termin ist diese Woche." : "Noch etwa " + sswAus(k.geb).rest + " Wochen bis zum Termin.") : ew <= 1 ? "Die Geburt ist bald" : "Noch etwa " + ew + " Monate") + "</strong> " +
       esc(ew <= 3 ? "Jetzt geht es um Geburtsbeginn, Wehen und die ersten Tage." : "Zeit für Vorsorge, Wohlfühlen und eine ruhige Vorbereitung.") + "</p>" +
       drei.map(function (a) { return '<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-1" aria-hidden="true">' + bereichIcon("schwangerschaft-geburt") + '</span><span class="dran-text"><span>' + esc(a.titel) + "</span></span></a>"; }).join("") +
       '<a class="kachel-link" href="#/themen/schwangerschaft-geburt">Alle ' + anzahl + " Themen ›</a></div>";
@@ -2382,10 +2404,12 @@
   }
   // Bis zu 10 Monate in die Zukunft: werdende Eltern tragen den Geburtstermin ein
   function gebMax() { var h = new Date(); h.setDate(1); h.setMonth(h.getMonth() + 10); return h.getFullYear() + "-" + ("0" + (h.getMonth() + 1)).slice(-2); }
+  function datumIn(tage) { var h = new Date(); h.setDate(h.getDate() + tage); return h.getFullYear() + "-" + ("0" + (h.getMonth() + 1)).slice(-2) + "-" + ("0" + h.getDate()).slice(-2); }
   function gebMin() { var h = new Date(); return (h.getFullYear() - 14) + "-01"; }
   function wkAlterInfo(c) {
     var mo = monateAus(c.geb), ew = erwartetIn(c.geb);
-    if (ew != null) return "Schön! " + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Euer Baby ") + erwartetText(ew) + ". " + (vgAktiv ? "Bis dahin begleitet dich Eli mit dem Bereich „Vor der Geburt“: Schwangerschaft, Geburt und die ersten Tage." : "Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.");
+    var sw = sswAus(c.geb);
+    if (ew != null) return "Schön! " + (sw ? "Du bist in der " + (sw.w + 1) + ". Schwangerschaftswoche (" + sw.w + "+" + sw.d + "). " : "") + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Euer Baby ") + erwartetText(ew) + ". " + (vgAktiv ? "Bis dahin begleitet dich Eli mit dem Bereich „Vor der Geburt“: Schwangerschaft, Geburt und die ersten Tage." : "Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.");
     if (mo != null) return "Jetzt " + alterText(mo) + ". Das Alter rechnet sich automatisch weiter.";
     if (c.alter) return "Bisher: " + W.alter[c.alter] + ". Mit dem Geburtsmonat werden die Themen genauer.";
     return "Daraus berechnen wir das genaue Alter. Ist das Baby noch unterwegs? Dann trag einfach den Geburtstermin ein.";
@@ -2414,8 +2438,10 @@
           (vgAktiv ? '<div class="rollen-wahl vg-unterwegs" role="group" aria-label="Ist das Baby schon da?">' +
             '<button type="button" class="alter-chip" data-wk-unterwegs="' + i + '|0" aria-pressed="' + !wkUnterwegs(c) + '">Schon geboren</button>' +
             '<button type="button" class="alter-chip" data-wk-unterwegs="' + i + '|1" aria-pressed="' + wkUnterwegs(c) + '">Baby unterwegs</button></div>' : "") +
-          '<label class="wk-klein" for="wk-geb' + i + '">' + (vgAktiv ? (wkUnterwegs(c) ? "Geburtstermin (Monat)" : "Geburtsmonat") : "Geburtsmonat oder Geburtstermin") + "</label>" +
-          '<input id="wk-geb' + i + '" class="wk-input" type="month" min="' + gebMin() + '" max="' + gebMax() + '" placeholder="JJJJ-MM" data-wk-kgeb="' + i + '" value="' + esc(c.geb) + '">' +
+          '<label class="wk-klein" for="wk-geb' + i + '">' + (vgAktiv ? (wkUnterwegs(c) ? "Errechneter Geburtstermin" : "Geburtsmonat") : "Geburtsmonat oder Geburtstermin") + "</label>" +
+          (vgAktiv && wkUnterwegs(c)
+            ? '<input id="wk-geb' + i + '" class="wk-input" type="date" min="' + datumIn(1) + '" max="' + datumIn(294) + '" data-wk-kgeb="' + i + '" value="' + esc(/^\d{4}-\d{2}-\d{2}$/.test(c.geb) ? c.geb : "") + '">'
+            : '<input id="wk-geb' + i + '" class="wk-input" type="month" min="' + gebMin() + '" max="' + gebMax() + '" placeholder="JJJJ-MM" data-wk-kgeb="' + i + '" value="' + esc((c.geb || "").slice(0, 7)) + '">') +
           '<p class="wk-alter-info" data-wk-kinfo="' + i + '">' + esc(wkAlterInfo(c)) + "</p></div>";
       }).join("") +
       (wkKinder.length < 6 ? '<button type="button" class="wk-sek wk-plus" data-wk="kind-plus">+ Weiteres ' + kw + " hinzufügen</button>" : "") +
