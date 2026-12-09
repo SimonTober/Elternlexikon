@@ -39,8 +39,10 @@
   function schreib(key, wert) {
     try { localStorage.setItem(key, JSON.stringify(wert)); } catch (e) { /* privater Modus o. Ä. */ }
   }
-  var favoriten = lies("favoriten", []).filter(function (id) { return NACH_ID[id]; });
-  var verlauf = lies("verlauf", []).filter(function (id) { return NACH_ID[id]; });
+  // Vorschau-Modus „Schwangerschaft & Geburt“: nur auf Geräten, die den versteckten Link #/vorschau/geburt geöffnet haben
+  var VG_AN = lies("vorschauGeburt", false) === true, vgAktiv = false;
+  var favoriten = lies("favoriten", []).filter(function (id) { return NACH_ID[id] || VG_AN; });
+  var verlauf = lies("verlauf", []).filter(function (id) { return NACH_ID[id] || VG_AN; });
 
   function istFavorit(id) { return favoriten.indexOf(id) >= 0; }
   function toggleFavorit(id) {
@@ -482,7 +484,7 @@
     }
   };
 
-  function baueFilter() {
+  function baueFilterChips() {
     Object.keys(GRUPPEN).forEach(function (g) {
       var box = $('.filter-row[data-group="' + g + '"] .chips');
       box.innerHTML = GRUPPEN[g]().map(function (e) {
@@ -491,6 +493,9 @@
         return '<button type="button" class="chip' + cls + '" data-group="' + g + '" data-key="' + esc(e[0]) + '" aria-pressed="false">' + dot + esc(e[1]) + "</button>";
       }).join("");
     });
+  }
+  function baueFilter() {
+    baueFilterChips();
     $("#filters").addEventListener("click", function (ev) {
       var b = ev.target.closest(".chip");
       if (b) {
@@ -789,9 +794,17 @@
   function erwartetText(n) { return n <= 1 ? "kommt bald" : "kommt in etwa " + n + " Monaten"; }
   // Für werdende Eltern: Schwangerschaft, Geburt und die erste Zeit zuerst
   var SCHWANGER_KERN = ["schwangerschaft", "geburt", "erwartungen-elternschaft", "wochenbett", "erste-zeit-mit-baby", "stillen", "babyschlaf", "baby-weinen", "kindersitz"];
+  // Vorschau: Reihenfolge je nach Abstand zum Geburtstermin. Schwere Themen (Verlust, Konflikt, Komplikationen)
+  // werden nie von selbst vorgeschlagen, sondern nur über Themen und Suche gefunden.
+  var VG_FRUEH = ["vorsorge-schwangerschaft", "ernaehrung-schwangerschaft", "schwangerschaftsbeschwerden", "kindsbewegungen-bindung-bauch", "koerperbild-schwangerschaft", "hebamme-finden", "geburtsort", "arbeit-mutterschutz", "mentale-geburtsvorbereitung", "angst-vor-der-geburt", "geburtsvorbereitung"];
+  var VG_SPAET = ["geburtsvorbereitung", "geburtsplan-wuensche", "wehen-geburtsbeginn", "geburtsverlauf", "schmerz-unter-der-geburt", "partner-bei-der-geburt", "mentale-geburtsvorbereitung", "pda-schmerzmittel", "geburtseinleitung", "kaiserschnitt", "bonding-nach-der-geburt", "hebamme-finden"];
+  var VG_LEISE = ["sternenkinder", "schwangerschaftskonfliktberatung", "geburt-verarbeiten", "fruehgeburt-neonatologie", "geburtsstillstand", "geburtsverletzungen", "traumasensible-begleitung", "psychotherapie-schwangerschaft", "kind-mit-behinderung", "praenataldiagnostik", "schwangerschaftsdiabetes-risiken", "kinderwunsch", "interventionen-geburt"];
+  function vgPhase(ew) { return ew != null && ew <= 3 ? VG_SPAET : VG_FRUEH; }
   function themenFuerKind(k) {
     if (kindErwartet(k)) {
-      var vorn = SCHWANGER_KERN.map(function (id) { return NACH_ID[id]; }).filter(Boolean);
+      var vorn = [];
+      (vgAktiv ? vgPhase(erwartetIn(k.geb)) : []).concat(SCHWANGER_KERN).forEach(function (id) { var a = NACH_ID[id]; if (a && vorn.indexOf(a) < 0) vorn.push(a); });
+      if (vgAktiv) W.artikel.forEach(function (a) { if ((a.alter || []).indexOf("schwanger") >= 0 && VG_LEISE.indexOf(a.id) < 0 && vorn.indexOf(a) < 0) vorn.push(a); });
       return vorn.concat(passendFuer("0-1", 0).filter(function (a) { return vorn.indexOf(a) < 0; }));
     }
     return passendFuer(k.alter, kindMonate(k));
@@ -812,7 +825,7 @@
     var ks = kinderProfil(), akt = profil && profil.aktiv, g = [];
     var wahl = typeof akt === "number" && akt >= 0 && ks[akt] ? [ks[akt]] : ks;
     wahl.forEach(function (k) {
-      var mo = kindMonate(k), a = kindErwartet(k) ? "0-1" : mo != null ? bereichAus(mo) : k.alter;
+      var mo = kindMonate(k), a = kindErwartet(k) ? (vgAktiv ? "schwanger" : "0-1") : mo != null ? bereichAus(mo) : k.alter;
       if (W.alter[a] && g.indexOf(a) < 0) g.push(a);
     });
     if (!g.length && kindalter) g.push(kindalter);
@@ -989,6 +1002,21 @@
       '<button type="button" class="dran-neu" data-dran-neu aria-label="Andere passende Themen zeigen" title="Andere Themen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button></div>' +
       zeilen.join("") + "</div>";
   }
+  // Vorschau: „Schwangerschaft & Geburt“ oben auf der Startseite, sobald ein Baby unterwegs ist
+  function kachelGeburt() {
+    if (!vgAktiv) return "";
+    var k = kinderProfil().filter(kindErwartet)[0];
+    if (!k) return "";
+    var ew = erwartetIn(k.geb), liste = vgPhase(ew).map(function (id) { return NACH_ID[id]; }).filter(Boolean);
+    var start = (Math.floor(Date.now() / 864e5) * 3) % Math.max(1, liste.length), drei = [];
+    for (var i = 0; i < Math.min(3, liste.length); i++) drei.push(liste[(start + i) % liste.length]);
+    var anzahl = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf("schwangerschaft-geburt") >= 0; }).length;
+    return '<div class="kachel kachel-breit kachel-dran kachel-geburt"><div class="dran-kopf"><small>Schwangerschaft &amp; Geburt</small></div>' +
+      '<p class="geburt-phase"><strong>' + esc(ew <= 1 ? "Die Geburt ist bald" : "Noch etwa " + ew + " Monate") + "</strong> " +
+      esc(ew <= 3 ? "Jetzt geht es um Geburtsbeginn, Wehen und die ersten Tage." : "Zeit für Vorsorge, Wohlfühlen und eine ruhige Vorbereitung.") + "</p>" +
+      drei.map(function (a) { return '<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-1" aria-hidden="true">' + bereichIcon("schwangerschaft-geburt") + '</span><span class="dran-text"><span>' + esc(a.titel) + "</span></span></a>"; }).join("") +
+      '<a class="kachel-link" href="#/themen/schwangerschaft-geburt">Alle ' + anzahl + " Themen ›</a></div>";
+  }
   function kachelImpuls() {
     var h = impulsHeute();
     if (!h) return "";
@@ -1040,7 +1068,7 @@
       }).join("") +
       '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>' + (ints.length ? "+ Ändern" : "+ Deine Themen") + "</button></div>";
     var html = startKopf() + schnell + installHinweis() +
-      '<h2 class="section-title">Dein Überblick</h2><div class="dashboard">' + kachelWeiter() + kachelNeu() + kachelDran() + kachelImpuls() + "</div>" +
+      '<h2 class="section-title">Dein Überblick</h2><div class="dashboard">' + kachelGeburt() + kachelWeiter() + kachelNeu() + kachelDran() + kachelImpuls() + "</div>" +
       entdecken();
     html += feedbackKasten();
     html += '<aside class="notfall notfall-kurz" id="hilfe"><strong>Akute Sorge?</strong> Im Notfall <a href="tel:112">112</a>, Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>. <a href="#/notfall">Alle Nummern</a></aside>';
@@ -1367,6 +1395,7 @@
 
   function zeigeArtikel(id) {
     var a = NACH_ID[id];
+    if (!a && VG_AN && !vgAktiv) { view.innerHTML = '<p class="muted">Lade Vorschau …</p>'; return; } // Vorschau-Artikel kommen gleich
     if (!a) { location.hash = "#/"; return; }
     merkeBesuch(id);
     document.body.classList.add("compact");
@@ -1388,8 +1417,9 @@
       '<div class="info-zeile"><span class="info-label">Gesammelt aus</span><div><div class="info-pods">' + podcastsVon(a).map(function (k) { return podLabel(k, true); }).join("") + "</div>" +
       '<p class="info-text">' + folgenSet.size + (folgenSet.size === 1 ? " Folge" : " Folgen") + ". Eigene Zusammenfassung mit Verweis auf die Quelle, unten kannst du reinhören.</p></div></div></section>";
 
+    var vgMarke = a.vg ? '<div class="vg-hinweis vg-art" role="note"><strong>Vorschau</strong> · ' + (a.vg === "neu" ? "Neuer Artikel aus „Die Friedliche Geburt“." : "Ergänzt um „Die Friedliche Geburt“. Die neuen Stellen erkennst du am Podcast-Namen.") + "</div>" : "";
     var html = '<article class="article">' +
-      '<button type="button" class="back" data-back>← Zurück</button>' + kicker +
+      '<button type="button" class="back" data-back>← Zurück</button>' + vgMarke + kicker +
       '<div class="article-head"><h1>' + esc(a.titel) + "</h1>" +
       '<div class="head-btns"><a class="fav-btn mail-btn" href="' + esc(feedbackMail(a.titel)) + '" aria-label="Feedback zu diesem Artikel schreiben" title="Feedback zu diesem Artikel">' + BRIEF + "</a>" +
       '<button type="button" class="fav-btn" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '" aria-label="Als Favorit merken">' + HERZ + "</button></div></div>" +
@@ -1860,14 +1890,60 @@
   /* ---------- Versteckte Vorschau: Schwangerschaft & Geburt ----------
    * Nur über den direkten Link #/vorschau/geburt erreichbar, nirgends verlinkt.
    * Daten: vorschau/geburt.js (werkzeuge/vorschau_geburt.py), werden erst hier nachgeladen. */
-  var vgThema = "alle", vgQ = "", vgAnzahl = 20;
-  function ladeVorschauGeburt(fertig) {
-    if (window.VORSCHAU_GEBURT) return fertig();
+  var vgThema = "alle", vgQ = "", vgAnzahl = 20, vgaArt = "alle", vgaQ = "", vgaAnzahl = 30;
+  function ladeSkript(src, fertig) {
     var sc = document.createElement("script");
-    sc.src = "vorschau/geburt.js?v=3";
-    sc.onload = fertig;
+    sc.src = src; sc.onload = fertig;
     sc.onerror = function () { view.innerHTML = '<p class="muted">Die Vorschau konnte nicht geladen werden.</p>'; };
     document.head.appendChild(sc);
+  }
+  function ladeVorschauGeburt(fertig) {
+    if (vgAktiv) return fertig();
+    var weiter = function () { vgAktivieren(); fertig(); };
+    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=1", weiter); };
+    if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=3", artikel);
+  }
+  // Baut die Vorschau-Artikel in die App ein: ergänzte ersetzen die bisherigen, neue kommen dazu. Nur im Speicher dieses Geräts.
+  function vgAktivieren() {
+    if (vgAktiv) return;
+    var V = window.VORSCHAU_GEBURT, A = window.VORSCHAU_GEBURT_ARTIKEL;
+    if (!V || !A) return;
+    vgAktiv = true;
+    FOLGEN.friedlichegeburt = FOLGEN.friedlichegeburt || V.folgen;
+    W.podcasts.friedlichegeburt = W.podcasts.friedlichegeburt || { name: V.podcast.name, hosts: V.podcast.hosts, spotify: V.podcast.spotify, apple: V.podcast.apple };
+    var alter = {}; Object.keys(A.namen.alter).forEach(function (k) { alter[k] = A.namen.alter[k]; });
+    Object.keys(W.alter).forEach(function (k) { alter[k] = W.alter[k]; });
+    W.alter = alter;
+    var bereiche = {}; Object.keys(A.namen.bereiche).forEach(function (k) { bereiche[k] = A.namen.bereiche[k]; });
+    Object.keys(W.bereiche).forEach(function (k) { bereiche[k] = W.bereiche[k]; });
+    W.bereiche = bereiche;
+    BEREICH_TEXT["schwangerschaft-geburt"] = "Schwangerschaft, Vorbereitung, Geburt und die ersten Tage danach.";
+    BEREICH_ICON["schwangerschaft-geburt"] = BEREICH_ICON["schwangerschaft-geburt"] || '<path d="M12 21c4.5 0 7-3 7-6.5S16.5 8 13 8c0-2.200-1-4-3-5-1 2-1 4 .5 5.200C7.500 9 5 11.500 5 14.500S7.500 21 12 21z"/>';
+    var pos = {}; W.artikel.forEach(function (a, i) { pos[a.id] = i; });
+    A.artikel.forEach(function (a) { if (pos[a.id] != null) W.artikel[pos[a.id]] = a; else W.artikel.push(a); });
+    NACH_ID = {}; W.artikel.forEach(function (a) { NACH_ID[a.id] = a; });
+    INDEX = Suche.baueIndex(W);
+    favoriten = favoriten.filter(function (id) { return NACH_ID[id]; });
+    verlauf = verlauf.filter(function (id) { return NACH_ID[id]; });
+    baueFilterChips();
+  }
+  function vgArtikelListe() {
+    var q = Suche.falte(vgaQ).trim(), woerter = q ? q.split(/\s+/) : [];
+    return W.artikel.filter(function (a) {
+      if (!a.vg || (vgaArt !== "alle" && a.vg !== vgaArt)) return false;
+      if (!woerter.length) return true;
+      var text = Suche.falte(a.titel + " " + a.kurz);
+      return woerter.every(function (w) { return text.indexOf(w) >= 0; });
+    }).sort(function (x, y) { return (x.vg === y.vg ? 0 : x.vg === "neu" ? -1 : 1) || x.titel.localeCompare(y.titel, "de"); });
+  }
+  function rendereVgArtikel() {
+    var box = $("#vga-liste");
+    if (!box) return;
+    var liste = vgArtikelListe(), zeigen = liste.slice(0, vgaAnzahl);
+    box.innerHTML = '<p class="muted vg-treffer">' + liste.length + (liste.length === 1 ? " Artikel" : " Artikel") + "</p>" +
+      (liste.length ? '<ul class="cards">' + zeigen.map(function (a) { return karte(a).replace("<h3>", '<span class="vg-marke vg-marke-' + a.vg + '">' + (a.vg === "neu" ? "Neu" : "Ergänzt") + "</span><h3>"); }).join("") + "</ul>" : '<p class="muted pf-leer">Kein passender Artikel gefunden.</p>') +
+      (liste.length > zeigen.length ? '<button type="button" class="alle-btn" data-vga-mehr>Mehr Artikel zeigen (' + (liste.length - zeigen.length) + " weitere)</button>" : "");
+    document.querySelectorAll("[data-vga-art]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.vgaArt === vgaArt)); });
   }
   function vgListe() {
     var V = window.VORSCHAU_GEBURT, q = Suche.falte(vgQ).trim(), woerter = q ? q.split(/\s+/) : [];
@@ -1901,8 +1977,11 @@
     $("#search-area").hidden = true;
     setzeNav(null);
     view.innerHTML = '<p class="muted">Lade Vorschau …</p>';
+    if (!VG_AN) { VG_AN = true; schreib("vorschauGeburt", true); }
     ladeVorschauGeburt(function () {
       if (location.hash !== "#/vorschau/geburt") return;
+      var A = W.artikel.filter(function (a) { return a.vg; }), nNeu = A.filter(function (a) { return a.vg === "neu"; }).length;
+      var erwartet = kinderProfil().some(kindErwartet);
       var V = window.VORSCHAU_GEBURT, P = V.podcast, st = V.statistik;
       FOLGEN.friedlichegeburt = FOLGEN.friedlichegeburt || V.folgen; // damit der Player die Folgen kennt
       var pro = st.folgen ? Math.round(st.transkribiert / st.folgen * 100) : 0;
@@ -1913,18 +1992,23 @@
         return '<button type="button" class="pf-chip" data-vg-thema="' + esc(t.id) + '" aria-pressed="' + (t.id === vgThema) + '"' + (t.sub ? ' title="' + esc(t.sub) + '"' : "") + ">" + esc(t.name) + ' <span class="vg-zahl">' + t.anzahl + "</span></button>";
       }).join("");
       view.innerHTML = '<div class="pod-seite vg-seite pod-friedlichegeburt">' +
-        '<div class="vg-hinweis" role="note"><strong>Vorschau</strong> · nur über diesen Link erreichbar, in der App nirgends verlinkt.</div>' +
+        '<div class="vg-hinweis" role="note"><strong>Vorschau-Modus ist an</strong> · nur auf diesem Gerät. Die ganze App zeigt dir jetzt den neuen Bereich so, wie er später aussehen könnte. Für alle anderen bleibt Eli unverändert. <button type="button" class="link-btn" data-vg-aus>Vorschau ausschalten</button></div>' +
         '<div class="pod-seite-kopf"><img src="' + esc(P.cover) + '" alt="" width="220" height="220">' +
         "<h1>Schwangerschaft &amp; Geburt</h1>" +
         '<div class="pod-hosts">mit „' + esc(P.lang) + "“ von " + esc(P.hosts) + "</div>" +
         '<div class="pod-meta">' + st.folgen + " Folgen · " + st.stunden + " Stunden · Stand " + datumDe(V.stand) + "</div></div>" +
         '<div class="pod-aktionen">' + links.join("") + "</div>" +
-        '<div class="vg-fortschritt"><div class="vg-fortschritt-text"><strong>Transkription</strong><span>' + st.transkribiert + " von " + st.folgen + " Folgen (" + pro + " %)</span></div>" +
-        '<div class="vg-balken" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pro + '"><span style="width:' + pro + '%"></span></div>' +
-        '<p class="muted">Aus den Transkripten entstehen danach die Lexikon-Artikel. Bis dahin sind die Folgen hier grob nach Stichwörtern im Titel sortiert.</p></div>' +
-        '<h2 class="vg-h2">Themen</h2><div class="pf-chips vg-chips" role="group" aria-label="Thema wählen">' + chips + "</div>" +
+        '<div class="vg-fortschritt vg-test"><strong>So testest du die zweigeteilte App</strong>' +
+        '<ol><li>Im Profil bei deinem Kind „Baby unterwegs“ wählen und einen Geburtstermin eintragen.</li><li>Auf der Startseite erscheint oben „Schwangerschaft &amp; Geburt“, passend zum Abstand bis zur Geburt (ab 3 Monaten vorher geht es um die Geburt selbst).</li><li>Unter Themen gibt es den neuen Bereich, und die Suche findet alle neuen Artikel.</li></ol>' +
+        '<div class="vg-knoepfe"><button type="button" class="primary-btn" data-profil-oeffnen>' + (erwartet ? "Profil ansehen" : "Geburtstermin eintragen") + '</button><a class="alle-btn" href="#/">Zur Startseite</a><a class="alle-btn" href="#/themen/schwangerschaft-geburt">Zum Bereich</a></div></div>' +
+        '<h2 class="vg-h2">Artikel</h2><div class="pf-chips vg-chips" role="group" aria-label="Artikel filtern">' +
+        [["alle", "Alle", A.length], ["neu", "Neu", nNeu], ["ergaenzt", "Ergänzt", A.length - nNeu]].map(function (x) { return '<button type="button" class="pf-chip" data-vga-art="' + x[0] + '" aria-pressed="' + (vgaArt === x[0]) + '">' + x[1] + ' <span class="vg-zahl">' + x[2] + "</span></button>"; }).join("") + "</div>" +
+        '<input type="search" id="vga-suche" class="pf-suche" placeholder="Artikel suchen, zum Beispiel „Wehen“" aria-label="Artikel durchsuchen" autocomplete="off" value="' + esc(vgaQ) + '">' +
+        '<section id="vga-liste"></section>' +
+        '<h2 class="vg-h2">Alle Folgen nach Themen</h2><div class="pf-chips vg-chips" role="group" aria-label="Thema wählen">' + chips + "</div>" +
         '<input type="search" id="vg-suche" class="pf-suche" placeholder="Folge suchen, zum Beispiel „Wehen“ oder „Stillen“" aria-label="Folgen durchsuchen" autocomplete="off" value="' + esc(vgQ) + '">' +
         '<section id="vg-liste"></section></div>';
+      rendereVgArtikel();
       rendereVgListe();
       document.title = "Vorschau: Schwangerschaft & Geburt · Eli";
     });
@@ -1933,10 +2017,15 @@
   document.addEventListener("click", function (e) {
     var t = e.target.closest("[data-vg-thema]");
     if (t) { vgThema = t.dataset.vgThema; vgAnzahl = 20; rendereVgListe(); return; }
-    if (e.target.closest("[data-vg-mehr]")) { vgAnzahl += 20; rendereVgListe(); }
+    if (e.target.closest("[data-vg-mehr]")) { vgAnzahl += 20; rendereVgListe(); return; }
+    var va = e.target.closest("[data-vga-art]");
+    if (va) { vgaArt = va.dataset.vgaArt; vgaAnzahl = 30; rendereVgArtikel(); return; }
+    if (e.target.closest("[data-vga-mehr]")) { vgaAnzahl += 30; rendereVgArtikel(); return; }
+    if (e.target.closest("[data-vg-aus]")) { schreib("vorschauGeburt", false); location.hash = "#/"; location.reload(); }
   });
   document.addEventListener("input", function (e) {
     if (e.target.id === "vg-suche") { vgQ = e.target.value; vgAnzahl = 20; rendereVgListe(); }
+    if (e.target.id === "vga-suche") { vgaQ = e.target.value; vgaAnzahl = 30; rendereVgArtikel(); }
   });
 
   function zeigeNeueFolgen() {
@@ -2252,6 +2341,7 @@
     if (startSeite === 2) { s2.removeAttribute("inert"); s2.classList.add("wk-los"); requestAnimationFrame(function () { sl.scrollLeft = sl.clientWidth; zeigt(); }); }
   }
   var wkKinder = [], wkNameVal = "", wkRolle = "";
+  function wkUnterwegs(c) { return c.unterwegs != null ? c.unterwegs : erwartetIn(c.geb) != null; }
   function gebGueltig(v) { return monateAus(v) != null || erwartetIn(v) != null; }
   function wkLies() {
     var n = $("#wk-name"); if (n) wkNameVal = n.value;
@@ -2289,7 +2379,10 @@
         return '<div class="wk-kind"><div class="wk-kind-kopf"><span class="wk-feld" id="wk-k' + i + '">' + (wkKinder.length > 1 ? kw + " " + (i + 1) : "Dein " + kw) + "</span>" +
           (wkKinder.length > 1 ? '<button type="button" class="wk-weg" data-wk-weg="' + i + '">Entfernen</button>' : "") + "</div>" +
           '<input class="wk-input" type="text" maxlength="30" placeholder="Name (optional, z. B. ' + kw + " " + (i + 1) + ')" aria-label="Name von ' + kw + " " + (i + 1) + '" data-wk-kname="' + i + '" value="' + esc(c.name) + '">' +
-          '<label class="wk-klein" for="wk-geb' + i + '">Geburtsmonat oder Geburtstermin</label>' +
+          (vgAktiv ? '<div class="rollen-wahl vg-unterwegs" role="group" aria-label="Ist das Baby schon da?">' +
+            '<button type="button" class="alter-chip" data-wk-unterwegs="' + i + '|0" aria-pressed="' + !wkUnterwegs(c) + '">Schon geboren</button>' +
+            '<button type="button" class="alter-chip" data-wk-unterwegs="' + i + '|1" aria-pressed="' + wkUnterwegs(c) + '">Baby unterwegs</button></div>' : "") +
+          '<label class="wk-klein" for="wk-geb' + i + '">' + (vgAktiv ? (wkUnterwegs(c) ? "Geburtstermin (Monat)" : "Geburtsmonat") : "Geburtsmonat oder Geburtstermin") + "</label>" +
           '<input id="wk-geb' + i + '" class="wk-input" type="month" min="' + gebMin() + '" max="' + gebMax() + '" placeholder="JJJJ-MM" data-wk-kgeb="' + i + '" value="' + esc(c.geb) + '">' +
           '<p class="wk-alter-info" data-wk-kinfo="' + i + '">' + esc(wkAlterInfo(c)) + "</p></div>";
       }).join("") +
@@ -2420,6 +2513,12 @@
       return;
     }
     if ((t = e.target.closest("[data-wk-interesse]"))) { t.setAttribute("aria-pressed", t.getAttribute("aria-pressed") === "true" ? "false" : "true"); return; }
+    if ((t = e.target.closest("[data-wk-unterwegs]"))) {
+      var uw = t.dataset.wkUnterwegs.split("|"), ki = Number(uw[0]);
+      wkLies(); wkKinder[ki].unterwegs = uw[1] === "1"; wkProfil(false);
+      var gi = wkBox.querySelector("#wk-geb" + ki); if (gi) gi.focus();
+      return;
+    }
     if ((t = e.target.closest("[data-wk-weg]"))) { wkLies(); wkKinder.splice(Number(t.dataset.wkWeg), 1); wkProfil(false); return; }
     if (!(t = e.target.closest("[data-wk]"))) return;
     var a = t.dataset.wk;
@@ -2480,6 +2579,7 @@
   zeigeFavZahl();
   player.init();
   route();
+  if (VG_AN && location.hash !== "#/vorschau/geburt") ladeVorschauGeburt(function () { zeigeFavZahl(); route(); });
 
   // Offline-Fähigkeit (nur wenn über http/https ausgeliefert, nicht bei file://)
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

@@ -1748,3 +1748,20 @@ html[data-start="an"] { overflow: hidden; }
 .vg-treffer { margin: 14px 0 4px; font-size: 13.5px; }
 .vg-b { margin-top: 4px; font-size: 13.5px; line-height: 1.45; color: var(--muted); }
 .vg-tx { color: var(--accent); font-weight: 600; }
+
+/* ---------- Vorschau „Schwangerschaft & Geburt“ (nur im Vorschau-Modus sichtbar) ---------- */
+.pod-friedlichegeburt { --pc: #c46a86; --pi: #fff; --cover: url(cover/friedlichegeburt.jpg); }
+.player[data-pod="friedlichegeburt"] { --cover: url(cover/friedlichegeburt.jpg); --pc: #c46a86; }
+.vg-art { margin: 6px 0 10px; }
+.vg-test ol { margin: 10px 0 12px; padding-left: 20px; font-size: 14.5px; line-height: 1.5; }
+.vg-test li { margin-bottom: 4px; }
+.vg-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.vg-knoepfe .primary-btn, .vg-knoepfe .alle-btn { width: auto; margin: 0; }
+.vg-marke { display: inline-block; margin-bottom: 6px; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.vg-marke-neu { background: #c46a86; color: #fff; }
+.vg-marke-ergaenzt { background: color-mix(in srgb, #c46a86 16%, var(--surface)); color: var(--text); }
+.kachel-geburt { display: flex; flex-direction: column; align-items: stretch; text-align: left; border-color: color-mix(in srgb, #c46a86 45%, var(--line)); background: color-mix(in srgb, #c46a86 7%, var(--surface)); }
+.kachel-geburt .geburt-phase { margin: 4px 0 8px; font-size: 14.5px; line-height: 1.45; }
+.kachel-geburt .dran-av svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.kachel-geburt .kachel-link { display: inline-block; margin-top: 8px; font-weight: 600; }
+.vg-unterwegs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 4px 0 10px; }
