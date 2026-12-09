@@ -1947,7 +1947,8 @@
     W.bereiche = bereiche;
     BEREICH_TEXT["schwangerschaft-geburt"] = "Die Zeit vor der Geburt: Schwangerschaft, Vorbereitung, die Geburt selbst und die ersten Tage danach.";
     window.PODCAST_TEXTE = window.PODCAST_TEXTE || {};
-    // Beschreibung von „Die Friedliche Geburt“ kommt wörtlich aus dem Feed, sobald vorhanden (keine eigene Umschreibung)
+    // Wörtlich aus dem Feed (channel description), nur die Kurs-Werbung und Links weggelassen. Nicht umformulieren.
+    window.PODCAST_TEXTE.friedlichegeburt = window.PODCAST_TEXTE.friedlichegeburt || "Herzlich willkommen! 🌿✨ In meinem Podcast spreche ich über Schwangerschaft, Geburt und mentale Geburtsvorbereitung. Du erfährst hier, wie du dich optimal vorbereiten kannst, um deine Geburt angstfrei und selbstbestimmt zu erleben. Meine Methode ist evidenzbasiert und wurde in einer RCT-Studie wissenschaftlich untersucht. Bereits über 50.000 schwangere Frauen haben sich mit dieser Methode vorbereitet.";
     BEREICH_ICON["schwangerschaft-geburt"] = BEREICH_ICON["schwangerschaft-geburt"] || '<path d="M12 21c4.5 0 7-3 7-6.5S16.5 8 13 8c0-2.200-1-4-3-5-1 2-1 4 .5 5.200C7.500 9 5 11.500 5 14.500S7.500 21 12 21z"/>';
     var pos = {}; W.artikel.forEach(function (a, i) { pos[a.id] = i; });
     A.artikel.forEach(function (a) { if (pos[a.id] != null) W.artikel[pos[a.id]] = a; else W.artikel.push(a); });
