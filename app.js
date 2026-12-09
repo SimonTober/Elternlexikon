@@ -1021,12 +1021,26 @@
       '<button type="button" class="dran-neu" data-dran-neu aria-label="Andere passende Themen zeigen" title="Andere Themen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button></div>' +
       zeilen.join("") + "</div>";
   }
-  // Woche für Woche (Vorschau): Texte je Schwangerschaftswoche, siehe VG_WOCHEN
-  var VG_WOCHEN = {};
+  // Woche für Woche (Vorschau): geschätztes Gewicht, Median (50. Perzentile), beide Geschlechter.
+  // Quelle: WHO Fetal Growth Charts, Kiserud et al., PLOS Medicine 2017, Table 11 (https://doi.org/10.1371/journal.pmed.1002220).
+  // Schlüssel = vollendete Schwangerschaftswochen (z. B. 29 = 29+0 bis 29+6). Werte nicht ändern, nur aus der Quelle.
+  var VG_GEWICHT = { 14: 90, 15: 114, 16: 144, 17: 179, 18: 222, 19: 272, 20: 330, 21: 398, 22: 476, 23: 565, 24: 665, 25: 778, 26: 902, 27: 1039,
+    28: 1189, 29: 1350, 30: 1523, 31: 1707, 32: 1901, 33: 2103, 34: 2312, 35: 2527, 36: 2745, 37: 2966, 38: 3186, 39: 3403, 40: 3617 };
+  // Vergleich mit Dingen, die ein festes Packungsgewicht haben
+  function gewichtVergleich(g) {
+    var e = g < 200 ? [100, "Tafel Schokolade", "Tafeln Schokolade", "je 100 g"] : g < 450 ? [250, "Päckchen Butter", "Päckchen Butter", "je 250 g"] : g < 900 ? [500, "Paket Nudeln", "Pakete Nudeln", "je 500 g"] : [1000, "Packung Mehl", "Packungen Mehl", "je 1 kg"];
+    var n = Math.max(1, Math.round(g / e[0] * 2) / 2), f = g / (n * e[0]);
+    var wort = n === 1 ? "eine " + e[1] : n === 1.5 ? "anderthalb " + e[2] : String(n).replace(".", ",") + " " + e[2];
+    if (n === 1 && e[1] === "Päckchen Butter") wort = "ein Päckchen Butter";
+    if (n === 1 && e[1] === "Paket Nudeln") wort = "ein Paket Nudeln";
+    return (f > 1.08 ? "etwas schwerer als " : f < 0.92 ? "etwas leichter als " : "etwa so schwer wie ") + wort + " (" + (n === 1 ? e[3].replace("je ", "") : e[3]) + ")";
+  }
   function sswZeile(x) {
-    var t = VG_WOCHEN[x.w + 1];
+    var g = VG_GEWICHT[Math.min(40, x.w)];
     return '<div class="ssw-box"><div class="ssw-kopf"><span class="ssw-zahl">' + (x.w + 1) + '.</span><span><strong>Schwangerschaftswoche</strong><small>' + x.w + "+" + x.d + "</small></span></div>" +
-      (t ? '<p class="ssw-text">' + (t.groesse ? "<strong>" + esc(t.groesse) + "</strong> " : "") + esc(t.text || "") + '</p><p class="ssw-hinweis">Allgemeine Richtwerte, jedes Baby wächst anders. Fragen gehören zu deiner Hebamme oder Ärztin.</p>' : "") + "</div>";
+      (g ? '<p class="ssw-text"><strong>Ungefähr ' + g.toLocaleString("de-DE") + " g.</strong> Euer Baby ist jetzt " + esc(gewichtVergleich(g)) + ".</p>" +
+        '<p class="ssw-hinweis">Mittelwert laut WHO-Wachstumskurven (Kiserud u. a., 2017). Jedes Baby wächst anders. Fragen besprichst du mit deiner Hebamme oder Ärztin.</p>'
+        : '<p class="ssw-hinweis">Gewichtsangaben gibt es ab der 15. Schwangerschaftswoche.</p>') + "</div>";
   }
   // Vorschau: „Schwangerschaft & Geburt“ oben auf der Startseite, sobald ein Baby unterwegs ist
   function kachelGeburt() {
