@@ -1765,3 +1765,13 @@ html[data-start="an"] { overflow: hidden; }
 .kachel-geburt .dran-av svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; }
 .kachel-geburt .kachel-link { display: inline-block; margin-top: 8px; font-weight: 600; }
 .vg-unterwegs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 4px 0 10px; }
+.vdg-willkommen { margin: 6px 0 14px; padding: 18px; border-radius: 20px; background: color-mix(in srgb, #c46a86 8%, var(--surface)); border: 1px solid color-mix(in srgb, #c46a86 35%, var(--line)); }
+.vdg-willkommen h2 { font: 700 20px/1.25 var(--serif); margin: 0 0 8px; }
+.vdg-willkommen p { margin: 0 0 10px; font-size: 15px; line-height: 1.5; }
+.vdg-willkommen .vdg-klein { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.vdg-btn { width: auto; margin: 4px 0 0; }
+.vdg-pod { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; padding: 12px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); color: inherit; text-decoration: none; }
+.vdg-pod img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.vdg-pod > span:nth-child(2) { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; font-size: 13.5px; color: var(--muted); }
+.vdg-pod small { text-transform: uppercase; letter-spacing: .06em; font-size: 11.5px; font-weight: 700; color: #c46a86; }
+.vdg-pod strong { font-size: 16px; color: var(--text); }

@@ -703,14 +703,19 @@
     return '<div class="hint"><span>' + text + '</span><button type="button" class="hint-x" data-install-zu aria-label="Hinweis schließen">×</button></div>';
   }
 
-  function podLeiste() {
+  function podLeisteInhalt() {
     var slot = $("#pod-slot");
-    if (!slot) return;
+    if (!slot) return null;
     var html = '<div class="pod-strip-head"><span>Nur einen Podcast ansehen</span><a href="#/podcasts">Alle Podcasts</a></div><div class="pod-pills">';
     Object.keys(W.podcasts).forEach(function (k) {
       html += '<button type="button" class="pod-pill pod-' + esc(k) + '" data-podinfo="' + esc(k) + '" aria-pressed="false">' + monogramm(k) + esc(kurzName(k)) + "</button>";
     });
     slot.innerHTML = html + '</div><div class="pod-info" id="pod-info" hidden></div>';
+    return slot;
+  }
+  function podLeiste() {
+    var slot = podLeisteInhalt();
+    if (!slot) return;
     slot.addEventListener("click", function (e) {
       var t = e.target.closest("[data-podinfo]");
       if (t) {
@@ -1011,7 +1016,7 @@
     var start = (Math.floor(Date.now() / 864e5) * 3) % Math.max(1, liste.length), drei = [];
     for (var i = 0; i < Math.min(3, liste.length); i++) drei.push(liste[(start + i) % liste.length]);
     var anzahl = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf("schwangerschaft-geburt") >= 0; }).length;
-    return '<div class="kachel kachel-breit kachel-dran kachel-geburt"><div class="dran-kopf"><small>Schwangerschaft &amp; Geburt</small></div>' +
+    return '<div class="kachel kachel-breit kachel-dran kachel-geburt"><div class="dran-kopf"><small>Vor der Geburt</small></div>' +
       '<p class="geburt-phase"><strong>' + esc(ew <= 1 ? "Die Geburt ist bald" : "Noch etwa " + ew + " Monate") + "</strong> " +
       esc(ew <= 3 ? "Jetzt geht es um Geburtsbeginn, Wehen und die ersten Tage." : "Zeit für Vorsorge, Wohlfühlen und eine ruhige Vorbereitung.") + "</p>" +
       drei.map(function (a) { return '<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-1" aria-hidden="true">' + bereichIcon("schwangerschaft-geburt") + '</span><span class="dran-text"><span>' + esc(a.titel) + "</span></span></a>"; }).join("") +
@@ -1301,6 +1306,28 @@
     leiste.querySelectorAll("[data-az]").forEach(function (b, i) { b.classList.toggle("an", akt ? b.dataset.az === akt : i === 0); });
   }
   window.addEventListener("scroll", function () { if ($("#az-index")) azMarkiere(); }, { passive: true });
+  // Eigener Bereich für die Zeit vor der Geburt (Vorschau): Begrüßung, Podcast, Themen nach Phase
+  function zeigeVorDerGeburt(k) {
+    var liste = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; }), schon = [];
+    function gruppe(ids) { return ids.map(function (id) { return NACH_ID[id]; }).filter(function (a) { if (!a || schon.indexOf(a) >= 0) return false; schon.push(a); return true; }); }
+    var frueh = gruppe(VG_FRUEH), spaet = gruppe(VG_SPAET);
+    var rest = liste.filter(function (a) { return schon.indexOf(a) < 0; }).sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
+    var ek = kinderProfil().filter(kindErwartet)[0], ew = ek ? erwartetIn(ek.geb) : null, P = W.podcasts.friedlichegeburt;
+    var folgen = Object.keys(FOLGEN.friedlichegeburt || {}).length;
+    view.innerHTML = '<div class="bereich-kopf">' + bereichIcon(k) + "<h1>" + esc(W.bereiche[k]) + "</h1><p>" + esc(BEREICH_TEXT[k] || "") + "</p><span>" + liste.length + " Themen</span></div>" +
+      '<section class="vdg-willkommen"><h2>Willkommen, schön, dass du da bist!</h2>' +
+      "<p>Ein Baby ist unterwegs, und damit kommen viele Fragen: Was tut mir jetzt gut? Wie bereite ich mich auf die Geburt vor? Wer begleitet uns? Hier findest du Antworten aus Podcast-Folgen rund um Schwangerschaft, Geburt und die ersten Tage. Kurz zusammengefasst, mit der passenden Stelle zum Nachhören.</p>" +
+      (ew != null ? '<p class="vdg-phase"><strong>' + esc(ew <= 1 ? "Die Geburt ist bald." : "Noch etwa " + ew + " Monate bis zur Geburt.") + "</strong> Die Themen unten sind passend dazu sortiert.</p>"
+        : '<button type="button" class="primary-btn vdg-btn" data-profil-oeffnen>Geburtstermin eintragen</button>') +
+      "<p class=\"vdg-klein\">Gesundheitsfragen besprichst du bitte immer mit deiner Hebamme, Ärztin oder deinem Arzt.</p></section>" +
+      (P ? '<a class="vdg-pod pod-friedlichegeburt" href="#/podcast/friedlichegeburt">' + (COVER.friedlichegeburt ? '<img src="' + COVER.friedlichegeburt.src + '" alt="" width="64" height="64">' : "") +
+        '<span><small>Der Podcast dazu</small><strong>' + esc(P.name) + "</strong><span>von " + esc(P.hosts || "") + (folgen ? " · " + folgen + " Folgen" : "") + '</span></span><span class="kachel-pfeil" aria-hidden="true">›</span></a>' : "") +
+      (ew != null && ew <= 3 ? (spaet.length ? '<h2 class="section-title">Rund um die Geburt</h2>' + kartenListe(spaet) : "") + (frueh.length ? '<h2 class="section-title">Während der Schwangerschaft</h2>' + kartenListe(frueh) : "")
+        : (frueh.length ? '<h2 class="section-title">Während der Schwangerschaft</h2>' + kartenListe(frueh) : "") + (spaet.length ? '<h2 class="section-title">Rund um die Geburt</h2>' + kartenListe(spaet) : "")) +
+      (rest.length ? '<h2 class="section-title">Alle weiteren Themen</h2>' + kartenListe(rest) : "");
+    window.scrollTo(0, 0);
+    document.title = W.bereiche[k] + " · Eli";
+  }
   function zeigeBereich(k) {
     document.body.classList.add("compact");
     $("#search-area").hidden = true;
@@ -1310,6 +1337,7 @@
       zeigeAZ(az); return;
     }
     if (!W.bereiche[k]) { location.hash = "#/themen"; return; }
+    if (k === "schwangerschaft-geburt" && vgAktiv) return zeigeVorDerGeburt(k);
     var kern = BEREICH_KERN[k] || [];
     var liste = W.artikel.filter(function (a) { return (a.bereiche || []).indexOf(k) >= 0; });
     var top = liste.slice().sort(function (x, y) {
@@ -1911,18 +1939,21 @@
     vgAktiv = true;
     FOLGEN.friedlichegeburt = FOLGEN.friedlichegeburt || V.folgen;
     W.podcasts.friedlichegeburt = W.podcasts.friedlichegeburt || { name: V.podcast.name, hosts: V.podcast.hosts, spotify: V.podcast.spotify, apple: V.podcast.apple };
-    var alter = {}; Object.keys(A.namen.alter).forEach(function (k) { alter[k] = A.namen.alter[k]; });
+    var alter = { schwanger: "Vor der Geburt" };
     Object.keys(W.alter).forEach(function (k) { alter[k] = W.alter[k]; });
     W.alter = alter;
     var bereiche = {}; Object.keys(A.namen.bereiche).forEach(function (k) { bereiche[k] = A.namen.bereiche[k]; });
     Object.keys(W.bereiche).forEach(function (k) { bereiche[k] = W.bereiche[k]; });
     W.bereiche = bereiche;
-    BEREICH_TEXT["schwangerschaft-geburt"] = "Schwangerschaft, Vorbereitung, Geburt und die ersten Tage danach.";
+    BEREICH_TEXT["schwangerschaft-geburt"] = "Die Zeit vor der Geburt: Schwangerschaft, Vorbereitung, die Geburt selbst und die ersten Tage danach.";
+    window.PODCAST_TEXTE = window.PODCAST_TEXTE || {};
+    window.PODCAST_TEXTE.friedlichegeburt = window.PODCAST_TEXTE.friedlichegeburt || "Kristin Graf begleitet werdende Eltern in der mentalen Geburtsvorbereitung. In Gesprächen mit Hebammen, Ärztinnen, Fachleuten und Eltern geht es um Schwangerschaft, Ängste und Vertrauen, eine selbstbestimmte Geburt und die erste Zeit mit Baby.";
     BEREICH_ICON["schwangerschaft-geburt"] = BEREICH_ICON["schwangerschaft-geburt"] || '<path d="M12 21c4.5 0 7-3 7-6.5S16.5 8 13 8c0-2.200-1-4-3-5-1 2-1 4 .5 5.200C7.500 9 5 11.500 5 14.500S7.500 21 12 21z"/>';
     var pos = {}; W.artikel.forEach(function (a, i) { pos[a.id] = i; });
     A.artikel.forEach(function (a) { if (pos[a.id] != null) W.artikel[pos[a.id]] = a; else W.artikel.push(a); });
     NACH_ID = {}; W.artikel.forEach(function (a) { NACH_ID[a.id] = a; });
     INDEX = Suche.baueIndex(W);
+    podLeisteInhalt();
     favoriten = favoriten.filter(function (id) { return NACH_ID[id]; });
     verlauf = verlauf.filter(function (id) { return NACH_ID[id]; });
     baueFilterChips();
@@ -2353,7 +2384,7 @@
   function gebMin() { var h = new Date(); return (h.getFullYear() - 14) + "-01"; }
   function wkAlterInfo(c) {
     var mo = monateAus(c.geb), ew = erwartetIn(c.geb);
-    if (ew != null) return "Schön! " + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Euer Baby ") + erwartetText(ew) + ". Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.";
+    if (ew != null) return "Schön! " + (istGrosseltern(wkRolle) ? "Dein Enkelkind " : "Euer Baby ") + erwartetText(ew) + ". " + (vgAktiv ? "Bis dahin begleitet dich Eli mit dem Bereich „Vor der Geburt“: Schwangerschaft, Geburt und die ersten Tage." : "Bis dahin zeigt Eli zuerst Themen rund um Schwangerschaft, Geburt und die erste Zeit.");
     if (mo != null) return "Jetzt " + alterText(mo) + ". Das Alter rechnet sich automatisch weiter.";
     if (c.alter) return "Bisher: " + W.alter[c.alter] + ". Mit dem Geburtsmonat werden die Themen genauer.";
     return "Daraus berechnen wir das genaue Alter. Ist das Baby noch unterwegs? Dann trag einfach den Geburtstermin ein.";
