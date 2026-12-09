@@ -40,7 +40,8 @@
     try { localStorage.setItem(key, JSON.stringify(wert)); } catch (e) { /* privater Modus o. Ä. */ }
   }
   // Vorschau-Modus „Schwangerschaft & Geburt“: nur auf Geräten, die den versteckten Link #/vorschau/geburt geöffnet haben
-  var VG_AN = lies("vorschauGeburt", false) === true, vgAktiv = false;
+  // Seit 09.12.2026 für alle an: „Die Friedliche Geburt“ (Daten in vorschau/geburt*.js, werden in index.html vor app.js geladen)
+  var VG_AN = true, vgAktiv = false;
   var favoriten = lies("favoriten", []).filter(function (id) { return NACH_ID[id] || VG_AN; });
   var verlauf = lies("verlauf", []).filter(function (id) { return NACH_ID[id] || VG_AN; });
 
@@ -823,7 +824,7 @@
     if (kindErwartet(k)) {
       var vorn = [];
       (vgAktiv ? vgPhase(erwartetIn(k.geb)) : []).concat(SCHWANGER_KERN).forEach(function (id) { var a = NACH_ID[id]; if (a && vorn.indexOf(a) < 0) vorn.push(a); });
-      if (vgAktiv) W.artikel.forEach(function (a) { if ((a.alter || []).indexOf("schwanger") >= 0 && VG_LEISE.indexOf(a.id) < 0 && vorn.indexOf(a) < 0) vorn.push(a); });
+      if (vgAktiv) W.artikel.forEach(function (a) { if ((a.alter || []).indexOf("schwanger") >= 0 && !a.sensibel && VG_LEISE.indexOf(a.id) < 0 && vorn.indexOf(a) < 0) vorn.push(a); });
       return vorn.concat(passendFuer("0-1", 0).filter(function (a) { return vorn.indexOf(a) < 0; }));
     }
     return passendFuer(k.alter, kindMonate(k));
@@ -909,7 +910,7 @@
     var liste = KERN.map(function (id) { return NACH_ID[id]; }).filter(function (a) { return a && (a.tipps || []).length && !a.medizinisch; });
     var ints = interessen();
     if (ints.length) {
-      var aus = W.artikel.filter(function (a) { return (a.tipps || []).length && !a.medizinisch && (a.bereiche || []).some(function (b) { return ints.indexOf(b) >= 0; }); });
+      var aus = W.artikel.filter(function (a) { return (a.tipps || []).length && !a.medizinisch && !a.sensibel && (a.bereiche || []).some(function (b) { return ints.indexOf(b) >= 0; }); });
       aus.sort(function (x, y) { return kernRang(x) - kernRang(y) || x.id.localeCompare(y.id); });
       if (aus.length > 3) liste = aus;
     }
@@ -943,7 +944,7 @@
   }
   // Themen sortiert nach Passung zu einer Altersgruppe (und genauem Alter, falls bekannt)
   function passendFuer(alter, mon) {
-    return W.artikel.filter(function (a) { return (a.alter || []).indexOf(alter) >= 0; })
+    return W.artikel.filter(function (a) { return (a.alter || []).indexOf(alter) >= 0 && !a.sensibel; })
       .sort(function (x, y) {
         var ax = (x.alter || []).length >= 4 ? 1 : 0, ay = (y.alter || []).length >= 4 ? 1 : 0; // für alle Altersstufen getaggte Themen später
         var bx = alter === "0-1" && (x.bereiche || []).indexOf("baby") >= 0 ? 0 : 1, by = alter === "0-1" && (y.bereiche || []).indexOf("baby") >= 0 ? 0 : 1;
@@ -1459,7 +1460,6 @@
 
   function zeigeArtikel(id) {
     var a = NACH_ID[id];
-    if (!a && VG_AN && !vgAktiv) { view.innerHTML = '<p class="muted">Lade Vorschau …</p>'; return; } // Vorschau-Artikel kommen gleich
     if (!a) { location.hash = "#/"; return; }
     merkeBesuch(id);
     document.body.classList.add("compact");
@@ -1481,7 +1481,8 @@
       '<div class="info-zeile"><span class="info-label">Gesammelt aus</span><div><div class="info-pods">' + podcastsVon(a).map(function (k) { return podLabel(k, true); }).join("") + "</div>" +
       '<p class="info-text">' + folgenSet.size + (folgenSet.size === 1 ? " Folge" : " Folgen") + ". Eigene Zusammenfassung mit Verweis auf die Quelle, unten kannst du reinhören.</p></div></div></section>";
 
-    var vgMarke = a.vg ? '<div class="vg-hinweis vg-art" role="note"><strong>Vorschau</strong> · ' + (a.vg === "neu" ? "Neuer Artikel aus „Die Friedliche Geburt“." : "Ergänzt um „Die Friedliche Geburt“. Die neuen Stellen erkennst du am Podcast-Namen.") + "</div>" : "";
+    var vgMarke = a.sensibel ? '<div class="sensibel-hinweis" role="note"><strong>Sensibles Thema, bitte mit Vorsicht lesen.</strong> Dieser Artikel stützt sich auf wenige Stellen aus einzelnen Folgen und gibt Meinungen der Gäste wieder. Er ersetzt keine Beratung.' +
+      (a.hilfe ? ' <span class="sensibel-hilfe">Hilfe rund um die Uhr: Notruf <a href="tel:112">112</a> · Hilfetelefon Gewalt gegen Frauen <a href="tel:116016">116 016</a> · Elterntelefon <a href="tel:08001110550">0800 111 0 550</a> (kostenlos).</span>' : "") + "</div>" : "";
     var html = '<article class="article">' +
       '<button type="button" class="back" data-back>← Zurück</button>' + vgMarke + kicker +
       '<div class="article-head"><h1>' + esc(a.titel) + "</h1>" +
@@ -1701,7 +1702,7 @@
     if ((m = /^#\/podcast\/(.+)$/.exec(h))) return zeigePodcast(decodeURIComponent(m[1]));
     if (h === "#/notfall") return zeigeNotfall();
     if (h === "#/profil") return zeigeProfil();
-    if (h === "#/vorschau/geburt") return zeigeVorschauGeburt();
+    if (h === "#/vorschau/geburt") { location.replace("#/themen/schwangerschaft-geburt"); return; } // alter Vorschau-Link
     if ((m = /^#\/soforthilfe\/(.+)$/.exec(h))) return zeigeSoforthilfe(decodeURIComponent(m[1]));
     // Unbekannte Adressen (alte Links, Tippfehler) nicht still als Startseite zeigen
     var ALIAS = { "#/merkliste": "#/favoriten", "#/merken": "#/favoriten", "#/start": "#/", "#/home": "#/", "#/hilfe": "#/notfall", "#/einstellungen": "#/profil" };
@@ -1964,7 +1965,7 @@
   function ladeVorschauGeburt(fertig) {
     if (vgAktiv) return fertig();
     var weiter = function () { vgAktivieren(); fertig(); };
-    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=1", weiter); };
+    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=2", weiter); };
     if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=3", artikel);
   }
   // Baut die Vorschau-Artikel in die App ein: ergänzte ersetzen die bisherigen, neue kommen dazu. Nur im Speicher dieses Geräts.
@@ -2646,12 +2647,12 @@
   /* ---------- Start ---------- */
   // Testversion-Hinweis (W.meta.hinweis) bewusst nicht mehr eingeblendet; Fachprüfung siehe Fußzeile
   if (W.meta && W.meta.stand) $("#stand").textContent = "Stand: " + datumDe(W.meta.stand) + ".";
+  if (window.VORSCHAU_GEBURT && window.VORSCHAU_GEBURT_ARTIKEL) vgAktivieren();
   baueFilter();
   podLeiste();
   zeigeFavZahl();
   player.init();
   route();
-  if (VG_AN && location.hash !== "#/vorschau/geburt") ladeVorschauGeburt(function () { zeigeFavZahl(); route(); });
 
   // Offline-Fähigkeit (nur wenn über http/https ausgeliefert, nicht bei file://)
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

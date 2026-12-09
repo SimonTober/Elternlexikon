@@ -1782,3 +1782,7 @@ html[data-start="an"] { overflow: hidden; }
 .ssw-kopf small { color: var(--muted); font-size: 13px; }
 .ssw-text { margin: 8px 0 4px; font-size: 14.5px; line-height: 1.45; }
 .ssw-hinweis { margin: 0; font-size: 12.5px; color: var(--muted); }
+.sensibel-hinweis { margin: 6px 0 12px; padding: 12px 14px; border-radius: 14px; font-size: 14px; line-height: 1.45;
+  background: color-mix(in srgb, #e0a030 14%, var(--surface)); border: 1px solid color-mix(in srgb, #e0a030 55%, transparent); }
+.sensibel-hilfe { display: block; margin-top: 6px; font-weight: 600; }
+.sensibel-hilfe a { white-space: nowrap; }
