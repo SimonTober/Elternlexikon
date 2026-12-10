@@ -1644,7 +1644,26 @@
   var HAUPT = ["#/", "#/suche", "#/podcasts", "#/favoriten", "#/themen"];
   var stapel = [], schonGerendert = null;
   function tiefe(h) { return HAUPT.indexOf(h) >= 0 ? 0 : 1; }
-  function elternSeite(h) { return /^#\/podcast\//.test(h) ? "#/podcasts" : /^#\/themen\//.test(h) ? "#/themen" : "#/"; }
+  // Übergeordnete Seite, falls man direkt (Link, Lesezeichen, neu geöffnet) auf einer Unterseite landet
+  function elternSeite(h) {
+    if (/^#\/podcast\//.test(h)) return "#/podcasts";
+    if (/^#\/themen\//.test(h)) return "#/themen";
+    if (/^#\/soforthilfe\//.test(h)) return "#/notfall";
+    var m = /^#\/artikel\/(.+)$/.exec(h), a = m && NACH_ID[decodeURIComponent(m[1])];
+    if (a && a.bereiche && a.bereiche[0] && W.bereiche[a.bereiche[0]]) return "#/themen/" + encodeURIComponent(a.bereiche[0]);
+    return "#/";
+  }
+  // Name einer Seite für den Zurück-Knopf („‹ Themen“, „‹ Essen“ …)
+  function seitenName(h) {
+    if (!h) return "Zurück";
+    var NAMEN = { "#/": "Start", "#": "Start", "#/suche": "Suche", "#/themen": "Themen", "#/podcasts": "Podcasts", "#/favoriten": "Merkliste", "#/notfall": "Notruf", "#/profil": "Profil" };
+    if (NAMEN[h]) return NAMEN[h];
+    var m;
+    if ((m = /^#\/themen\/(.+)$/.exec(h))) { var k = decodeURIComponent(m[1]); return k === "a-z" ? "A bis Z" : W.bereiche[k] || "Themen"; }
+    if ((m = /^#\/podcast\/(.+)$/.exec(h)) && W.podcasts[decodeURIComponent(m[1])]) return kurzName(decodeURIComponent(m[1]));
+    if ((m = /^#\/artikel\/(.+)$/.exec(h)) && NACH_ID[decodeURIComponent(m[1])]) return NACH_ID[decodeURIComponent(m[1])].titel;
+    return "Zurück";
+  }
   function gehe(h, fn) {
     if ((location.hash || "#/") !== h) { schonGerendert = h; location.hash = h; }
     route();
@@ -1670,7 +1689,13 @@
     document.body.classList.toggle("unterseite", unter);
     $("#nav-back").hidden = !unter;
     var mb = /^#\/themen\/(.+)$/.exec(h), bk = mb ? decodeURIComponent(mb[1]) : "";
-    $("#nav-back-text").textContent = m ? "Podcasts" : mb && stapel.length < 2 ? "Themen" : mb && stapel[stapel.length - 2] === "#/themen" ? "Themen" : "Zurück";
+    // Beschriftung = wohin der Knopf führt: vorherige Seite oder bei Direkteinstieg die übergeordnete
+    var ziel = stapel.length > 1 ? stapel[stapel.length - 2] : elternSeite(h), zielName = seitenName(ziel);
+    $("#nav-back-text").textContent = zielName.length > 14 ? "Zurück" : zielName;
+    // Zweiter, gut sichtbarer Zurück-Knopf über dem Inhalt (Desktop und installierte App ohne Browser-Leiste)
+    $("#seite-zurueck").hidden = !unter;
+    $("#seite-zurueck-text").textContent = zielName === "Zurück" ? "Zurück" : "Zurück zu „" + zielName + "“";
+    $("#seite-zurueck").setAttribute("aria-label", zielName === "Zurück" ? "Zurück" : "Zurück zu " + zielName);
     $("#nav-titel").textContent = m && W.podcasts[decodeURIComponent(m[1])] ? kurzName(decodeURIComponent(m[1])) : h === "#/profil" ? "Profil" :
       bk === "a-z" ? "A bis Z" : bk && W.bereiche[bk] ? W.bereiche[bk] : "";
     // Seitenwechsel: tiefer = von rechts herein, zurück = von links
@@ -1885,6 +1910,7 @@
   }
   $("#tab-suche").addEventListener("click", function (e) { e.preventDefault(); oeffneSuche(); });
   $("#nav-back").addEventListener("click", zurueck);
+  $("#seite-zurueck").addEventListener("click", zurueck);
 
   // Tab „Themen“: Blatt mit allen Bereichen
   var blatt = $("#sheet"), blattHinter = $("#sheet-backdrop"), themenTab = $("#tab-themen");

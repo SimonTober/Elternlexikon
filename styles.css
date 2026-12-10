@@ -1787,3 +1787,19 @@ html[data-start="an"] { overflow: hidden; }
   background: color-mix(in srgb, #e0a030 14%, var(--surface)); border: 1px solid color-mix(in srgb, #e0a030 55%, transparent); }
 .sensibel-hilfe { display: block; margin-top: 6px; font-weight: 600; }
 .sensibel-hilfe a { white-space: nowrap; }
+
+/* ---------- Zurück-Knopf über dem Inhalt (Desktop / installierte App) ---------- */
+.seite-zurueck { display: none; }
+@media (min-width: 1000px) {
+  .seite-zurueck:not([hidden]) { display: inline-flex; align-items: center; gap: 4px; margin: 28px 0 -8px; padding: 8px 14px 8px 8px; min-height: 40px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--accent); font: 500 15px/1 var(--sans); cursor: pointer;
+    max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seite-zurueck span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .seite-zurueck:hover { background: var(--surface-2); }
+  .seite-zurueck:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .seite-zurueck svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  /* der alte Knopf im Inhalt wäre jetzt doppelt */
+  body.unterseite #view .back { display: none; }
+}
+/* Handy: lange Ziel-Namen in der Kopfzeile kürzen */
+.nav-back span { max-width: 28vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
