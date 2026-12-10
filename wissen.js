@@ -2,7 +2,7 @@
  * Format der Artikel: siehe arbeit/ANLEITUNG_ARTIKEL.md */
 window.WISSEN = {
  "meta": {
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "hinweis": "Testversion: ausgewertet sind „Mutti ist die Beste“, „artgerecht“, „Familie Verstehen“, „Das gewünschteste Wunschkind“ und „Die Kinderdolmetscher“. Gesundheits- und Rechtsthemen sind noch nicht fachlich geprüft."
  },
  "podcasts": {
@@ -852,6 +852,122 @@ window.WISSEN = {
    ],
    "medizinisch": true,
    "einleitung": "Dein Kind schlägt zu, tritt oder beißt, und du bist erschrocken, wütend oder ratlos. Aggression gehört laut den Podcasts zu den normalen Gefühlen, und bei kleinen Kindern geht es meist ums Durchsetzen und Ausprobieren, nicht darum, jemandem wehzutun. Hier geht es darum, wie du Grenzen setzt, ohne die Wut zu verbieten, und wann es sinnvoll ist, sich Hilfe zu holen."
+  },
+  {
+   "id": "allein-erziehen",
+   "titel": "Allein erziehen",
+   "synonyme": [
+    "alleinerziehend",
+    "Alleinerziehende",
+    "Einelternfamilie",
+    "Solo-Mama",
+    "alleinerziehender Vater",
+    "ohne Partner",
+    "Sologlück",
+    "Hilfe für Alleinerziehende",
+    "Notfallplan"
+   ],
+   "fragen": [
+    "Wie schaffe ich es als Alleinerziehende, nicht unterzugehen?",
+    "Wie baue ich ein Netzwerk auf, wenn ich allein mit Kind bin?",
+    "Was tue ich, wenn ich als Alleinerziehende ausfalle?",
+    "Wie schaffe ich den Alltag nach der Trennung allein?",
+    "Wo finde ich Hilfe als Alleinerziehende?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "eltern",
+    "familie"
+   ],
+   "einleitung": "Du bist mit deinem Kind allein, nach einer Trennung, von Anfang an oder aus einem anderen Grund, und hast oft das Gefühl, dass alles an dir hängt. Hier steht, was Gäste und Hosts der Podcasts zu Netzwerk, Alltag und Hilfe sagen.",
+   "kurz": "Allein erziehen heißt laut mehreren Gästen selten, wirklich allein zu sein: Freundinnen, andere Eltern, Kita, Schule und Nachbarschaft können mittragen, und um Hilfe zu bitten ist keine Schwäche. Nach einer oft harten Anfangszeit helfen Rituale, ein einfacher Alltag und eigene Freiräume. Die Hosts von „Mutti ist die Beste“ betonen: Auch Eltern ohne Netz sind gut genug.",
+   "tipps": [
+    "Bitte mutig und konkret um Hilfe, etwa beim Elternabend oder indem du andere Eltern fragst, ob sie dein Kind gelegentlich mitnehmen.",
+    "Leg einen Notfallkontakt fest, zum Beispiel eine Freundin, Patentante oder Nachbarin, und sprich einen Plan ab, den auch Kita oder Krippe kennt.",
+    "Vernetz dich mit anderen Alleinerziehenden und mit Eltern aus Kita oder Schule. Beratung für Alleinerziehende gibt es laut einer Gästin zum Beispiel bei Caritas, Diakonie, Städten und Bürgerbüros.",
+    "Mach dir Rituale und Listen für Morgen, Abend, Woche und Essen und feste Orte für Dinge wie den Autoschlüssel. Ein ruhiger, einfacher Alltag zählt mehr als ein perfekter.",
+    "Prüf deine To-do-Liste: Was muss heute wirklich sein, was kann warten, abgegeben oder gestrichen werden? Frag dich an schweren Tagen: Was brauche ich gerade wirklich?",
+    "Nutz kleine Entlastungen wie einen Lieferdienst oder eine Nachbarin, die ein paar Dinge mitbringt. Wen du fragst, der darf auch Nein sagen.",
+    "Schaff dir eigene Freiräume und Freundschaften, damit die Beziehung zu deinem Kind nicht zu eng wird. Dein Kind darf eigene Wege gehen.",
+    "Bei Geldsorgen rät eine Gästin, Beratungsstellen zu nutzen und sich über Wohngeld und Unterhaltsvorschuss zu informieren.",
+    "Hörst du in Schule oder Behörde einen abwertenden Unterton, frag freundlich nach: „Wie genau meinen Sie das?“"
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "wunschkind",
+     "text": "In der Folge „Sologlück“ sprechen Danielle Graf und Katja Seide mit der Autorin Elisabeth Knoblauch. Laut den Hosts ist in Deutschland etwa jede fünfte Familie eine Einelternfamilie. Knoblauch beschreibt eine erste, oft prekäre Phase voller Überforderung, die aber vorbeigehe; danach entdeckten viele neue Stärken. Sie kritisiert den defizitären Blick, besonders von Behörden und Schulen, und will Alleinerziehende weder als Heldinnen noch als Mängelwesen zeigen. Sie warnt davor, mit dem Kind alles zu besprechen, weil es sich sonst schwer lösen kann. In einer Folge über Trennung rät eine Gästin aus eigener Erfahrung zu Liebe plus Grenzen statt zu streng oder zu nachgiebig; beim anderen Elternteil dürfen andere Regeln gelten. Gäste einer Folge über Erschöpfung raten zu einem Notfallplan und bitten Familien, Alleinerziehende zu Ausflügen einzuladen."
+    },
+    {
+     "podcast": "gfk",
+     "text": "Kathy Weber findet den Begriff „alleinerziehend“ schwierig: Niemand müsse alles allein schaffen, weil man sich ein Netz oder Dorf aufbauen könne. Sie rät, die To-do-Liste nach Prioritäten zu prüfen, Aufgaben abzugeben oder zu streichen und an schweren Tagen nach dem eigenen Bedürfnis zu fragen. Wer um Hilfe bittet, lässt der anderen Person die Freiheit, Nein zu sagen."
+    },
+    {
+     "podcast": "mutti",
+     "text": "Die Hosts halten die Kernfamilie für zu klein, ein Kind brauche eigentlich mehrere Bezugspersonen. Sie betonen aber ausdrücklich, dass Eltern ohne Netz und Alleinerziehende trotzdem gut genug sind. Verantwortung abgeben zu können sehen sie als Privileg, das nicht alle haben."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "wunschkind",
+     "nr": 214,
+     "titel": "Sologlück - Empowerment für Alleinerziehende",
+     "datum": "2025-12-16",
+     "minute": "02:29",
+     "thema": "Stärken und Anfangsphase als Alleinerziehende"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 214,
+     "titel": "Sologlück - Empowerment für Alleinerziehende",
+     "datum": "2025-12-16",
+     "minute": "05:47",
+     "thema": "Der defizitäre Blick und wie man darauf reagiert"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 89,
+     "titel": "Erschöpfte Eltern - was hilft und wie können wir vorbeugen? Mit Michéle Liussi und Katharina Spangler",
+     "datum": "2022-06-14",
+     "minute": "43:20",
+     "thema": "Tipps für Alleinerziehende und Notfallplan"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 194,
+     "titel": "Trennung ohne Drama",
+     "datum": "2025-07-29",
+     "minute": "26:22",
+     "thema": "Erziehungsstil und Rituale nach der Trennung"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 78,
+     "titel": "99 L - wie Leichtigkeit: Wie du den Alltag mit deinem Kind entspannter gestaltest",
+     "datum": "2023-03-19",
+     "minute": "20:00",
+     "thema": "Alleinerziehend mit voller To-do-Liste"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 4,
+     "titel": "Harmonie mit den Großeltern",
+     "datum": "2024-12-08",
+     "minute": "13:09",
+     "thema": "Kein schlechtes Gewissen ohne Großeltern"
+    }
+   ],
+   "verwandt": [
+    "dorf-unterstuetzung",
+    "erschoepfte-eltern",
+    "trennung-scheidung",
+    "wechselmodell-getrennte-eltern"
+   ],
+   "medizinisch": false
   },
   {
    "id": "anderssein-kommentare",
@@ -9053,8 +9169,8 @@ window.WISSEN = {
     "gefuehle-begleiten",
     "vaterrolle",
     "eltern-als-team",
-    "patchwork-familie",
-    "trennung-scheidung"
+    "allein-erziehen",
+    "patchwork-familie"
    ],
    "medizinisch": true,
    "einleitung": "Dein Kind kommt vom anderen Elternteil zurück, ist aufgedreht oder wütend, und der Abend endet im Wutanfall. Die Hosts halten das für normal, weil das Kind Wechsel und Trennung verarbeiten muss und oft aus viel Action kommt. Hier stehen verschiedene Sichtweisen, welche Struktur Kindern jetzt hilft und wie das passende Modell von Alter und Bedürfnissen abhängt."
