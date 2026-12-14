@@ -1805,7 +1805,7 @@ html[data-start="an"] { overflow: hidden; }
 .nav-back span { max-width: 28vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Hebammensalon (Vorschau) */
-.pod-hebammensalon { --pc: #4f8a8b; --pi: #fff; }
-.player[data-pod="hebammensalon"] { --pc: #4f8a8b; }
+.pod-hebammensalon { --pc: #4f8a8b; --pi: #fff; --cover: url(cover/hebammensalon.jpg); }
+.player[data-pod="hebammensalon"] { --cover: url(cover/hebammensalon.jpg); --pc: #4f8a8b; }
 .unterschiede .unterschied { margin-top: 1rem; }
 .unterschiede .unterschied h3 { font-size: 1rem; margin: 0 0 .5rem; }

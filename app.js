@@ -2001,8 +2001,8 @@
   function ladeVorschauGeburt(fertig) {
     if (vgAktiv) return fertig();
     var weiter = function () { vgAktivieren(); fertig(); };
-    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=3", weiter); };
-    if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=4", artikel);
+    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=5", weiter); };
+    if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=5", artikel);
   }
   // Baut die Vorschau-Artikel in die App ein: ergänzte ersetzen die bisherigen, neue kommen dazu. Nur im Speicher dieses Geräts.
   function vgAktivieren() {
