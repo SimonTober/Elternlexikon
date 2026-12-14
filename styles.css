@@ -1803,3 +1803,9 @@ html[data-start="an"] { overflow: hidden; }
 }
 /* Handy: lange Ziel-Namen in der Kopfzeile kürzen */
 .nav-back span { max-width: 28vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Hebammensalon (Vorschau) */
+.pod-hebammensalon { --pc: #4f8a8b; --pi: #fff; }
+.player[data-pod="hebammensalon"] { --pc: #4f8a8b; }
+.unterschiede .unterschied { margin-top: 1rem; }
+.unterschiede .unterschied h3 { font-size: 1rem; margin: 0 0 .5rem; }

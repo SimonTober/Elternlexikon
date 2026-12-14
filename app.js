@@ -80,7 +80,7 @@
     (a.quellen || []).forEach(function (x) { s.add(x.podcast); });
     return Array.from(s).filter(function (p) { return W.podcasts[p]; });
   }
-  var MONOGRAMM = { mutti: "M", artgerecht: "a", gfk: "F", wunschkind: "W", kinderdolmetscher: "K", friedlichegeburt: "G" };
+  var MONOGRAMM = { mutti: "M", artgerecht: "a", gfk: "F", wunschkind: "W", kinderdolmetscher: "K", friedlichegeburt: "G", hebammensalon: "H" };
   function monogramm(key) { return '<span class="pod-mark" aria-hidden="true">' + esc(MONOGRAMM[key] || "?") + "</span>"; }
   function podLabel(key, kurz) {
     var p = W.podcasts[key];
@@ -88,7 +88,7 @@
     return '<span class="pod pod-' + esc(key) + '">' + monogramm(key) + esc(kurz ? kurzName(key) : p.name) + "</span>";
   }
   function kurzName(key) {
-    return { mutti: "Mutti ist die Beste", artgerecht: "artgerecht", gfk: "Familie Verstehen", wunschkind: "Wunschkind", kinderdolmetscher: "Kinderdolmetscher", friedlichegeburt: "Friedliche Geburt" }[key] || (W.podcasts[key] || {}).name || key;
+    return { mutti: "Mutti ist die Beste", artgerecht: "artgerecht", gfk: "Familie Verstehen", wunschkind: "Wunschkind", kinderdolmetscher: "Kinderdolmetscher", friedlichegeburt: "Friedliche Geburt", hebammensalon: "Hebammensalon" }[key] || (W.podcasts[key] || {}).name || key;
   }
   /* ---------- Plattform-Buttons ---------- */
   var LOGOS = {
@@ -1518,6 +1518,16 @@
             (s.text.length > 260 ? '<button type="button" class="stimme-mehr" data-stimme-mehr aria-expanded="false">Weiterlesen</button>' : "") + "</div>";
         }).join("") + "</div></section>";
     }
+    if ((a.unterschiede || []).length) {
+      stimmen += '<section class="stimmen unterschiede"><h2>Hier sehen es die Podcasts unterschiedlich</h2>' +
+        '<p class="stimmen-sub">Eli bewertet das nicht. Sprich darüber am besten mit deiner Hebamme, Ärztin oder deinem Arzt.</p>' +
+        a.unterschiede.map(function (u) {
+          var keys = Object.keys(u).filter(function (k) { return k !== "frage"; });
+          return '<div class="unterschied"><h3>' + esc(u.frage) + '</h3><div class="stimmen-grid mehrere">' +
+            keys.map(function (k) { return '<div class="stimme pod-' + esc(k) + '"><div class="stimme-kopf">' + podLabel(k) + "</div><p>" + esc(u[k]) + "</p></div>"; }).join("") +
+            "</div></div>";
+        }).join("") + "</section>";
+    }
     var nachhoeren = "";
     if ((a.quellen || []).length) {
       nachhoeren += '<section class="listen"><h2 class="listen-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.500"/><rect x="17" y="14" width="4" height="7" rx="1.500"/></svg>Genau die Stelle nachhören</h2>' +
@@ -1991,8 +2001,8 @@
   function ladeVorschauGeburt(fertig) {
     if (vgAktiv) return fertig();
     var weiter = function () { vgAktivieren(); fertig(); };
-    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=2", weiter); };
-    if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=3", artikel);
+    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=3", weiter); };
+    if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=4", artikel);
   }
   // Baut die Vorschau-Artikel in die App ein: ergänzte ersetzen die bisherigen, neue kommen dazu. Nur im Speicher dieses Geräts.
   function vgAktivieren() {
@@ -2002,6 +2012,10 @@
     vgAktiv = true;
     FOLGEN.friedlichegeburt = FOLGEN.friedlichegeburt || V.folgen;
     W.podcasts.friedlichegeburt = W.podcasts.friedlichegeburt || { name: V.podcast.name, hosts: V.podcast.hosts, spotify: V.podcast.spotify, apple: V.podcast.apple };
+    (V.weitere || []).forEach(function (p) {
+      FOLGEN[p.key] = FOLGEN[p.key] || p.folgen;
+      W.podcasts[p.key] = W.podcasts[p.key] || { name: p.name, hosts: p.hosts, spotify: p.spotify, apple: p.apple };
+    });
     var alter = { schwanger: "Vor der Geburt" };
     Object.keys(W.alter).forEach(function (k) { alter[k] = W.alter[k]; });
     W.alter = alter;
