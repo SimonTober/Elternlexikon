@@ -123,7 +123,7 @@
   }
 
   // Cover der Podcasts (liegen in cover/, gehören den jeweiligen Podcasts)
-  var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 }, kinderdolmetscher: { src: "cover/kinderdolmetscher.jpg", w: 600 }, friedlichegeburt: { src: "cover/friedlichegeburt.jpg", w: 600 } };
+  var COVER = { mutti: { src: "cover/mutti.jpg", w: 500 }, artgerecht: { src: "cover/artgerecht.webp", w: 800, t: "image/webp" }, gfk: { src: "cover/gfk.jpg", w: 447 }, wunschkind: { src: "cover/wunschkind.jpg", w: 447 }, kinderdolmetscher: { src: "cover/kinderdolmetscher.jpg", w: 600 }, friedlichegeburt: { src: "cover/friedlichegeburt.jpg", w: 600 }, hebammensalon: { src: "cover/hebammensalon.jpg", w: 600 } };
   var TEMPOS = [1, 1.25, 1.5, 2];
   var gehoert = lies("gehoert", {});
   function istGehoert(k) { return !!gehoert[k]; }
