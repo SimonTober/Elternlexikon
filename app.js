@@ -4,11 +4,7 @@
 
   var W = window.WISSEN;
   // Zusätzliche Suchwörter für Großeltern und werdende Eltern (wissen.js wird automatisch erzeugt, daher hier)
-  W.synonymgruppen = (W.synonymgruppen || []).concat([
-    ["großeltern", "oma", "opa", "omi", "opi", "enkel", "enkelkind", "enkelin", "enkelsohn", "enkelkinder"],
-    ["schwangerschaft", "schwanger", "werdende", "entbindung", "geburtstermin", "kliniktasche", "kreißsaal"],
-    ["kindstod", "sids", "babyschlaf", "schlafsack"]
-  ]);
+  // (Zusätzliche Suchwörter stehen seit 18.12.2026 in suchhilfe.js)
   var INDEX = Suche.baueIndex(W);
   var NACH_ID = {};
   W.artikel.forEach(function (a) { NACH_ID[a.id] = a; });
@@ -580,8 +576,11 @@
     if (!q && !filterAktiv()) return zeigeSucheLeer();
     merkeSuche(q);
 
+    var gefunden = q ? Suche.suche(INDEX, q) : null;
+    var meinten = gefunden && gefunden.meinten && Suche.falte(gefunden.meinten) !== Suche.falte(q) ? gefunden.meinten : "";
+    var meintenHtml = meinten ? '<p class="meinten">Meintest du <button type="button" class="link-btn" data-q="' + esc(meinten) + '">„' + esc(meinten) + '“</button>?</p>' : "";
     var liste = q
-      ? Suche.suche(INDEX, q).map(function (t) { return t.artikel; })
+      ? gefunden.map(function (t) { return t.artikel; })
       : W.artikel.slice().sort(function (a, b) { return a.titel.localeCompare(b.titel, "de"); });
     liste = liste.filter(passtZuFilter);
     if (q && kindalter && liste.length > 2 && !zustand.filter.alter.size) {
@@ -593,8 +592,8 @@
 
     if (!liste.length) {
       view.innerHTML = '<div class="empty">' + eliLogo("empty-eli") + '<strong>Eli hat dazu noch nichts gefunden.</strong>' +
-        "Versucht ein anderes Wort, zum Beispiel „Schlaf“ statt „Nickerchen“" +
-        (filterAktiv() ? ", oder setzt die Filter zurück." : ".") + "</div>";
+        "Versuch ein anderes Wort, zum Beispiel „Schlaf“ statt „Nickerchen“" +
+        (filterAktiv() ? ", oder setz die Filter zurück." : ".") + "</div>" + meintenHtml;
       return;
     }
     var nurBereich = !q && zustand.filter.bereich.size === 1 && !zustand.filter.alter.size && !zustand.filter.podcast.size ? Array.from(zustand.filter.bereich)[0] : "";
@@ -616,7 +615,7 @@
       liste = vorn.concat(liste.filter(function (a) { return vorn.indexOf(a) < 0; }));
     }
     view.innerHTML = (hk ? '<aside class="heikel-box" role="note"><strong>' + esc(hk.titel) + "</strong><p>" + hk.text + "</p>" + notfallKnopf("Alle Notfallnummern") + "</aside>" : "") +
-      '<p class="result-meta">' + liste.length + (liste.length === 1 ? " Thema" : " Themen") +
+      meintenHtml + '<p class="result-meta">' + liste.length + (liste.length === 1 ? " Thema" : " Themen") +
       (q ? " zu „" + esc(q) + "“" : "") + "</p>" + kartenListe(liste);
   }
   /* Heikle Suchen: erst Hilfe zeigen, dann die Themen, die wirklich passen */
@@ -2001,7 +2000,7 @@
   function ladeVorschauGeburt(fertig) {
     if (vgAktiv) return fertig();
     var weiter = function () { vgAktivieren(); fertig(); };
-    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=6", weiter); };
+    var artikel = function () { if (window.VORSCHAU_GEBURT_ARTIKEL) weiter(); else ladeSkript("vorschau/geburt_artikel.js?v=7", weiter); };
     if (window.VORSCHAU_GEBURT) artikel(); else ladeSkript("vorschau/geburt.js?v=6", artikel);
   }
   // Baut die Vorschau-Artikel in die App ein: ergänzte ersetzen die bisherigen, neue kommen dazu. Nur im Speicher dieses Geräts.

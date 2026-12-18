@@ -1809,3 +1809,7 @@ html[data-start="an"] { overflow: hidden; }
 .player[data-pod="hebammensalon"] { --cover: url(cover/hebammensalon.jpg); --pc: #4f8a8b; }
 .unterschiede .unterschied { margin-top: 1rem; }
 .unterschiede .unterschied h3 { font-size: 1rem; margin: 0 0 .5rem; }
+
+/* Suche: Meintest du …? (18.12.2026) */
+.meinten { margin: 16px 0 0; font-size: 15px; }
+.meinten .link-btn { font-weight: 600; }

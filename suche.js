@@ -6,6 +6,15 @@
  * - ignoriert Füllwörter, damit ganze Fragen funktionieren ("Mein Kind will nicht schlafen")
  * - kennt Synonyme (aus den Artikeln und aus WISSEN.synonymgruppen)
  * - behandelt ä/ae, ö/oe, ü/ue, ß/ss gleich
+ *
+ * Version 2 (Dezember 2026), damit weniger unpassende Treffer kommen:
+ * - Tippfehler-Toleranz nur noch, wenn ein Wort in Eli gar nicht vorkommt ("Fiber" -> "Fieber"),
+ *   nicht mehr bei bekannten Wörtern ("Wehen" fand vorher "Geheimnisse", "Fieber" fand "liebevoll")
+ * - Wortteile und Wortanfänge zählen nur noch in Titel, Suchwörtern und Alltagsfragen,
+ *   im langen Text nur ganze Wörter ("beißen" fand vorher "Beispiel")
+ * - Wörter mit eigener Bedeutung ("stille Geburt", "Stillsitzen") werden nicht mit "stillen" verwechselt
+ * - schwache Treffer werden strenger abgeschnitten, häufige Alltagsthemen stehen bei Gleichstand vorn
+ * - gibt bei Tippfehlern ein "Meintest du …?"-Wort zurück (liste.meinten)
  */
 (function () {
   "use strict";
@@ -18,6 +27,7 @@
     "was wie wann warum wieso weshalb wo wer welche welcher welches tun tut mache machen macht ich's " +
     "mit bei beim zum zur im in am an auf aus fur von vom zu um uber unter nach vor bis ohne gegen " +
     "kind kinder kindes kids sohn tochter hilfe tipp tipps frage ganz einfach total richtig " +
+    "nichts etwas alles mal bitte jemand seit ab ja nein " +
     "standig eigentlich wirklich okay ok gut schlecht normal nich andere anderen anderer anderes sich ihm ihn ihr ihre ihren sein seine seinen"
   ).split(/\s+/));
 
@@ -41,12 +51,21 @@
     return falte(s).split(/[^a-z0-9]+/).filter(Boolean);
   }
 
+  // Wörter mit eigener Bedeutung, die sonst über Wortanfang oder Stamm mit anderen verwechselt würden.
+  // Sie bekommen ein festes Kennzeichen und passen nur auf sich selbst.
+  var FEST = new Set(("stille stillsitzen stillsitz stillstand geburtsstillstand stillhalten stillschweigend " +
+    "schlafanzug schlafanzuge beispiel beispiele beispielsweise beim lieb liebe lieben liebevoll " +
+    "haus hause haushalt hausaufgaben schule schulen").split(/\s+/));
+
   function tokens(s, mitStopp) {
     var out = [];
     woerter(s).forEach(function (w) {
       if (w.length < 2) return;
       if (!mitStopp && STOPP.has(w)) return;
-      out.push(stamm(w));
+      if (FEST.has(w)) { out.push("#" + w); return; }
+      var st = stamm(w);
+      if (!mitStopp && STOPP.has(st)) return; // "nichts" -> "nicht"
+      out.push(st);
     });
     return out;
   }
@@ -78,10 +97,11 @@
   // streng = true: keine Tippfehler (für Begriffe, die aus Synonymgruppen ergänzt wurden)
   function passt(q, t, streng) {
     if (q === t) return 1;
+    if (t.charAt(0) === "#" || q.charAt(0) === "#") return 0;
     if (q.length >= 3 && t.indexOf(q) === 0) return 0.85;           // Anfang: "schlaf" -> "schlafprobl"
     if (q.length >= 4 && t.indexOf(q) > 0) return 0.65;             // Wortteil: "schlaf" -> "einschlaf"
+    if (streng !== 2 && t.length >= 5 && q.length > t.length && q.indexOf(t) >= 0) return 0.55; // Suchwort länger: "trotzphas" enthält "trotz" (nicht bei Wörtern mit eigener Synonymgruppe, z. B. "Nachtschreck")
     if (streng) return 0;
-    if (t.length >= 5 && q.length > t.length && q.indexOf(t) >= 0) return 0.55; // Suchwort länger: "trotzphas" enthält "trotz"
     var max = erlaubteFehler(Math.min(q.length, Math.max(t.length, 4)));
     if (max === 0) return 0;
     // Tippfehler auch am Wortanfang eines längeren Wortes zulassen ("schlfa" -> "schlafprobl")
@@ -102,6 +122,8 @@
   }
 
   var GEWICHT = { titel: 10, synonyme: 8, fragen: 6, einleitung: 3, bereiche: 4, kurz: 2, tipps: 1.5, sichtweisen: 1 };
+  // In diesen Feldern zählen auch Wortteile; im langen Text (Einleitung, Kurz, Tipps, Sichtweisen) nur ganze Wörter
+  var KURZFELD = { titel: 1, synonyme: 1, fragen: 1, bereiche: 1 };
 
   function baueIndex(wissen) {
     var bereichsNamen = wissen.bereiche || {};
@@ -119,7 +141,7 @@
     var eintraege = wissen.artikel.map(function (a) {
       var felder = {
         titel: tokens(a.titel, true),
-        synonyme: tokens((a.synonyme || []).join(" "), true),
+        synonyme: tokens((a.synonyme || []).concat((wissen.suchwoerter || {})[a.id] || []).join(" "), true),
         fragen: tokens((a.fragen || []).join(" ")),
         bereiche: tokens((a.bereiche || []).map(function (b) { return bereichsNamen[b] || b; }).join(" "), true),
         einleitung: tokens(a.einleitung || ""),
@@ -134,7 +156,44 @@
       return { artikel: a, felder: felder, fragenSets: fragenSets };
     });
 
-    return { eintraege: eintraege, gruppen: gruppen };
+    // Wortschatz: alle Wörter, die in Eli vorkommen (für "Ist das ein Tippfehler?")
+    var wortschatz = new Set(), kopfwoerter = new Map();
+    eintraege.forEach(function (e) {
+      Object.keys(e.felder).forEach(function (f) { e.felder[f].forEach(function (t) { wortschatz.add(t); }); });
+      // ganze Wörter aus Titel und Suchwörtern als Vorschläge für "Meintest du …?"
+      var a = e.artikel;
+      String(a.titel + " " + (a.synonyme || []).join(" ") + " " + ((wissen.suchwoerter || {})[a.id] || []).join(" ")).split(/[^A-Za-zÄÖÜäöüß]+/).forEach(function (w) {
+        if (w.length < 4 || STOPP.has(falte(w))) return;
+        var k = falte(w);
+        if (!kopfwoerter.has(k)) kopfwoerter.set(k, w);
+      });
+    });
+    gruppen.forEach(function (g, k) { wortschatz.add(k); });
+    var kern = {};
+    (wissen.suchKern || []).forEach(function (id, i) { kern[id] = i; });
+    return { eintraege: eintraege, gruppen: gruppen, wortschatz: Array.from(wortschatz), kopfwoerter: kopfwoerter, kern: kern };
+  }
+
+  // Kommt das Suchwort in Eli vor (ganz oder als Wortanfang)? Dann keine Tippfehler-Suche.
+  function bekannt(q, index) {
+    if (q.charAt(0) === "#") return true;
+    for (var i = 0; i < index.wortschatz.length; i++) {
+      var t = index.wortschatz[i];
+      if (t === q || (q.length >= 3 && t.indexOf(q) === 0) || (q.length >= 5 && t.indexOf(q) > 0)) return true;
+    }
+    return false;
+  }
+
+  // Bestes Ersatzwort für "Meintest du …?" (aus Titeln und Suchwörtern)
+  function korrektur(roh, index) {
+    var q = falte(roh), best = null, bestD = 99, max = erlaubteFehler(q.length);
+    if (!max) return null;
+    index.kopfwoerter.forEach(function (original, t) {
+      if (Math.abs(t.length - q.length) > max) return;
+      var d = distanz(q, t, max);
+      if (d <= max && d < bestD) { bestD = d; best = original; }
+    });
+    return best;
   }
 
   function bewerteWort(q, eintrag, streng) {
@@ -142,7 +201,7 @@
     for (var f in GEWICHT) {
       var liste = eintrag.felder[f];
       for (var i = 0; i < liste.length; i++) {
-        var p = passt(q, liste[i], streng);
+        var p = KURZFELD[f] ? passt(q, liste[i], streng) : (q === liste[i] ? 1 : 0);
         if (p > 0) {
           var s = p * GEWICHT[f];
           if (s > best) { best = s; feld = f; }
@@ -154,14 +213,26 @@
   }
 
   function suche(index, anfrage) {
-    var qs = tokens(anfrage);
-    if (!qs.length) qs = tokens(anfrage, true); // nur Füllwörter getippt? dann doch nehmen
+    var qs = tokens(anfrage), roh = woerter(anfrage).filter(function (w) { return w.length >= 2 && !STOPP.has(w); });
+    if (!qs.length) { qs = tokens(anfrage, true); roh = woerter(anfrage); } // nur Füllwörter getippt? dann doch nehmen
     if (!qs.length) return [];
 
+    // Bekannte Wörter streng suchen, unbekannte mit Tippfehler-Toleranz (und Vorschlag "Meintest du …?")
+    var streng = qs.map(function (q) { return index.gruppen.has(q) ? 2 : bekannt(q, index); });
+    var meinten = [];
+    var hatKorrektur = false;
+    qs.forEach(function (q, i) {
+      var r = roh[i] || q;
+      if (streng[i]) { meinten.push(r); return; }
+      var k = korrektur(r, index);
+      if (k) { meinten.push(k); hatKorrektur = true; } else meinten.push(r);
+    });
+    if (!hatKorrektur) meinten = [];
+
     // Verwandte Begriffe aus den Synonymgruppen einmal pro Suchwort bestimmen
-    var verwandtVon = qs.map(function (q) {
+    var verwandtVon = qs.map(function (q, i) {
       var v = index.gruppen.get(q);
-      if (!v) index.gruppen.forEach(function (g, k) { if (!v && passt(q, k) >= 0.6) v = g; }); // auch per Tippfehler
+      if (!v) index.gruppen.forEach(function (g, k) { if (!v && passt(q, k, streng[i]) >= 0.6) v = g; }); // Tippfehler nur bei unbekannten Wörtern
       return v || null;
     });
 
@@ -169,7 +240,7 @@
     index.eintraege.forEach(function (e) {
       var summe = 0, gefunden = 0;
       qs.forEach(function (q, qi) {
-        var r = bewerteWort(q, e);
+        var r = bewerteWort(q, e, streng[qi]);
         // Synonyme der Suchgruppe mitprüfen (etwas schwächer)
         var verwandte = verwandtVon[qi];
         if (verwandte) {
@@ -205,22 +276,30 @@
       if (gefunden || bonus) {
         // Artikel bevorzugen, die viele Suchwörter abdecken
         var abdeckung = Math.max(gefunden, bonus ? 1 : 0) / qs.length;
-        treffer.push({ artikel: e.artikel, score: (summe + bonus) * (0.5 + Math.min(1, abdeckung)) });
+        var sc = (summe + bonus) * (0.5 + Math.min(1, abdeckung));
+        if (index.kern[e.artikel.id] != null) sc *= 1.12; // häufige Alltagsthemen bei ähnlichem Treffer zuerst
+        treffer.push({ artikel: e.artikel, score: sc });
       }
     });
 
     treffer.sort(function (a, b) { return b.score - a.score; });
-    if (!treffer.length) return [];
-    // schwache Ausreißer abschneiden
-    var grenze = Math.max(3, treffer[0].score * 0.22);
-    return treffer.filter(function (t) { return t.score >= grenze; });
+    var ergebnis = [];
+    if (treffer.length) {
+      // schwache Ausreißer abschneiden (vorher 22 % des besten Treffers, jetzt GRENZE)
+      var grenze = Math.max(4, treffer[0].score * GRENZE);
+      ergebnis = treffer.filter(function (t) { return t.score >= grenze; });
+    }
+    ergebnis.meinten = meinten.length ? meinten.join(" ") : "";
+    return ergebnis;
   }
 
+  var GRENZE = 0.4;
   window.Suche = {
     baueIndex: baueIndex,
     suche: suche,
     falte: falte,
     _tokens: tokens,
-    _passt: passt
+    _passt: passt,
+    _grenze: function (g) { GRENZE = g; }
   };
 })();
