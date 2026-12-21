@@ -2,7 +2,7 @@
  * Format der Artikel: siehe arbeit/ANLEITUNG_ARTIKEL.md */
 window.WISSEN = {
  "meta": {
-  "stand": "2026-12-10",
+  "stand": "2026-12-21",
   "hinweis": "Testversion: ausgewertet sind „Mutti ist die Beste“, „artgerecht“, „Familie Verstehen“, „Das gewünschteste Wunschkind“ und „Die Kinderdolmetscher“. Gesundheits- und Rechtsthemen sind noch nicht fachlich geprüft."
  },
  "podcasts": {
@@ -237,11 +237,16 @@ window.WISSEN = {
     "Generationenkonflikt",
     "Selbsteinfühlung",
     "Oma sagt",
-    "Klaps"
+    "Klaps",
+    "Schlagen in der Erziehung",
+    "Prügel",
+    "Gewalt in der Erziehung",
+    "gewaltfreie Erziehung"
    ],
    "fragen": [
     "Was antworte ich auf \"Das hat uns auch nicht geschadet\"?",
-    "Wie reagiere ich, wenn meine Eltern meine Erziehung abwerten?"
+    "Wie reagiere ich, wenn meine Eltern meine Erziehung abwerten?",
+    "Schadet Prügeln Kindern?"
    ],
    "alter": [
     "1-3",
@@ -261,6 +266,10 @@ window.WISSEN = {
     "Überleg, wie nah dir die Person steht: Frag nach oder antworte kurz, ohne alte Wunden aufzureißen, etwa: Dir hat es vielleicht nicht geschadet, weil du robust bist, aber nicht alle Kinder sind so robust."
    ],
    "sichtweisen": [
+    {
+     "podcast": "mutti",
+     "text": "Die Hosts von mutti lehnen Gewalt in der Erziehung klar ab; in einer Hörerfragenfolge nennen sie Gründe für gewaltfreie Erziehung. Laut ihrer Aussage ist es in Deutschland nicht erlaubt, Kinder zu schlagen, und man kann dafür angezeigt werden. Gewalt bringt Kinder zwar dazu, das Gewünschte zu tun, wirkt aber über Angst und Druck und ist nicht nachhaltig; offen bleibe, was passiert, wenn das Kind einmal körperlich überlegen ist. Prügeln sehen sie als schädlich, weil es das Vertrauen bricht, die Beziehung zerrüttet und möglicherweise zu psychischen Erkrankungen beitragen kann, auch wenn nicht alles davon eintreten muss. Wer sagt, Kinder müssten geschlagen werden, ist für sie nicht automatisch ein schlechter Mensch, sondern gibt oft eigene Erfahrung weiter."
+    },
     {
      "podcast": "gfk",
      "text": "Kathy Weber betont, dass die Selbsteinfühlung bei ihr erst durch zwölf Jahre Übung so schnell geht; Ungeübte sollten sie nicht in Millisekunden im Konflikt erwarten. In ihrem Rollenspiel mit der eigenen Mutter reagiert diese zuerst mit Unverständnis und Verunsicherung, dann mit Interesse. Sie selbst wäre bei dem Satz erschrocken und traurig, weil ihr Verbindung und Gesehenwerden wichtig sind."
@@ -310,6 +319,22 @@ window.WISSEN = {
      "datum": "2020-01-28",
      "minute": "23:10",
      "thema": "Warum sagen Menschen das hat mir nicht geschadet?"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "34:42",
+     "thema": "Gesetz und Nachhaltigkeit"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "41:26",
+     "thema": "Schäden und Vertrauensbruch"
     }
    ],
    "verwandt": [
@@ -1287,7 +1312,7 @@ window.WISSEN = {
     "Sag es einmal klar, mach dann selbst weiter und warte ruhig an der Tür, statt hinterherzurennen.",
     "Biete angewärmte Kleidung an, etwa Socken, die kurz auf der Heizung lagen, denn morgens aus der warmen Decke in kalte Sachen zu müssen, ist unangenehm. Alternativ spar dir das Umziehen am Morgen: Lass das Kind in dem schlafen oder zieh ihm schon abends oder nachmittags an, was es am nächsten Tag braucht, und Kleidung darf auch zwei bis drei Tage getragen werden.",
     "Aktivier nur kurz oder geh nonverbal vor: ein Shirt überstülpen, eine Socke anziehen, Hand nehmen, hinstellen, Oberteil über den Kopf ziehen. Danach machen Kinder oft allein weiter.",
-    "Mach eine Anziehparty (Musik an, und wenn das Lied vorbei ist, soll das Kind angezogen sein) oder stell einen Timer und lass das Kind gegen dich antreten, aber nicht Geschwister gegeneinander, das befeuert Konkurrenz.",
+    "Mach eine Anziehparty (Musik an, und wenn das Lied vorbei ist, soll das Kind angezogen sein) oder stell einen Timer und lass das Kind gegen dich antreten, aber nicht Geschwister gegeneinander, das befeuert Konkurrenz. Mach auch aus Hilfegesuchen ein Spiel, etwa indem du Socken über die Hand oder die Ohren ziehst und das Kind sagen lässt, wo sie hingehören.",
     "Nimm Schuhe und Jacke notfalls mit und zieh sie draußen oder im Auto an, solange es dem Kind nicht schadet Geht es um die Jacke, nimm sie mit und sag, dass das Kind sie anziehen kann, wenn ihm kalt wird; Kälte wird laut Susanne Mierau unterschiedlich empfunden, ein Machtkampf steckt meist nicht dahinter.",
     "Prüf bei plötzlichen Wutanfällen, ob die Kleidung nach einem Wachstumsschub zu eng ist. Such gemeinsam passende Sachen aus und probier sie an.",
     "Üb das Selbstanziehen schrittweise als Anziehstraße: Leg die Kleidung immer in derselben Reihenfolge hin, das Kind zieht zuerst ein Teil selbst an, jede Woche kommt ein Stück dazu, und du darfst den Erfolg feiern. Nach den Kinderdolmetscher-Hosts hilft dafür ein fester, reizarmer Ort ohne viel Spielzeug (etwa das Bad statt des Wohnzimmers) und nur eine zuständige Person, die den Fokus hält.",
@@ -1296,7 +1321,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts sehen das Anziehen als typisches Beispiel für Stress und verdeckte Erwartungen, nicht als Zeichen, dass sich das Kind gegen die Eltern auflehnt. Mögliche Gründe fürs Verweigern sind laut ihnen, dass das Kind noch spielt, der Übergang überfordert, die Kleidung sich anders anfühlt oder es das Ganze unfair findet. Sie raten von Wettkämpfen zwischen Geschwistern ab, wollen aber, dass das Kind zeitlich in deinem Fenster mitmacht, statt aus Prinzip alles allein zu machen. Beim Schlafanzug in der Kita halten sie es für wichtig, dem Kind zu erklären, dass das peinlich sein kann. Das sei Information und keine Drohung. Sie räumen ein, hier früher selbst zu streng gewesen zu sein. Bei einem Wutanfall durch zu enge Kleidung begleitete eine Mutter das Kind etwa zwei Wochen beim Umziehen, bis neue Kleidung da war. Die Hosts nennen das ein Justieren der Rahmenbedingungen, kein Auflösen der Regel: nicht hart sein, aber am Rahmen festhalten."
+     "text": "Die Hosts sehen das Anziehen als typisches Beispiel für Stress und verdeckte Erwartungen, nicht als Zeichen, dass sich das Kind gegen die Eltern auflehnt. Mögliche Gründe fürs Verweigern sind laut ihnen, dass das Kind noch spielt, der Übergang überfordert, die Kleidung sich anders anfühlt oder es das Ganze unfair findet. Sie raten von Wettkämpfen zwischen Geschwistern ab, wollen aber, dass das Kind zeitlich in deinem Fenster mitmacht, statt aus Prinzip alles allein zu machen. Beim Schlafanzug in der Kita halten sie es für wichtig, dem Kind zu erklären, dass das peinlich sein kann. Das sei Information und keine Drohung. Sie räumen ein, hier früher selbst zu streng gewesen zu sein. Bei einem Wutanfall durch zu enge Kleidung begleitete eine Mutter das Kind etwa zwei Wochen beim Umziehen, bis neue Kleidung da war. Die Hosts nennen das ein Justieren der Rahmenbedingungen, kein Auflösen der Regel: nicht hart sein, aber am Rahmen festhalten. In einer neueren Q&A-Folge raten sie bei einem Kind, das lange angezogen wurde, das Selbstanziehen spielerisch einzuüben und diese Begleitung als eigene Elternaufgabe zu sehen; macht es Spaß, läuft es irgendwann von selbst. Sie sind sich einig, nicht knallhart „Du machst das selber“ zu sagen: Ausnahmen bei Müdigkeit oder gelegentliche Bitten um Hilfe können Fürsorge und Verbindung sein, beim ersten Lernen ist Konsequenz aber wichtiger als später."
     },
     {
      "podcast": "artgerecht",
@@ -1334,11 +1359,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 3,
-     "titel": "So schaffst du es, dass dein Kind kooperiert",
-     "datum": "2024-12-03",
-     "minute": "38:38",
-     "thema": "Jacken-Beispiel mit möglichen Ursachen"
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "17:23",
+     "thema": "Selbstanziehen spielerisch üben, wann Hilfe in Ordnung ist"
     },
     {
      "podcast": "artgerecht",
@@ -1456,7 +1481,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber vertritt, dass Aufräumen für Kinder freiwillig sein darf und dass hinter dem Nicht-Mitmachen oft ein Bedürfnis nach Mitbestimmung, Nähe oder Zeit zum Abschied vom Spiel steckt. Ordnung versteht sie eher als Strategie; als Bedürfnis nennt sie Orientierung, und sie hält es für übergriffig, wenn Eltern das eigene Ordnungsbedürfnis im Kinderzimmer ausleben. Für Gemeinschaftsräume schlägt sie vor, gemeinsam zu klären, was Ordnung für jeden heißt, und Zuständigkeiten wie Ministerposten zu verteilen. Kleinen Kindern zeigt man Aufräumen durch Vorleben und Mitmachen statt durch Ansagen von weitem; bei einem Elfjährigen setzt sie auf ein Experiment mit späterer Auswertung statt auf Drohung oder Belohnung. Ihr Satz, der Haushalt habe keine Bedürfnisse, soll entlasten: Verbindung zu den Kindern steht bei ihr vor Ordnung, wobei sie nicht sagt, dass man nie mehr putzt. Anders als mutti, die Starthilfe und ruhiges Dranbleiben betonen, verzichtet sie auf Pflicht und grenzt sich zugleich von anti-autoritärer Erziehung ab: Eltern bleiben für Hygiene und Gesundheit verantwortlich. Sie räumt ein, dass das Thema Partner und andere triggern kann."
+     "text": "Kathy Weber vertritt, dass Aufräumen für Kinder freiwillig sein darf und dass hinter dem Nicht-Mitmachen oft ein Bedürfnis nach Mitbestimmung, Nähe oder Zeit zum Abschied vom Spiel steckt. Ordnung versteht sie eher als Strategie; als Bedürfnis nennt sie Orientierung, und sie hält es für übergriffig, wenn Eltern das eigene Ordnungsbedürfnis im Kinderzimmer ausleben. Für Gemeinschaftsräume schlägt sie vor, gemeinsam zu klären, was Ordnung für jeden heißt, und Zuständigkeiten wie Ministerposten zu verteilen. Kleinen Kindern zeigt man Aufräumen durch Vorleben und Mitmachen statt durch Ansagen von weitem; bei einem Elfjährigen setzt sie auf ein Experiment mit späterer Auswertung statt auf Drohung oder Belohnung. Ihr Satz, der Haushalt habe keine Bedürfnisse, soll entlasten: Verbindung zu den Kindern steht bei ihr vor Ordnung, wobei sie nicht sagt, dass man nie mehr putzt. Anders als mutti, die Starthilfe und ruhiges Dranbleiben betonen, verzichtet sie auf Pflicht und grenzt sich zugleich von anti-autoritärer Erziehung ab: Eltern bleiben für Hygiene und Gesundheit verantwortlich. Sie räumt ein, dass das Thema Partner und andere triggern kann. In einer Adventsfolge ordnet sie Ordnung dagegen als Unterbedürfnis von Sicherheit ein: Hat jedes Ding einen festen Platz und wissen Kinder, wohin es gehört, fällt ihnen das Aufräumen leichter. Wie aufgeräumt sich etwas anfühlt, sei individuell, und Besuch habe mit dem Bedürfnis nach Ordnung nichts zu tun."
     },
     {
      "podcast": "wunschkind",
@@ -1509,6 +1534,14 @@ window.WISSEN = {
      "thema": "Ordnung im Haus und Kinderzimmer: Zuständigkeiten statt Dauer-Aufräumen"
     },
     {
+     "podcast": "gfk",
+     "nr": 241,
+     "titel": "Türchen 11: Schnell aufräumen, weil Besuch kommt? | Bedürfnisse im Advent",
+     "datum": "2026-12-10",
+     "minute": "01:35",
+     "thema": "Ordnung als Unterbedürfnis von Sicherheit, fester Platz"
+    },
+    {
      "podcast": "wunschkind",
      "nr": 183,
      "titel": "Familie als Team - Aufgaben effizient und liebevoll managen",
@@ -1523,14 +1556,6 @@ window.WISSEN = {
      "datum": "2024-06-15",
      "minute": "11:37",
      "thema": "Wäsche aufhängen mit Kind, Spielen und Arbeiten"
-    },
-    {
-     "podcast": "kinderdolmetscher",
-     "nr": 5,
-     "titel": "#5 Spielen, teilen, möglichst lange alleine beschäftigen... ;-)",
-     "datum": "2024-06-15",
-     "minute": "16:51",
-     "thema": "Lerntürme in der Küche"
     }
    ],
    "verwandt": [
@@ -2361,7 +2386,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber nennt es das größte Missverständnis, bedürfnisorientierte Elternschaft heiße, nur die Bedürfnisse der Kinder sofort und immer zu erfüllen; nach ihrer Erfahrung werden Kinder dann zu Tyrannen und Eltern zu Zombies. Gemeint seien alle Bedürfnisse in der Familie, auch die der Eltern, bestmöglich erfüllt, aber nicht sofort. Sie sieht den Ansatz weder als autoritär noch als antiautoritär, sondern als Mitte aus Empathie und Führung. Wie die mutti-Hosts und Nicola Schmidt trennt sie Bedürfnisse (für alle Menschen gleich, nicht verhandelbar) von Wünschen, die nur mögliche Strategien sind. Anders als mutti verteidigt sie den Ansatz selbst und sieht das Problem im Missverständnis; sie verzichtet zudem auf Belohnung, Strafe und ein globales Richtig und Falsch, will Kindern aber Orientierung über die Werte der Eltern und das Warum geben. Ein zwölfjähriger Sohn erzählt in einer Folge, ihn nerve nicht die GfK, sondern zu viel Reden und Gefühlsanalyse."
+     "text": "Kathy Weber nennt es das größte Missverständnis, bedürfnisorientierte Elternschaft heiße, nur die Bedürfnisse der Kinder sofort und immer zu erfüllen; nach ihrer Erfahrung werden Kinder dann zu Tyrannen und Eltern zu Zombies. Gemeint seien alle Bedürfnisse in der Familie, auch die der Eltern, bestmöglich erfüllt, aber nicht sofort. Sie sieht den Ansatz weder als autoritär noch als antiautoritär, sondern als Mitte aus Empathie und Führung. Wie die mutti-Hosts und Nicola Schmidt trennt sie Bedürfnisse (für alle Menschen gleich, nicht verhandelbar) von Wünschen, die nur mögliche Strategien sind. Anders als mutti verteidigt sie den Ansatz selbst und sieht das Problem im Missverständnis; sie verzichtet zudem auf Belohnung, Strafe und ein globales Richtig und Falsch, will Kindern aber Orientierung über die Werte der Eltern und das Warum geben. Ein zwölfjähriger Sohn erzählt in einer Folge, ihn nerve nicht die GfK, sondern zu viel Reden und Gefühlsanalyse. In einer Adventsfolge beschreibt sie vier aufeinander aufbauende Aspekte elterlicher Verantwortung: Fürsorge, Führung (Bedürfnisse erkennen und erfüllen), bedingungslose Liebe ohne Belohnung und Strafe sowie Achtung vor dem Wesen des Kindes. Vor der Liebe kommt für sie die Sicherheit mit Ritualen, Struktur und Orientierung; ist sie erfüllt, entspanne sich das Nervensystem und anderes wie Liebe und Gemeinschaft finde Raum. Bedürfnisse vorausschauend zu erfüllen, statt auf Verhalten zu warten, stärke Kinder auch bei der Frustrationstoleranz."
     },
     {
      "podcast": "wunschkind",
@@ -2414,6 +2439,14 @@ window.WISSEN = {
      "thema": "Bedürfnisse übersetzen statt kleine Kinder zu fragen"
     },
     {
+     "podcast": "gfk",
+     "nr": 250,
+     "titel": "Türchen 20: Was braucht dein Kind wirklich? | Bedürfnisse im Advent",
+     "datum": "2026-12-19",
+     "minute": "03:22",
+     "thema": "Vier Aspekte elterlicher Verantwortung, Sicherheit vor Liebe"
+    },
+    {
      "podcast": "wunschkind",
      "nr": 151,
      "titel": "Selbstbewusst bedürfnisorientiert begleiten",
@@ -2428,14 +2461,6 @@ window.WISSEN = {
      "datum": "2025-05-31",
      "minute": "03:12",
      "thema": "Abgrenzung zu autoritär und permissiv, Leitung geben"
-    },
-    {
-     "podcast": "kinderdolmetscher",
-     "nr": 67,
-     "titel": "#63 Schnuller, White Noise & die Angst vorm zweiten Kind",
-     "datum": "2026-07-11",
-     "minute": "07:14",
-     "thema": "Bedürfnisorientierung ohne Orientierung, Haltefähigkeit"
     }
    ],
    "verwandt": [
@@ -2506,7 +2531,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "gfk",
-     "text": "Kathy Weber erklärt nach Rosenberg: Alle Menschen haben dieselben Bedürfnisse, jeder ist selbst dafür zuständig, dass sie erfüllt werden, und es gibt immer mindestens eine Möglichkeit dazu. Davon trennt sie die Strategie, also den konkreten Weg; Wochenende, Zeit oder ein bestimmter Ort sind für sie Strategien, keine Bedürfnisse. Für Kinder tragen die Eltern die Verantwortung, ihre Bedürfnisse herauszufinden und für Erfüllung zu sorgen, auch wenn sie müde sind; bei Konflikten entscheiden sie die Rangfolge, weil sie die Führung haben. Niemand solle zurückstecken, und Eltern kommen laut ihr an erster Stelle, weil dauerhaft unerfüllte Elternbedürfnisse sich als Wut gegen die Kinder entladen. Sie betont, dass es nicht um hundert Prozent geht und dass Kinder auch bei gut erfüllten Bedürfnissen weiter Nein sagen werden. Kinder lernen ihre Bedürfnisse durch Vorleben, nicht durch Beibringen; Kathy Weber beschreibt drei Autonomiephasen, in der zweiten behalten Eltern teils die Führung, wenn ein Kind Schutz braucht."
+     "text": "Kathy Weber erklärt nach Rosenberg: Alle Menschen haben dieselben Bedürfnisse, jeder ist selbst dafür zuständig, dass sie erfüllt werden, und es gibt immer mindestens eine Möglichkeit dazu. Davon trennt sie die Strategie, also den konkreten Weg; Wochenende, Zeit oder ein bestimmter Ort sind für sie Strategien, keine Bedürfnisse. Für Kinder tragen die Eltern die Verantwortung, ihre Bedürfnisse herauszufinden und für Erfüllung zu sorgen, auch wenn sie müde sind; bei Konflikten entscheiden sie die Rangfolge, weil sie die Führung haben. Niemand solle zurückstecken, und Eltern kommen laut ihr an erster Stelle, weil dauerhaft unerfüllte Elternbedürfnisse sich als Wut gegen die Kinder entladen. Sie betont, dass es nicht um hundert Prozent geht und dass Kinder auch bei gut erfüllten Bedürfnissen weiter Nein sagen werden. Kinder lernen ihre Bedürfnisse durch Vorleben, nicht durch Beibringen; Kathy Weber beschreibt drei Autonomiephasen, in der zweiten behalten Eltern teils die Führung, wenn ein Kind Schutz braucht. In einer Adventsfolge ergänzt sie, dass Strategien sich ändern dürfen und man sie immer wieder prüfen soll. Die Bedürfnisse kleiner Kinder seien noch an die Hauptbezugspersonen gekoppelt, weil Kinder erst mit der Zeit unabhängiger werden; sie rät, das Kind zu fragen, wie sich bei ihm Mama-Liebe oder Papa-Liebe erfüllt, und das dann bewusst und benannt zu tun."
     },
     {
      "podcast": "mutti",
@@ -2544,11 +2569,11 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 139,
-     "titel": "Eigenverantwortung bei Kindern fördern - Herzensmomente mit Kindern",
-     "datum": "2024-12-09",
-     "minute": "10:29",
-     "thema": "Ein Kind nimmt sich Alleinzeit"
+     "nr": 249,
+     "titel": "Türchen 19: Wer füllt deinen Akku auf? | Bedürfnisse im Advent",
+     "datum": "2026-12-18",
+     "minute": "03:44",
+     "thema": "Bedürfnisse von Kindern an Bezugspersonen gekoppelt, Mama-Liebe erfragen"
     },
     {
      "podcast": "wunschkind",
@@ -3284,8 +3309,8 @@ window.WISSEN = {
    "kurz": "Die mutti-Hosts sind nach ihrer Recherche sehr skeptisch gegenüber der Bindungstheorie: Die Bindungstypen stammen aus einem standardisierten Experiment und lassen sich nicht auf den Alltag übertragen. Nicola Schmidt hält Bindung dagegen für wichtig, versteht sie aber als etwas Organisches, das man nach Fehlern reparieren kann, und als Kontakt auch im Konflikt; in den Gesprächen von Danielle Graf und Katja Seide gilt Bindung als nachholbar und von einem Netz mehrerer Bezugspersonen getragen. Einig sind alle, dass einzelne Situationen die Beziehung nicht zerstören und ein liebevoller, gewaltfreier Umgang zählt.",
    "tipps": [
     "Mach dir nicht zu viel Druck: Laut Claudia Schwarzlmüller reichen Interesse und liebevolle Zuwendung, du brauchst kein schlechtes Gewissen beim Duschen oder kurzen Verlassen des Raums, und Bindung lässt sich jederzeit stärken.",
-    "Schließ aus einzelnen Verhaltensweisen deines Kindes, etwa bei der Abgabe in der Kita, nicht auf einen Bindungstyp.",
-    "Konzentrier dich auf eine authentische Beziehung zum Kind statt auf Maßnahmen, die angeblich die Bindung sichern, und tu nichts allein der Bindung zuliebe, was du eigentlich nicht willst; das kann der Beziehung eher schaden.",
+    "Schließ aus einzelnen Verhaltensweisen deines Kindes, etwa bei der Abgabe in der Kita, nicht auf einen Bindungstyp, und konzentrier dich auf eine authentische Beziehung statt auf Maßnahmen, die angeblich die Bindung sichern; tu nichts allein der Bindung zuliebe, was du eigentlich nicht willst.",
+    "Such im Trubel immer wieder kleine Momente der Nähe: Eine bewusste Umarmung, die du benennst („Jetzt gibt es Mama- oder Papa-Nähe“), reicht laut Kathy Weber; ein Rückzugsort bei Besuch oder ein Ritual wie Vorlesen kann zusätzlich helfen.",
     "Freu dich, wenn dein Kind sich bei Großeltern, Erzieherinnen oder anderen wohlfühlt, denn eine neue Beziehung nimmt dir nichts weg. Will dein Kind am Wochenende in die Kita, zeigt das, dass es dort gut aufgehoben ist, und nicht, dass es dich weniger mag. Laut Claudia Schwarzlmüller ist es gut, wenn Kinder mehrere Anker haben, etwa Kita, Freunde und andere Erwachsene.",
     "Entschuldige dich nach Fehlern und zeig echte Reue; sich nicht zu entschuldigen ist laut Nicola Schmidt schlimmer. Verurteile wenn möglich die Situation, nicht die Person.",
     "Bleib im Konflikt im Kontakt, etwa so: Ich trage dich nicht, aber ich lasse dich nicht allein.",
@@ -3304,7 +3329,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber spricht kaum über Bindungstheorie, sondern über Bindung als gelebte Verbindung in ihrem Konzept „lila Liebe“: Eltern sorgen für Fürsorge, Führung, Liebe und Achtung. Liebe zählt sie, wie jedes andere Bedürfnis, nicht zu den Gefühlen; sie ist ein Bedürfnis, das über sehr verschiedene Strategien erfüllt wird (Berührung, gemeinsame Zeit, Zuverlässigkeit, Worte). Ohne Sicherheit und liebevolle Führung kann Liebe laut ihr beim Kind gar nicht ankommen. Die Frage „Liebst du mich?“ muss nicht auf das Bedürfnis Liebe zeigen; sie rät, nach Gefühl und aktueller Lage zu fragen und das Kind selbst erzählen zu lassen, wie sich seine Mama- oder Papa-Liebe erfüllt. Bei Trennung und Abwesenheit schlägt sie Rituale wie Bedürfnisglas, Kussglas oder feste Abendanrufe vor, als Inspiration und nicht als Pflicht. Anders als die skeptischen mutti-Hosts nimmt sie Bindung als Ziel ernst, teilt aber mit ihnen und mit artgerecht, dass es nicht um Technik oder Perfektion geht, sondern um echte Zuwendung ohne Belohnung und Strafe."
+     "text": "Kathy Weber spricht kaum über Bindungstheorie, sondern über Bindung als gelebte Verbindung in ihrem Konzept „lila Liebe“: Eltern sorgen für Fürsorge, Führung, Liebe und Achtung. Liebe zählt sie, wie jedes andere Bedürfnis, nicht zu den Gefühlen; sie ist ein Bedürfnis, das über sehr verschiedene Strategien erfüllt wird (Berührung, gemeinsame Zeit, Zuverlässigkeit, Worte). Ohne Sicherheit und liebevolle Führung kann Liebe laut ihr beim Kind gar nicht ankommen. Die Frage „Liebst du mich?“ muss nicht auf das Bedürfnis Liebe zeigen; sie rät, nach Gefühl und aktueller Lage zu fragen und das Kind selbst erzählen zu lassen, wie sich seine Mama- oder Papa-Liebe erfüllt. Bei Trennung und Abwesenheit schlägt sie Rituale wie Bedürfnisglas, Kussglas oder feste Abendanrufe vor, als Inspiration und nicht als Pflicht. Anders als die skeptischen mutti-Hosts nimmt sie Bindung als Ziel ernst, teilt aber mit ihnen und mit artgerecht, dass es nicht um Technik oder Perfektion geht, sondern um echte Zuwendung ohne Belohnung und Strafe. In einer Adventsfolge beschreibt sie Geborgenheit als Unterbedürfnis von Sicherheit: Erst wer sich sicher fühlt, kann Liebe und Empathie aufnehmen. Beim Kind ist Geborgenheit an die Hauptbezugsperson gekoppelt, die auch jemand anderes sein kann, und es braucht keine große Aktion, eine bewusste Umarmung reicht schon; ein Kind mit gefülltem Nähe-Tank kooperiert laut ihr eher."
     },
     {
      "podcast": "wunschkind",
@@ -3333,12 +3358,12 @@ window.WISSEN = {
      "thema": "Fremde-Situations-Test und seine Grenzen"
     },
     {
-     "podcast": "mutti",
-     "nr": 6,
-     "titel": "Was Eltern über Bindung wissen sollten",
-     "datum": "2024-12-10",
-     "minute": "1:07:13",
-     "thema": "Andere Kulturen mit vielen Bezugspersonen und Fazit"
+     "podcast": "gfk",
+     "nr": 247,
+     "titel": "Türchen 17: Wo bleibt die Geborgenheit im Trubel? | Bedürfnisse im Advent",
+     "datum": "2026-12-16",
+     "minute": "00:00",
+     "thema": "Geborgenheit als Unterbedürfnis von Sicherheit, Umarmung, Rituale"
     },
     {
      "podcast": "artgerecht",
@@ -3959,14 +3984,14 @@ window.WISSEN = {
     "Gib nachts nicht bei jedem Aufwachen sofort die Flasche, denn damit ersetzt du die Schlafassoziation nur. Der Schnuller kann ebenfalls so eine Assoziation sein. Variiere die Einschlafhilfe, etwa Streicheln, Singen oder Geschichte, und leg das Kind wach hin; plan dafür eine anstrengende Woche ein.",
     "Wird das Baby eher hysterisch oder panisch, begleitet es enger.",
     "Bei größeren Kindern: Bringt das Kind nach dem Aufwachen mit Streicheln oder Küsschen zurück in sein Bett, statt es im Elternbett zu lassen.",
-    "Kleine Zumutungen wie kurz Wäsche anmachen oder zur Toilette gehen ließen Kinder oft schneller einschlafen als die dauernde Anwesenheit der Eltern.",
+    "Sorg bei größeren Kindern dafür, dass es nachts im Zimmer warm genug ist, ohne dass jemand aufstehen muss, etwa mit Heizung, Kuscheldecke, längerem Schlafanzug oder dickeren Socken. Eine Heizdecke ist laut den mutti-Hosts für Kinder nachts tabu (Brand-, Überhitzungs- und Verbrennungsgefahr).",
     "Nutz Märchenfiguren wie Schlaffee oder Schnullerfee, um dem Kind Etappen vorzugeben, und frag, ob es sich den nächsten Schritt zutraut.",
-    "Bei Albträumen traut dem Kind zu, wieder ins Bett gebracht zu werden, aber lasst es damit nicht allein."
+    "Sag älteren Kindern tagsüber, was nachts gilt (zum Beispiel kein Wärmekissen und keine Hörfigur von dir mitten in der Nacht), und dass es bei Angst oder Albtraum zu dir kommen darf. Trau dem Kind zu, wieder ins Bett gebracht zu werden, lass es damit aber nicht allein."
    ],
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts erklären, dass Babys nach etwa 40 bis 60 Minuten aufwachen, weil ein Schlafzyklus endet, und wer an der Brust einschläft, wacht dann richtig auf. Weinen beim Umgewöhnen ist für sie normal und wird bei Begleitung schnell kürzer, in einem Beispiel von rund 30 Minuten auf wenige Minuten. Sie widersprechen der Haltung, dass Weinen automatisch traumatisch ist, und meinen, Eltern trauen Babys oft zu wenig zu. Das Baby dabei allein zu lassen, lehnen sie ab. Eine Hostin berichtet, dass sie nach Gesprächen in der bedürfnisorientierten Szene beim zweiten Kind unsicher war und diese Unsicherheit sich womöglich aufs Kind übertrug. Bei größeren Kindern sehen sie die nächtlichen Besuche oft als Gewohnheit, weil die Kinder bei Großeltern oder im Urlaub durchgeschlafen haben. Den Vorwurf der Manipulation weisen sie zurück und erwähnen, dass bedürfnisorientierte Ansätze solche Schritte skeptischer sähen."
+     "text": "Die Hosts erklären, dass Babys nach etwa 40 bis 60 Minuten aufwachen, weil ein Schlafzyklus endet, und wer an der Brust einschläft, wacht dann richtig auf. Weinen beim Umgewöhnen ist für sie normal und wird bei Begleitung schnell kürzer, in einem Beispiel von rund 30 Minuten auf wenige Minuten. Sie widersprechen der Haltung, dass Weinen automatisch traumatisch ist, und meinen, Eltern trauen Babys oft zu wenig zu. Das Baby dabei allein zu lassen, lehnen sie ab. Eine Hostin berichtet, dass sie nach Gesprächen in der bedürfnisorientierten Szene beim zweiten Kind unsicher war und diese Unsicherheit sich womöglich aufs Kind übertrug. Bei größeren Kindern sehen sie die nächtlichen Besuche oft als Gewohnheit, weil die Kinder bei Großeltern oder im Urlaub durchgeschlafen haben. Den Vorwurf der Manipulation weisen sie zurück und erwähnen, dass bedürfnisorientierte Ansätze solche Schritte skeptischer sähen. In einer neueren Q&A-Folge zu einem vierjährigen Kind, das nachts Wärmekissen, Zudecken und Hörfigur einfordert, ist die Einschlafroutine am Abend für sie in Ordnung, sollte aber nicht mitten in der Nacht wiederholt werden; liefern die Eltern jedes Mal, wird das Kind laut den Hosts immer wieder wach. Genervtes Nachgeben ist keine gute Dauerlösung, besser klar bleiben oder bewusst nachgeben, beim ersten Mal oder bei Krankheit darf man nachgeben. Ein frierendes Kind muss versorgt werden, aber so, dass nachts niemand aufstehen muss; von einer Heizdecke für Kinder raten sie ausdrücklich ab wegen Verbrennungs-, Überhitzungs- und Brandgefahr und technischer Defekte, besonders bei einnässenden Kindern."
     },
     {
      "podcast": "gfk",
@@ -3992,11 +4017,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 40,
-     "titel": "Eifersucht aufs Baby? So klappt’s mit Geschwistern",
-     "datum": "2026-03-31",
-     "minute": "48:53",
-     "thema": "Schlaffee und Schnullerfee als Rahmen für kleine Schritte"
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "13:12",
+     "thema": "Kind ruft nachts nach Wärmekissen, Zudecken und Hörfigur"
     },
     {
      "podcast": "gfk",
@@ -4264,13 +4289,13 @@ window.WISSEN = {
    "kurz": "Die mutti-Hosts sehen Wut vor allem als Folge von Bewertungen und weitergesponnenen Gedanken. Hilfreich ist, sie früh zu bemerken, innezuhalten, nicht in der Wut zu handeln und das Gefühl durchziehen zu lassen. Kathy Weber (gfk) erklärt, dass dein Kind die Wut nur auslöst: Die Ursache liegt in deinen eigenen unerfüllten Bedürfnissen und oft in der eigenen Kindheit, und dafür bist du selbst zuständig. Alle sind sich einig, dass das ein Auf und Ab ist, das man üben muss und das nicht in jeder Situation gelingt.",
    "tipps": [
     "Bemerk früh, dass du angespannt, ungeduldig oder genervt wirst, und schaff sofort einen Break: innehalten, weder sprechen noch handeln und die Wut wahrnehmen wie Wind oder Feuer, das durch dich hindurchzieht, statt sie mit weiteren Gedanken zu füttern.",
-    "Atme langsam und länger aus als ein, zähl bis zehn oder stur rückwärts, ball und öffne die Fäuste, entspann Kiefer und Hände oder benenn fünf Dinge, die du siehst, bis die Wut abklingt.",
+    "Atme langsam und länger aus als ein, zähl bis zehn oder laut rückwärts (etwa von 20 in Zweierschritten, das holt dich ins Hier und Jetzt), spann Fäuste und Muskeln fest an und lass los (du kannst das deinem Kind zeigen, es darf mitmachen), entspann Kiefer und Hände oder benenn fünf Dinge, die du siehst, bis die Wut abklingt.",
     "Sag, was los ist, bevor es überkocht („Es nervt mich gerade“, „Ich bin gerade wütend“ statt „Du machst mich wütend“). Das muss nicht nett sein, aber ehrlich und in Ich-Form, ohne das Kind abzuwerten.",
     "Sag klar, wenn du kurz rausgehst („Ich bin sauer, ich brauche fünf Minuten“), statt wortlos zu verschwinden oder das Kind zu ignorieren, und entschuldige dich danach einfach, wie unter Erwachsenen. Bist du mit einem Baby überfordert, leg es laut der Psychologin an einen sicheren Ort, verlass kurz den Raum und komm liebevoll zurück.",
     "Prüf danach deine Gedanken, etwa ob du müde oder hungrig bist, ob dein Kind dich wirklich ärgern will und ob wirklich etwas Schlimmes passiert, wenn es eine Minute länger dauert, und schau, zu welchen Uhrzeiten und in welchen Situationen es immer wieder knallt. Erwarte nur das Ziel (pünktlich losgehen), nicht jeden Teilschritt, und nimm im Notfall die Schuhe in die Hand und geh.",
     "Wenn du den Raum nicht verlassen kannst, helfen Zunge beißen, ein beruhigendes Mantra, ein paar Burpees oder das Kind kurz mit offener Tür im Kinderzimmer abzusetzen und selbst durchzuatmen, danach räumst du gemeinsam mit dem Kind auf.",
-    "Frag dich, welches Gefühl und welches unerfüllte eigene Bedürfnis hinter der Wut steckt (zum Beispiel Ruhe, Unterstützung, Gesehenwerden oder Führung), und kümmere dich selbst darum, statt es vom Kind zu erwarten.",
-    "Schau, ob dich die Situation an deine Kindheit erinnert, etwa weil du funktionieren musstest oder nicht wütend sein durftest, und sag deinem Kind, wenn die Wut nichts mit ihm zu tun hat.",
+    "Frag dich, welches Gefühl und welches unerfüllte eigene Bedürfnis hinter der Wut steckt (zum Beispiel Ruhe, Unterstützung, Gesehenwerden oder Führung) und ob dich die Situation an deine Kindheit erinnert, etwa weil du funktionieren musstest oder nicht wütend sein durftest. Kümmere dich selbst um das Bedürfnis, statt es vom Kind zu erwarten, und sag deinem Kind, wenn die Wut nichts mit ihm zu tun hat.",
+    "Leg an Konfliktorten (Bad beim Zähneputzen, Flur beim Anziehen, Hausaufgabentisch) Zettel mit „Stopp“ oder „Hier und Jetzt“ hin und entscheide dich bewusst: Ich bleibe jetzt die erwachsene Mama oder der erwachsene Papa. Deinem inneren Kind sagst du: Ich habe dich gesehen und kümmere mich später um dich.",
     "Geh nach einem Ausraster zum Kind zurück, bedauere, was passiert ist, und lenk wenn möglich schon mitten im Satz ein. Sorg außerdem für Schlaf, Essen und eigene Bedürfnisse."
    ],
    "sichtweisen": [
@@ -4280,7 +4305,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber erklärt, dass dein Kind dich nicht wütend macht, sondern nur ein Gefühl auslöst, dessen Ursache bei dir liegt: Hinter jeder Wut steht mindestens ein unerfülltes eigenes Bedürfnis, etwa nach Ruhe, Wirksamkeit, Unterstützung oder liebevoller elterlicher Führung. Dieses Hinschauen nennt sie Selbstempathie (Selbsteinfühlung): erst das eigene Gefühl und Bedürfnis klären, dann das des Kindes. Oft wecken Situationen laut ihr alte Erfahrungen aus der Kindheit; im Moment einer solchen Auslösung reagiere das Nervensystem wie im Notfall mit Kampf, Flucht oder Erstarren, was sie mit dem Bild des „Wolfs“ beschreibt. Anders als die mutti-Hosts, die Wut stark über Gedanken und Denkfehler angehen, setzt sie bei den Bedürfnissen und bei innerer Kindarbeit an. Schreien erlaubt sie ausdrücklich, solange du dich nicht über das Kind stellst: Der „Giraffenschrei“ bleibt bei Ich-Aussagen mit Gefühl und Bedürfnis, der „Wolfsschrei“ verurteilt. Auch Türknallen ist für sie nicht schlimm, wenn du zurückkommst und für das Kind da bist. Nach einem Ausraster rät sie, zu bedauern statt sich zu entschuldigen, weil Schuld ein Richtig und Falsch voraussetze. Sie rastet nach eigener Aussage selbst aus und betont, dass es um Prozess statt um Perfektion geht."
+     "text": "Kathy Weber erklärt, dass dein Kind dich nicht wütend macht, sondern nur ein Gefühl auslöst, dessen Ursache bei dir liegt: Hinter jeder Wut steht mindestens ein unerfülltes eigenes Bedürfnis, etwa nach Ruhe, Wirksamkeit, Unterstützung oder liebevoller elterlicher Führung. Dieses Hinschauen nennt sie Selbstempathie (Selbsteinfühlung): erst das eigene Gefühl und Bedürfnis klären, dann das des Kindes. Oft wecken Situationen laut ihr alte Erfahrungen aus der Kindheit; im Moment einer solchen Auslösung reagiere das Nervensystem wie im Notfall mit Kampf, Flucht oder Erstarren, was sie mit dem Bild des „Wolfs“ beschreibt. Anders als die mutti-Hosts, die Wut stark über Gedanken und Denkfehler angehen, setzt sie bei den Bedürfnissen und bei innerer Kindarbeit an. Schreien erlaubt sie ausdrücklich, solange du dich nicht über das Kind stellst: Der „Giraffenschrei“ bleibt bei Ich-Aussagen mit Gefühl und Bedürfnis, der „Wolfsschrei“ verurteilt. Auch Türknallen ist für sie nicht schlimm, wenn du zurückkommst und für das Kind da bist. Nach einem Ausraster rät sie, zu bedauern statt sich zu entschuldigen, weil Schuld ein Richtig und Falsch voraussetze. Sie rastet nach eigener Aussage selbst aus und betont, dass es um Prozess statt um Perfektion geht. In einer langen Folge zum Nervensystem ergänzt sie, dass es keinen Stoppknopf für Elternwut gibt: Der Stopp wächst als Prozess aus innerer Kindarbeit und aus dem bewussten Kümmern um deine Bedürfnisse im Alltag, damit der Zeiger gar nicht erst in den roten Bereich geht. Besonders heftig wird die Wut laut ihr, wenn dein Kind wütend ist oder sich so verhält, wie du es selbst nie durftest; dann erlebt dein inneres Kind Wut als gefährlich, während dein erwachsenes Ich alle Gefühle erlaubt. Schon zu merken, dass die Wut da war, auch erst hinterher, nennt sie einen guten Anfang, und wer verantwortlich wütend bleibt und sich einen Moment nimmt, gibt seinem Kind Führung und beruhigt dessen Nervensystem."
     },
     {
      "podcast": "wunschkind",
@@ -4326,11 +4351,11 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 115,
-     "titel": "Eltern-Wut: Was du tun kannst, wenn dein Kind dich triggert",
-     "datum": "2024-06-24",
-     "minute": "02:24",
-     "thema": "Was Trigger sind und woher sie kommen"
+     "nr": 230,
+     "titel": "Wut auf dein Kind? So regulierst du dein Nervensystem, wenn die Elternwut dich überrollt",
+     "datum": "2026-11-30",
+     "minute": "03:29",
+     "thema": "Kein Stoppknopf: Stopp als Prozess, innere Kindarbeit, Körperübungen"
     },
     {
      "podcast": "wunschkind",
@@ -4558,7 +4583,7 @@ window.WISSEN = {
     "Nimm deine Partnerin ernst, wenn sie wütend ist, statt sie vor den Kindern als hysterisch abzustempeln oder die Augen zu rollen.",
     "Mach regelmäßig kurze Check-ins mit geschlossenen Augen, um wahrzunehmen, wie du dich fühlst und was du denkst, denn wer Gefühle selbst regulieren kann, kann Kinder besser durch ihre begleiten.",
     "Setz statt auf Dominanz und Gesichtswahren auf Kooperation und Mitgefühl, sonst landest du in Machtkämpfen mit den Kindern.",
-    "Schau ehrlich hin, wer was macht, und nimm dir dort, wo die Partnerin mehr Erfahrung hat, sie zum Vorbild.",
+    "Probier kleine Schritte aus statt großer Vorsätze, denn Lernen läuft über Erfahrung, und sprich mit anderen Vätern, um zu merken, dass du mit Überforderung nicht allein bist.",
     "Lass den Vater von Anfang an machen und auch allein mit dem Kind sein, denn er macht es nicht falsch, sondern anders; Mütter sollten ihn nicht wie einen Praktikanten behandeln."
    ],
    "sichtweisen": [
@@ -4568,7 +4593,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide teilen mit mutti die Grundlinie, dass aktive Vaterschaft echte Verantwortung und Präsenz heißt und nicht Helfen mit Lob. Ihre Gäste ergänzen mehrere Blickwinkel: Ein Autor und ein weiterer Vater betonen, den eigenen Vater zu reflektieren, also was man übernehmen und was man anders machen will, und offen mit der Partnerin über Wünsche und Aufgaben zu sprechen. Letzterer verweist zudem auf strukturelle Hintergründe wie Care-Gap und Pay-Gap und sagt, es helfe nicht, nur abends zu toben und am Wochenende Highlights zu bieten. Eine Gästin sieht laut Studien, die sie nennt, keine magische Mutter-Kind-Verbindung, sondern eine Eltern-Kind-Verbindung, die auch Väter, Adoptiv- und Co-Eltern entwickeln können; das deckt sich mit mutti beim Thema Mutterinstinkt. Sie räumt ein, dass die Väterforschung noch jung ist. Anders als mutti, das stark auf Perspektivübernahme in der Paarbeziehung setzt, geht es hier öfter um Prägung, Elternzeit und gesellschaftliche Strukturen."
+     "text": "Danielle Graf und Katja Seide teilen mit mutti die Grundlinie, dass aktive Vaterschaft echte Verantwortung und Präsenz heißt und nicht Helfen mit Lob. Ihre Gäste ergänzen mehrere Blickwinkel: Ein Autor und ein weiterer Vater betonen, den eigenen Vater zu reflektieren, also was man übernehmen und was man anders machen will, und offen mit der Partnerin über Wünsche und Aufgaben zu sprechen. Letzterer verweist zudem auf strukturelle Hintergründe wie Care-Gap und Pay-Gap und sagt, es helfe nicht, nur abends zu toben und am Wochenende Highlights zu bieten. Eine Gästin sieht laut Studien, die sie nennt, keine magische Mutter-Kind-Verbindung, sondern eine Eltern-Kind-Verbindung, die auch Väter, Adoptiv- und Co-Eltern entwickeln können; das deckt sich mit mutti beim Thema Mutterinstinkt. Sie räumt ein, dass die Väterforschung noch jung ist. Anders als mutti, das stark auf Perspektivübernahme in der Paarbeziehung setzt, geht es hier öfter um Prägung, Elternzeit und gesellschaftliche Strukturen. In einer neueren Folge beschreibt ein Gast (Väterbegleiter), dass viele Väter im Kopf wissen, wie sie sein wollen, im Stress aber in alte Muster fallen. Er führt das auf engere Gefühlskorridore und wenig Hilfe bei der Gefühlsregulation in der Jungenzeit zurück und sieht Druck von allen Seiten eher zu Rückzug und Scham führen als zu Veränderung. Danielle Graf und er plädieren für Milde (alle machen das zum ersten Mal) und für den Austausch mit anderen Vätern; das ist Erfahrung aus der Arbeit, keine Studienlage."
     },
     {
      "podcast": "kinderdolmetscher",
@@ -4610,11 +4635,11 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 66,
-     "titel": "Selbstbestimmte Vaterschaft mit Carsten Vonnoh",
-     "datum": "2021-07-13",
-     "minute": "03:13",
-     "thema": "Prägung durch den eigenen Vater und Elternzeit"
+     "nr": 264,
+     "titel": "Vatersein - wie aus guten Absichten echte Veränderung wird",
+     "datum": "2026-12-01",
+     "minute": "05:13",
+     "thema": "Warum sich Muster aus der Kindheit so schwer durchbrechen lassen, Rückzug bei Überforderung"
     },
     {
      "podcast": "wunschkind",
@@ -4697,7 +4722,7 @@ window.WISSEN = {
    "kurz": "Ob Eltern ein Team sind, entscheidet vor allem die Haltung: Beide fühlen sich verantwortlich und blicken wohlwollend auf den anderen. Wichtiger als eine 50-50-Aufteilung ist, dass nicht einer die Verantwortung trägt, während der andere nur hilft. Alle Podcasts raten, bei Ärger zuerst bei sich selbst zu schauen und dann ruhig zu sprechen, statt den Partner zu belehren. Kathy Weber (gfk) ergänzt, dass jeder seinen eigenen Weg gehen darf und der Partner Nein sagen kann, außer wenn ein Kind geschützt werden muss.",
    "tipps": [
     "Klär mit deinem Partner oder deiner Partnerin pro Situation, wer verantwortlich ist, zum Beispiel einer macht die Küche und der andere bringt die Kinder ins Bett, und lass den anderen machen, ohne bei jeder Abweichung einzuspringen. Macht die Aufgaben sichtbar, etwa mit einer Liste, einem Kartenset oder einem Flipchart, damit auch dein Partner oder deine Partnerin sieht, was im Alltag alles anfällt.",
-    "Greif nur ein, wenn es eskaliert, etwa wenn der andere das Kind anschreit oder selbst weint, und sag dann klar „Stopp, ich übernehme“. Sonst frag vorher, ob der andere Unterstützung möchte, und vereinbare ein Codewort für den Wechsel, das auch für den anderen passt.",
+    "Greif nur ein, wenn es eskaliert, etwa wenn der andere das Kind anschreit oder selbst weint, und sag dann klar „Stopp, ich übernehme“. Sonst frag vorher, ob der andere Unterstützung möchte, und vereinbare ein Codewort für den Wechsel, das auch für den anderen passt. Weint das Kind nach einer Konsequenz des anderen, tröste kurz, frag nach dem Grund und zeig, dass du hinter der Entscheidung stehst.",
     "Atme aus und spür nach, welches Gefühl aufkommt, bevor du den anderen unterbrichst oder korrigierst. Frag dich auch, ob der andere gegen dich gehandelt hat oder gerade für die Familie etwas anderes getan hat.",
     "Sprich Kritik später und ohne Kind an, in Ich-Form und mit Was- und Wie-Fragen statt Warum-Fragen. Frag vorher, ob der andere etwas hören möchte, und nimm ein Nein an.",
     "Tausch dich mit deinem Partner oder deiner Partnerin ohne Ergebnisdruck über eure Perspektiven aus: Schreibt jeweils auf, was euch in der Erziehung wichtig ist, hört einander zu und besprecht Rollen und Entscheidungen später noch einmal. Begrenzte Gesprächszeiten mit nur einem Thema pro Abend können helfen.",
@@ -4709,7 +4734,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts sind sich in diesem Thema weitgehend einig. Sie sagen, es hänge zu über 80 Prozent an der Haltung, ob Eltern ein Team sind, und die Aufgaben dürften nach Stärken und Zeit verteilt werden. Sie kritisieren, wenn feministische Begriffe unreflektiert auf die eigene Partnerschaft übertragen werden, betonen aber zugleich, dass Feminismus wichtig ist und Väter Verantwortung aktiv übernehmen sollen. Weaponized Incompetence, also absichtlich schlecht gemachte Aufgaben, halten sie in den meisten Partnerschaften für selten; meist mache der Elternteil mit weniger Übung einfach mehr Fehler. Maternal Gatekeeping, wenn die Mutter dem Vater ständig reinredet, ist nach ihrer Darstellung dagegen real, und die Klage der Väter darüber teils berechtigt. Mit Verweis auf das Salienz-Netzwerk erklären die Hosts, dass das Gehirn filtert, was wahrgenommen wird, je nachdem, wofür man sich zuständig fühlt. Daher höre ein Vater, der sich nicht zuständig fühlt, nächtliches Schreien oft nicht. Auch Erwerbsarbeit und Care-Arbeit sollte man nicht gegeneinander aufwiegen; kritisch sieht eine Host, wenn Männer selbstverständlich getrennt schlafen, während die Mutter nachts beim Kind ist."
+     "text": "Die Hosts sind sich in diesem Thema weitgehend einig. Sie sagen, es hänge zu über 80 Prozent an der Haltung, ob Eltern ein Team sind, und die Aufgaben dürften nach Stärken und Zeit verteilt werden. Sie kritisieren, wenn feministische Begriffe unreflektiert auf die eigene Partnerschaft übertragen werden, betonen aber zugleich, dass Feminismus wichtig ist und Väter Verantwortung aktiv übernehmen sollen. Weaponized Incompetence, also absichtlich schlecht gemachte Aufgaben, halten sie in den meisten Partnerschaften für selten; meist mache der Elternteil mit weniger Übung einfach mehr Fehler. Maternal Gatekeeping, wenn die Mutter dem Vater ständig reinredet, ist nach ihrer Darstellung dagegen real, und die Klage der Väter darüber teils berechtigt. Mit Verweis auf das Salienz-Netzwerk erklären die Hosts, dass das Gehirn filtert, was wahrgenommen wird, je nachdem, wofür man sich zuständig fühlt. Daher höre ein Vater, der sich nicht zuständig fühlt, nächtliches Schreien oft nicht. Auch Erwerbsarbeit und Care-Arbeit sollte man nicht gegeneinander aufwiegen; kritisch sieht eine Host, wenn Männer selbstverständlich getrennt schlafen, während die Mutter nachts beim Kind ist. In einer neueren Folge raten die Hosts, dass der andere Elternteil ein weinendes Kind nach einer Konsequenz ruhig trösten darf, aber nicht einsteigt, die Konsequenz sei unfair gewesen; er kann nach dem Grund fragen und zeigen, dass er auf der Seite des anderen steht. Sich gegenseitig in den Rücken zu fallen sei meist nicht hilfreich, außer der andere war wirklich unfair. Sie sind sich beim Trösten nicht ganz einig: Eine Host tröstet nur kurz und nüchtern, die andere würde zuerst trösten und dann fragen."
     },
     {
      "podcast": "artgerecht",
@@ -4747,11 +4772,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 58,
-     "titel": "Beziehungs-Red Flags: Er ist unzuverlässig",
-     "datum": "2026-09-16",
-     "minute": "38:39",
-     "thema": "Erwerbsarbeit versus Care-Arbeit, Ankommen nach der Arbeit"
+     "nr": 71,
+     "titel": "Kindern Dinge wegnehmen – Strafe oder Erziehung?",
+     "datum": "2026-12-16",
+     "minute": "39:01",
+     "thema": "Wie reagiert der andere Elternteil nach einer Konsequenz"
     },
     {
      "podcast": "artgerecht",
@@ -6945,7 +6970,8 @@ window.WISSEN = {
     "Lass Kinder auch mal im Schlafanzug den ganzen Tag frei spielen; freie Zeit hilft laut der Gästin der Konzentration und der inneren Motivation.",
     "Wähl Angebote, die dir guttun, und lass dich nicht in alles hineindrängen; im Urlaub reicht, was der Familie gefällt, etwa Karten spielen oder spazieren.",
     "Frag dich bei Verabredungen und Hobbys ehrlich, wessen Bedürfnis dahintersteckt: das des Kindes oder dein Wunsch nach Image und Förderung.",
-    "Leih Ausrüstung für ein neues Hobby zunächst aus und schau, ob das Kind nach Wochen oder Monaten noch Lust hat; Wechseln ist am Schulanfang in Ordnung."
+    "Leih Ausrüstung für ein neues Hobby zunächst aus und schau, ob das Kind nach Wochen oder Monaten noch Lust hat; Wechseln ist am Schulanfang in Ordnung.",
+    "Plane bewusst Pausen ein und vereinbare zum Beispiel einen Pausenknopf oder Zettel, mit dem jeder in der Familie zeigt, dass er das Tempo rausnehmen möchte; das kann 30 Sekunden oder eine halbe Stunde dauern."
    ],
    "sichtweisen": [
     {
@@ -6959,6 +6985,10 @@ window.WISSEN = {
     {
      "podcast": "kinderdolmetscher",
      "text": "Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann sehen den Druck, Kindern ständig Ausflüge, Hobbys und Verabredungen zu bieten, kritisch; er kommt laut Schwarzlmüller aus Wettbewerb und Social Media, und Kinder brauchen tatsächlich eher weniger. Wie Nicola Schmidt (artgerecht) und die Gästin bei wunschkind nennt sie freie Zeit zu Hause als wertvoll und rät, auf Signale wie häufige Wutanfälle zu achten. Sie ergänzt eine Selbstprüfung der Eltern: Wessen Bedürfnis steht hinter dem Programm, etwa Image oder Statussymbol Beliebtheit? Bei Hobbys differenziert sie: Zum Schulstart ist Ausprobieren und Wechseln legitim, Ausrüstung kann man leihen, und man sollte fragen, ob der Stress den Nutzen aufwiegt. Jana Altmann erzählt, dass sie selbst zum Vollpacken des Wochenendes neigt und sich nun öfter für weniger entscheidet."
+    },
+    {
+     "podcast": "gfk",
+     "text": "Kathy Weber behandelt das Thema in kurzen Advents-Impulsen. Sie sieht Entspannung als Bedürfnis, das auch ein körperliches ist, damit das Nervensystem herunterfährt, und sagt, die Gesellschaft sei zum Funktionieren erzogen worden. Eine Pause heiße nicht, nichts zu tun, sondern das Tempo herauszunehmen, und sie dürfe fest eingeplant werden; schon 30 Sekunden bewusster Pause zählen für sie. Zum Absagen sagt sie, du darfst Verabredungen verschieben oder absagen und deine Meinung ändern, weil aus Pflichten so bewusste Entscheidungen werden. Anders als artgerecht und die Gästin bei wunschkind, die auf Kinder und freie Zeit schauen, setzt sie bei der eigenen Erlaubnis und dem Bedürfnis der Eltern an."
     }
    ],
    "quellen": [
@@ -6977,14 +7007,6 @@ window.WISSEN = {
      "datum": "2024-01-09",
      "minute": "03:28",
      "thema": "Tipp 2 und 3: Auf die Kinder hören, mehr Zeit ist mehr Kontakt"
-    },
-    {
-     "podcast": "artgerecht",
-     "nr": 5,
-     "titel": "Was wir gegen Freizeitstress tun können",
-     "datum": "2024-01-09",
-     "minute": "00:42",
-     "thema": "Einstieg: weniger ist mehr, Erfahrung aus dem Camp"
     },
     {
      "podcast": "wunschkind",
@@ -7012,19 +7034,27 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "nr": 38,
-     "titel": "#37 Wie Kinder Freundschaften schließen",
-     "datum": "2025-07-12",
-     "minute": "37:01",
-     "thema": "Braucht das Kind feste Verabredungen und Kurse?"
-    },
-    {
-     "podcast": "kinderdolmetscher",
      "nr": 8,
      "titel": "#8 Einschulung & Hobbies",
      "datum": "2024-07-27",
      "minute": "45:17",
      "thema": "Druck rund um Hobbys und Förderung"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 238,
+     "titel": "Türchen 8: Keine Zeit für Pausen? | Bedürfnisse im Advent",
+     "datum": "2026-12-07",
+     "minute": "00:52",
+     "thema": "Termine im Advent und Pausenideen"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 245,
+     "titel": "Türchen 15: Zugesagt und keine Kraft mehr? | Bedürfnisse im Advent",
+     "datum": "2026-12-14",
+     "minute": "01:21",
+     "thema": "Aktionen verschieben, absagen und anpassen"
     }
    ],
    "verwandt": [
@@ -7037,6 +7067,105 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind will am Wochenende nichts unternehmen, und du hast doch Ausflug, Geburtstag und Verabredung geplant. Was in den Kalender passt, ist noch lange nicht machbar, sagt Nicola Schmidt. Hier geht es darum, warum Sträuben und Bockigkeit oft ein Zeichen für „zu viel“ sind und wie ein ruhiger Tag zu Hause allen guttut."
+  },
+  {
+   "id": "fremde-fassen-baby-an",
+   "titel": "Fremde fassen mein Kind an",
+   "synonyme": [
+    "Baby anfassen",
+    "Fremde fassen Baby ins Gesicht",
+    "Baby-Hände anfassen",
+    "Baby rumreichen",
+    "Hände waschen Neugeborenes",
+    "Baby nicht anfassen lassen",
+    "Fremde meckern Kind an",
+    "kinderfeindlich",
+    "für das Kind eintreten"
+   ],
+   "fragen": [
+    "Fremde fassen mein Baby an, was sage ich?",
+    "Muss ich Besuch bitten, die Hände zu waschen?",
+    "Bin ich übertrieben, wenn ich niemanden mein Baby anfassen lasse?",
+    "Eine fremde Person meckert mein Kind an, was tun?",
+    "Wie erkläre ich meinem Kind, dass es nichts falsch gemacht hat?"
+   ],
+   "alter": [
+    "0-1",
+    "1-3",
+    "3-6"
+   ],
+   "bereiche": [
+    "baby",
+    "grenzen",
+    "eltern"
+   ],
+   "kurz": "Ob Fremde oder Bekannte dein Baby anfassen dürfen, hängt aus Sicht der mutti-Hosts vom Kontext und von der Absicht ab; du darfst höflich eine Grenze setzen, wenn es dir unangenehm ist, und musst nicht jede Berührung dramatisieren. Verhalten sich Fremde unfreundlich oder kinderfeindlich, halten die Hosts es für richtig, das anzusprechen und dem Kind danach zu sagen, dass es nichts falsch gemacht hat. Das sind persönliche Meinungen der Hosts, keine allgemeine Empfehlung.",
+   "tipps": [
+    "Setz die Grenze höflich, wenn dir eine Berührung nicht passt: Zeig, dass du die Freude verstehst, und sag klar, was du lieber nicht möchtest, zum Beispiel keine Hand im Gesicht.",
+    "Willst du kein Gespräch führen, nimm dein Baby hoch oder geh aus der Reichweite; Fremden hinterherzulaufen macht den Konflikt eher größer.",
+    "Denk die Absicht mit: Oft freut sich jemand einfach über dein Kind, etwa ein älterer Mensch, und meint es nicht böse.",
+    "Bitte Besuch bei einem Neugeborenen, vorher die Hände zu waschen; ein pauschales Verbot, ins Gesicht zu fassen, finden die Hosts übertrieben, außer bei offensichtlichen Erkältungssymptomen.",
+    "Entscheide nach Kontext und danach, wie sich dein Kind fühlt: Vertraute Personen wie Erzieherinnen oder Pflegekräfte sind für die Hosts etwas anderes als völlig Fremde, und ein Baby, das aktiv nach einem Finger greift, entscheidet mit.",
+    "Sprich unfreundliches oder kinderfeindliches Verhalten an, solange die Situation noch läuft, klar und ohne Beschimpfung.",
+    "Sag deinem Kind danach, dass die Behandlung nicht in Ordnung war, dass es nichts falsch gemacht hat und dass es Raum einnehmen darf.",
+    "Wenn jemand dein Kind körperlich verletzt, halten die Hosts eine Anzeige für angemessen; bei Unsicherheit hol dir juristischen Rat."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "mutti",
+     "text": "Die Hosts trennen zwei Lagen: nett gemeintes Anfassen und unfreundliches oder kinderfeindliches Verhalten. Beim Anfassen zählt für sie der Kontext. Erzieherinnen in der Kita oder im Krankenhaus sehen sie anders als völlig Fremde, und ein Baby über sechs Monaten, das nach einem Finger greift, macht aktiv mit. Eine Host sieht es locker und hält die Dramatisierung auf Instagram für übertrieben, die andere versteht Eltern, die bei Neugeborenen Keime fürchten; bei nahestehenden Personen ist Händewaschen für beide selbstverständlich. Sie raten, die Absicht mitzudenken, weil sich oft einfach jemand freut, die Grenze aber höflich zu setzen. Bei unfreundlichen Fremden fehlen im Moment oft die Worte, später ärgert man sich; die Hosts halten es für gerechtfertigt, kinderfeindliches Verhalten klar zu benennen und die Person zur Rede zu stellen, und für wichtig, das Kind danach zu stärken. Aussagen zur Anzeige bei körperlicher Gewalt sind ihre Einschätzung, keine Rechtsauskunft."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "11:14",
+     "thema": "Hörerfrage: Fremde fassen das Baby an"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "15:50",
+     "thema": "Wer fasst Babys an, und das Dilemma dabei"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "20:34",
+     "thema": "Höflich Grenzen setzen und Absichten mitdenken"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "38:56",
+     "thema": "Bei Verwandten Hände waschen, aber nicht übertreiben"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "37:29",
+     "thema": "Das Kind soll Raum einnehmen dürfen"
+    }
+   ],
+   "verwandt": [
+    "uebergriffe-schutz",
+    "verabschieden-hallo-sagen",
+    "grosseltern",
+    "grenzen-setzen"
+   ],
+   "medizinisch": false,
+   "einleitung": "Fremde streicheln dein Baby, fassen ihm ins Gesicht oder meckern dein Kind an, und du weißt nicht, was du sagen sollst. Hier geht es darum, wie du freundlich Grenzen setzt und wie du dein Kind stärkst, wenn jemand unfreundlich war."
   },
   {
    "id": "fremdeln",
@@ -7294,11 +7423,11 @@ window.WISSEN = {
    "tipps": [
     "Entscheide als Elternteil klar, lass das Weinen danach zu, ohne die Entscheidung zurückzunehmen, und wende dich dem Kind liebevoll zu, sobald es sich beruhigt hat.",
     "Halte im ersten Moment kurz inne und beobachte; laut den mutti-Hosts beruhigen sich Kinder oft innerhalb von etwa 20 bis 30 Sekunden. Mach kleine Dinge erst zu Ende und begleite das Warten mit Worten („Ich sehe, du hast Hunger, gleich gibt es etwas zu essen“), ruhig statt hektisch; auch Babys hören dich aus dem Raum.",
-    "Lass das Kind im Alltag selbst ausprobieren, auch wenn du siehst, dass der Turm umfällt; Korrigieren und schnell selbst machen bremst eher und erzeugt mehr Frust.",
+    "Lass dein Kind selbst ausprobieren, auch wenn du siehst, dass der Turm umfällt, solange es bei der Sache ist; Korrigieren und schnell selbst machen bremst eher. Wird es hektisch oder verzweifelt, hilf zuerst beim Gefühl und dann nur so viel, dass es allein weiterkommt, etwa die Jacke unten festhalten, während es zieht.",
     "Bespaß dein Kind im Alltag nicht bei jeder Langeweile, mute ihm Wartezeiten zu, etwa bei Familienfeiern oder im Restaurant, und gib nach einem schlechten Mal nicht auf.",
     "Üb Regeln und Verlieren mit Brett-, Karten- und Würfelspielen, lass das Kind nicht grundsätzlich gewinnen und gib ihm trotzdem eine faire Chance; bei einem Wutausbruch beende das Spiel für heute und probier es morgen wieder.",
-    "Bring bei Frustausbrüchen in Sicherheit, was kaputtgehen könnte, und kommentiere den Frust nicht groß. Oft findet das Kind dann selbst eine Lösung.",
-    "Lern mit dem Kind, schnell wieder runterzukommen, etwa mit Atemstrategien, statt das Gefühl zu unterdrücken.",
+    "Bring bei Frustausbrüchen in Sicherheit, was kaputtgehen könnte, und kommentiere den Frust nicht groß; lern mit dem Kind außerdem, schnell wieder runterzukommen, etwa mit Atemstrategien, statt das Gefühl zu unterdrücken.",
+    "Sagt dein Kind „Ich kann das nicht“, mach die Aufgabe kleiner (nur hochziehen, du hältst unten fest, den ersten Schritt gemeinsam). Fliegt das Puzzle, braucht das Kind Halt statt Motivation: Grenze setzen, das Gefühl begleiten und die Aufgabe für heute beenden.",
     "Sag dem Kind möglichst oft Ja oder ermögliche Dinge, damit ein einzelnes Nein ausgehalten werden kann, und erklär, dass es diesmal eine Ausnahme ist.",
     "Schick das Kind mit seinem Frust nicht allein aufs Zimmer, sondern bleib in Begleitung, und frag nach einem Scheitern gemeinsam, was man anders machen könnte."
    ],
@@ -7317,7 +7446,7 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Frustrationstoleranz entwickle sich über mehrere Jahre und brauche sehr viel Übung. Frust fernzuhalten sei weder pauschal gut noch schlecht, schön wäre aber, wenn das Kind ihn in Ruhe ausprobieren kann; Alltagsmomente wie ein unpassender Schuh sind dafür Übungsfeld. Ihr Leitsatz: Das Kind lernt mehr, wenn Eltern weniger machen. Sie nimmt Eltern dabei ernst, weil eigene Gefühle wie Stress und Ungeduld das Aushalten schwer machen, und vermeidet moralischen Druck, was milder klingt als die Kritik der mutti-Hosts an übermäßig sofort springenden Eltern. Beim Warten lehrt sie, dass kleine Kinder Bedürfnisse zuerst schnell erfüllt bekommen müssen und erst ab etwa zwei Jahren langsam über Jahre aufschieben lernen, was Kathy Webers Altersunterscheidung entspricht. Beim Verlieren hält sie Wut für normal, weil es sich mit vier bis sechs wie ein Angriff auf den Selbstwert anfühle."
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Frustrationstoleranz entwickle sich über mehrere Jahre und brauche sehr viel Übung. Frust fernzuhalten sei weder pauschal gut noch schlecht, schön wäre aber, wenn das Kind ihn in Ruhe ausprobieren kann; Alltagsmomente wie ein unpassender Schuh sind dafür Übungsfeld. Ihr Leitsatz: Das Kind lernt mehr, wenn Eltern weniger machen. Sie nimmt Eltern dabei ernst, weil eigene Gefühle wie Stress und Ungeduld das Aushalten schwer machen, und vermeidet moralischen Druck, was milder klingt als die Kritik der mutti-Hosts an übermäßig sofort springenden Eltern. Beim Warten lehrt sie, dass kleine Kinder Bedürfnisse zuerst schnell erfüllt bekommen müssen und erst ab etwa zwei Jahren langsam über Jahre aufschieben lernen, was Kathy Webers Altersunterscheidung entspricht. Beim Verlieren hält sie Wut für normal, weil es sich mit vier bis sechs wie ein Angriff auf den Selbstwert anfühle. In einer Folge zum Aushalten von Gefühlen erklärt sie, dass das Kind etwas unbedingt selbst und zugleich sofort können will und die Lücke zwischen Wunsch und Können sich schlecht anfühlt. Statt auf die Uhr rät sie, das Kind zu lesen: Probiert es noch, gib Zeit; wird es hektisch oder verzweifelt, hilf zuerst beim Gefühl und dann nur so viel, dass es allein weiterkommt. Schnell entmutigten Kindern helfen laut ihr kleinere Schritte, mehr Vorhersehbarkeit und Pausen, sie nehmen ihnen aber nicht mehr ab."
     }
    ],
    "quellen": [
@@ -7370,12 +7499,12 @@ window.WISSEN = {
      "thema": "Frust aushalten lassen oder unterstützen? Das Keks-Beispiel"
     },
     {
-     "nr": 2,
-     "titel": "#2 Kleine Kinder - große Gefühle",
-     "datum": "2024-05-04",
-     "minute": "10:38",
-     "thema": "Soll man Frust fernhalten? Frustrationstoleranz braucht Jahre",
-     "podcast": "kinderdolmetscher"
+     "podcast": "kinderdolmetscher",
+     "nr": 82,
+     "titel": "#74 Gefühle aushalten: Wie wir die Resilienz unserer Kinder stärken",
+     "datum": "2026-12-12",
+     "minute": "05:05",
+     "thema": "Wann aushalten lassen, wann eingreifen? Kind lesen, Puzzle fliegt"
     },
     {
      "nr": 55,
@@ -7685,11 +7814,11 @@ window.WISSEN = {
    "kurz": "Gefühle begleiten heißt vor allem, innerlich ruhig und liebevoll bei deinem Kind zu sein, ohne selbst in den Gefühlssturm einzusteigen. Alle drei Podcasts sagen: Es geht nicht darum, das Gefühl wegzumachen oder das Kind schnell still zu bekommen, sondern um Dasein statt Aktionismus; Kathy Weber (gfk) nennt das Trösten statt Beruhigen und verbindet es mit dem Benennen von Gefühl und Bedürfnis. Wie viel Begleitung ein Kind braucht, ist individuell und hängt auch vom Alter ab.",
    "tipps": [
     "Frag dich statt „Was muss ich tun?“ lieber „Wie kann ich sein?“: Atme durch, ruf deine Liebe zum Kind bewusst ab und schau es liebevoll an, statt nach den richtigen Worten zu suchen, und geh mit ihm durch das Gefühl, statt es wegmachen zu wollen; es lernt dabei, dass die Welt nach dem Weinen noch da ist.",
-    "Sag es offen, wenn du gerade selbst gestresst bist, statt Ruhe zu spielen, und sorg für dich, damit du stark genug bleibst. Leg ein Baby sicher ab, geh kurz raus, atme durch und komm zurück, wenn du kurz vorm Explodieren bist.",
+    "Sag offen, wenn du gerade selbst gestresst bist, statt Ruhe zu spielen, und erlaube dir, wütend oder müde zu sein; wer sich selbst annimmt, hält Gefühle des Kindes leichter aus. Leg ein Baby sicher ab, geh kurz raus, atme durch und komm zurück, wenn du kurz vorm Explodieren bist.",
     "Rede im Ausbruch wenig oder gar nicht, denn das Kind kann Sprache dann kaum verarbeiten. Sag einmal klar, was du willst, halte das Gefühl gemeinsam aus und gib wichtige Infos wie ein Nein erst, wenn sich das Kind beruhigt hat.",
     "Üb das Benennen von Gefühlen und das Sprechen darüber besser in ruhigen Momenten, ohne dem Kind Gründe für sein Gefühl vorzugeben. Spielerisch geht das zum Beispiel mit einem Rate-mal-Spiel, bei dem du Gefühle pantomimisch darstellst; auch Bücher und Figuren helfen dabei, im Wutanfall selbst braucht das Kind aber dich.",
     "Greif sofort ein, wenn sich das Kind verletzen könnte, etwa den Kopf gegen die Wand schlägt. Sonst gib Gefühlen Raum und setze den Rahmen, dass niemand verletzt wird; wütende Kinder können zum Beispiel auf den Boden stampfen. Biete Berührung an, dräng sie aber nicht auf, denn im Ausbruch kann sie zusätzlicher Stress sein.",
-    "Leb vor, wie du mit deinen Gefühlen umgehst, und erlaube dir selbst, wütend, müde oder ungeduldig zu sein; wer sich selbst annimmt, hält Gefühle des Kindes leichter aus.",
+    "Sag deinem Kind, dass du sein Gefühl siehst („Du bist sauer“), und bleib bei deiner Entscheidung; prüf für dich, ob es ein echtes Bedürfnis oder nur ein Wunsch ist, um standhaft zu bleiben. Du musst nicht in der Sekunde des Streits alles klären.",
     "Achte bei gefühlsstarken Kindern besonders auf Hunger, Schlaf, Bewegung und einen niedrigen Stresspegel; diese Einordnung erklärt Ausbrüche, entschuldigt sie aber nicht, das Kind braucht viel Begleitung.",
     "Nimm die Dramatik raus: Gefühle ziehen laut Claudia Schwarzlmüller wie Wolken vorbei, und du musst nicht unbegrenzt begleiten. Ablenkung oder ein ruhiger Wechsel (Buch, weniger Reize) ist okay, wenn das Kind einen Impuls zeigt, wieder offen zu sein.",
     "Biete beruhigende Sinnesreize und Handtätigkeiten an (Decke, Kneten, Fingerreime) oder einen Rückzugsort, den das Kind selbst wählt und nicht als Strafe erlebt; beim Weglaufen aus Wut erst beruhigen, dann sprechen."
@@ -7705,7 +7834,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber unterscheidet Beruhigen von Trösten. Beruhigen meint, Tränen schnell zu stoppen, etwa mit Ablenken oder Sätzen wie „war doch nicht so schlimm“; Trösten heißt, das Gefühl da sein zu lassen und das Kind dabei im Arm zu halten. Dazu gehört für sie, zuerst zu sagen, was passiert ist, und das vermutete Gefühl und Bedürfnis zu benennen. Das Kind darf korrigieren, du fragst nach, statt etwas überzustülpen. Hier unterscheidet sie sich von den mutti-Hosts, die das Benennen mit mitgelieferten Gründen kritisch sehen, und von Nicola Schmidt, die vor allem auf Dasein und eigene Ruhe setzt. Gemeinsam ist allen die Haltung, dass Gefühle nicht weg müssen. Kathy Weber räumt ein, dass die Grenzen zwischen Beruhigen, Ablenken und Trösten manchmal klein sind und auch Humor oder Wegpusten trösten können, wenn das Kind ernst genommen wird. Sie betont außerdem, dass Eltern Empathie leichter schenken, wenn sie sich selbst Empathie geben, und dass Kinder nicht für die Gefühle der Eltern zuständig sind."
+     "text": "Kathy Weber unterscheidet Beruhigen von Trösten. Beruhigen meint, Tränen schnell zu stoppen, etwa mit Ablenken oder Sätzen wie „war doch nicht so schlimm“; Trösten heißt, das Gefühl da sein zu lassen und das Kind dabei im Arm zu halten. Dazu gehört für sie, zuerst zu sagen, was passiert ist, und das vermutete Gefühl und Bedürfnis zu benennen. Das Kind darf korrigieren, du fragst nach, statt etwas überzustülpen. Hier unterscheidet sie sich von den mutti-Hosts, die das Benennen mit mitgelieferten Gründen kritisch sehen, und von Nicola Schmidt, die vor allem auf Dasein und eigene Ruhe setzt. Gemeinsam ist allen die Haltung, dass Gefühle nicht weg müssen. Kathy Weber räumt ein, dass die Grenzen zwischen Beruhigen, Ablenken und Trösten manchmal klein sind und auch Humor oder Wegpusten trösten können, wenn das Kind ernst genommen wird. Sie betont außerdem, dass Eltern Empathie leichter schenken, wenn sie sich selbst Empathie geben, und dass Kinder nicht für die Gefühle der Eltern zuständig sind. In einer Adventsfolge ergänzt sie, dass es nicht darum geht, unangenehme Gefühle wegzumachen, sondern sie einzuladen: Empathie hat nie den Zweck, ein Problem zu lösen, sondern schafft Raum, und durch wiederholte Erfahrung lernt das Kind, mit starken Gefühlen umzugehen."
     },
     {
      "podcast": "wunschkind",
@@ -7713,7 +7842,7 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Gefühle bei Babys und Kleinkindern als Zwei-Personen-Aufgabe: Das Kind drückt sie aus, der Erwachsene reguliert mit. Weinen ist für sie kein Alarmzeichen, das sofort weg muss, es geht ums Begleiten statt Wegmachen, und das gelinge oft intuitiv mit Nähe und passenden Lauten. Damit steht sie näher bei Nicola Schmidt und Kathy Weber und nutzt den Begriff Begleiten ohne die Vorbehalte der mutti-Hosts. Entspannter als manche Ratgeber ist sie beim Benennen: sinnvoll, aber ohne Drama, Ablenkung sei zu Unrecht verpönt, und Eltern müssen nicht endlos begleiten. Gefühle sind für sie echt und keine Manipulation, ein Kleinkind kann sie noch nicht bremsen, und Eltern beeinflussen eher die Häufigkeit als die Intensität; ein emotionales Kind sei nicht Schuld der Eltern. Bücher ergänzen die Begleitung in ruhigen Momenten, ersetzen sie aber nicht."
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Gefühle bei Babys und Kleinkindern als Zwei-Personen-Aufgabe: Das Kind drückt sie aus, der Erwachsene reguliert mit. Weinen ist für sie kein Alarmzeichen, das sofort weg muss, es geht ums Begleiten statt Wegmachen, und das gelinge oft intuitiv mit Nähe und passenden Lauten. Damit steht sie näher bei Nicola Schmidt und Kathy Weber und nutzt den Begriff Begleiten ohne die Vorbehalte der mutti-Hosts. Entspannter als manche Ratgeber ist sie beim Benennen: sinnvoll, aber ohne Drama, Ablenkung sei zu Unrecht verpönt, und Eltern müssen nicht endlos begleiten. Gefühle sind für sie echt und keine Manipulation, ein Kleinkind kann sie noch nicht bremsen, und Eltern beeinflussen eher die Häufigkeit als die Intensität; ein emotionales Kind sei nicht Schuld der Eltern. Bücher ergänzen die Begleitung in ruhigen Momenten, ersetzen sie aber nicht. In einer Folge zum Aushalten von Gefühlen beschreibt sie die Haltung, das Gefühl ernst zu nehmen, ohne den Wunsch zu erfüllen: Du siehst, dass dein Kind sauer ist, und bleibst bei deiner Entscheidung. Du als Erwachsene kannst einschätzen, ob etwas ein echtes Problem ist; das Gefühl begleitest du immer, die Sache betrachtest du von oben, und geklärt werden muss nicht in der Sekunde des Streits."
     }
    ],
    "quellen": [
@@ -7734,12 +7863,12 @@ window.WISSEN = {
      "thema": "Kritik an Co-Regulation und Gefühle begleiten"
     },
     {
-     "podcast": "mutti",
-     "nr": 65,
-     "titel": "Intensive Parenting - wenn sich alles um das Baby dreht",
-     "datum": "2026-11-04",
-     "minute": "22:33",
-     "thema": "Was Co-Regulation wirklich bedeutet"
+     "podcast": "gfk",
+     "nr": 237,
+     "titel": "Türchen 7: Wenn die Vorfreude kippt | Bedürfnisse im Advent",
+     "datum": "2026-12-07",
+     "minute": "00:47",
+     "thema": "Gefühle einladen statt wegmachen, Raum schaffen"
     },
     {
      "podcast": "artgerecht",
@@ -7774,12 +7903,12 @@ window.WISSEN = {
      "podcast": "kinderdolmetscher"
     },
     {
-     "nr": 2,
-     "titel": "#2 Kleine Kinder - große Gefühle",
-     "datum": "2024-05-04",
-     "minute": "02:50",
-     "thema": "Weinen begleiten statt wegmachen, Gefühle auf zwei Personen verteilt",
-     "podcast": "kinderdolmetscher"
+     "podcast": "kinderdolmetscher",
+     "nr": 82,
+     "titel": "#74 Gefühle aushalten: Wie wir die Resilienz unserer Kinder stärken",
+     "datum": "2026-12-12",
+     "minute": "13:35",
+     "thema": "Gefühl ernst nehmen, ohne den Wunsch zu erfüllen"
     }
    ],
    "verwandt": [
@@ -8701,9 +8830,9 @@ window.WISSEN = {
     "Begleite das Kind, das nicht gewonnen hat, mit Empathie und frag, wo es Erster sein könnte, etwa als Erster etwas zu fragen.",
     "Frag das schnellere Kind, ob es sich auf das Tempo des Geschwisters einlassen mag, und akzeptiere ein Nein.",
     "Manipuliere nicht, damit keine Frustration entsteht; entscheide selbst, wann du dir zum Beispiel die Schuhe anziehst.",
-    "Gib Orientierung, wie weit andere sind, damit das Kind sich um sich kümmern kann.",
+    "Gib Orientierung, wie weit andere sind, damit das Kind sich um sich kümmern kann, und hol es aus dem Vergleich: „Fokus auf dich, was brauchst du, um dahin zu kommen?“",
     "Mach ein Wettspiel daraus und frag die Kinder, wie alle Spaß haben können; vielleicht wechseln sie sich ab. Feiere dabei den, der gewonnen hat, und bedauere den, der verloren hat, wie bei einem Brettspiel.",
-    "Hol das Kind aus dem Vergleich: \"Fokus auf dich, was brauchst du, um dahin zu kommen?\"",
+    "Zeig beim Spielen, wie du mit Rückstand umgehst, und sei bei Vier- bis Sechsjährigen tolerant, wenn Verlieren schwerfällt; schummelt das Kind, schau, ob es die Regel nicht verstanden hat (dann erklären) oder das Verlieren nicht erträgt (dann das Gefühl begleiten).",
     "Lege bei Streit um das Gleiche fest, wer heute zuerst dran ist und wer morgen, bleib dabei, spiegle das Gefühl (ihr wollt beide) und begleite die Enttäuschung.",
     "Nutze Wettbewerb nicht als Dauermethode, etwa beim Weg ins Bad, sondern fördere kooperative Spiele, und stell Prozess und Beziehung über das Ergebnis."
    ],
@@ -8714,7 +8843,7 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "text": "Die Kinderpsychologin Claudia Schwarzlmüller ordnet Erstsein-Wollen ähnlich wie Kathy Weber als normale Entwicklungsphase ein, die mit fünf Jahren am stärksten ist: Zwischen zwei und drei geht es eher um Autonomie (ich will am Ruder sein), bewusstes Besser-oder-schlechter-Vergleichen entsteht erst ab etwa viereinhalb bis sechs Jahren. Das Problem sei nicht das Wetteifern, sondern dass das Nervensystem das Nicht-Gewinnen noch nicht regulieren kann. Sie widerspricht der Idee, Wettbewerb ganz zu vermeiden oder Alle sind Sieger zu spielen, und plädiert für einen Mittelweg. Anders als gfk betont sie klare Absprachen (wer heute zuerst dran ist) und warnt davor, dass Eltern selbst Wettbewerb als Trick nutzen. Bei Geschwistern gehe es meist um Bindung und Aufmerksamkeit; auch sie rät, mitzufreuen und Enttäuschung zu begleiten."
+     "text": "Die Kinderpsychologin Claudia Schwarzlmüller ordnet Erstsein-Wollen ähnlich wie Kathy Weber als normale Entwicklungsphase ein, die mit fünf Jahren am stärksten ist: Zwischen zwei und drei geht es eher um Autonomie (ich will am Ruder sein), bewusstes Besser-oder-schlechter-Vergleichen entsteht erst ab etwa viereinhalb bis sechs Jahren. Das Problem sei nicht das Wetteifern, sondern dass das Nervensystem das Nicht-Gewinnen noch nicht regulieren kann. Sie widerspricht der Idee, Wettbewerb ganz zu vermeiden oder Alle sind Sieger zu spielen, und plädiert für einen Mittelweg. Anders als gfk betont sie klare Absprachen (wer heute zuerst dran ist) und warnt davor, dass Eltern selbst Wettbewerb als Trick nutzen. Bei Geschwistern gehe es meist um Bindung und Aufmerksamkeit; auch sie rät, mitzufreuen und Enttäuschung zu begleiten. In einer Folge zum Aushalten von Gefühlen ergänzt sie: Verlieren verlangt, die Regel zu akzeptieren, den Siegwunsch zurückzustellen und mit der Enttäuschung klarzukommen, drei Fähigkeiten, die nicht gleichmäßig reifen. Schummelt ein Kind, unterscheidet sie, ob es die Regel noch nicht verstanden hat oder das Verlieren gerade nicht erträgt, und Gesellschaftsspiele nennt sie ein gutes Übungsfeld, bei dem du vorlebst, wie du mit Rückstand umgehst."
     }
    ],
    "quellen": [
@@ -8768,11 +8897,11 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "nr": 55,
-     "titel": "#54 Warum Kinder sich vergleichen – und was hinter Wettbewerben steckt",
-     "datum": "2026-03-07",
-     "minute": "09:43",
-     "thema": "Ist Wettbewerb wichtig? Verlieren lernen"
+     "nr": 82,
+     "titel": "#74 Gefühle aushalten: Wie wir die Resilienz unserer Kinder stärken",
+     "datum": "2026-12-12",
+     "minute": "17:37",
+     "thema": "Verlieren lernen: drei Fähigkeiten, Schummeln, Gesellschaftsspiele"
     },
     {
      "podcast": "kinderdolmetscher",
@@ -8850,7 +8979,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber hält Geschwisterstreit für normal und für die Entwicklung nötig, ganz weg bekomme man ihn nicht. Normal heiße aber nicht, die Kinder allein zu lassen: Kinder im Streit seien im Ausnahmezustand, und bei kleinem Altersabstand sei es oft gar kein Streit, sondern ein Kleinkind überschreite unabsichtlich die Grenze des älteren, wofür die Eltern zuständig seien. Zu erwarten, dass ein Zweijähriger Grenzen nach zweimal Stopp einhält, nennt sie anmaßend. Das ältere Kind muss weder Konflikte lösen noch mit den Geschwistern spielen; sein Ruf „Mama, mach was“ sei ein Ruf nach Schutz, Führung und Gerechtigkeit. Das weicht von den mutti-Hosts ab, die Eingreifen eher für verschärfend halten, und auch ihre Deutung von Ärgern oder Beschimpfen als Hinweis auf ein unerfülltes Bedürfnis sehen die mutti-Hosts ausdrücklich anders. Gerechtigkeit bedeutet für Weber nicht Gleichheit, sondern dass jedes Kind bekommt, was es braucht; dafür nennt sie vier Rangfolgen (Geburt, Situation, Besitz, Dringlichkeit). Geschwister müssten sich nicht nett begegnen, wichtiger sei zu erkennen, welches Bedürfnis hinter dem Verhalten steckt."
+     "text": "Kathy Weber hält Geschwisterstreit für normal und für die Entwicklung nötig, ganz weg bekomme man ihn nicht. Normal heiße aber nicht, die Kinder allein zu lassen: Kinder im Streit seien im Ausnahmezustand, und bei kleinem Altersabstand sei es oft gar kein Streit, sondern ein Kleinkind überschreite unabsichtlich die Grenze des älteren, wofür die Eltern zuständig seien. Zu erwarten, dass ein Zweijähriger Grenzen nach zweimal Stopp einhält, nennt sie anmaßend. Das ältere Kind muss weder Konflikte lösen noch mit den Geschwistern spielen; sein Ruf „Mama, mach was“ sei ein Ruf nach Schutz, Führung und Gerechtigkeit. Das weicht von den mutti-Hosts ab, die Eingreifen eher für verschärfend halten, und auch ihre Deutung von Ärgern oder Beschimpfen als Hinweis auf ein unerfülltes Bedürfnis sehen die mutti-Hosts ausdrücklich anders. Gerechtigkeit bedeutet für Weber nicht Gleichheit, sondern dass jedes Kind bekommt, was es braucht; dafür nennt sie vier Rangfolgen (Geburt, Situation, Besitz, Dringlichkeit). Geschwister müssten sich nicht nett begegnen, wichtiger sei zu erkennen, welches Bedürfnis hinter dem Verhalten steckt. In einer Adventsfolge ergänzt sie, dass sie den Satz „Ich verstehe dich“ streicht, weil Kinder ihn leicht als „Du verstehst gar nichts“ erleben. Besser sei, das Gehörte zu benennen (dass beide dasselbe wollen und es ihnen wichtig ist) und zu sagen, dass sich eine Lösung für alle finden lässt. Die Kinder selbst nach Lösungen zu fragen, nutze laut ihr ihre Kreativität und ihr Bedürfnis nach Autonomie."
     },
     {
      "podcast": "wunschkind",
@@ -8880,14 +9009,6 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 17,
-     "titel": "Deshalb erziehen wir nicht mehr Bedürfnisorientiert",
-     "datum": "2025-04-15",
-     "minute": "14:19",
-     "thema": "Heute: zum weinenden Kind, kurz fragen, abebben lassen"
-    },
-    {
-     "podcast": "mutti",
      "nr": 5,
      "titel": "Geschwisterbindung stärken",
      "datum": "2024-12-09",
@@ -8901,6 +9022,14 @@ window.WISSEN = {
      "datum": "2025-05-12",
      "minute": "07:10",
      "thema": "Gerechtigkeit ist ein Bedürfnis, Gleichheit nicht"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 232,
+     "titel": "Türchen 2: Wenn Geschwister dasselbe wollen | Bedürfnisse im Advent",
+     "datum": "2026-12-02",
+     "minute": "00:59",
+     "thema": "Ich verstehe dich streichen, gemeinsam Lösung finden"
     },
     {
      "podcast": "wunschkind",
@@ -9450,7 +9579,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts vertreten eine klare, familienorientierte Haltung und sehen darin keinen Widerspruch zu Zuwendung. Pauschale Sätze wie „alle Gefühle sind erlaubt, also jedes Verhalten“ finden sie zu grob; Gründe zu verstehen sei hilfreich, entschuldige aber kein inakzeptables Verhalten. Bei einer rücksichtslosen Siebenjährigen sehen sie permissive Erziehung als Ursache und meinen, dass Kinder in dem Alter sehr wohl verstehen, was sie anrichten. Zugewandtes Durchsetzen halten sie nicht für Gewalt. Uneinig sind sie bei Belohnungen: Eine Host lehnt Bestechung mit Süßem ab, weil dabei die Verantwortung zum Kind zurückwandert und das Verhältnis zum Essen leiden könnte; die andere hat nichts gegen gelegentliche Belohnungen. Auch ob ein Eingreifen wie das Tragen zum Auto das letzte Mittel war oder durch Vorbereitung vermeidbar gewesen wäre, sehen sie unterschiedlich. Eine Host erzählt, sie habe früher gedacht, ein Nein beim Baby sei sinnlos, sehe das aber heute anders."
+     "text": "Die Hosts vertreten eine klare, familienorientierte Haltung und sehen darin keinen Widerspruch zu Zuwendung. Pauschale Sätze wie „alle Gefühle sind erlaubt, also jedes Verhalten“ finden sie zu grob; Gründe zu verstehen sei hilfreich, entschuldige aber kein inakzeptables Verhalten. Bei einer rücksichtslosen Siebenjährigen sehen sie permissive Erziehung als Ursache und meinen, dass Kinder in dem Alter sehr wohl verstehen, was sie anrichten. Zugewandtes Durchsetzen halten sie nicht für Gewalt. Uneinig sind sie bei Belohnungen: Eine Host lehnt Bestechung mit Süßem ab, weil dabei die Verantwortung zum Kind zurückwandert und das Verhältnis zum Essen leiden könnte; die andere hat nichts gegen gelegentliche Belohnungen. Auch ob ein Eingreifen wie das Tragen zum Auto das letzte Mittel war oder durch Vorbereitung vermeidbar gewesen wäre, sehen sie unterschiedlich. Eine Host erzählt, sie habe früher gedacht, ein Nein beim Baby sei sinnlos, sehe das aber heute anders. In einer neueren Folge ergänzen sie, dass bedingungslos lieben nicht heißt, sich bedingungslos behandeln zu lassen: Eltern dürfen zeigen, dass sie so nicht behandelt werden wollen. Nach der Konsequenz sollen sie nicht nachtragend sein, denn sobald das Verhalten aufhört oder das Kind sich entschuldigt, ist die Sache aus der Welt. Sie räumen ein, dass Wörter wie Auszeit oder Konsequenz hart klingen, und sagen, jeder müsse das Maß für sich finden."
     },
     {
      "podcast": "artgerecht",
@@ -9458,11 +9587,11 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber betont, dass Gewaltfreie Kommunikation nicht antiautoritär ist: Sie sei ein Riesenfan von Grenzen, Eltern haben eigene und dürfen sie setzen, frei von der Erwartung, dass das Kind sie gut findet. Grenzen sollen aus ihrer Sicht nicht mit Belohnung und Bestrafung bewacht, sondern anhand der eigenen Werte einfühlsam bewahrt werden; ein Nein oder Widerstand des Kindes deutet sie als Hinweis auf ein Bedürfnis, das zuerst Empathie braucht, während die Eltern bei ihrer Entscheidung bleiben. Bei echter Gefahr oder wenn das Kind die Folgen nicht absehen kann, handeln Eltern körperlich (schützende Gewalt) und trösten danach; Ansagen statt Scheinfragen sieht sie als liebevolle Führung, die Sicherheit gibt. Sie widerspricht damit der Vorstellung, Empathie und Klarheit schlössen sich aus, und sieht Drohungen wie „nie wieder ein Ü-Ei“ als Strafe, nicht als Trost. Anders als die mutti-Hosts setzt sie nicht auf Konsequenzen. Auch Kinder dürfen Grenzen haben: Eltern sind ihr Schutzschild und helfen, eigene Grenzen zu erkennen."
+     "text": "Kathy Weber betont, dass Gewaltfreie Kommunikation nicht antiautoritär ist: Sie sei ein Riesenfan von Grenzen, Eltern haben eigene und dürfen sie setzen, frei von der Erwartung, dass das Kind sie gut findet. Grenzen sollen aus ihrer Sicht nicht mit Belohnung und Bestrafung bewacht, sondern anhand der eigenen Werte einfühlsam bewahrt werden; ein Nein oder Widerstand des Kindes deutet sie als Hinweis auf ein Bedürfnis, das zuerst Empathie braucht, während die Eltern bei ihrer Entscheidung bleiben. Bei echter Gefahr oder wenn das Kind die Folgen nicht absehen kann, handeln Eltern körperlich (schützende Gewalt) und trösten danach; Ansagen statt Scheinfragen sieht sie als liebevolle Führung, die Sicherheit gibt. Sie widerspricht damit der Vorstellung, Empathie und Klarheit schlössen sich aus, und sieht Drohungen wie „nie wieder ein Ü-Ei“ als Strafe, nicht als Trost. Anders als die mutti-Hosts setzt sie nicht auf Konsequenzen. Auch Kinder dürfen Grenzen haben: Eltern sind ihr Schutzschild und helfen, eigene Grenzen zu erkennen. In einer Adventsfolge nennt sie als Glaubenssatz „Ich darf Nein sagen“: Ein Nein ist ein Ja zu dir oder zu etwas anderem, nicht gegen den anderen; auch Kinder müssen niemanden küssen, und Danke sagen ist freiwillig."
     },
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide kommen bei diesem Thema in vielen Folgen vor und verstehen sich ausdrücklich nicht als grenzenlos: Der Eindruck, bedürfnisorientiert heiße ohne Grenzen, sei ein Missverständnis; es gehe ums Wie. Mit Nicola Schmidt als Gast sagen sie, es gebe keine allgemeingültigen Grenzen, sondern jede Familie müsse klären, wo ihre eigene Grenze liegt und was sie aushält. Ein Nein soll laut ihr ein Ja zum Impuls und eine klare Grenze enthalten („Ja-Grenze“); Ich-Sätze wirkten besser als „Man macht das nicht“. Sie stimmen damit weitgehend mit mutti, artgerecht und gfk überein, weichen aber in Nuancen ab: Eine Gästin hält nur Sicherheitsregeln für sinnvoll, die Hosts selbst eher so wenige Regeln wie möglich, so viele wie nötig. Mit Herbert Renz-Polster und anderen Gästen sprechen sie lieber von Orientierung als von Grenzen, halten Zwang im Alltag für unvermeidbar (es komme aufs Wie an) und betonen Vorhersehbarkeit: Wer lange nett ist und dann explodiert, erzeugt Unsicherheit. Strafen lehnen sie wie die Gäste ab."
+     "text": "Danielle Graf und Katja Seide kommen bei diesem Thema in vielen Folgen vor und verstehen sich ausdrücklich nicht als grenzenlos: Der Eindruck, bedürfnisorientiert heiße ohne Grenzen, sei ein Missverständnis; es gehe ums Wie. Mit Nicola Schmidt als Gast sagen sie, es gebe keine allgemeingültigen Grenzen, sondern jede Familie müsse klären, wo ihre eigene Grenze liegt und was sie aushält. Ein Nein soll laut ihr ein Ja zum Impuls und eine klare Grenze enthalten („Ja-Grenze“); Ich-Sätze wirkten besser als „Man macht das nicht“. Sie stimmen damit weitgehend mit mutti, artgerecht und gfk überein, weichen aber in Nuancen ab: Eine Gästin hält nur Sicherheitsregeln für sinnvoll, die Hosts selbst eher so wenige Regeln wie möglich, so viele wie nötig. Mit Herbert Renz-Polster und anderen Gästen sprechen sie lieber von Orientierung als von Grenzen, halten Zwang im Alltag für unvermeidbar (es komme aufs Wie an) und betonen Vorhersehbarkeit: Wer lange nett ist und dann explodiert, erzeugt Unsicherheit. Strafen lehnen sie wie die Gäste ab. Eine Gästin (Pädagogin und frühere Grundschullehrerin) nennt drei Grenzen, die bei ihr genügten: ein ehrliches Ja oder Nein nach dem eigenen Befinden, eine mitwachsende Grenze („das gebe ich dir noch nicht, weil du es noch nicht kannst“) und eine Raumgrenze, bei der sie für das Bedürfnis des Kindes einen erlaubten Ort sucht. Das ist ihre persönliche Erfahrung, und sie kritisiert Grenzen, die aus Angst entstehen."
     },
     {
      "podcast": "kinderdolmetscher",
@@ -9472,11 +9601,11 @@ window.WISSEN = {
    "quellen": [
     {
      "podcast": "mutti",
-     "nr": 42,
-     "titel": "Ist das Fläschchen schlecht für mein Baby?",
-     "datum": "2026-04-14",
-     "minute": "43:47",
-     "thema": "Hörerfrage: Wie fange ich an, einen Rahmen zu setzen?"
+     "nr": 71,
+     "titel": "Kindern Dinge wegnehmen – Strafe oder Erziehung?",
+     "datum": "2026-12-16",
+     "minute": "49:32",
+     "thema": "Bedingungslos lieben, nicht bedingungslos behandeln lassen; nicht nachtragend sein"
     },
     {
      "podcast": "gfk",
@@ -9504,19 +9633,19 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 140,
-     "titel": "Herausforderung Familie: Wie du mithilfe von Gewaltfreier Kommunikation deine und die Bedürfnisse deiner Kinder erfüllst",
-     "datum": "2024-12-16",
-     "minute": "20:28",
-     "thema": "Wie setze ich Grenzen und darf ich das?"
+     "nr": 239,
+     "titel": "Türchen 9: Darf ich auch mal Nein sagen? | Bedürfnisse im Advent",
+     "datum": "2026-12-08",
+     "minute": "00:00",
+     "thema": "Ich darf Nein sagen, Nein als Ja zu etwas anderem"
     },
     {
      "podcast": "wunschkind",
-     "nr": 250,
-     "titel": "Wir wissen so viel über Erziehung - warum ist Elternsein trotzdem so anstrengend?",
-     "datum": "2026-08-25",
-     "minute": "21:31",
-     "thema": "Strafe, Konsequenz und Orientierung (Bergführer)"
+     "nr": 265,
+     "titel": "Weniger erziehen, mehr vertrauen - für ein entspannteres Familienleben",
+     "datum": "2026-12-08",
+     "minute": "17:11",
+     "thema": "Wenige Grenzen: Befinden, mitwachsende Grenze, Raumgrenze"
     },
     {
      "podcast": "kinderdolmetscher",
@@ -11425,7 +11554,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber geht davon aus, dass Menschen freiwillig kooperieren, solange ihre Bedürfnisse gesehen werden, und dass ein Kind im Kern mitmachen möchte. Hört es nicht, hat es laut ihr oft zu wenig Gesehen- und Gehörtwerden und zu wenig Führung erlebt. „Das Kind tanzt mir auf der Nase herum“ nennt sie eine Interpretation der Eltern. Ihr Ansatz verbindet Empathie mit klarer Führung: Ansagen sind für sie eine Orientierung, die mit Handlung verbunden ist und Widerspruch zulässt, und bei kleinen Kindern gilt: weniger Worte, mehr Handeln. Sie nennt es ein Missverständnis, dass man in der GfK alles erklären müsse. Sie nutzt den Begriff Gehorsam bedürfnisorientiert, als sicheren Rahmen ohne Angst und Strafe, und räumt ein, dass das innerhalb der bedürfnisorientierten Szene umstritten ist. Hier grenzt sie sich von den mutti-Hosts ab, die Gehorsam und Kooperation als Gegensatz sehen; mit ihnen teilt sie die Ablehnung von Drohungen und Strafen. Das Wort „bitte“ meidet sie weitgehend, weil es für Kinder oft wie eine Forderung klingt."
+     "text": "Kathy Weber geht davon aus, dass Menschen freiwillig kooperieren, solange ihre Bedürfnisse gesehen werden, und dass ein Kind im Kern mitmachen möchte. Hört es nicht, hat es laut ihr oft zu wenig Gesehen- und Gehörtwerden und zu wenig Führung erlebt. „Das Kind tanzt mir auf der Nase herum“ nennt sie eine Interpretation der Eltern. Ihr Ansatz verbindet Empathie mit klarer Führung: Ansagen sind für sie eine Orientierung, die mit Handlung verbunden ist und Widerspruch zulässt, und bei kleinen Kindern gilt: weniger Worte, mehr Handeln. Sie nennt es ein Missverständnis, dass man in der GfK alles erklären müsse. Sie nutzt den Begriff Gehorsam bedürfnisorientiert, als sicheren Rahmen ohne Angst und Strafe, und räumt ein, dass das innerhalb der bedürfnisorientierten Szene umstritten ist. Hier grenzt sie sich von den mutti-Hosts ab, die Gehorsam und Kooperation als Gegensatz sehen; mit ihnen teilt sie die Ablehnung von Drohungen und Strafen. Das Wort „bitte“ meidet sie weitgehend, weil es für Kinder oft wie eine Forderung klingt. In einer Adventsfolge ergänzt sie, dass Kinder beim Mitmachen manchmal Hilfe brauchen und Eltern dafür selbst kooperationsbereit sein müssen; Mitmachen falle leichter, wenn die Bedürfnisse weitgehend erfüllt sind. Sie rät, Kinder bei Plätzchen, Baumschmücken oder Geschenkeeinpacken so mitmachen zu lassen, wie sie es können, freiwillig und ohne Perfektionsanspruch."
     },
     {
      "podcast": "wunschkind",
@@ -11478,20 +11607,20 @@ window.WISSEN = {
      "thema": "Nichthören als Zeichen für zu wenig Gesehenwerden und Führung, Autonomiephase"
     },
     {
+     "podcast": "gfk",
+     "nr": 233,
+     "titel": "Türchen 3: Du wünschst dir mehr Kooperation? | Bedürfnisse im Advent",
+     "datum": "2026-12-03",
+     "minute": "00:39",
+     "thema": "Kinder bei Alltagsaufgaben mitmachen lassen, Kooperation als Bedürfnis"
+    },
+    {
      "podcast": "wunschkind",
      "nr": 141,
      "titel": "Wie Erziehung heute gelingt mit Herbert Renz-Polster",
      "datum": "2024-06-11",
      "minute": "30:33",
      "thema": "Mythos des immer kooperierenden Kindes"
-    },
-    {
-     "podcast": "kinderdolmetscher",
-     "nr": 35,
-     "titel": "#34 Mein Kind hört nicht auf mich",
-     "datum": "2025-06-14",
-     "minute": "03:27",
-     "thema": "Aufmerksamkeit, Blickkontakt und eigene Haltung"
     },
     {
      "podcast": "kinderdolmetscher",
@@ -12013,11 +12142,17 @@ window.WISSEN = {
     "Abschied Oma",
     "Kind verabschiedet sich nicht",
     "Begrüßung verweigern",
-    "Verabschieden verweigern"
+    "Verabschieden verweigern",
+    "Küsschen geben",
+    "Umarmung erzwingen",
+    "Wangenküsse",
+    "Begrüßungsküsschen"
    ],
    "fragen": [
     "Mein Kind will sich nicht von der Oma verabschieden",
-    "Muss mein Kind Hallo und Tschüss sagen?"
+    "Muss mein Kind Hallo und Tschüss sagen?",
+    "Muss mein Kind der Oma ein Küsschen geben?",
+    "Darf mein Kind Begrüßungsküsschen ablehnen?"
    ],
    "alter": [
     "1-3",
@@ -12036,11 +12171,31 @@ window.WISSEN = {
    ],
    "sichtweisen": [
     {
+     "podcast": "mutti",
+     "text": "Die Hosts erzählen aus ihrer Kindheit und Familie, wie unangenehm Begrüßungen mit Umarmung oder Wangenküsschen sein können, auch wenn niemand ausdrücklich etwas verlangt. In anderen Ländern wie Portugal oder Frankreich sind Wangenküsse laut ihnen auch unter Fremden ein normaler Gruß, während hier eher der Handschlag üblich ist. Laut den Hosts ist eine Wangenberührung intimer als ein Handschlag und wirkt hier leichter übergriffig, weil sie kein allgemeiner Konsens ist; niemandem lässt sich dabei ein Vorwurf machen, denn solche Begrüßungen sind kulturell geprägt. Eine Host sagt, als Eltern solle man die Perspektive des Kindes mitdenken; eine feste Regel geben sie nicht vor. Anders als Kathy Weber (gfk), die das Verweigern des Abschieds als Schutzstrategie sieht, geht es hier um die Begrüßung."
+    },
+    {
      "podcast": "gfk",
      "text": "Kathy Weber feiert das Verhalten des Kindes als nachvollziehbare Strategie und sieht die Verantwortung bei den Eltern, es zu schützen. Erzwungene Abschiede heißen für sie, das Kind nicht zu sehen. Hallo und Tschüss zu sagen sei eine gesellschaftliche Erwartung; sie fragt, was richtiges Verabschieden überhaupt bedeutet. Sie räumt ein, dass das für die Oma schade sein kann."
     }
    ],
    "quellen": [
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "02:02",
+     "thema": "Wangenküsse und kultureller Kontext"
+    },
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "04:26",
+     "thema": "Warum eine Wangenberührung übergriffig wirken kann"
+    },
     {
      "podcast": "gfk",
      "nr": 17,
@@ -12062,7 +12217,9 @@ window.WISSEN = {
     "trennungsschmerz-abschied",
     "grosseltern",
     "entschuldigung",
-    "fremdeln"
+    "fremdeln",
+    "uebergriffe-schutz",
+    "fremde-fassen-baby-an"
    ],
    "medizinisch": false,
    "einleitung": "Dein Kind versteckt sich, wenn Oma Tschüss sagen will, oder bringt kein Hallo heraus, und du fühlst dich unter Druck. Viele Eltern wollen, dass ihr Kind höflich ist. Hier geht es darum, was hinter der Verweigerung stecken kann und wie du dein Kind dabei unterstützt."
@@ -12277,8 +12434,8 @@ window.WISSEN = {
     "Wenn du es nicht aushältst, verlass den Raum oder setz Kopfhörer auf, statt noch eine Grenze nachzulegen.",
     "Sobald jemand verletzt oder gefährdet wird, gehst du sofort dazwischen, indem du gefährliche Gegenstände wegräumst, das Kind ruhig festhältst oder das Baby wegbringst, und auf dem Spielplatz gehst du mit dem Kind nach Hause, wenn es sich nicht stoppen kann.",
     "Bei Babys und Kleinkindern löst du Gefahren organisatorisch: Steckdosen sichern, Blumentöpfe außer Reichweite stellen und dem Kind einen Ort geben, wo es graben darf. Beim Haareziehen sagst du sanft, dass das nicht geht, und gibst etwas anderes zum Greifen.",
-    "Gib nach einer Aufforderung ein bis zwei Minuten Zeit, damit sich das Kind vom Spiel lösen kann.",
-    "Besprich das Verhalten später, wenn alle ruhig sind, durch Geschichten, spielerisches Durchgehen oder die klare Aussage, dass es blöd war, denn mitten im Konflikt wird nicht erzogen.",
+    "Gib nach einer Aufforderung ein bis zwei Minuten Zeit, damit sich das Kind vom Spiel lösen kann, und besprich das Verhalten später, wenn alle ruhig sind, durch Geschichten, spielerisches Durchgehen oder die klare Aussage, dass es blöd war, denn mitten im Konflikt wird nicht erzogen.",
+    "Prüf, ob dein Kind aushalten kann, nicht im Mittelpunkt zu stehen und dass du mal nicht verfügbar bist (etwa beim Telefonieren: kurz sagen, dass du gleich da bist); mehr Aufmerksamkeit ist dann nicht die Lösung. Schenk dem Kind nach einer Konsequenz später in einer anderen Situation Aufmerksamkeit, damit es das Ärgern nicht mit Aufmerksamkeit verknüpft.",
     "Bemerk und benenn zwischendurch, wenn das Kind sich so verhält, wie du es dir wünschst. Gib der Wut ein Bild, etwa einen Wutteufel, der verhungert, wenn man ihn nicht füttert, und üb schwierige Situationen mit Nachspielen und Geschichten.",
     "Kündige bei Kindern ab etwa drei Jahren keine Konsequenzen an, sondern nutze nur ganz unmittelbare Maßnahmen wie das Wegräumen von geworfenem Spielzeug.",
     "Bei Beschimpfungen wie \"Hau ab\", \"Ich hasse dich\" oder aufgeschnappten Schimpfwörtern nimmst du das Gefühl auf (du bist richtig wütend, du willst allein sein) und sagst klar, dass die Beleidigung nicht geht. Wenn es passt, reagier mit Quatschwörtern oder Humor, etwa mit einem imaginären Beschwerdetelefon."
@@ -12286,7 +12443,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts grenzen sich von der Erklärung ab, hinter jedem Ärgern stecke ein unerfülltes Bedürfnis. Oft sei es weniger tiefgründig: Das Kind probiert aus, was passiert. Spannung und Unvorhersehbarkeit der elterlichen Reaktion wirken laut ihnen belohnend, ähnlich wie bei einem Glücksspielautomaten, und deshalb empfehlen sie, dem Verhalten die Reaktion zu entziehen. Sie räumen ein, dass das nach Behaviorismus klingt, halten dessen Mechanismen aber für real. Das Ignorieren gilt ausdrücklich nur für die Familie. Bei Gefahr oder Gewalt, auch auf dem Spielplatz oder unter Geschwistern, greift man ein; die Hosts ärgern sich über Eltern, die dabei zuschauen. Eine Reaktion auf Ärgern von dramatisch bis wütend verstärkt es, gerade bei kleinen Kindern. Den Dreieinhalbjährigen, der das Baby ärgert, sehen sie als normal und nicht als Charakterfehler. Für Kita-Fälle würden sie heute mit dem Personal klären, in welchen Situationen es passiert, und mit dem Kind Empathie und Perspektivwechsel üben. Früher hätten sie eher Reizüberflutung oder ein Bindungsbedürfnis vermutet. Sie raten außerdem, aggressive Serieninhalte wegzulassen, weil Medien das Verhalten stark beeinflussen. Beim Beispiel Paw Patrol sind sie sich nicht ganz einig, wie problematisch es ist. Sie sagen auch, dass sie selbst nicht immer gelassen sind."
+     "text": "Die Hosts grenzen sich von der Erklärung ab, hinter jedem Ärgern stecke ein unerfülltes Bedürfnis. Oft sei es weniger tiefgründig: Das Kind probiert aus, was passiert. Spannung und Unvorhersehbarkeit der elterlichen Reaktion wirken laut ihnen belohnend, ähnlich wie bei einem Glücksspielautomaten, und deshalb empfehlen sie, dem Verhalten die Reaktion zu entziehen. Sie räumen ein, dass das nach Behaviorismus klingt, halten dessen Mechanismen aber für real. Das Ignorieren gilt ausdrücklich nur für die Familie. Bei Gefahr oder Gewalt, auch auf dem Spielplatz oder unter Geschwistern, greift man ein; die Hosts ärgern sich über Eltern, die dabei zuschauen. Eine Reaktion auf Ärgern von dramatisch bis wütend verstärkt es, gerade bei kleinen Kindern. Den Dreieinhalbjährigen, der das Baby ärgert, sehen sie als normal und nicht als Charakterfehler. Für Kita-Fälle würden sie heute mit dem Personal klären, in welchen Situationen es passiert, und mit dem Kind Empathie und Perspektivwechsel üben. Früher hätten sie eher Reizüberflutung oder ein Bindungsbedürfnis vermutet. Sie raten außerdem, aggressive Serieninhalte wegzulassen, weil Medien das Verhalten stark beeinflussen. Beim Beispiel Paw Patrol sind sie sich nicht ganz einig, wie problematisch es ist. Sie sagen auch, dass sie selbst nicht immer gelassen sind. Zu einem Kind, das mit einem Pullover haut, halten sie Aufmerksamkeit für eine plausible, aber unsichere Vermutung: Sie würden den Gegenstand kommentarlos wegnehmen und trotzdem herausfinden, was dahintersteckt, dem Kind aber keinen Grund einreden, weil das das Verhalten verstärken kann. Eskaliert es, bringen sie das Kind kurz auf den Flur und bieten bald eine Umarmung an, und sie weisen darauf hin, dass das Verhalten auch bei Kindern vorkommt, die nicht gewohnt sind, nicht im Mittelpunkt zu stehen: Dann braucht es nicht mehr Aufmerksamkeit, sondern muss lernen, es auszuhalten, wenn Eltern gerade nicht verfügbar sind."
     },
     {
      "podcast": "artgerecht",
@@ -12316,11 +12473,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 23,
-     "titel": "Das hilft, wenn Kinder ärgern und provozieren",
-     "datum": "2025-05-27",
-     "minute": "28:51",
-     "thema": "Sofa-Hüpfen, nichts sagen, Zähneputzen-Beispiel"
+     "nr": 71,
+     "titel": "Kindern Dinge wegnehmen – Strafe oder Erziehung?",
+     "datum": "2026-12-16",
+     "minute": "36:09",
+     "thema": "Kind haut mit dem Pullover: Aufmerksamkeit, Konsequenz und Bedürfnis verbinden"
     },
     {
      "podcast": "mutti",
@@ -12553,7 +12710,10 @@ window.WISSEN = {
     "gute und schlechte Geheimnisse",
     "Kind vertraut sich an",
     "Nein heißt Nein",
-    "mit Fremden mitgehen"
+    "mit Fremden mitgehen",
+    "Fremde streicheln Kind",
+    "nett gemeinte Übergriffigkeit",
+    "Kind ungefragt angefasst"
    ],
    "fragen": [
     "Wie schütze ich mein Kind vor Missbrauch?",
@@ -12561,7 +12721,8 @@ window.WISSEN = {
     "Wie reagiere ich, wenn Fremde mein Kind anfassen wollen?",
     "Wie stärke ich die Körperautonomie meines Kindes?",
     "Darf ich mein Kind bei Gefahr festhalten?",
-    "Mein Kind hat mir etwas Schlimmes erzählt, was tue ich?"
+    "Mein Kind hat mir etwas Schlimmes erzählt, was tue ich?",
+    "Fremde streicheln mein Kind, wie reagiere ich?"
    ],
    "alter": [
     "3-6",
@@ -12586,6 +12747,10 @@ window.WISSEN = {
    ],
    "sichtweisen": [
     {
+     "podcast": "mutti",
+     "text": "Die Hosts sprechen über nett gemeinte Übergriffigkeit, etwa wenn Fremde ungefragt über Wange oder Kopf eines Kindes streichen, und nicht über böse Absicht. Sie raten, die Absicht der Person mitzudenken und die Grenze höflich zu setzen, zum Beispiel mit dem Satz, dass man sich über ihre Freude freut, das Gesicht aber lieber nicht berührt haben möchte. Bei Verwandten fällt ihnen das Nein zu Küsschen und Umarmungen leichter als bei Fremden, die einen im Vorbeigehen überrumpeln; hinterherzulaufen verschärft aus ihrer Sicht nur den Konflikt. Wichtig ist ihnen, dem Kind danach zu sagen, dass es nicht okay war, auch wenn es nicht böse gemeint war, und ihm altersgerecht beizubringen, dass niemand es an Geschlechtsteilen oder Po anfassen darf und dass es nicht mit Fremden mitgeht. Im Unterschied zu den Gästen bei wunschkind, die den Nahraum als häufigsten Tatort nennen, geht es hier um Alltagssituationen im Vorbeigehen."
+    },
+    {
      "podcast": "artgerecht",
      "text": "Nicola Schmidt entlastet Eltern ausdrücklich: Missbrauch lasse sich nicht verhindern, und wer vorbeugt, schützt in der Regel schon viel. Als wichtigste Grundlage nennt sie Selbstbewusstsein. Kinder, die Bezugspersonen, einen sicheren Ort und Wertschätzung haben, lassen sich ihrer Darstellung nach emotional schwerer ausbeuten oder an jemanden binden, der es nicht gut meint. Als wichtigsten Praxistipp sieht sie, dass Kinder im Alltag selbst über ihren Körper bestimmen dürfen. Erwachsene, die ein Kind deshalb unhöflich nennen, bezeichnet sie als bekanntes Problem. Eltern sollen sich in solchen Momenten, auch beim Bitte- und Danke-Sagen, vor das Kind stellen. Weitere Details verweist sie in ihre App."
     },
@@ -12603,6 +12768,14 @@ window.WISSEN = {
     }
    ],
    "quellen": [
+    {
+     "podcast": "mutti",
+     "nr": 70,
+     "titel": "Muss unser Kind der Oma ein Küsschen geben?",
+     "datum": "2026-12-09",
+     "minute": "20:34",
+     "thema": "Höflich Grenzen setzen und Absichten mitdenken"
+    },
     {
      "podcast": "artgerecht",
      "nr": 42,
@@ -12626,14 +12799,6 @@ window.WISSEN = {
      "datum": "2019-10-27",
      "minute": "05:34",
      "thema": "Schützende Gewalt: wann und wann nicht"
-    },
-    {
-     "podcast": "gfk",
-     "nr": 16,
-     "titel": "019: S-wie „Schützende Gewalt“",
-     "datum": "2019-10-27",
-     "minute": "09:14",
-     "thema": "Praxis Straße: Stopp rufen und das Danach"
     },
     {
      "podcast": "wunschkind",
@@ -12672,7 +12837,7 @@ window.WISSEN = {
     "koerper-aufklaerung",
     "grenzen-setzen",
     "grosseltern",
-    "bindung",
+    "fremde-fassen-baby-an",
     "schock-trauma-begleiten",
     "arztbesuch"
    ],
@@ -13451,7 +13616,7 @@ window.WISSEN = {
     "Sag ruhig und konkret, was das Kind tun soll („halt dich fest“, „komm ein Stück runter“), statt Angst zu zeigen, und lass dir deine Nervosität möglichst nicht anmerken. Bitte auch Großeltern, auf „Pass auf!“ zu verzichten.",
     "Gib ängstlicheren Kindern Schritt-für-Schritt-Hilfe (wo der Fuß hin soll, wo man sich festhält), lass sie den Weg aber selbst schaffen.",
     "Schätz jedes Kind einzeln ein, denn Draufgänger brauchen eher Bremsen und ängstliche Kinder eher Ermutigung.",
-    "Frag dich, wie wahrscheinlich eine Gefahr wirklich ist und ob sie gefährlich oder nur unangenehm auszuhalten ist, etwa mit dem Realitätscheck: Hätte ich auch Angst, wenn es nicht mein Kind wäre? Bei geringer Fallhöhe darf ein Kind auch mal fallen; nimm ernst, wenn dein Kind sagt, dass du es gerade störst, und gesteh dir ein, wenn du es unterschätzt hast.",
+    "Frag dich, wie wahrscheinlich eine Gefahr wirklich ist und ob sie gefährlich oder nur unangenehm auszuhalten ist, etwa mit dem Realitätscheck: Hätte ich auch Angst, wenn es nicht mein Kind wäre? Bei geringer Fallhöhe darf ein Kind auch mal fallen; nimm ernst, wenn dein Kind sagt, dass du es gerade störst, und gesteh dir ein, wenn du es unterschätzt hast. Frag dich auch, ob dein Kind wirklich Hilfe braucht oder du es nur schwer aushältst, ihm beim Abmühen zuzusehen.",
     "Wenn eigene Ängste einen ernsten Hintergrund haben und sich stark aufs Kind übertragen, kann eine Therapie helfen, sie aufzuarbeiten.",
     "Heb kleine Kinder nicht auf Geräte, die sie nicht allein erreichen, und überrede sie nicht zum Rutschen oder Klettern; laut einer Hostin überschreibt das die Erfahrungsangst des Kindes.",
     "Willst du das Kind allein zur Schule oder zum Spielplatz gehen lassen, fang mit Teilstrecken an, üb Alternativrouten und richte Anlaufstellen wie eine bekannte Bäckerei ein.",
@@ -13472,7 +13637,7 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "text": "Kinderpsychologin Claudia Schwarzlmüller rät grundsätzlich, Kindern mehr zuzutrauen, und betont, wozu sie fähig sind; Sicherheit hat für sie aber oberste Priorität. Kleinen Kindern kann man unter Aufsicht kleine Gefahren zumuten, etwa beim Kochen erst zuschauen, dann rühren, die Hand immer an der Pfanne; wer Kinder von allem fernhält, nehme ihnen die Chance, damit umzugehen. Natürliche Gefahren wie Höhe oder Hitze schätzten Kinder früher ein als Autos, deren Geschwindigkeit sie erst bis zum Schulalter einschätzen könnten. Bei der Elternangst bleibt sie normalisierend: Aufpassen sei der Job der Eltern, Panik übertrage sich aber, und Gäste ihrer Folge sagen, Nachrichten zu dosieren helfe beim Loslassen. Wenn ein Elternteil ängstlicher ist als der andere, sieht sie beide Sichtweisen als wertvoll, mit der Frage, ob es gefährlich oder nur unangenehm ist. Ähnlich wie mutti betont sie den Lerneffekt kleiner Stürze, differenzierter ist sie bei echten Gefahren: dort klar handeln statt diskutieren."
+     "text": "Kinderpsychologin Claudia Schwarzlmüller rät grundsätzlich, Kindern mehr zuzutrauen, und betont, wozu sie fähig sind; Sicherheit hat für sie aber oberste Priorität. Kleinen Kindern kann man unter Aufsicht kleine Gefahren zumuten, etwa beim Kochen erst zuschauen, dann rühren, die Hand immer an der Pfanne; wer Kinder von allem fernhält, nehme ihnen die Chance, damit umzugehen. Natürliche Gefahren wie Höhe oder Hitze schätzten Kinder früher ein als Autos, deren Geschwindigkeit sie erst bis zum Schulalter einschätzen könnten. Bei der Elternangst bleibt sie normalisierend: Aufpassen sei der Job der Eltern, Panik übertrage sich aber, und Gäste ihrer Folge sagen, Nachrichten zu dosieren helfe beim Loslassen. Wenn ein Elternteil ängstlicher ist als der andere, sieht sie beide Sichtweisen als wertvoll, mit der Frage, ob es gefährlich oder nur unangenehm ist. Ähnlich wie mutti betont sie den Lerneffekt kleiner Stürze, differenzierter ist sie bei echten Gefahren: dort klar handeln statt diskutieren. In einer neueren Folge betont sie, dass Kinder heute weniger Gefahrensituationen erleben als früher und dass ständiges Helfen, Warnen und Auffangen ihnen das Training und die Erfahrung nimmt, selbst etwas zu bewirken. Sie rät, zu prüfen, ob das nervöse Bauchgefühl eine echte Gefahr anzeigt, und sich zu fragen, ob das Kind Hilfe braucht oder man das Zusehen nur schwer aushält; Zutrauen und an der Seite bleiben sind für sie kein Widerspruch."
     }
    ],
    "quellen": [
@@ -13533,12 +13698,12 @@ window.WISSEN = {
      "podcast": "kinderdolmetscher"
     },
     {
-     "nr": 36,
-     "titel": "#35 Promi-Special: Sasha & Julia",
-     "datum": "2025-06-21",
-     "minute": "14:56",
-     "thema": "Panik überträgt sich, Freiheiten geben",
-     "podcast": "kinderdolmetscher"
+     "podcast": "kinderdolmetscher",
+     "nr": 82,
+     "titel": "#74 Gefühle aushalten: Wie wir die Resilienz unserer Kinder stärken",
+     "datum": "2026-12-12",
+     "minute": "25:54",
+     "thema": "Ständiges Eingreifen kann das Zutrauen mindern, Service-Eltern"
     }
    ],
    "verwandt": [
@@ -13713,6 +13878,10 @@ window.WISSEN = {
      "text": "Danielle Graf und Katja Seide grenzen sich mit ihren Gästen vom Ideal eines konfliktfreien, bedürfnisorientierten Familienlebens ab. Eine Elternberaterin nennt die Vorstellung, gute Beziehungen seien immer harmonisch, Unsinn; Konflikte zeigten, dass Bedürfnisse sichtbar werden. Die Hosts bestätigen das aus eigener Erfahrung, eine der Hosts nimmt Schimpfwörter ihres Kindes weniger persönlich, seit sie versteht, dass es seine Enttäuschung noch nicht anders ausdrücken konnte. Ein Psychologe sieht in Machtkämpfen vor allem Ohnmacht bei Eltern und Kindern und nennt das einen Punkt für erste Nothilfe, nicht die ganze Lösung. Ein weiterer Gast beschreibt Eskalationsmuster zwischen Paaren und nennt Hilfsangebote, auch bei verschiedenen Formen von Gewalt. Uneinig sind sich die Gäste nicht, sie setzen unterschiedliche Schwerpunkte: Haltung, Reihenfolge im Konflikt und Hilfe von außen."
     },
     {
+     "podcast": "gfk",
+     "text": "Kathy Weber (gfk) betont, dass Konflikte sein dürfen und nötig sind, damit unerfüllte Bedürfnisse sichtbar werden; sie grenzt sich damit von einer Harmoniesucht aus Konfliktangst ab. Wenn alles harmonisch sein muss, entstehe Druck und die Freiwilligkeit gehe verloren, und Erwachsene seien für sich und ihre Kinder verantwortlich, nicht dafür, dass es allen anderen gut geht. Statt eines Machtkampfs um richtig und falsch gehe es um Verbindung auf Augenhöhe, und das Ziel sei nicht, Konflikte nur zu lösen, sondern sie in Verbindung zu lösen. Wer die Bedürfnisse der Kinder vorausschauend erfüllt, verringere Konfliktherde; als Hilfe nennt sie ein Familien-Codewort, das daran erinnert, wenn bei dir oder dem Kind die Anspannung hochgeht. Das deckt sich mit der Sicht von wunschkind, Konflikte als normal und als Hinweis auf Bedürfnisse zu sehen."
+    },
+    {
      "podcast": "kinderdolmetscher",
      "text": "Die Kinderpsychologin Claudia Schwarzlmüller und Jana Altmann betrachten Konflikte aus Sicht des anderen Elternteils: Streitet der Partner mit dem Kind, übertrage sich die Emotion sofort, das Nervensystem melde, das Kind leide und man müsse etwas tun. Sie raten, sich möglichst wenig einzumischen, weil Konflikte normal sind und das Kind daran lernt, sie zu klären. Heftiger Streit könne Kinder in die Rolle bringen, die Eltern voreinander zu retten. Wer das Kind danach tröstet und wieder geht, entmachte nach ihrer Einschätzung den Partner und verwirre das Kind; Papa und Kind dürften ihre eigene Art des Streitens und Lösens finden. Wichtig sei das Reparieren danach. Claudia Schwarzlmüller überlässt die Entscheidung den Eltern, rät aber, die Wirkung auf Kind und Partner zu bedenken. Das ergänzt die Sicht von wunschkind, die Konflikte als normal und als Hinweis auf Bedürfnisse sieht."
     }
@@ -13751,12 +13920,12 @@ window.WISSEN = {
      "thema": "Machtkämpfe, Strafen und Ohnmacht als Spirale"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 125,
-     "titel": "Eltern sein als Weg",
-     "datum": "2023-10-31",
-     "minute": "45:35",
-     "thema": "Nach dem Streit nachfragen"
+     "podcast": "gfk",
+     "nr": 251,
+     "titel": "Türchen 21: Perfekte Weihnachten? | Bedürfnisse im Advent",
+     "datum": "2026-12-20",
+     "minute": "01:13",
+     "thema": "Konflikte in Verbindung statt Machtkampf, Codewort"
     },
     {
      "podcast": "wunschkind",
@@ -14569,7 +14738,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "gfk",
-     "text": "Kathy Weber sieht es als Urbedürfnis von Kindern, den Erfahrenen zu folgen, und begründet das evolutionär. Elterliche Führung gehört für sie zum Oberbedürfnis Sicherheit (mit Schutz, Orientierung, Grenzen, Struktur), und sie vermisst sie auf gängigen Bedürfnislisten. Sie setzt Führung mit elterlicher Macht gleich, die man fürsorglich einsetzen und nicht verdrängen soll. Autoritäre Erziehung mit Belohnung, Strafe, Manipulation oder Ablenkung nennt sie Machtmissbrauch, antiautoritäre Erziehung lehnt sie ebenso ab, weil dort die Verantwortung beim Kind bleibt; sie spricht vom schmalen Grat dazwischen. Ihr Leitsatz: Was gemacht wird, entscheiden die Eltern, wie es gemacht wird, dürfen Kinder altersgemäß mitgestalten. Bei Kleinkindern verzichtet sie weitgehend auf Entscheidungsfragen, weil diese oft in Wut enden. Sie unterscheidet drei Autonomiephasen (etwa 1,5 bis 5 Jahre: alles allein machen; etwa 5 bis 9: selbst entscheiden wollen; ab etwa 9: eigene Erfahrungen sammeln), in denen Eltern immer weniger vorgeben. Führung ist für sie auch nötig, wenn Kinder zu mehreren sind: In Konflikten brauche es Prioritäten, und die Hierarchie sei kein Machtinstrument, sondern schaffe Sicherheit. Wer von dem Thema stark getriggert wird, hat laut ihr fast immer eigene Kindheitsthemen. Selbst bezeichnet sie ihre Erziehung als autoritär; ein Teil der Quellen wirbt für ihre Kurse."
+     "text": "Kathy Weber sieht es als Urbedürfnis von Kindern, den Erfahrenen zu folgen, und begründet das evolutionär. Elterliche Führung gehört für sie zum Oberbedürfnis Sicherheit (mit Schutz, Orientierung, Grenzen, Struktur), und sie vermisst sie auf gängigen Bedürfnislisten. Sie setzt Führung mit elterlicher Macht gleich, die man fürsorglich einsetzen und nicht verdrängen soll. Autoritäre Erziehung mit Belohnung, Strafe, Manipulation oder Ablenkung nennt sie Machtmissbrauch, antiautoritäre Erziehung lehnt sie ebenso ab, weil dort die Verantwortung beim Kind bleibt; sie spricht vom schmalen Grat dazwischen. Ihr Leitsatz: Was gemacht wird, entscheiden die Eltern, wie es gemacht wird, dürfen Kinder altersgemäß mitgestalten. Bei Kleinkindern verzichtet sie weitgehend auf Entscheidungsfragen, weil diese oft in Wut enden. Sie unterscheidet drei Autonomiephasen (etwa 1,5 bis 5 Jahre: alles allein machen; etwa 5 bis 9: selbst entscheiden wollen; ab etwa 9: eigene Erfahrungen sammeln), in denen Eltern immer weniger vorgeben. Führung ist für sie auch nötig, wenn Kinder zu mehreren sind: In Konflikten brauche es Prioritäten, und die Hierarchie sei kein Machtinstrument, sondern schaffe Sicherheit. Wer von dem Thema stark getriggert wird, hat laut ihr fast immer eigene Kindheitsthemen. Selbst bezeichnet sie ihre Erziehung als autoritär; ein Teil der Quellen wirbt für ihre Kurse. In einer Adventsfolge betont sie, dass Eltern zuerst sich selbst führen: Prioritäten setzen, die To-do-Liste kurz halten und Aufgaben abgeben, ohne zu befehlen, sodass die andere Person selbst entscheidet, ob und wie. Je kleiner das Kind, desto mehr Führung brauche es, mit dem Alter wandle sie sich vom Machen hin zum gemeinsamen Herausfinden, was das Kind braucht."
     },
     {
      "podcast": "wunschkind",
@@ -14607,11 +14776,11 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "nr": 204,
-     "titel": "Bedürfnisse von Schulkindern: Chaos im Klassenzimmer und wie du in deiner Führung bleibst",
-     "datum": "2026-02-02",
-     "minute": "19:24",
-     "thema": "Ansagen treffen und klar führen"
+     "nr": 246,
+     "titel": "Türchen 16: Wenn die To-do-Liste explodiert | Bedürfnisse im Advent",
+     "datum": "2026-12-15",
+     "minute": "00:00",
+     "thema": "Führung als Unterstützung, sich selbst führen, klare Ansagen"
     },
     {
      "podcast": "wunschkind",
@@ -15533,7 +15702,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Das Thema kehrt bei Danielle Graf und Katja Seide in vielen Folgen wieder. Eine Gästin (Patricia Cammarata) beschreibt Mental Load als unsichtbare Planungslast, vergleichbar mit Projektmanagement und einer ständig ratternden To-do-Liste im Kopf, und rät, Verantwortung komplett abzugeben; wer immer bitten muss, bleibe Bittstellerin. Ähnlich sagen die Hosts und eine Gästin in einer anderen Folge, man gebe nicht wirklich ab, wenn man weiter kontrolliert; die erste Zeit mit Fehlern sei unbefriedigend, aber langfristig befreiend. Zusätzlich sprechen mehrere Gäste von Emotional Load, etwa Streit moderieren oder Verhalten deuten. Eine Gästin liest die ungleiche Sorgearbeit eher als Frage von Rollenbildern als von Geld; die genannten Zahlen sind Aussagen der Gäste. Carsten Vonnoh hält eine strikte 50-50-Verteilung für wenig realistisch, und eine andere Gästin sieht Organisation als Tandem, bei dem beide führen können."
+     "text": "Das Thema kehrt bei Danielle Graf und Katja Seide in vielen Folgen wieder. Eine Gästin (Patricia Cammarata) beschreibt Mental Load als unsichtbare Planungslast, vergleichbar mit Projektmanagement und einer ständig ratternden To-do-Liste im Kopf, und rät, Verantwortung komplett abzugeben; wer immer bitten muss, bleibe Bittstellerin. Ähnlich sagen die Hosts und eine Gästin in einer anderen Folge, man gebe nicht wirklich ab, wenn man weiter kontrolliert; die erste Zeit mit Fehlern sei unbefriedigend, aber langfristig befreiend. Zusätzlich sprechen mehrere Gäste von Emotional Load, etwa Streit moderieren oder Verhalten deuten. Eine Gästin liest die ungleiche Sorgearbeit eher als Frage von Rollenbildern als von Geld; die genannten Zahlen sind Aussagen der Gäste. Carsten Vonnoh hält eine strikte 50-50-Verteilung für wenig realistisch, und eine andere Gästin sieht Organisation als Tandem, bei dem beide führen können. In einer neueren Folge ergänzt ein Gast (Väterbegleiter), Väter erlebten im Beruf oft volle Verantwortung, zögen sich in der Familie bei Unsicherheit aber leichter zurück; viele hätten zudem nie erlebt, dass volle Verantwortung sich auch entspannter anfühlen kann. Er nennt außerdem einen Financial Load (die Sorge, nur etwas wert zu sein, wenn man den Lebensstandard hält) und spricht von Mental und Emotional Load auch bei Männern, der aber nicht mit dem der Mütter vergleichbar sei."
     }
    ],
    "quellen": [
@@ -15546,12 +15715,12 @@ window.WISSEN = {
      "thema": "Helfen versus Verantwortung und mentale Last"
     },
     {
-     "podcast": "mutti",
-     "nr": 58,
-     "titel": "Beziehungs-Red Flags: Er ist unzuverlässig",
-     "datum": "2026-09-16",
-     "minute": "23:19",
-     "thema": "Spontan zusagen ohne Absprache und wer sich verantwortlich fühlt"
+     "podcast": "wunschkind",
+     "nr": 264,
+     "titel": "Vatersein - wie aus guten Absichten echte Veränderung wird",
+     "datum": "2026-12-01",
+     "minute": "12:42",
+     "thema": "Ungleiche Verteilung von Verantwortung, Financial Load"
     },
     {
      "podcast": "mutti",
@@ -17681,14 +17850,20 @@ window.WISSEN = {
     "glückliches Kind",
     "Wohlbefinden",
     "Kohärenzgefühl",
-    "Selbstwirksamkeit"
+    "Selbstwirksamkeit",
+    "Kauai-Studie",
+    "seelische Immunität",
+    "Scheitern",
+    "Enttäuschung"
    ],
    "fragen": [
     "Wie mache ich mein Kind resilient?",
     "Was stärkt Kinder bei Belastungen wie Trennung oder Streit?",
     "Kann man Resilienz trainieren?",
     "Wie erziehe ich mein Kind zu einem glücklichen Menschen?",
-    "Kann mein Kind warten lernen?"
+    "Kann mein Kind warten lernen?",
+    "Wie tröste ich mein Kind, wenn ein Traum nicht klappt?",
+    "Was sagt die Kauai-Studie?"
    ],
    "alter": [
     "1-3",
@@ -17706,8 +17881,8 @@ window.WISSEN = {
     "Schau bei einer Herausforderung, welche Ressourcen fehlen, und hol gezielt Unterstützung. Hilfe holen gehört laut einer Gästin zur Selbstwirksamkeit.",
     "Nimm Gefühle an, statt sie wegzudrücken. Zuversicht heißt laut einer Gästin nicht, Schmerz und Wut zu übergehen, sondern auch zu sehen, was gut läuft.",
     "Frag in Schwierigkeiten weniger nach dem Warum und mehr nach dem Wie, und plan konkrete Lösungen, zum Beispiel für Streit oder Zähneputzen.",
-    "Halte Zusagen möglichst ein und bleib bei Entscheidungen, auch wenn du Verständnis zeigst. Laut den Hosts lernen Kinder warten eher, wenn Verlässlichkeit da ist; sie dürfen aber auch Enttäuschungen erleben.",
-    "Fördere Selbstständigkeit, Problemlösen und einen freundlichen Blick auf den eigenen Körper, und leb letzteren vor.",
+    "Halte Zusagen möglichst ein und bleib bei Entscheidungen, auch wenn du Verständnis zeigst. Laut den Hosts lernen Kinder warten eher, wenn Verlässlichkeit da ist; sie dürfen aber auch Enttäuschungen erleben. Rede die Enttäuschung deines Kindes nicht aus und biete nicht sofort eine Lösung an.",
+    "Fördere Selbstständigkeit und Problemlösen, indem du dein Kind Dinge selbst machen lässt, und leb einen freundlichen Blick auf den eigenen Körper vor; du musst kein perfekter Resilienztrainer werden.",
     "Schreib eine Zeit lang abends drei Dinge auf, die gut gelaufen sind, oder erzähl in der Familie bewusst Schönes.",
     "Nutz Wartezeiten, Autofahrten oder Abendbrot für kleine Übungen, statt zusätzliche Termine zu schaffen. Beobachte auch, auf welche Art von Zuwendung dein Kind am meisten anspricht, etwa ungeteilte Zeit, Humor oder Körperkontakt.",
     "Setz Familienrituale und Absprachen fest in den Kalender, etwa eine Übergabezeit, wenn der andere Elternteil heimkommt."
@@ -17715,7 +17890,11 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide greifen das Thema in mehreren Folgen mit unterschiedlichen Gästen auf. Eine Autorin beschreibt acht Schlüssel (unter anderem Annahme, Zuversicht, Selbstwirksamkeit, Lösungsorientierung) und kritisiert toxische Positivität. Ein Psychologe und eine Gästin der Positiven Psychologie nennen Gene, Lebensumstände und eigenes Verhalten als Anteile am Wohlbefinden, mit unterschiedlichen Prozentzahlen, die sie als Forschungsaussagen einbringen. Beide warnen vor übertriebenem positivem Denken, etwa Affirmationen vor dem Spiegel. Katja Seide hält den Spruch, jeder sei seines Glückes Schmied, für druckerzeugend, und der Gast räumt ein, dass die positive Psychologie den Vorwurf der Überbetonung des Einzelnen gelten lassen muss. Die Hosts betonen, dass Bedürfnisorientierung nicht heißt, das Kind nie zu enttäuschen. Eine weitere Autorin will Töchter widerstandsfähig gegen gesellschaftliche Fehleinstellungen machen und sagt, Liebe allein reiche nicht."
+     "text": "Danielle Graf und Katja Seide greifen das Thema in mehreren Folgen mit unterschiedlichen Gästen auf. Eine Autorin beschreibt acht Schlüssel (unter anderem Annahme, Zuversicht, Selbstwirksamkeit, Lösungsorientierung) und kritisiert toxische Positivität. Ein Psychologe und eine Gästin der Positiven Psychologie nennen Gene, Lebensumstände und eigenes Verhalten als Anteile am Wohlbefinden, mit unterschiedlichen Prozentzahlen, die sie als Forschungsaussagen einbringen. Beide warnen vor übertriebenem positivem Denken, etwa Affirmationen vor dem Spiegel. Katja Seide hält den Spruch, jeder sei seines Glückes Schmied, für druckerzeugend, und der Gast räumt ein, dass die positive Psychologie den Vorwurf der Überbetonung des Einzelnen gelten lassen muss. Die Hosts betonen, dass Bedürfnisorientierung nicht heißt, das Kind nie zu enttäuschen. Eine weitere Autorin will Töchter widerstandsfähig gegen gesellschaftliche Fehleinstellungen machen und sagt, Liebe allein reiche nicht. In einer weiteren Folge sagt Reporter Willi Weitzel, wer einem Traum folge, müsse mit dem Scheitern rechnen, das gehöre zur Schule des Lebens, und man könne daran Resilienz lernen. Die Hosts fragen, wie Eltern bei unerfüllten Träumen begleiten, ohne die Enttäuschung auszureden oder vorschnell Lösungen zu suchen; konkrete Schritte nennt er kaum."
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "text": "Kinderpsychologin Claudia Schwarzlmüller beschreibt Resilienz als psychische Widerstandskraft, eine Art seelische Immunität, und führt sie auf die Kauai-Langzeitstudie zurück, in der ein Teil der Kinder trotz schwerer Risikofaktoren zu kompetenten, glücklichen Erwachsenen wurde (Zahlen nennt sie aus dem Gedächtnis). Als fünf Faktoren nennt sie mindestens eine stabile Person im Umfeld, auch außerhalb der Familie, Selbstwirksamkeit, Selbstregulation, soziale Beziehungen und Problemlösefähigkeit. Das deckt sich mit wunschkind beim Schutzfaktor Beziehung und bei der Selbstwirksamkeit; Schicksal und Umstände lassen sich laut ihr nicht kontrollieren, aber Eltern können Selbstständigkeit und Problemlösen stark fördern. Sie warnt vor dem Bild vom Stehaufmännchen: Resilienz sei ein Prozess und kein Reflex, und es dürfe einem auch lange schlecht gehen, was an die Warnung der wunschkind-Gäste vor toxischer Positivität erinnert."
     }
    ],
    "quellen": [
@@ -17766,6 +17945,22 @@ window.WISSEN = {
      "datum": "2022-04-19",
      "minute": "28:12",
      "thema": "Die sechs Säulen"
+    },
+    {
+     "podcast": "kinderdolmetscher",
+     "nr": 82,
+     "titel": "#74 Gefühle aushalten: Wie wir die Resilienz unserer Kinder stärken",
+     "datum": "2026-12-12",
+     "minute": "27:45",
+     "thema": "Kauai-Studie und die fünf Faktoren, die Kinder stark machen"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 266,
+     "titel": "Willi wills wissen - wovon träumen Kinder und wie können Eltern sie bestärken?",
+     "datum": "2026-12-15",
+     "minute": "28:27",
+     "thema": "Unerfüllte Träume und Scheitern als Schule des Lebens"
     }
    ],
    "verwandt": [
@@ -17773,7 +17968,8 @@ window.WISSEN = {
     "frustrationstoleranz",
     "gefuehle-begleiten",
     "psychische-gesundheit-kind",
-    "selbststaendigkeit"
+    "selbststaendigkeit",
+    "traeume-bestaerken"
    ],
    "medizinisch": false,
    "einleitung": "Du möchtest dein Kind stark machen für das, was kommt, für Streit, Trennungen und schwere Zeiten, und dich selbst auch. Hier geht es darum, was Resilienz eigentlich ist und welche Rolle du und der Alltag dabei spielen. Dazu kommen ein paar kleine Übungen, die du direkt ausprobieren kannst."
@@ -17825,6 +18021,10 @@ window.WISSEN = {
    ],
    "sichtweisen": [
     {
+     "podcast": "mutti",
+     "text": "Die Hosts sehen das Einfordern von Höflichkeit anders als Kathy Weber, für die Respekt kein Anspruch an das Kind ist. Eine Host würde verlangen, dass das Kind nett fragt, und erst dann helfen, und das jedes Mal konsequent. Ruft ein Kind nur ein Wort wie „Durst“, bleibst du sitzen und fragst nach, ob es eine Bitte hat; in einer Familie wird die Bitte vorgesagt und vom Kind wiederholt, bis es sie selbst formulieren kann. Die Hosts erwähnen, dass Höflichkeit einzufordern oft verteufelt wird; wenn es dich nicht stört, musst du es nicht einfordern, und am Anfang finden Kinder das blöd, wenn sie es nicht anders kennen."
+    },
+    {
      "podcast": "gfk",
      "text": "Kathy Weber erklärt, dass in der Gewaltfreien Kommunikation Werte und Bedürfnisse dasselbe sind: Respekt ist ein Bedürfnis, kein Anspruch an andere. Der Satz „das ist respektlos“ ist für sie eine Bewertung und keine Beobachtung, und schon dieses Urteil hält sie für respektlos. Ob man sich respektlos behandelt fühlt, entscheidet laut ihr jeder selbst; es sei ein Interpretationsgefühl, kein echtes Gefühl wie Schreck oder Irritation. Kinder tun nichts ohne Grund und versuchen mit jedem Verhalten, ein Bedürfnis zu erfüllen. Respekt und Integrität beschäftigten eher Erwachsene, Kinder seien mit Fürsorge, Sicherheit, Autonomie und Zugehörigkeit befasst. Sie grenzt Respekt klar von Angst ab: Respektierende Kinder beobachten ihre Eltern, stellen Fragen und folgen nicht blind. Kinder, die aus Angst vor Strafe oder für Belohnung handeln, würden hörig. Sogenannte Tyrannen sind für sie kleine Menschen in großer Not, denen Orientierung und Sicherheit fehlen, und sie fragt, wer in solchen Momenten eigentlich respektlos ist. Eltern sind für Kinder natürliche Autoritäten mit Macht und sollen diese fürsorglich einsetzen; die Ordnung im Miteinander gibt man vor. Kathy Weber räumt ein, dass sie selbst mit einem anderen Respektbegriff aufgewachsen ist, dass der Umdenkprozess hart ist und dass es normal ist, wenn Sätze wie „Spucken geht gar nicht“ hochkommen."
     },
@@ -17843,12 +18043,12 @@ window.WISSEN = {
      "thema": "Respekt in der Elternschaft: das Kind so behandeln, wie man selbst behandelt werden will"
     },
     {
-     "podcast": "gfk",
-     "nr": 48,
-     "titel": "64 R- wie Respekt - wie dein Kind endlich respektvoll mit dir umgeht.",
-     "datum": "2021-09-12",
-     "minute": "04:10",
-     "thema": "Respekt als Bedürfnis und als Bewertung"
+     "podcast": "mutti",
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "15:51",
+     "thema": "Nett fragen einfordern und Bitte vorsagen"
     },
     {
      "podcast": "gfk",
@@ -17924,7 +18124,9 @@ window.WISSEN = {
     "Abendritual",
     "Hoch und Tief",
     "Pfannkuchen-Sonntag",
-    "Weihnachtsrituale"
+    "Weihnachtsrituale",
+    "Advent",
+    "Weihnachtstraditionen"
    ],
    "fragen": [
     "Welche Rituale tun Familien gut?",
@@ -17948,10 +18150,10 @@ window.WISSEN = {
     "Begleite das Zähneputzen mit einem gemeinsamen Zahnputzlied.",
     "Erzähl abends, was am Tag schön war, oder danke dafür, auch ohne religiösen Bezug.",
     "Mal gemeinsam ein Bild oder mach zusammen Musik, weil gemeinsames Erschaffen verbindet.",
-    "Wähl kleine, verbindende Momente, die für alle machbar sind, auch wenn sie nur zehn Minuten dauern, etwa nach stressigen Tagen ein gemeinsames Abendessen.",
+    "Wähl kleine, verbindende Momente, die für alle machbar sind und allen Spaß machen, auch wenn sie nur zehn Minuten dauern, etwa nach stressigen Tagen ein gemeinsames Abendessen; bei unregelmäßigem Alltag halte nur ein bis zwei Anker wie das Vorlesen fest.",
     "Bei großem Altersunterschied zwischen Geschwistern wählt abwechselnd für die Kleinen und für die Älteren aus, zum Beispiel Spielrunden nur mit den Älteren.",
     "Sammle abends die Hochs des Tages, etwa mit einem Foto oder Kieselsteinen, die für gute Momente von einer Tasche in die andere wandern.",
-    "Wähl Rituale, die allen Spaß machen, und halte bei unregelmäßigem Alltag nur ein bis zwei Anker wie das Vorlesen fest."
+    "Gib deinem Kind in der Adventszeit Orientierung, etwa mit einem Adventskalender oder einem gemeinsamen Plan, und prüf Feiertagstraditionen gemeinsam: Behalte nur, was für alle und für dich umsetzbar ist."
    ],
    "sichtweisen": [
     {
@@ -17965,6 +18167,10 @@ window.WISSEN = {
     {
      "podcast": "kinderdolmetscher",
      "text": "Kinderpsychologin Claudia Schwarzlmüller bestätigt den Wert von Wiederholung, Vertrautheit und Orientierung, ordnet Rituale aber nüchtern ein: Für eine später als schön erinnerte Kindheit gebe es keine Checkliste, entscheidend seien Verbindung, gemeinsames Tun und das Familienklima, nicht einzelne Programmpunkte. Erinnerungen ließen sich nicht bestellen; vielleicht bleibe der Regenwurm auf dem Parkplatz hängen statt des Pfannkuchen-Sonntags. Anders als die Mutti-Hosts legt sie damit weniger Gewicht auf das Ritual selbst als auf das Gefühl dabei. Sie nennt als Beispiele ein tägliches Hoch und Tief oder das Sammeln guter Momente, weil das Gehirn Negatives besser erinnere; das sei Training, keine Pflicht. In einer Folge mit Gästen heißt es zudem, bei unregelmäßigem Alltag reichten ein bis zwei feste Anker wie das abendliche Vorlesen, am Wochenende dürfe es locker sein."
+    },
+    {
+     "podcast": "gfk",
+     "text": "Kathy Weber behandelt das Thema in kurzen Advents-Impulsen und über Bedürfnisse. Orientierung (wissen, was, wann, wer, wo und wie passiert) ist für sie ein Unterbedürfnis von Sicherheit und in der Vorweihnachtszeit besonders wichtig; ein Adventskalender oder ein gemeinsamer Plan der vier Wochen sind für sie einfache Strategien dafür, kein Pflichtprogramm. Fragt dein Kind ständig, wie viele Tage es noch sind, zeige das sein Bedürfnis nach Orientierung. Bei Weihnachten solle man Traditionen nicht unreflektiert wiederholen, sondern gemeinsam besprechen, wie das Fest für alle achtvoll wird, vom Zeitpunkt der Bescherung bis zu Essen und Gästen. Sie setzt damit weniger auf das Ritual selbst als auf die Bedürfnisse dahinter."
     }
    ],
    "quellen": [
@@ -17993,22 +18199,6 @@ window.WISSEN = {
      "thema": "Zahnputzlied, Dankbarkeitsritual"
     },
     {
-     "podcast": "mutti",
-     "nr": 19,
-     "titel": "Brauchen Kinder Routinen?",
-     "datum": "2025-04-29",
-     "minute": "41:47",
-     "thema": "Routine mit Ritual verbinden"
-    },
-    {
-     "podcast": "wunschkind",
-     "nr": 76,
-     "titel": "\"Geschwister - eine ganz besondere Liebe\" mit Jan-Uwe Rogge, Alu Kitzerow und Konstantin Manthey",
-     "datum": "2021-11-30",
-     "minute": "50:50",
-     "thema": "Rituale und Geschwisterstreit"
-    },
-    {
      "podcast": "wunschkind",
      "nr": 76,
      "titel": "\"Geschwister - eine ganz besondere Liebe\" mit Jan-Uwe Rogge, Alu Kitzerow und Konstantin Manthey",
@@ -18031,6 +18221,22 @@ window.WISSEN = {
      "datum": "2024-07-27",
      "minute": "32:24",
      "thema": "Was war schön heute? Hoch und Tief"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 231,
+     "titel": "Türchen 1: Wie viele Tage noch bis Weihnachten? | Bedürfnisse im Advent",
+     "datum": "2026-12-01",
+     "minute": "01:40",
+     "thema": "Adventskalender und Vorweihnachtsplan als Strategien für Orientierung"
+    },
+    {
+     "podcast": "gfk",
+     "nr": 235,
+     "titel": "Türchen 5: Weihnachten allen recht machen? | Bedürfnisse im Advent",
+     "datum": "2026-12-05",
+     "minute": "01:29",
+     "thema": "Weihnachten achtvoll feiern, Traditionen hinterfragen"
     }
    ],
    "verwandt": [
@@ -18414,7 +18620,8 @@ window.WISSEN = {
     "Finde dein Warum für die Arbeit und dein Warum für die Mutterschaft und frag, welche Bedürfnisse jeweils zu kurz kommen.",
     "Such kleine Stellschrauben wie Zeiteinteilung, Arbeitsort nah am Wohnort oder feste Mama-Zeit-Tage mit einem Kind.",
     "Mach dir bewusst, dass deine Kinder gut umsorgt sind, und halte es zur Not schriftlich fest.",
-    "Wenn du Arbeitszeit reduzieren willst und einen Partner oder eine Partnerin hast, entscheidet nicht nur nach dem Einkommen, sondern gemeinsam, und bedenkt auch die Folgen für die Rente."
+    "Wenn du Arbeitszeit reduzieren willst und einen Partner oder eine Partnerin hast, entscheidet nicht nur nach dem Einkommen, sondern gemeinsam, und bedenkt auch die Folgen für die Rente.",
+    "Rechne durch, was Teilzeit netto tatsächlich kostet, bevor du sie ausschließt; laut Danielle Graf fällt der Verlust wegen Steuern und Abgaben oft kleiner aus als erwartet. Für manche Familien ist es finanziell trotzdem zu eng."
    ],
    "sichtweisen": [
     {
@@ -18423,7 +18630,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide sprechen das Thema in einer Folge über Zeitkultur mit einer Gästin an, aber politisch und nicht als Frage des Gewissens. Die Gästin erklärt, die meisten heterosexuellen Paare in Deutschland lebten im modernisierten Ernährermodell (er Vollzeit, sie Teilzeit), weil es kaum anders organisierbar sei, nicht weil Frauen weniger Interesse am Beruf hätten. Sie nennt den Frauengesundheitsbericht des Robert Koch-Instituts von 2020, nach dem sich teilzeitbeschäftigte Mütter gesünder fühlen, und sieht Teilzeit oft als kluge Selbstschutz-Entscheidung, die aber arm machen kann, besonders im Alter. Eltern wünschten sich laut Studien deutlich kürzere Wochenarbeitszeiten als 40 Stunden; die 40-Stunden-Woche hält sie für veraltet. Das sind ihre politischen Positionen, Danielle Graf nennt sie einen interessanten Ansatz. Anders als Kathy Weber (gfk) geht es hier also weniger um den inneren Konflikt als um die Rahmenbedingungen, etwa Betreuungszeiten auf dem Land."
+     "text": "Danielle Graf und Katja Seide sprechen das Thema in einer Folge über Zeitkultur mit einer Gästin an, aber politisch und nicht als Frage des Gewissens. Die Gästin erklärt, die meisten heterosexuellen Paare in Deutschland lebten im modernisierten Ernährermodell (er Vollzeit, sie Teilzeit), weil es kaum anders organisierbar sei, nicht weil Frauen weniger Interesse am Beruf hätten. Sie nennt den Frauengesundheitsbericht des Robert Koch-Instituts von 2020, nach dem sich teilzeitbeschäftigte Mütter gesünder fühlen, und sieht Teilzeit oft als kluge Selbstschutz-Entscheidung, die aber arm machen kann, besonders im Alter. Eltern wünschten sich laut Studien deutlich kürzere Wochenarbeitszeiten als 40 Stunden; die 40-Stunden-Woche hält sie für veraltet. Das sind ihre politischen Positionen, Danielle Graf nennt sie einen interessanten Ansatz. Anders als Kathy Weber (gfk) geht es hier also weniger um den inneren Konflikt als um die Rahmenbedingungen, etwa Betreuungszeiten auf dem Land. In einer neueren Folge sagt Danielle Graf, bei einer Reduzierung von 40 auf 30 Stunden sinke das Gehalt wegen Steuern und Abgaben weniger stark als die Stunden, und viele seien über die Höhe von Teilzeitgehältern überrascht gewesen. Rückblickend nennt sie etwa zehn intensive Jahre, in denen man Kinder eng begleitet. Ein Gast (Väterbegleiter) hält das Reden über Vereinbarkeit für Quatsch, weil jede Priorität ihren Preis hat; beide räumen ein, dass es für manche Familien finanziell wirklich zu eng ist."
     }
    ],
    "quellen": [
@@ -18466,6 +18673,14 @@ window.WISSEN = {
      "datum": "2023-02-07",
      "minute": "29:16",
      "thema": "Arbeitszeitwünsche von Eltern"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 264,
+     "titel": "Vatersein - wie aus guten Absichten echte Veränderung wird",
+     "datum": "2026-12-01",
+     "minute": "24:57",
+     "thema": "Teilzeit rechnet sich oft besser als gedacht, Vereinbarkeit hat einen Preis"
     }
    ],
    "verwandt": [
@@ -19688,7 +19903,7 @@ window.WISSEN = {
     "Nimm Kinder von klein auf mit und gib ihnen kleine Aufträge, sobald sie laufen können, etwa etwas holen, die Schuhe wegräumen oder die Tür schließen. Später können sie auch außer Haus etwas übernehmen: die Kitatasche packen, in der Bäckerei bestellen, bei der Nachbarin etwas fragen. Dann braucht es oft keine Ansage mehr.",
     "Bind sie im Haushalt ein, zum Beispiel beim gemeinsamen Wäschefalten (Dreijährige falten schon, Zweijährige helfen beim Zusammenlegen und Einräumen) oder beim Kochen statt in der Spielecke, und hab Geduld, auch wenn es länger dauert.",
     "Sprich deine Gedanken und Handlungsschritte laut aus, wenn keine Gefahr im Verzug ist, zum Beispiel beim umgekippten Glas: Wasser auf dem Tisch, erst Lappen holen, Malsachen weg. Gib dem Kind einen Lappen und erklär auch die Folgeschritte, etwa dass der nasse Lappen aufgehängt werden muss.",
-    "Sei wie ein guter Bergführer: Trau zu, bleib in der Nähe und hilf, wenn dein Kind fragt, greif aber nicht ungefragt in seinen Verantwortungsbereich ein. Überleg, was es schon kann, etwa die Jacke aufhängen, und nimm es ihm dann nicht mehr ab.",
+    "Sei wie ein guter Bergführer: Beobachte zuerst, was dein Kind schon von selbst versucht. Trau zu, bleib in der Nähe und hilf, wenn dein Kind fragt, greif aber nicht ungefragt in seinen Verantwortungsbereich ein. Überleg, was es schon kann, etwa die Jacke aufhängen, und nimm es ihm dann nicht mehr ab.",
     "Sag etwas einmal und erinnere nicht ständig, denn vergisst das Kind etwas, trägt es die Folgen. Sag bei älteren Kindern klar, was ab jetzt ihre Verantwortung ist, zum Beispiel Wecker stellen und anziehen, und nenne eine feste Abfahrtszeit. Verknüpfe Aufgaben nicht mit Strafen wie Taschengeld- oder Fernsehentzug.",
     "Lass größere Kinder Aufgaben ohne Anleitung lösen und frag „Was müssen wir jetzt machen?“, statt Anweisungen zu geben, damit das Kind mitdenkt. Warte geduldig, bevor du selbst eingreifst, denn Kinder wollen manchmal erst etwas fertig machen.",
     "Bei unsicheren Kindern und Grundschulkindern helfen kleine Schritte: das Kind geht auch mal allein ein Stück voraus, oder du begleitest nur noch den halben Schulweg und gehst im Zweifel einen Schritt zurück. Lass das Kind den Weg entdecken („Wo musst du aufpassen?“), statt Regeln aufzuzählen.",
@@ -19698,7 +19913,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts sehen Selbstständigkeit und Verantwortung als zusammengehörig und als Kern der Schulvorbereitung. Sie setzen sich bewusst von Eltern ab, die Kindern alles abnehmen, und kritisieren das Motto „Lasst Kinder Kinder sein“: Wer immer erinnert, nimmt dem Kind das eigene Mitdenken, und wer Aufräumen in Ruhe erledigt, während das Kind spielt, weist ihm die Rolle des Zuschauers zu. Ihr Bild ist der Bergführer, der erst wenig, dann mehr zutraut, bei Bedarf zurückhilft und am Ende die Führung übergibt, im Gegensatz zum Führer, der Frust vermeidet und trägt. Wiederholung stärke Nervenbahnen, meinen sie; das ist ihre persönliche These und nicht belegt. Von Parentifizierung grenzen sie ab: Gemeint sei etwa, dass kleine Kinder tagelang für sich selbst sorgen müssen, ein Geschwisterkind um Schuhe zu bitten gehöre nicht dazu. Zwang, Strafe und Rache lehnen sie ab, und es sei nie zu spät anzufangen. Sie vermuten, dass Eltern oft den Moment verpassen, in dem ein Kind etwas allein kann. Beim Abstand halten plädieren sie für deutlich mehr Freiraum und bedauern, dass Stadtkinder weniger allein unterwegs sind. Zwei- und Dreijährige brauchen laut ihnen aber noch ständige Aufmerksamkeit. Zum kurzen Alleinlassen zu Hause geben sie bewusst keine Empfehlung. Ist ein älteres Kind dauerhaft so ängstlich, dass es nichts allein schafft, sehen sie psychologische Hilfe als sinnvoll an."
+     "text": "Die Hosts sehen Selbstständigkeit und Verantwortung als zusammengehörig und als Kern der Schulvorbereitung. Sie setzen sich bewusst von Eltern ab, die Kindern alles abnehmen, und kritisieren das Motto „Lasst Kinder Kinder sein“: Wer immer erinnert, nimmt dem Kind das eigene Mitdenken, und wer Aufräumen in Ruhe erledigt, während das Kind spielt, weist ihm die Rolle des Zuschauers zu. Ihr Bild ist der Bergführer, der erst wenig, dann mehr zutraut, bei Bedarf zurückhilft und am Ende die Führung übergibt, im Gegensatz zum Führer, der Frust vermeidet und trägt. Wiederholung stärke Nervenbahnen, meinen sie; das ist ihre persönliche These und nicht belegt. Von Parentifizierung grenzen sie ab: Gemeint sei etwa, dass kleine Kinder tagelang für sich selbst sorgen müssen, ein Geschwisterkind um Schuhe zu bitten gehöre nicht dazu. Zwang, Strafe und Rache lehnen sie ab, und es sei nie zu spät anzufangen. Sie vermuten, dass Eltern oft den Moment verpassen, in dem ein Kind etwas allein kann. Beim Abstand halten plädieren sie für deutlich mehr Freiraum und bedauern, dass Stadtkinder weniger allein unterwegs sind. Zwei- und Dreijährige brauchen laut ihnen aber noch ständige Aufmerksamkeit. Zum kurzen Alleinlassen zu Hause geben sie bewusst keine Empfehlung. Ist ein älteres Kind dauerhaft so ängstlich, dass es nichts allein schafft, sehen sie psychologische Hilfe als sinnvoll an. In einer neueren Q&A-Folge zur Kita-Garderobe würden sie ein erschöpftes Kind von zwei Jahren eher unterstützen, raten aber grundsätzlich, zuerst zu warten und zu beobachten, denn Konflikte entstehen oft erst, wenn man dem Kind alles abgenommen hat. Ein Kind braucht außerdem Möglichkeiten, das Gesicht zu wahren, und bei Sechs- bis Achtjährigen darf man eher aussitzen; die beiden Hosts sind sich uneinig, wie viel Aussitzen sinnvoll ist."
     },
     {
      "podcast": "artgerecht",
@@ -19710,7 +19925,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "In „Das gewünschteste Wunschkind“ tauchen zwei Linien auf. Zum einen fordern Gast und Hosts, Kindern echte Aufgaben im Haushalt zu geben und dabei zu bleiben, auch wenn das Kind zunächst nicht will; in den zwei Jahren vor der Schule solle die Haltung zu „Du bist jetzt größer“ kippen, und Konflikte darum lehre das Aushandeln. Eltern, die sofort springen, nähmen dem Kind laut den Hosts die Chance auf Impulskontrolle, und sie sagen, Eltern trauten Kindern oft zu wenig zu. Das liegt nah bei mutti. Zum anderen sagt ein Gast, viele alte Glaubenssätze („nicht verwöhnen“, früh allein schlafen) drehten sich um ein überholtes Selbstständigkeitsverständnis; Nähe- oder Liebesentzug führe nicht zu Selbstständigkeit. Er stellt Verbundenheit in den Mittelpunkt, Eltern sollten beim Regulieren helfen, damit das Kind seine Kräfte entwickelt. Das ähnelt Kathy Webers Blick auf das Bedürfnis. Eine Gästin erinnert außerdem daran, dass Selbstständigkeit viele Hirnleistungen voraussetzt und Eltern Druck von außen nicht ungefiltert weitergeben sollten. Die Gästin Inke Hummel sagt zudem, das richtige Maß beim Loslassen, etwa auf dem Schulweg, lasse sich nur ausprobieren; wer Kinder in Watte packe, erfahre nicht, ob es schon klappen würde."
+     "text": "In „Das gewünschteste Wunschkind“ tauchen zwei Linien auf. Zum einen fordern Gast und Hosts, Kindern echte Aufgaben im Haushalt zu geben und dabei zu bleiben, auch wenn das Kind zunächst nicht will; in den zwei Jahren vor der Schule solle die Haltung zu „Du bist jetzt größer“ kippen, und Konflikte darum lehre das Aushandeln. Eltern, die sofort springen, nähmen dem Kind laut den Hosts die Chance auf Impulskontrolle, und sie sagen, Eltern trauten Kindern oft zu wenig zu. Das liegt nah bei mutti. Zum anderen sagt ein Gast, viele alte Glaubenssätze („nicht verwöhnen“, früh allein schlafen) drehten sich um ein überholtes Selbstständigkeitsverständnis; Nähe- oder Liebesentzug führe nicht zu Selbstständigkeit. Er stellt Verbundenheit in den Mittelpunkt, Eltern sollten beim Regulieren helfen, damit das Kind seine Kräfte entwickelt. Das ähnelt Kathy Webers Blick auf das Bedürfnis. Eine Gästin erinnert außerdem daran, dass Selbstständigkeit viele Hirnleistungen voraussetzt und Eltern Druck von außen nicht ungefiltert weitergeben sollten. Die Gästin Inke Hummel sagt zudem, das richtige Maß beim Loslassen, etwa auf dem Schulweg, lasse sich nur ausprobieren; wer Kinder in Watte packe, erfahre nicht, ob es schon klappen würde. Eine Gästin (Pädagogin und frühere Grundschullehrerin) vertritt einen sehr zurückhaltenden Ansatz: Kinder tragen laut ihr einen inneren Plan in sich, deshalb beobachtet sie zuerst, hilft nur so viel wie nötig und leitet, kommentiert und bewertet möglichst wenig. Das ist ihre persönliche Erfahrung ohne Studie; die Hosts fragen nach, woran man Überforderung erkennt, und übernehmen die Haltung nicht pauschal."
     },
     {
      "podcast": "kinderdolmetscher",
@@ -19720,11 +19935,11 @@ window.WISSEN = {
    "quellen": [
     {
      "podcast": "mutti",
-     "nr": 20,
-     "titel": "Wie gelingt ein stressfreier Morgen mit Kindern?",
-     "datum": "2025-05-06",
-     "minute": "51:35",
-     "thema": "Nicht erinnern, Verantwortung abgeben"
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "42:57",
+     "thema": "Kita-Garderobe: erst beobachten, Gesicht wahren, Aussitzen je nach Alter"
     },
     {
      "podcast": "mutti",
@@ -19775,12 +19990,12 @@ window.WISSEN = {
      "thema": "Haltung: Wir sind ein Team, kein Dienstleister"
     },
     {
-     "podcast": "kinderdolmetscher",
-     "nr": 6,
-     "titel": "#6 Von Zähneputz-Drama bis Alleine-Mach-Erfolge",
-     "datum": "2024-06-29",
-     "minute": "05:19",
-     "thema": "Erste Dinge, die ein Kind alleine machen kann; Service herunterfahren"
+     "podcast": "wunschkind",
+     "nr": 265,
+     "titel": "Weniger erziehen, mehr vertrauen - für ein entspannteres Familienleben",
+     "datum": "2026-12-08",
+     "minute": "04:00",
+     "thema": "Beobachten statt anleiten: der innere Plan des Kindes"
     }
    ],
    "verwandt": [
@@ -19835,8 +20050,8 @@ window.WISSEN = {
    ],
    "kurz": "Kathy Weber sieht Selbstwert als Bedürfnis, das auf fundierter Bindung wächst und über die ganze Kindheit reift. Wenn ein Kind „Ich bin dumm“ oder „Ich kann das nicht“ sagt, übersetzt sie das in einen Wunsch (etwas können oder verstehen wollen), statt zu widersprechen. Wichtig ist ihr, dass Eltern Schutzschild sind, Selbstwert vorleben und das Kind selbst entscheiden lassen, wie es über sich denkt. Gäste von wunschkind ergänzen, dass Selbstvertrauen aus eigenen Erfahrungen und Zutrauen entsteht und dass eine einzelne Erfahrung noch keine Identität ist.",
    "tipps": [
-    "Übersetze „Ich kann das nicht“ mit Empathie („Du würdest das gern können und weißt nicht, wie?“) und frag: Was würde dir helfen?",
-    "Widerlege negative Sätze nicht und verurteile sie nicht; nimm sie mit Gefühl und Bedürfnis auf („Wärst du gern schlauer?“, „Bist du traurig oder sauer?“).",
+    "Übersetze „Ich kann das nicht“ mit Empathie („Du würdest das gern können und weißt nicht, wie?“) und frag: Was würde dir helfen? Widerlege den Satz nicht, sondern nimm ihn mit Gefühl und Bedürfnis auf („Bist du traurig oder sauer?“).",
+    "Mach große Sätze klein: Statt „Ich kann gar nichts“ hilft laut Claudia Schwarzlmüller „Das gelingt dir gerade noch nicht“, und das Scheitern bleibt auf die Sache begrenzt.",
     "Ergänze einen stärkenden Satz in Ich-Form ohne „nicht“, etwa „Ich probiere, es zu schaffen“, und sprich ihn gemeinsam oder stellvertretend für das Kind. Solche Sätze bringen laut Claudia Schwarzlmüller aber wenig, wenn sie nicht zu den täglichen Erfahrungen des Kindes passen.",
     "Feiere Gelungenes gemeinsam („Du hast es allein geschafft“) und wiederhole das Feiern später am Tag. Unterstütze Autonomie mit „Ich bin da, damit du es allein schaffst“, und frag bei Erfolgen, was das Kind diesmal anders gemacht hat, statt nur „Du bist super“ zu sagen.",
     "Leb Fehlerkultur vor: Erzähl, was dir misslungen ist und was du anders machen willst. Eine Note oder ein Fehler ist nur eine Momentaufnahme, schaff zu Hause ein Gegengewicht, indem du Stärken wertschätzt, die nichts mit Noten zu tun haben.",
@@ -19856,7 +20071,7 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Selbstwert lasse sich nicht mit einem Zehn-Punkte-Plan herstellen, und Eltern sollen sich nicht zu viel Verantwortung aufladen. Das Kind sammelt den ganzen Tag Beweise, ob ein Satz stimmt; gute Sätze und Mantren schaden nicht, bringen aber wenig ohne passende Erfahrungen. Sagt ein Kind „Ich bin dumm“, ist das laut ihr oft eine Fehlinterpretation, weil Kinder bis etwa fünf, sechs Jahre Zufall und äußere Gründe noch nicht verstehen; sie rät zu neugierigem Nachfragen, wo Kathy Weber die Aussage als Wunsch übersetzt und die Coachin bei wunschkind nach Ausnahmen fragt. Drei- bis Vierjährige überschätzen sich großartig, was zur magischen Phase gehört und nicht widerlegt werden muss; später darf ehrliches Feedback dazukommen. In der Schule, wo das Kind zum ersten Mal bewertet wird, hält sie ein Gegengewicht zu Hause für wichtig, weil eine Note nur eine Momentaufnahme ist."
+     "text": "Kinderpsychologin Claudia Schwarzlmüller sagt, Selbstwert lasse sich nicht mit einem Zehn-Punkte-Plan herstellen, und Eltern sollen sich nicht zu viel Verantwortung aufladen. Das Kind sammelt den ganzen Tag Beweise, ob ein Satz stimmt; gute Sätze und Mantren schaden nicht, bringen aber wenig ohne passende Erfahrungen. Sagt ein Kind „Ich bin dumm“, ist das laut ihr oft eine Fehlinterpretation, weil Kinder bis etwa fünf, sechs Jahre Zufall und äußere Gründe noch nicht verstehen; sie rät zu neugierigem Nachfragen, wo Kathy Weber die Aussage als Wunsch übersetzt und die Coachin bei wunschkind nach Ausnahmen fragt. Drei- bis Vierjährige überschätzen sich großartig, was zur magischen Phase gehört und nicht widerlegt werden muss; später darf ehrliches Feedback dazukommen. In der Schule, wo das Kind zum ersten Mal bewertet wird, hält sie ein Gegengewicht zu Hause für wichtig, weil eine Note nur eine Momentaufnahme ist. In einer Folge zum Aushalten von Gefühlen ergänzt sie, dass du das Gefühl nach einem Misserfolg begleiten und zugleich helfen kannst, große Sätze kleiner und genauer zu machen, etwa „Diesen Knoten hast du noch nicht allein geschafft“ statt „Ich kann gar nichts“. Das Gehirn springe gern zur schlimmstmöglichen Variante, auch bei Erwachsenen; wichtig sei, bei der Sache zu bleiben."
     }
    ],
    "quellen": [
@@ -19917,12 +20132,12 @@ window.WISSEN = {
      "podcast": "kinderdolmetscher"
     },
     {
-     "nr": 55,
-     "titel": "#54 Warum Kinder sich vergleichen – und was hinter Wettbewerben steckt",
-     "datum": "2026-03-07",
-     "minute": "19:10",
-     "thema": "Selbstbewusstsein nicht abtrainieren, Selbstüberschätzung",
-     "podcast": "kinderdolmetscher"
+     "podcast": "kinderdolmetscher",
+     "nr": 82,
+     "titel": "#74 Gefühle aushalten: Wie wir die Resilienz unserer Kinder stärken",
+     "datum": "2026-12-12",
+     "minute": "34:04",
+     "thema": "Kind sagt „Ich kann das nicht“: Selbstbild klein halten"
     }
    ],
    "verwandt": [
@@ -19981,9 +20196,9 @@ window.WISSEN = {
    ],
    "kurz": "Gestresste Eltern geraten laut Nicola Schmidt innerlich in einen Alarmmodus, werden fahrig oder erstarren. Sie bezeichnet den Atem als Fernbedienung des Stresssystems: kurz ein- und lang ausatmen verändere den inneren Zustand, und wenn du dich beruhigst, beruhige sich auch das Kind über kurz oder lang. Wenn Überforderung dauerhaft anhält, kann professionelle Hilfe sinnvoll sein.",
    "tipps": [
-    "Atme kurz ein und lange aus, etwa fünfmal hintereinander; das verändert nach Aussage der Host den inneren Zustand.",
+    "Atme kurz ein und lange aus, etwa fünfmal hintereinander; das verändert nach Aussage der Host den inneren Zustand, und wenn du dich beruhigst, beruhigt sich das Kind über kurz oder lang mit.",
     "Sag offen, wenn du einen schlechten Tag hast und kurz Ruhe brauchst, und dass es nicht am Kind liegt; Weinen vor dem Kind ist laut den Hosts in Ordnung.",
-    "Beruhige zuerst dich selbst, denn laut der Host beruhigt sich das Kind über kurz oder lang, wenn du dich beruhigst.",
+    "Plane fünf Minuten ohne Telefon als Puffer ein, in denen du merkst, wie es dir geht, und leg abends das Handy in einen anderen Raum.",
     "Entscheide dich klar: jetzt ganz beim Kind sein oder bewusst kurz etwas erledigen und dann zurückkommen, statt halb bei beidem zu sein (Kathy Weber).",
     "Schau mit Beobachtung, Gefühl, Bedürfnis und Bitte auf dich selbst (Selbstempathie), zum Beispiel mit einem Empathietagebuch, in dem du festhältst, welche Gefühle heute da waren.",
     "Setz Grenzen für dich statt gegen andere: Bitte Besuch, sich anzumelden, und stell das Handy auf „Nicht stören“.",
@@ -20002,7 +20217,7 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide holen sich zum Thema viele Gäste, die sich in zwei Punkten einig sind: Unter Stress ist das Gehirn auf Kampf oder Flucht eingestellt, deshalb kommt zuerst die eigene Regulation und erst danach das Erklären oder die Strategie. Das deckt sich mit Nicola Schmidt, die im Podcast auch selbst vorkommt (Tiger-Check, langes Ausatmen, Summen), und mit Kathy Webers Blick auf Selbstempathie. Neu ist das Modell vom Toleranzfenster mit Über- und Untererregung, das Eltern sowohl Wüten als auch Abschalten erklärt. Eine Gästin differenziert, dass Atmen ohne Übung für viele im Akutfall nicht funktioniert, und rät zu aktiven Strategien wie Abklopfen oder Stampfen. Mehrere Gäste betonen außerdem, dass Regulation im ruhigen Alltag vorbereitet wird, über Grundbedürfnisse, Achtsamkeit und das Hinschauen auf eigene Prägungen, und dass das ein Prozess ohne Perfektion ist."
+     "text": "Danielle Graf und Katja Seide holen sich zum Thema viele Gäste, die sich in zwei Punkten einig sind: Unter Stress ist das Gehirn auf Kampf oder Flucht eingestellt, deshalb kommt zuerst die eigene Regulation und erst danach das Erklären oder die Strategie. Das deckt sich mit Nicola Schmidt, die im Podcast auch selbst vorkommt (Tiger-Check, langes Ausatmen, Summen), und mit Kathy Webers Blick auf Selbstempathie. Neu ist das Modell vom Toleranzfenster mit Über- und Untererregung, das Eltern sowohl Wüten als auch Abschalten erklärt. Eine Gästin differenziert, dass Atmen ohne Übung für viele im Akutfall nicht funktioniert, und rät zu aktiven Strategien wie Abklopfen oder Stampfen. Mehrere Gäste betonen außerdem, dass Regulation im ruhigen Alltag vorbereitet wird, über Grundbedürfnisse, Achtsamkeit und das Hinschauen auf eigene Prägungen, und dass das ein Prozess ohne Perfektion ist. In einer Folge mit einem Gast (Väterbegleiter) geht es um erschöpfte Eltern am Abend: Er rät, Erschöpfung ehrlich auszusprechen, statt über die eigene Grenze zu gehen, und Ärger früh im Körper wahrzunehmen. Als Puffer empfiehlt er fünf Minuten ohne Telefon und das Handy abends in einen anderen Raum zu legen."
     },
     {
      "podcast": "kinderdolmetscher",
@@ -20044,11 +20259,11 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 152,
-     "titel": "Wie wir unsere eigene Prägung verarbeiten und Stress verringern können",
-     "datum": "2024-10-08",
-     "minute": "08:16",
-     "thema": "Übererregung und Untererregung"
+     "nr": 264,
+     "titel": "Vatersein - wie aus guten Absichten echte Veränderung wird",
+     "datum": "2026-12-01",
+     "minute": "26:22",
+     "thema": "Erschöpfung ehrlich aussprechen, Puffer ohne Handy"
     },
     {
      "podcast": "wunschkind",
@@ -20548,7 +20763,15 @@ window.WISSEN = {
     "Stillen Milchmenge",
     "weiche Brust",
     "Kohl in der Stillzeit",
-    "Stillstreik"
+    "Stillstreik",
+    "Alkohol in der Stillzeit",
+    "Alkohol Muttermilch",
+    "Muttermilch Antikörper",
+    "Speichel Mythos Stillen",
+    "Schilddrüse Stillen",
+    "Muttermilch verändert sich",
+    "Teilstillen",
+    "Abpumpen"
    ],
    "fragen": [
     "Ist es normal, dass Stillen weh tut?",
@@ -20560,7 +20783,10 @@ window.WISSEN = {
     "Wie verabschieden wir uns von der Brust?",
     "Baby trinkt abends stundenlang, ist das Clustern?",
     "Woran erkenne ich, dass mein Baby genug trinkt?",
-    "Darf ich in der Stillzeit Kohl essen?"
+    "Darf ich in der Stillzeit Kohl essen?",
+    "Verändert sich die Muttermilch im Laufe des Tages?",
+    "Schützt abgepumpte Milch genauso wie Stillen?",
+    "Alkohol in der Stillzeit: worauf muss ich achten?"
    ],
    "alter": [
     "0-1",
@@ -20573,14 +20799,14 @@ window.WISSEN = {
    ],
    "kurz": "Stillen muss man erst lernen. Anhaltende Schmerzen sind nicht normal, dann hilft früh eine Hebamme oder Stillberatung; ob leichtes Unbehagen am Anfang dazugehört, sehen die Stimmen unterschiedlich. Wenn Dauerstillen erschöpft, sind Zufüttern oder Abstillen eine persönliche Entscheidung ohne schlechtes Gewissen; die Hosts von wunschkind lehnen Druck und Dogmen in beide Richtungen ab. Das sind Erfahrungen und Einschätzungen, kein ärztlicher Rat; bei Unsicherheit fragt Hebamme, Stillberatung oder Ärztin.",
    "tipps": [
-    "Hol dir bei Schmerzen früh Hilfe bei Hebamme oder Stillberatung, statt durchzuhalten, und lass echte Schmerzen ohne Ursache abklären.",
+    "Hol dir bei Schmerzen oder Problemen mit der Milchbildung früh Hilfe bei Hebamme oder Stillberatung, statt durchzuhalten, und lass echte Schmerzen ohne Ursache abklären; bei wenig oder stark schwankender Milch sollte laut einer Stillberaterin auch die Schilddrüse ärztlich geprüft werden.",
+    "Schlaf nach Alkohol nicht mit deinem Baby im selben Bett, das gilt für Mutter wie Vater.",
     "Lass abklären, ob ein verkürztes Zungenbändchen dahintersteckt, wenn das Baby schlecht saugt und nicht satt wird.",
-    "Wenn Dauerstillen in einer Clusterphase nicht mehr geht, darfst du einmal Pre-Milch zufüttern, und bei einer Mutter lief die Milchbildung danach normal weiter.",
+    "Wenn Dauerstillen in einer Clusterphase nicht mehr geht, darfst du einmal Pre-Milch zufüttern, und bei einer Mutter lief die Milchbildung danach normal weiter; auch Mischformen aus Stillen, Abpumpen und Flasche oder nur abends stillen sind möglich, und als stillende Person darfst du sagen, dass du nicht mehr möchtest.",
     "Lege beim nächtlichen Abstillen nach Gordon ein stillfreies Zeitfenster fest, etwa 22 bis 2 Uhr, und weite es über etwa eine Woche schrittweise aus, wobei dieses Vorgehen ab zwölf Monaten empfohlen wird und vier Stunden als guter Anfang gelten.",
     "Vermeide Milchstau, indem du tagsüber etwas abpumpst oder einzelne Mahlzeiten weiterstillst und Stillmahlzeiten schrittweise durch Brei oder Flasche ersetzt.",
     "Informiere dich schon in der Schwangerschaft über Clustern: Häufiges Trinken, oft abends, ist laut einer Stillberaterin nicht automatisch ein Zeichen für zu wenig Milch; ob das Baby genug trinkt, zeigen laut einer Stillberaterin mehrere Hinweise zusammen: nasse Windeln, Stuhl, Verhalten, Haut und Muskelspannung und das Gewicht, und bei Zweifeln hilft eine Stillberatung.",
     "Überleg beim Abstillen, welches Bedürfnis hinter dem Stillen steckt (Nähe, Trost, Hunger), plan dafür Alternativen und geh schrittweise vor; beim ersten Nein bleib klar und zugewandt.",
-    "Still so lange, wie es für beide passt, und prüfe Zwischenwege wie nur abends stillen; als stillende Person darfst du sagen, dass du nicht mehr möchtest.",
     "Will dein Baby nachts ständig an die Brust, schau mit einer Stillberatung, ob der Milchtransfer klappt, und erwarte nicht, dass Abstillen oder Flasche den Schlaf automatisch verbessern."
    ],
    "sichtweisen": [
@@ -20598,7 +20824,7 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "text": "Die Hosts Claudia Schwarzlmüller (Kinderpsychologin) und Jana Altmann sprechen mit der Hebamme und Stillberaterin Regine Gresens. Sie sagt, Schmerzen seien nicht normal, sondern ein Signal, meist weil das Kind die Brust nicht gut erfasst, und rät zu früher Beratung statt zu Stillhütchen als erster Lösung; damit ist sie deutlicher als eine mutti-Hostin, die „schmerzfrei“ für idealisiert hält. Eine weiche Brust nach einigen Wochen heiße nicht, dass die Milch weg ist, und sei kein Grund, gleich zuzufüttern; auch Kohl und andere blähende Lebensmittel müsse man in der Stillzeit nicht meiden. Nächtliches Stillen sei meist Einschlafen und Regulation statt Hunger, und Abstillen oder Flasche bringe nicht automatisch bessere Nächte. Beim Abstillen betont sie wie Kathy Weber (gfk) Begleitung von Trauer und Protest und hält zwei Nächte plötzliche Trennung für ziemlich hart, was anders klingt als der Weg einer mutti-Hostin; ein klares Gefühl der Mutter sei Voraussetzung. Alles sind Aussagen der Gästin und kein ärztlicher Rat."
+     "text": "Die Hosts Claudia Schwarzlmüller (Kinderpsychologin) und Jana Altmann sprechen mit der Hebamme und Stillberaterin Regine Gresens. Sie sagt, Schmerzen seien nicht normal, sondern ein Signal, meist weil das Kind die Brust nicht gut erfasst, und rät zu früher Beratung statt zu Stillhütchen als erster Lösung; damit ist sie deutlicher als eine mutti-Hostin, die „schmerzfrei“ für idealisiert hält. Eine weiche Brust nach einigen Wochen heiße nicht, dass die Milch weg ist, und sei kein Grund, gleich zuzufüttern; auch Kohl und andere blähende Lebensmittel müsse man in der Stillzeit nicht meiden. Nächtliches Stillen sei meist Einschlafen und Regulation statt Hunger, und Abstillen oder Flasche bringe nicht automatisch bessere Nächte. Beim Abstillen betont sie wie Kathy Weber (gfk) Begleitung von Trauer und Protest und hält zwei Nächte plötzliche Trennung für ziemlich hart, was anders klingt als der Weg einer mutti-Hostin; ein klares Gefühl der Mutter sei Voraussetzung. Alles sind Aussagen der Gästin und kein ärztlicher Rat. In einer weiteren Folge sagt Regine Gresens, dass sich die Muttermilch im Tagesverlauf, im Verlauf der Stillzeit und beim Abstillen verändert; die Vorstellung, Babyspeichel an der Brust lasse die Mutter sofort passende Abwehrstoffe bilden, nennt sie einen Social-Media-Mythos, denn der Schutz laufe über die Milch und gelte deshalb auch bei abgepumpter Milch. Sie will Druck rausnehmen: Eine gute Mutter hänge nicht am Stillen, und Mischformen aus Stillen, Abpumpen und Flasche seien möglich, was zur Kritik der mutti-Hosts an Stillstigma passt; bei Problemen mit der Milchbildung oder stark schwankender Milchmenge sollte laut ihr auch die Schilddrüse ärztlich abgeklärt werden. Zu Alkohol sagt sie, die Milch habe denselben Alkoholgehalt wie das Blut der Mutter, in der Schwangerschaft solle man ganz darauf verzichten, und nach Alkohol schlafe weder Mutter noch Vater im selben Bett wie das Baby; Fragen zur Stillzeit klärst du mit Hebamme, Stillberatung oder Ärztin."
     }
    ],
    "quellen": [
@@ -20611,12 +20837,12 @@ window.WISSEN = {
      "thema": "Wie die Hosts ihre drei Kinder abgestillt haben"
     },
     {
-     "podcast": "mutti",
-     "nr": 64,
-     "titel": "Abstillen - unsere Erfahrungen Q&A",
-     "datum": "2026-10-28",
-     "minute": "30:30",
-     "thema": "Abstillmethoden: nächtliches Abstillen nach Gordon"
+     "podcast": "kinderdolmetscher",
+     "nr": 81,
+     "titel": "#73 Stillen Pt. 2: Antikörper, Abnehmen & Alkohol",
+     "datum": "2026-12-05",
+     "minute": "04:50",
+     "thema": "Mythos Babyspeichel: Wie Antikörper über die Milch zum Kind kommen"
     },
     {
      "podcast": "gfk",
@@ -20660,11 +20886,11 @@ window.WISSEN = {
     },
     {
      "podcast": "kinderdolmetscher",
-     "nr": 80,
-     "titel": "#72 Stillen: Milch, Mythen und schlaflose Nächte – mit Regine Gresens",
-     "datum": "2026-11-28",
-     "minute": "32:03",
-     "thema": "Nächtliches Stillen: Milch oder Regulation?"
+     "nr": 81,
+     "titel": "#73 Stillen Pt. 2: Antikörper, Abnehmen & Alkohol",
+     "datum": "2026-12-05",
+     "minute": "24:11",
+     "thema": "Alkohol: Nach Alkohol nicht im selben Bett schlafen"
     }
    ],
    "verwandt": [
@@ -20733,7 +20959,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts haben eher mittelstrenge Regeln: Bewegung ist in Ordnung, Herumtoben nicht. Gemeinsame Mahlzeiten sind ihnen als Familienzeit wichtig, weshalb es zum Beispiel beim Frühstück vor der Kita keine Spielzeit gibt. Tischmanieren sehen sie kritisch als kulturell geprägte Norm, die oft der sozialen Abgrenzung dient, und nennen als Beispiel, dass häufiges Aufstehen in Portugal normal ist, in Deutschland nicht. Trotzdem wollen sie, dass ihre Kinder Manieren lernen, damit sie später nicht unangenehm auffallen oder sich schämen. Sie kritisieren, dass Eltern heute oft meinen, Vorbildsein und Liebe reichten, der Rest komme von allein; sonst übernähmen Kita oder Großeltern. Das Essen mit den Händen dürfe man nicht als unzivilisiert abwerten, da das laut ihnen rassistische und koloniale Wurzeln hat. Ein Host findet Manieren persönlich weniger wichtig, der andere führt das auf dessen akademische Herkunft zurück. Beim Zappeln lehnen sie ständiges Ermahnen ebenso ab wie bloßes Hinnehmen, weil ständiges Thematisieren das Verhalten eher einübe; früher hätten sie es sofort kommentiert."
+     "text": "Die Hosts haben eher mittelstrenge Regeln: Bewegung ist in Ordnung, Herumtoben nicht. Gemeinsame Mahlzeiten sind ihnen als Familienzeit wichtig, weshalb es zum Beispiel beim Frühstück vor der Kita keine Spielzeit gibt. Tischmanieren sehen sie kritisch als kulturell geprägte Norm, die oft der sozialen Abgrenzung dient, und nennen als Beispiel, dass häufiges Aufstehen in Portugal normal ist, in Deutschland nicht. Trotzdem wollen sie, dass ihre Kinder Manieren lernen, damit sie später nicht unangenehm auffallen oder sich schämen. Sie kritisieren, dass Eltern heute oft meinen, Vorbildsein und Liebe reichten, der Rest komme von allein; sonst übernähmen Kita oder Großeltern. Das Essen mit den Händen dürfe man nicht als unzivilisiert abwerten, da das laut ihnen rassistische und koloniale Wurzeln hat. Ein Host findet Manieren persönlich weniger wichtig, der andere führt das auf dessen akademische Herkunft zurück. Beim Zappeln lehnen sie ständiges Ermahnen ebenso ab wie bloßes Hinnehmen, weil ständiges Thematisieren das Verhalten eher einübe; früher hätten sie es sofort kommentiert. In einer neueren Folge zum Essenwerfen nehmen sie bei einem Kind, das viel wirft, den Rest oder das Besteck zeitweise weg, um die Situation zu pausieren, und geben weniger auf einmal. Wer ein Brot aus Wut zerreißt, bekommt kein neues, damit das Kind lernt, dass es nicht auf Reset drücken kann. Sie betonen, dass es um wirkliches Wegwerfen und Zerstören geht und nicht darum, dass Spielen mit Essen verboten wäre."
     },
     {
      "podcast": "gfk",
@@ -20775,11 +21001,11 @@ window.WISSEN = {
     },
     {
      "podcast": "mutti",
-     "nr": 17,
-     "titel": "Deshalb erziehen wir nicht mehr Bedürfnisorientiert",
-     "datum": "2025-04-15",
-     "minute": "05:17",
-     "thema": "Zappelndes Kind: wegschieben, abwarten, Spiel daraus machen"
+     "nr": 71,
+     "titel": "Kindern Dinge wegnehmen – Strafe oder Erziehung?",
+     "datum": "2026-12-16",
+     "minute": "14:20",
+     "thema": "Essen wegnehmen, um die Situation zu pausieren"
     },
     {
      "podcast": "gfk",
@@ -20844,7 +21070,10 @@ window.WISSEN = {
     "stille Treppe",
     "Fehlerkultur",
     "Kind haut Konsequenz",
-    "Strafen vermeiden"
+    "Strafen vermeiden",
+    "Dinge wegnehmen",
+    "Wegnehmen als Strafe",
+    "Kind etwas aus der Hand nehmen"
    ],
    "fragen": [
     "Was ist der Unterschied zwischen Strafe und Konsequenz?",
@@ -20855,7 +21084,8 @@ window.WISSEN = {
     "Wie erziehe ich ohne Strafen, wenn der Stress hochkocht?",
     "Ist die stille Treppe eine Strafe?",
     "Sind Wenn-dann-Sätze immer schlecht?",
-    "Was ist die richtige Reaktion, wenn mein Kind haut?"
+    "Was ist die richtige Reaktion, wenn mein Kind haut?",
+    "Darf ich meinem Kind Dinge wegnehmen?"
    ],
    "alter": [
     "1-3",
@@ -20880,7 +21110,7 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts grenzen sich von der bedürfnisorientierten Szene ab, in der ihrer Meinung nach jedes „Wenn, dann“ als schlecht gilt. Das finden sie zu schwarz-weiß. Natürliche Konsequenzen allein sind für sie oft ein Alibi, um sich als gute Eltern zu fühlen, denn gerade bei sozialem Verhalten kommen die Folgen zu spät. Die Unterscheidung zwischen natürlichen und logischen Konsequenzen halten sie für wenig hilfreich. Entscheidend sind für sie Haltung und Verhältnismäßigkeit: Wer will, dass das Kind leidet, bestraft, und Drohungen wie kein Weihnachtsgeschenk bei nicht aufgegessenem Essen sind klar unverhältnismäßig. Eine Host will Drohen und Konsequenzen-Ankündigen klar trennen, die andere hält das teils für Wortklauberei. Beide räumen ein, dass ihnen selbst Drohungen herausrutschen. In einer Folge berufen sie sich außerdem auf eine Studie, nach der Schimpfen das Verhalten nur kurz stoppt und langfristig mit mehr Aggression und Ängsten verbunden ist, ein ruhiges Time-out aber wirke. Ein Kind festzuhalten, um Ruhe zu erzwingen, lehnen sie als Gewalt ab. Auch eine kaputte Sache muss für sie nicht jedes Mal eine Konsequenz haben. Bei einer verweigerten Sonnencreme setzen sie auf lange Kleidung und Hut, ohne das als Folge zu benennen."
+     "text": "Die Hosts grenzen sich von der bedürfnisorientierten Szene ab, in der ihrer Meinung nach jedes „Wenn, dann“ als schlecht gilt. Das finden sie zu schwarz-weiß. Natürliche Konsequenzen allein sind für sie oft ein Alibi, um sich als gute Eltern zu fühlen, denn gerade bei sozialem Verhalten kommen die Folgen zu spät. Die Unterscheidung zwischen natürlichen und logischen Konsequenzen halten sie für wenig hilfreich. Entscheidend sind für sie Haltung und Verhältnismäßigkeit: Wer will, dass das Kind leidet, bestraft, und Drohungen wie kein Weihnachtsgeschenk bei nicht aufgegessenem Essen sind klar unverhältnismäßig. Eine Host will Drohen und Konsequenzen-Ankündigen klar trennen, die andere hält das teils für Wortklauberei. Beide räumen ein, dass ihnen selbst Drohungen herausrutschen. In einer Folge berufen sie sich außerdem auf eine Studie, nach der Schimpfen das Verhalten nur kurz stoppt und langfristig mit mehr Aggression und Ängsten verbunden ist, ein ruhiges Time-out aber wirke. Ein Kind festzuhalten, um Ruhe zu erzwingen, lehnen sie als Gewalt ab. Auch eine kaputte Sache muss für sie nicht jedes Mal eine Konsequenz haben. Bei einer verweigerten Sonnencreme setzen sie auf lange Kleidung und Hut, ohne das als Folge zu benennen. In einer Folge zum Wegnehmen sagen die Hosts, Dinge wegzunehmen sei in Ordnung, um Menschen oder Sachen zu schützen, bei Blödsinn oder wenn eine Situation festgefahren ist, und eine logische Konsequenz, wenn es direkt zum Verhalten passt, etwa der Teller, mit dem geworfen wird; als Strafe halten sie es nicht für empfehlenswert, weil man leicht in immer härtere Strafen gerät. Wichtig ist das Wie: ruhig wegnehmen statt dem Kind etwas wütend aus der Hand zu reißen und danach erklären, warum."
     },
     {
      "podcast": "artgerecht",
@@ -20957,12 +21187,12 @@ window.WISSEN = {
      "thema": "Unterschied Konsequenz und Strafe, Machtkampf"
     },
     {
-     "podcast": "kinderdolmetscher",
-     "nr": 15,
-     "titel": "#15 Wie geht ein Leben ohne Strafen?",
-     "datum": "2024-11-02",
-     "minute": "00:37",
-     "thema": "Bringen Strafen überhaupt etwas?"
+     "podcast": "mutti",
+     "nr": 71,
+     "titel": "Kindern Dinge wegnehmen – Strafe oder Erziehung?",
+     "datum": "2026-12-16",
+     "minute": "33:05",
+     "thema": "Wegnehmen als Strafe oder als Grenzsetzung, Nachbereitung"
     }
    ],
    "verwandt": [
@@ -22789,7 +23019,8 @@ window.WISSEN = {
     "Trotzphase oder Autonomiephase",
     "Kind will alles alleine machen",
     "Nein-Phase",
-    "Wutanfall wegen Brot"
+    "Wutanfall wegen Brot",
+    "hinter jedem Nein ein Ja"
    ],
    "fragen": [
     "Wie viel Selbstbestimmung braucht mein Kind?",
@@ -22800,7 +23031,8 @@ window.WISSEN = {
     "Kind schreit bei Zähneputzen und Anziehen, was hilft?",
     "Was passiert in den Flügeljahren?",
     "Warum flippt mein Kleinkind wegen eines falsch geschnittenen Brots aus?",
-    "Wann beginnt die Trotzphase?"
+    "Wann beginnt die Trotzphase?",
+    "Warum sagt mein Kind morgens schon Nein?"
    ],
    "alter": [
     "1-3",
@@ -22818,15 +23050,15 @@ window.WISSEN = {
     "Lass los, wenn sich das Kind sperrt, erkläre ehrlich, wie es dir damit geht, und gib ihm die Chance, freiwillig zu kooperieren Sieh den Wechsel zwischen eigenem Weg und der Spur der Eltern als normalen Alltag, in dem ein momentaner Frust dazugehört, und sorge dafür, dass das Kind nicht hungrig, müde oder kalt ist.",
     "Prüfe, was dir wirklich wichtig ist, und lass im Alltag Unwichtiges weg, etwa Termine, die du für ein paar Wochen ausfallen lassen kannst, um Stress herauszunehmen.",
     "Entschärfe Dauerkonflikte wie Anziehen, Zähneputzen oder Essen, indem du die Situation umgestaltest (zum Beispiel Fingerfood statt Suppe) oder spielerisch machst, etwa mit einer Anziehstraße oder einem Anziehroboter, und das Kind mitbestimmen lässt, wie etwas geschieht.",
-    "Nimm Ideen des Kindes ernst, frag nach dem Grund und erkläre Folgen, statt sofort Nein zu sagen.",
+    "Bleib bei einem Nein ruhig und mach möglichst wenig Trara darum. Leg Sachen bereit, zieh dir selbst Schuhe und Jacke an und geh in den Flur, ohne zu kommentieren, oder nimm das Kind sanft an die Hand; die meisten Zweijährigen kommen laut den mutti-Hosts hinterher.",
     "Stell Kinder nicht vor zu viele Entscheidungen: Kleine Mitbestimmung wie Einkaufswünsche, ein Lieblingsgericht pro Woche oder Ausflugsideen zählt schon. Schickt dich das Kind beim Anziehen ständig herum, leg eine Zeit lang die Kleidung klar raus und lass später wieder mehr zu.",
     "Bei Gesundheit und Sicherheit darfst du bestimmen: Nimm ein Kind, das auf der Straße wegrennt, an die Hand oder auf den Arm, auch wenn es zieht, denn das ist keine Gewalt, solange du nicht wehtust. Ein schlechtes Gewissen musst du dafür nicht haben. Wenn dir der Weg wirklich egal ist, lass das Kind entscheiden; ist er es nicht, bleib dabei und begleite den Frust.",
-    "Frag dich bei jedem Nein, welches Bedürfnis nach Sicherheit fehlt, etwa Geborgenheit, Führung oder Orientierung. Lass dein Kind so viel wie möglich selbst machen und hilf nur so, dass es den Eindruck hat, es schafft es allein, zum Beispiel indem du den Marmeladendeckel nur anlöst. Zu viel Service erzeugt laut Claudia Schwarzlmüller Frust, den das Kind nicht benennen kann: Ein falsch geschnittenes Brot oder ein hingestellter Teller ist dann oft der Anlass, weil ihm der Prozess weggenommen wurde."
+    "Frag dich bei jedem Nein, wozu das Kind gerade Ja sagt und welches Bedürfnis nach Sicherheit fehlt, etwa Geborgenheit, Führung oder Orientierung. Lass dein Kind so viel wie möglich selbst machen und hilf nur so, dass es den Eindruck hat, es schafft es allein, zum Beispiel indem du den Marmeladendeckel nur anlöst. Zu viel Service erzeugt laut Claudia Schwarzlmüller Frust, den das Kind nicht benennen kann: Ein falsch geschnittenes Brot oder ein hingestellter Teller ist dann oft der Anlass, weil ihm der Prozess weggenommen wurde."
    ],
    "sichtweisen": [
     {
      "podcast": "mutti",
-     "text": "Die Hosts kritisieren das übliche Verständnis von Autonomie als bloßes Wählenlassen: Zwei Pullover zur Auswahl sind für sie Pseudo-Autonomie, wenn das Anziehen an sich nicht verhandelbar ist und Druck entsteht. Alle Konfliktphasen bis zur Pubertät sehen sie als Autonomiephasen. Erleben Kinder keine Autonomie, reagierten sie laut den Hosts mit Wut und Rebellion oder passten sich an, was bei autoritärer Erziehung dem Selbstwert schade. Zugleich grenzen sie sich von Laissez-faire ab und halten Orientierung für nötig. Sie räumen ein, selbst oft zu viele Anweisungen zu geben, und sehen die Veränderung als Prozess. Später berichten sie, dass Kinder bei ständig neuen Wünschen schnell ins Permissive kippen und dann wieder klarere Vorgaben nötig sind. Bei Zweijährigen im Prozess (Anziehen, Losgehen) sollen Kinder dabeibleiben; Zeit einplanen helfe, und das Anziehen spielerisch zu gestalten ebenfalls. Sie kritisieren auch, dass bedürfnisorientierte Eltern oft Bedürfnisse in ihr Kind hineininterpretieren."
+     "text": "Die Hosts kritisieren das übliche Verständnis von Autonomie als bloßes Wählenlassen: Zwei Pullover zur Auswahl sind für sie Pseudo-Autonomie, wenn das Anziehen an sich nicht verhandelbar ist und Druck entsteht. Alle Konfliktphasen bis zur Pubertät sehen sie als Autonomiephasen. Erleben Kinder keine Autonomie, reagierten sie laut den Hosts mit Wut und Rebellion oder passten sich an, was bei autoritärer Erziehung dem Selbstwert schade. Zugleich grenzen sie sich von Laissez-faire ab und halten Orientierung für nötig. Sie räumen ein, selbst oft zu viele Anweisungen zu geben, und sehen die Veränderung als Prozess. Später berichten sie, dass Kinder bei ständig neuen Wünschen schnell ins Permissive kippen und dann wieder klarere Vorgaben nötig sind. Bei Zweijährigen im Prozess (Anziehen, Losgehen) sollen Kinder dabeibleiben; Zeit einplanen helfe, und das Anziehen spielerisch zu gestalten ebenfalls. Sie kritisieren auch, dass bedürfnisorientierte Eltern oft Bedürfnisse in ihr Kind hineininterpretieren. In einer neueren Q&A-Folge zu einer Zweijährigen mit ausgeprägter Nein-Phase sehen sie das Nein als soziales Experimentieren: Es soll gelten und geachtet werden, aber nicht den Alltag bestimmen, und sie raten, ruhig weiterzumachen, nicht zu diskutieren und viel nonverbal zu handeln. Häufiges Neinsagen deuten sie oft, aber nicht immer, als fehlende Sicherheit oder Struktur. Sie räumen ein, dass das manchen zu streng wirken könnte; beim Essen sind sie sich uneinig, wie weit Konsequenzen gehen sollen."
     },
     {
      "podcast": "artgerecht",
@@ -22834,7 +23066,7 @@ window.WISSEN = {
     },
     {
      "podcast": "gfk",
-     "text": "Kathy Weber spricht statt von Trotzphase lieber von der ersten Autonomiephase (etwa anderthalb bis fünf oder sechs Jahre), weil das Kind nicht ärgern will, sondern mitmachen möchte und von seinem Körper und Gehirn überfordert ist. Jedes Nein zeigt für sie ein unerfülltes Unterbedürfnis von Sicherheit an (Nähe, Führung, Grenzen, Orientierung); Autonomie heißt in dieser Phase vor allem selber machen. Später kämen nach ihrem eigenen Konzept (lila Liebe) das Selber-Entscheiden (etwa fünf bis neun) und das Erfahrungensammeln (ab etwa neun) dazu. Eltern müssen laut ihr die Balance zwischen Autonomie und Führung immer neu finden: Was gemacht wird, entscheiden sie, das Wie gestaltet das Kind mit. Im Unterschied zu mutti hält sie zwei konkret gezeigte Wahlmöglichkeiten für hilfreich und offene Fragen für überfordernd; mit mutti teilt sie die Skepsis gegenüber Dauer-Fragen und Machtkämpfen. Sie räumt ein, dass es einfacher klinge, als es im Alltag sei."
+     "text": "Kathy Weber spricht statt von Trotzphase lieber von der ersten Autonomiephase (etwa anderthalb bis fünf oder sechs Jahre), weil das Kind nicht ärgern will, sondern mitmachen möchte und von seinem Körper und Gehirn überfordert ist. Jedes Nein zeigt für sie ein unerfülltes Unterbedürfnis von Sicherheit an (Nähe, Führung, Grenzen, Orientierung); Autonomie heißt in dieser Phase vor allem selber machen. Später kämen nach ihrem eigenen Konzept (lila Liebe) das Selber-Entscheiden (etwa fünf bis neun) und das Erfahrungensammeln (ab etwa neun) dazu. Eltern müssen laut ihr die Balance zwischen Autonomie und Führung immer neu finden: Was gemacht wird, entscheiden sie, das Wie gestaltet das Kind mit. Im Unterschied zu mutti hält sie zwei konkret gezeigte Wahlmöglichkeiten für hilfreich und offene Fragen für überfordernd; mit mutti teilt sie die Skepsis gegenüber Dauer-Fragen und Machtkämpfen. Sie räumt ein, dass es einfacher klinge, als es im Alltag sei. In einer Adventsfolge ergänzt sie, dass hinter vielen Neins ein Ja zum Selbermachen mit den eigenen Händen steckt; je kleiner das Kind, desto mehr Mithilfe, aber keine Übernahme. Perfektion sei nicht das Ziel, das brauche starke Nerven."
     },
     {
      "podcast": "wunschkind",
@@ -22855,20 +23087,20 @@ window.WISSEN = {
      "thema": "Autonomie als Abwesenheit von Kontrolle"
     },
     {
-     "podcast": "mutti",
-     "nr": 10,
-     "titel": "Warum Kinder echte Autonomie brauchen",
-     "datum": "2025-01-28",
-     "minute": "24:09",
-     "thema": "Anweisungen zählen und reduzieren, Konflikte ohne Sieger"
+     "podcast": "gfk",
+     "nr": 244,
+     "titel": "Türchen 14: „Ich will das selber machen!“ | Bedürfnisse im Advent",
+     "datum": "2026-12-13",
+     "minute": "00:00",
+     "thema": "Hinter den Neins stecken Jas, Autonomiephase, Selbermachen"
     },
     {
      "podcast": "mutti",
-     "nr": 50,
-     "titel": "Bin ich zu streng zu meinem Kind?",
-     "datum": "2026-06-09",
-     "minute": "17:45",
-     "thema": "Autonomie bei kleinen Kindern im Alltag"
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "1:03:13",
+     "thema": "Warum es Nein-Phasen gibt, Nein soll gelten, aber nicht den Alltag bestimmen"
     },
     {
      "podcast": "artgerecht",
@@ -22921,6 +23153,91 @@ window.WISSEN = {
    ],
    "medizinisch": false,
    "einleitung": "Kinder wehren sich beim Anziehen und im Alltag oft gegen Anweisungen, und es kommt zu Machtkämpfen. Eltern fragen sich, wie viel Selbstbestimmung ihr Kind braucht und wo sie Grenzen setzen müssen."
+  },
+  {
+   "id": "traeume-bestaerken",
+   "titel": "Träume von Kindern bestärken",
+   "synonyme": [
+    "Träume",
+    "wovon träumt mein Kind",
+    "Berufswunsch",
+    "Kind will Influencer werden",
+    "Wünsche von Kindern",
+    "Elternwort",
+    "Talente fördern"
+   ],
+   "fragen": [
+    "Wie reagiere ich, wenn mein Kind einen unrealistischen Berufswunsch hat?",
+    "Soll ich die Träume meines Kindes bremsen?",
+    "Wie finde ich die Talente meines Kindes und fördere sie?",
+    "Wie bestärke ich mein Kind, seinen eigenen Weg zu gehen?"
+   ],
+   "alter": [
+    "3-6",
+    "6-10"
+   ],
+   "bereiche": [
+    "entwicklung",
+    "gefuehle",
+    "eltern"
+   ],
+   "kurz": "Kinder träumen laut Reporter Willi Weitzel oft mutiger und größer als Erwachsene, und was Eltern darauf sagen, wirkt lange nach. Du kannst deinem Kind helfen, indem du fragst, wovon es träumt, zuhörst, ohne zu bewerten, und Möglichkeiten zum Ausprobieren bietest. Dass du als Elternteil Sorgen um Sicherheit und Geld hast, ist verständlich; entscheidend ist, dass dein Kind nicht dieselben Vorstellungen vom glücklichen Leben haben muss wie du.",
+   "tipps": [
+    "Frag dein Kind regelmäßig, wovon es träumt.",
+    "Hör zu, ohne zu bewerten, Lösungen anzubieten oder zu erklären, warum etwas nicht geht.",
+    "Beobachte die Talente deines Kindes und biete dezent Möglichkeiten zum Ausprobieren, zum Beispiel im Verein.",
+    "Achte darauf, was du deinem Kind mantraartig mitgibst, denn Sätze von dir und von Großeltern oder anderen vertrauten Erwachsenen wirken lange nach.",
+    "Erinnere dich an deine eigene Kindheit und daran, wie du dir deine Eltern gewünscht hättest.",
+    "Frag dich, ob du selbst deine Träume lebst, denn Kinder machen nach, was du tust; Kindheitsträume lassen sich laut Weitzel auch als Erwachsener nachholen."
+   ],
+   "sichtweisen": [
+    {
+     "podcast": "wunschkind",
+     "text": "Danielle Graf und Katja Seide sprechen mit Reporter Willi Weitzel, Autor und Vater von drei Kindern, darüber, wovon Kinder träumen. Weitzel betont Mut und Fantasie: Kinder träumten noch größer als Erwachsene, die ihre Träume angepasst hätten, was nicht unglücklich machen müsse. Eltern sind für ihn die Hauptinfluencer, weil ihr Wort Träume einreden oder ausreden kann; er versteht aber, dass Sorge um Sicherheit und Geld Eltern bremsen lässt, und nimmt sich selbst nicht aus. Er glaubt, dass jedes Kind Begabungen hat und die größten Träume dort liegen, wo die Talente sitzen. Die Hosts ergänzen, dass Kinder nicht dieselben Vorstellungen vom glücklichen Leben haben müssen wie ihre Eltern, und fragen, ob Eltern ihre eigenen Träume leben, weil Kinder nachmachen, was sie sehen. Wie du Kinder bei Enttäuschungen begleitest, ist Thema im Artikel Resilienz."
+    }
+   ],
+   "quellen": [
+    {
+     "podcast": "wunschkind",
+     "nr": 266,
+     "titel": "Willi wills wissen - wovon träumen Kinder und wie können Eltern sie bestärken?",
+     "datum": "2026-12-15",
+     "minute": "01:21",
+     "thema": "Einführung: Wovon träumen wir, und welchen Einfluss haben Eltern?"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 266,
+     "titel": "Willi wills wissen - wovon träumen Kinder und wie können Eltern sie bestärken?",
+     "datum": "2026-12-15",
+     "minute": "07:18",
+     "thema": "Unterschied zwischen Kinder- und Erwachsenenträumen"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 266,
+     "titel": "Willi wills wissen - wovon träumen Kinder und wie können Eltern sie bestärken?",
+     "datum": "2026-12-15",
+     "minute": "21:14",
+     "thema": "Wie die Reaktionen der Eltern Träume beeinflussen"
+    },
+    {
+     "podcast": "wunschkind",
+     "nr": 266,
+     "titel": "Willi wills wissen - wovon träumen Kinder und wie können Eltern sie bestärken?",
+     "datum": "2026-12-15",
+     "minute": "24:19",
+     "thema": "Talente fördern, Träume und Eltern als Vorbild"
+    }
+   ],
+   "verwandt": [
+    "resilienz",
+    "selbstwert-kind",
+    "selbststaendigkeit",
+    "frustrationstoleranz"
+   ],
+   "medizinisch": false,
+   "einleitung": "Dein Kind will Astronautin oder Influencer werden, und du fragst dich, ob du bremsen oder bestärken sollst. Hier geht es darum, wie stark dein Wort Träume prägt und wie du Talente und Mut unterstützt."
   },
   {
    "id": "veraenderungen-umzug",
@@ -24392,11 +24709,15 @@ window.WISSEN = {
    "sichtweisen": [
     {
      "podcast": "wunschkind",
-     "text": "Danielle Graf und Katja Seide sprechen das Thema aus mehreren Richtungen an. Eine Gästin (Psychologin) beschreibt Parentifizierung als Rollentausch: Kinder tragen praktisch oder emotional Aufgaben, die eigentlich die Eltern tragen müssten. Betroffene Kinder fielen oft nicht auf, weil sie angepasst und hilfsbereit wirken; entscheidend seien Dauer, Ausmaß und Alter, und die Gästin betont, dass meist Überforderung und keine böse Absicht dahintersteckt. Als Erwachsene fühlten sie sich laut ihr oft nur wertvoll, wenn sie helfen, und täten sich schwer mit Grenzen. Eine andere Gästin (Coach) und ein Gast (Familienbegleiter) betonen, dass es um Eigenverantwortung statt Schuld geht und dass ein Gespräch mit den eigenen Eltern Sinn machen kann, oft aber nicht; einer von ihnen sagt radikal, niemand sei verpflichtet, eine Beziehung zu den Eltern zu haben. Eine Gästin (Autorin) hält auch einen Kontaktabbruch bei starker Belastung für eine bewusst zu prüfende Option. Eine Gästin aus der Bindungsanalyse spricht von Mustern, die über Generationen wirken sollen, räumt aber selbst ein, dass die Studienlage begrenzt ist. Beim Spruch 'Das hat dir auch nicht geschadet' rät eine Gästin eher zu Gelassenheit und Humor, während Danielle Graf berichtet, dass ein offener Widerspruch bei einem Familienmitglied den Kontakt belastet hat."
+     "text": "Danielle Graf und Katja Seide sprechen das Thema aus mehreren Richtungen an. Eine Gästin (Psychologin) beschreibt Parentifizierung als Rollentausch: Kinder tragen praktisch oder emotional Aufgaben, die eigentlich die Eltern tragen müssten. Betroffene Kinder fielen oft nicht auf, weil sie angepasst und hilfsbereit wirken; entscheidend seien Dauer, Ausmaß und Alter, und die Gästin betont, dass meist Überforderung und keine böse Absicht dahintersteckt. Als Erwachsene fühlten sie sich laut ihr oft nur wertvoll, wenn sie helfen, und täten sich schwer mit Grenzen. Eine andere Gästin (Coach) und ein Gast (Familienbegleiter) betonen, dass es um Eigenverantwortung statt Schuld geht und dass ein Gespräch mit den eigenen Eltern Sinn machen kann, oft aber nicht; einer von ihnen sagt radikal, niemand sei verpflichtet, eine Beziehung zu den Eltern zu haben. Eine Gästin (Autorin) hält auch einen Kontaktabbruch bei starker Belastung für eine bewusst zu prüfende Option. Eine Gästin aus der Bindungsanalyse spricht von Mustern, die über Generationen wirken sollen, räumt aber selbst ein, dass die Studienlage begrenzt ist. Beim Spruch 'Das hat dir auch nicht geschadet' rät eine Gästin eher zu Gelassenheit und Humor, während Danielle Graf berichtet, dass ein offener Widerspruch bei einem Familienmitglied den Kontakt belastet hat. In einer neueren Folge beschreiben Danielle Graf und ein Gast (Väterbegleiter), dass Eltern oft anders sein wollen, im Stress aber das Verhalten zeigen, das sie selbst verletzt hat, weil ihnen die Alternative fehlt; sie betonen Wertschätzung für die Elterngeneration und sehen systemische Gründe, nicht Schuld."
     },
     {
      "podcast": "kinderdolmetscher",
      "text": "Kinderpsychologin Claudia Schwarzlmüller nimmt vor allem Druck heraus: Kinder brauchten keine perfekten Eltern, sondern echte Menschen, die dazulernen. Wer sich wegen eines geringen eigenen Selbstwerts hinterfragt, sei meist schon eine sichere Bezugsperson; alte Geschichten könnten erst dann ein Thema werden, wenn sie einen völlig blockieren, und dann sei Hilfe sinnvoll. Zum Thema Familienerzählungen sagt sie, Sätze wie „du warst schon immer schüchtern“ könnten das Selbstbild prägen; besser sei, konkrete Situationen zu beschreiben. Wie man die eigene Kindheit erinnert, sei teils eine Entscheidung, und Verzeihen tue vor allem dem Verzeihenden gut. Den Trend zu schnellem Kontaktabbruch sieht sie kritisch, räumt aber ein, dass es auf den Einzelfall ankommt. Das setzt einen anderen Akzent als die Wunschkind-Gäste, die stärker auf Abgrenzung und therapeutische Aufarbeitung schauen."
+    },
+    {
+     "podcast": "mutti",
+     "text": "Die Hosts halten den Trauma-Begriff für zu stark ausgeweitet und eigentlich für echte Traumata wie Misshandlung reserviert; die Verwässerung führe laut ihnen dazu, dass echte Betroffene nicht mehr ernst genommen werden. Unfaire, verletzende Erlebnisse in der Kindheit könnten nachhaltig verletzen, seien aber nach ihrer Darstellung keine Traumata, und sie hoffen auf einen eigenen Begriff dafür. Ihr Anliegen sei nicht, Kindheiten kleinzureden, sondern zu zeigen, dass normale Elternfehler hochgespielt werden und eine Kindheit nicht unwiderruflich prägt. Frühere Generationen hätten kaum Zugang zu Therapie gehabt, und perfekt von Anfang an zu sein sei unrealistisch. Aufarbeiten und wohlwollendes Verzeihen halten sie für vereinbar, einen Kontaktabbruch für eine legitime Form des Abschließens; Missbrauch sei nicht zu entschuldigen. Das ist die Sicht der Hosts, nicht fachlich belegt, und sie setzt einen anderen Akzent als die Gäste bei wunschkind."
     }
    ],
    "quellen": [
@@ -24417,12 +24738,12 @@ window.WISSEN = {
      "thema": "Grenze zwischen Selbstständigkeit und Rollenumkehr"
     },
     {
-     "podcast": "wunschkind",
-     "nr": 243,
-     "titel": "Wie zu frühe Verantwortung Kinder prägt und bis ins Erwachsenenleben nachwirkt",
-     "datum": "2026-07-07",
-     "minute": "11:01",
-     "thema": "Langzeitfolgen im Erwachsenenalter"
+     "podcast": "mutti",
+     "nr": 69,
+     "titel": "Mit Nein Phasen umgehen & Selbstständigkeit vs. Kind helfen Q&A",
+     "datum": "2026-12-02",
+     "minute": "08:59",
+     "thema": "Kindheit prägt nicht unwiderruflich, Cycle Breaking, Trauma-Begriff"
     },
     {
      "podcast": "wunschkind",
@@ -24434,11 +24755,11 @@ window.WISSEN = {
     },
     {
      "podcast": "wunschkind",
-     "nr": 80,
-     "titel": "Mit Eltern und Großeltern über bindungsorientierte Elternschaft ins Gespräch kommen",
-     "datum": "2022-02-08",
-     "minute": "16:48",
-     "thema": "Warum der Spruch Selbstschutz ist"
+     "nr": 264,
+     "titel": "Vatersein - wie aus guten Absichten echte Veränderung wird",
+     "datum": "2026-12-01",
+     "minute": "05:13",
+     "thema": "Warum Stress alte Verhaltensweisen hervorholt"
     },
     {
      "podcast": "wunschkind",
