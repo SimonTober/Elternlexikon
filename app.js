@@ -1156,10 +1156,10 @@
   }
   function sswZeile(x) {
     var g = VG_GEWICHT[Math.min(40, x.w)];
-    return '<div class="ssw-box"><div class="ssw-kopf"><span class="ssw-zahl">' + (x.w + 1) + '.</span><span><strong>Schwangerschaftswoche</strong><small>' + x.w + "+" + x.d + "</small></span></div>" +
+    return '<details class="ssw-box"' + (lies("sswZu", false) ? "" : " open") + '><summary class="ssw-kopf" data-ssw><span class="ssw-zahl">' + (x.w + 1) + '.</span><span><strong>Schwangerschaftswoche</strong><small>' + x.w + "+" + x.d + '</small></span><svg class="ssw-pfeil" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>' +
       (g ? '<p class="ssw-text"><strong>Ungefähr ' + g.toLocaleString("de-DE") + " g.</strong> Dein Baby ist jetzt " + esc(gewichtVergleich(g)) + ".</p>" +
         '<p class="ssw-hinweis">Mittelwert laut WHO-Wachstumskurven (Kiserud u. a., 2017). Jedes Baby wächst anders. Fragen besprichst du mit deiner Hebamme oder Ärztin.</p>'
-        : '<p class="ssw-hinweis">Gewichtsangaben gibt es ab der 15. Schwangerschaftswoche.</p>') + "</div>";
+        : '<p class="ssw-hinweis">Gewichtsangaben gibt es ab der 15. Schwangerschaftswoche.</p>') + "</details>";
   }
   // Vorschau: „Schwangerschaft & Geburt“ oben auf der Startseite, sobald ein Baby unterwegs ist
   function kachelGeburt() {
@@ -1967,6 +1967,8 @@
     }
     if (e.target.closest("[data-akut-auf]")) { zeigeAkutThemen(); return; }
     if ((t = e.target.closest("[data-back]"))) { zurueck(); return; }
+    // Schwangerschaftswoche: Eli merkt sich, ob der Kasten auf- oder zugeklappt ist (beim Klick gilt noch der alte Zustand)
+    if ((t = e.target.closest("[data-ssw]"))) { schreib("sswZu", t.parentNode.open); return; }
     if ((t = e.target.closest("[data-dran-neu]"))) {
       dranRunde++;
       var alt = t.closest(".kachel-dran"), box = document.createElement("div");
