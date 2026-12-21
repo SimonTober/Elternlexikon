@@ -322,7 +322,7 @@
       // Vollbild-Player
       $("#fp-close").addEventListener("click", function () { self.schliesseVoll(); });
       $("#fp-stop").addEventListener("click", function () { self.schliessen(); });
-      $("#fp-toggle").addEventListener("click", function () { a.paused ? a.play().catch(function () {}) : a.pause(); });
+      $("#fp-toggle").addEventListener("click", function () { self.umschalten(); });
       $("#fp-back").addEventListener("click", function () { a.currentTime = Math.max(0, a.currentTime - 15); });
       $("#fp-fwd").addEventListener("click", function () { a.currentTime = a.currentTime + 15; });
       $("#fp-prev").addEventListener("click", function () { self.zurueck(); });
@@ -344,7 +344,7 @@
       $("#fp-gehoert").addEventListener("click", function () { self.alsGehoert(!istGehoert(self.folgeKey())); });
       a.addEventListener("ratechange", function () { self.positionState(); });
       a.addEventListener("seeked", function () { self.positionState(); });
-      $("#pl-toggle").addEventListener("click", function () { a.paused ? a.play().catch(function () {}) : a.pause(); });
+      $("#pl-toggle").addEventListener("click", function () { self.umschalten(); });
       $("#pl-back").addEventListener("click", function () { a.currentTime = Math.max(0, a.currentTime - 15); });
       $("#pl-fwd").addEventListener("click", function () { a.currentTime = a.currentTime + 15; });
       $("#pl-close").addEventListener("click", function () { self.schliessen(); });
@@ -520,6 +520,16 @@
       }).join("") + "</ol>";
       q.onclick = function (e) { var b = e.target.closest("[data-queue]"); if (b) { self.qi = Number(b.dataset.queue); var z = self.queue[self.qi]; self.spiele(z.p, z.n, "0:00", true); } };
     },
+    // Pause/Weiter. Nach einem Ladefehler (z. B. kurz kein Netz) wird die Folge neu geladen, sonst bliebe sie stumm.
+    umschalten: function () {
+      var a = this.audio;
+      if (a.error && this.aktuell) {
+        var t = this.aktuell.split("|"), f = folgeInfo(t[0], t[1]);
+        if (f) $("#pl-title").textContent = f.t;
+        a.load();
+      } else if (!a.paused) { a.pause(); return; }
+      a.play().catch(function () {});
+    },
     spiele: function (podcast, nr, minute, ausListe) {
       var f = folgeInfo(podcast, nr);
       if (!f || !sicherUrl(f.a)) return;
@@ -527,7 +537,7 @@
       var a = this.audio, start = Math.max(0, sekunden(minute) - VORLAUF);
       var key = podcast + "|" + nr + "|" + minute;
       // Gleicher Knopf nochmal: Pause/Weiter
-      if (this.aktuell === key && a.src) { a.paused ? a.play().catch(function () {}) : a.pause(); return; }
+      if (this.aktuell === key && a.src) { this.umschalten(); return; }
       var gleicheFolge = this.aktuell && this.aktuell.split("|").slice(0, 2).join("|") === podcast + "|" + nr;
       this.aktuell = key;
       $("#pl-title").textContent = f.t;
