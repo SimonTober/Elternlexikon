@@ -813,7 +813,7 @@ window.WISSEN = {
     "Tu nicht so, als gäbe es keine Aggression, sondern geh offen damit um; sie ganz zu unterbinden, verhindert, dass das Kind den Umgang damit lernt.",
     "Sei dir deiner Vorbildfunktion bewusst, denn laut dem Gast übernehmen Kinder aggressives Verhalten, wenn sie Aggression als Erziehungsmittel erleben.",
     "Pfleg zu Hause eine Streitkultur mit Wertschätzung und Kompromissen.",
-    "Ein einmaliges Beißen in der Kita ist laut dem Gast noch keine psychische Auffälligkeit; schaut, woran es liegt, und holt erst bei Wiederholung ohne Besserung fachliche Hilfe.",
+    "Ein einmaliges Beißen in der Kita ist laut dem Gast noch keine psychische Auffälligkeit; schau, woran es liegt, und hol erst bei Wiederholung ohne Besserung fachliche Hilfe.",
     "Mannschaftssport oder Kampfsport wie Judo können helfen, Aggression zu kanalisieren; einen Wutraum zum Zerstören nur nutzen, wenn er pädagogisch oder therapeutisch begleitet wird.",
     "In Gruppe oder Schule können Rollenspiele und positive Beispiele für Konfliktlösung helfen.",
     "Greif ein, wenn Kinder sich beim Nachspielen von Serien oder Spielen körperlich verletzen oder prügeln; harmlose Spiele pauschal zu verbieten halten Gäste nicht für nötig.",
@@ -1790,7 +1790,7 @@ window.WISSEN = {
     "Still oder füttere bei Hitze häufiger nach Bedarf, statt Wasser oder Tee zusätzlich anzubieten.",
     "Wenn du unsicher bist, prüf die Fontanelle und achte auf die nassen Windeln. Genaue Richtwerte, wie viele es sein sollten, klärst du mit Hebamme oder Kinderärztin.",
     "Bleibt die Windel länger leer, wirkt das Baby schläfrig oder will trotz Anzeichen nicht trinken, geh zügig zum Arzt.",
-    "Nach Beginn der Beikost ist zusätzliches Wasser sinnvoll; bietet Getränke regelmäßig an, drängt sie aber nicht auf.",
+    "Nach Beginn der Beikost ist zusätzliches Wasser sinnvoll; biete Getränke regelmäßig an, dräng sie aber nicht auf.",
     "Lass Getränke für ältere Kinder jederzeit erreichbar, dann holen sie sich, was sie brauchen.",
     "Bei Sorgen von Großeltern hilft es, ihnen zu erklären, dass sich Babys beim Stillen selbst regulieren."
    ],
@@ -1898,7 +1898,7 @@ window.WISSEN = {
     "Leih dir eine Federwiege zuerst aus, auch online, bevor du eine teure kaufst, weil nicht jedes Baby sie mag.",
     "Wenn du allein mit dem Baby bist, kannst du einen Schlaf in der Trage machen und dich zu einem anderen Schlaf mit hinlegen.",
     "Schaff zuerst eine sichere Schlafumgebung (nicht zu weiche Matratze, wenige Decken und Kissen, bei kleinen Babys keine Kuscheltiere) und reduzier dann Reize, etwa statt mehrerer Spieluhren; das ist die Einschätzung der kinderdolmetscher-Hosts, bei Unsicherheit frag Hebamme oder Kinderärztin.",
-    "Bei Zahnen oder Krankheit kuschelt es bis kurz vor dem Einschlafen, legt es hin und streichelt sein Gesicht; beruhigt es sich nach kurzer Zeit, ist laut den mutti-Hosts alles gut, sonst nehmt es wieder hoch.",
+    "Bei Zahnen oder Krankheit kuschel es bis kurz vor dem Einschlafen, leg es hin und streichel sein Gesicht; beruhigt es sich nach kurzer Zeit, ist laut den mutti-Hosts alles gut, sonst nimm es wieder hoch.",
     "Halte einen immer gleichen Ablauf vor dem Schlafen ein, etwa Baden, Massieren oder Kuscheln im selben Sessel, und wechsle ihn nicht bei jedem vermeintlichen Entwicklungsschub.",
     "Wenn das Baby weint, halte es nach Möglichkeit im Arm, denn laut Nicola Schmidt ist Weinen am Körper weniger stressig als allein. Wenn du selbst am Ende bist, leg das Baby sicher ab und hol Hilfe.",
     "Achte auf erste Müdigkeitszeichen wie schneller auf- und zugehende Augen und leg das Kind dann schlafen, nicht erst, wenn es in den Alltag passt.",
@@ -2149,7 +2149,7 @@ window.WISSEN = {
     "Halte das Kind sichtbar und zieh ihm keine dicken Jacken an, die die Luftzirkulation behindern.",
     "Probier vor dem Kauf Modelle in einer Trageberatung aus, etwa über Trageschulen, das Tragenetzwerk oder Hebammen, statt im Internet das Falsche zu bestellen.",
     "Gib dem Kind zusätzlich Zeit am Boden, um seinen Körper selbst zu erkunden. Tragen ersetzt das nicht.",
-    "Wenn Tragen nicht klappt, lasst eine andere Person es versuchen oder gebt Nähe auf dem Schoß und im Arm. Verspannte Eltern tun laut der Gästin weder sich noch dem Kind einen Gefallen."
+    "Wenn Tragen nicht klappt, lass eine andere Person es versuchen oder gib Nähe auf dem Schoß und im Arm. Verspannte Eltern tun laut der Gästin weder sich noch dem Kind einen Gefallen."
    ],
    "sichtweisen": [
     {
@@ -2523,7 +2523,7 @@ window.WISSEN = {
     "Bist du unsicher, prüf, ob das genannte Bedürfnis das wirkliche ist. Probier mehrere Strategien aus und schreib sie ruhig auf; stellt sich deine Vermutung als falsch heraus, ist das normal.",
     "Zeig deinem Kind, dass du eigene Bedürfnisse hast und dich darum kümmerst, und such gemeinsam Lösungen, wenn Bedürfnisse aufeinandertreffen.",
     "Benenn Bedürfnisse in Kindersprache, zum Beispiel Alleinzeit, und klär, wer in dieser Zeit für das Kind zuständig ist.",
-    "Bei Sicherheit und Schutz, etwa beim Geschwisterstreit mit Schlagen, geht dazwischen und trennt, ohne zu verurteilen.",
+    "Bei Sicherheit und Schutz, etwa beim Geschwisterstreit mit Schlagen, geh dazwischen und trenne, ohne zu verurteilen.",
     "Bist du bei Spiel und Spaß blockiert, gib dir erst Empathie und schau dann, wie du bereit werden kannst mitzumachen.",
     "Plan am Wochenende nur die wichtigsten Bedürfnisse, höchstens drei pro Person, und erfülle andere schon unter der Woche. Frag am Abend, was gefeiert und was bedauert wird.",
     "Versuch nicht, für jedes Verhalten ein Bedürfnis zu konstruieren, und setz dich nicht unter Druck, alles sofort zu erfüllen. Protestiert ein Baby kurz in der Trage, darfst du es trotzdem tragen und begleiten; schreit es länger oder wirkt es schmerzerfüllt, lass das ärztlich abklären."
@@ -3608,7 +3608,7 @@ window.WISSEN = {
     "Das Baby sollte möglichst aufrecht sitzen, ohne dass der Kopf nach vorn fällt oder der Hals abknickt.",
     "Stell die Gurte beim Neugeborenen in die unterste Einstellung, zieh sie fest an und lass keine dicke Kleidung wie einen Schneeanzug darunter; die Beine gehören nicht auf das Gurtschloss.",
     "Kontrolliere bei gegurteten Schalen den Gurtverlauf (Beckengurt übers Becken, Schultergurt hinten um die Schale) und lies die Anleitungen von Auto und Sitz, besonders zum Airbag.",
-    "Nach der Babyschale kann ein Reboarder (rückwärtsgerichteter Sitz) laut der Expertin lange genutzt werden; prüft beim Probesitzen auch Platz für Beine und Mitfahrende.",
+    "Nach der Babyschale kann ein Reboarder (rückwärtsgerichteter Sitz) laut der Expertin lange genutzt werden; prüf beim Probesitzen auch Platz für Beine und Mitfahrende.",
     "Nutze später einen Folgesitz so lange wie möglich, statt ihn schon bei der Mindestgröße zu wechseln, und gib dem Kind bei Unlust mindestens eine Sitzerhöhung mit Gurtführung.",
     "Kauf gebrauchte Sitze nur aus verlässlicher Quelle mit bekannter Vorgeschichte und beachte die Herstellerangaben zu Lebensdauer und Unfall.",
     "Willst du fliegen, besorg für die Babyschale eine Flugzulassung oder leih, tausche oder miete einen zugelassenen Sitz."
@@ -3983,7 +3983,7 @@ window.WISSEN = {
     "Prüf vorher, ob Windel, Hunger und Körper in Ordnung sind. Meldet sich das Baby nach wenigen Minuten wieder, kann es Hunger haben, dann gibst du die Flasche.",
     "Gib nachts nicht bei jedem Aufwachen sofort die Flasche, denn damit ersetzt du die Schlafassoziation nur. Der Schnuller kann ebenfalls so eine Assoziation sein. Variiere die Einschlafhilfe, etwa Streicheln, Singen oder Geschichte, und leg das Kind wach hin; plan dafür eine anstrengende Woche ein.",
     "Wird das Baby eher hysterisch oder panisch, begleitet es enger.",
-    "Bei größeren Kindern: Bringt das Kind nach dem Aufwachen mit Streicheln oder Küsschen zurück in sein Bett, statt es im Elternbett zu lassen.",
+    "Bei größeren Kindern: Bring das Kind nach dem Aufwachen mit Streicheln oder Küsschen zurück in sein Bett, statt es im Elternbett zu lassen.",
     "Sorg bei größeren Kindern dafür, dass es nachts im Zimmer warm genug ist, ohne dass jemand aufstehen muss, etwa mit Heizung, Kuscheldecke, längerem Schlafanzug oder dickeren Socken. Eine Heizdecke ist laut den mutti-Hosts für Kinder nachts tabu (Brand-, Überhitzungs- und Verbrennungsgefahr).",
     "Nutz Märchenfiguren wie Schlaffee oder Schnullerfee, um dem Kind Etappen vorzugeben, und frag, ob es sich den nächsten Schritt zutraut.",
     "Sag älteren Kindern tagsüber, was nachts gilt (zum Beispiel kein Wärmekissen und keine Hörfigur von dir mitten in der Nacht), und dass es bei Angst oder Albtraum zu dir kommen darf. Trau dem Kind zu, wieder ins Bett gebracht zu werden, lass es damit aber nicht allein."
@@ -4721,7 +4721,7 @@ window.WISSEN = {
    ],
    "kurz": "Ob Eltern ein Team sind, entscheidet vor allem die Haltung: Beide fühlen sich verantwortlich und blicken wohlwollend auf den anderen. Wichtiger als eine 50-50-Aufteilung ist, dass nicht einer die Verantwortung trägt, während der andere nur hilft. Alle Podcasts raten, bei Ärger zuerst bei sich selbst zu schauen und dann ruhig zu sprechen, statt den Partner zu belehren. Kathy Weber (gfk) ergänzt, dass jeder seinen eigenen Weg gehen darf und der Partner Nein sagen kann, außer wenn ein Kind geschützt werden muss.",
    "tipps": [
-    "Klär mit deinem Partner oder deiner Partnerin pro Situation, wer verantwortlich ist, zum Beispiel einer macht die Küche und der andere bringt die Kinder ins Bett, und lass den anderen machen, ohne bei jeder Abweichung einzuspringen. Macht die Aufgaben sichtbar, etwa mit einer Liste, einem Kartenset oder einem Flipchart, damit auch dein Partner oder deine Partnerin sieht, was im Alltag alles anfällt.",
+    "Klär mit deinem Partner oder deiner Partnerin pro Situation, wer verantwortlich ist, zum Beispiel einer macht die Küche und der andere bringt die Kinder ins Bett, und lass den anderen machen, ohne bei jeder Abweichung einzuspringen. Mach die Aufgaben sichtbar, etwa mit einer Liste, einem Kartenset oder einem Flipchart, damit auch dein Partner oder deine Partnerin sieht, was im Alltag alles anfällt.",
     "Greif nur ein, wenn es eskaliert, etwa wenn der andere das Kind anschreit oder selbst weint, und sag dann klar „Stopp, ich übernehme“. Sonst frag vorher, ob der andere Unterstützung möchte, und vereinbare ein Codewort für den Wechsel, das auch für den anderen passt. Weint das Kind nach einer Konsequenz des anderen, tröste kurz, frag nach dem Grund und zeig, dass du hinter der Entscheidung stehst.",
     "Atme aus und spür nach, welches Gefühl aufkommt, bevor du den anderen unterbrichst oder korrigierst. Frag dich auch, ob der andere gegen dich gehandelt hat oder gerade für die Familie etwas anderes getan hat.",
     "Sprich Kritik später und ohne Kind an, in Ich-Form und mit Was- und Wie-Fragen statt Warum-Fragen. Frag vorher, ob der andere etwas hören möchte, und nimm ein Nein an.",
@@ -5299,13 +5299,13 @@ window.WISSEN = {
    "tipps": [
     "Besuche einen Erste-Hilfe-Kurs speziell für Babys und Kinder. Laut einer Gästin kommt das im normalen Führerscheinkurs nicht vor, und Eltern könnten im Ernstfall mehr, als sie sich zutrauen.",
     "Bleib möglichst ruhig. Kinder übernehmen die Stimmung der Eltern, und ruhige Eltern erleichtern alles Weitere.",
-    "Beim Verschlucken: Greift nicht in den Mund. Solange das Kind hustet, Luft holen oder schreien kann, abwarten. Klappt das nicht mehr, folgen laut der Trainerin Rückenschläge, bei Babys dann Brustkorbkompressionen, ab einem Jahr der Oberbauchgriff, und der Rettungsdienst wird gerufen.",
+    "Beim Verschlucken: Greif nicht in den Mund. Solange das Kind hustet, Luft holen oder schreien kann, abwarten. Klappt das nicht mehr, folgen laut der Trainerin Rückenschläge, bei Babys dann Brustkorbkompressionen, ab einem Jahr der Oberbauchgriff, und der Rettungsdienst wird gerufen.",
     "Bei einem Kind ohne Atmung beginnt die Wiederbelebung nach Schilderung der Gästin mit fünf Beatmungen, danach im Wechsel 30 Mal drücken und zweimal beatmen. Ruf den Rettungsdienst (112), sobald du kannst, am besten per Lautsprecher, und mach ohne Pause weiter. Ein Baby wird dabei mit Neutralstellung des Kopfes und zwei Fingern behandelt. Ein Kurs übt genau das.",
-    "Bei einem Krampfanfall legt das Kind sicher hin, haltet es nicht fest, steckt nichts in den Mund und schaut auf die Uhr. Beim ersten Anfall oder ohne Notfallmedikament ruft den Rettungsdienst.",
-    "Bei Verdacht auf Vergiftung: Entfernt die Substanz aus der Reichweite des Kindes und ruft sofort die Giftinformationszentrale an. Folgt ihren Anweisungen und gebt nichts ein, ohne vorher nachzufragen. Speichert die Nummer schon jetzt im Handy.",
-    "Nach einem Sturz auf den Kopf beobachtet das Kind auf verändertes Wesen, Erbrechen, Gedächtnislücken und starke Kopfschmerzen. Bei Babys unter sechs Monaten seien die Ärzte vorsichtiger.",
+    "Bei einem Krampfanfall leg das Kind sicher hin, halte es nicht fest, steck nichts in den Mund und schau auf die Uhr. Beim ersten Anfall oder ohne Notfallmedikament ruf den Rettungsdienst.",
+    "Bei Verdacht auf Vergiftung: Entferne die Substanz aus der Reichweite des Kindes und ruf sofort die Giftinformationszentrale an. Folge ihren Anweisungen und gib nichts ein, ohne vorher nachzufragen. Speichere die Nummer schon jetzt im Handy.",
+    "Nach einem Sturz auf den Kopf beobachte das Kind auf verändertes Wesen, Erbrechen, Gedächtnislücken und starke Kopfschmerzen. Bei Babys unter sechs Monaten seien die Ärzte vorsichtiger.",
     "Entferne Zecken sofort mit einer Zeckenpinzette und notiere das Datum. Einen Katzenbiss lass laut den Ärztinnen und Ärzten lieber gleich anschauen. Bei Verbrennungen kühle kurz mit lauwarmem Wasser und verzichte auf Hausmittel wie Quark oder Zahnpasta.",
-    "Im Zweifel ruft in der Kinderarztpraxis an, statt zu Hause weiter zu grübeln. Die Notaufnahme sei laut den Ärzten für echte Notfälle gedacht; bei Säuglingen sei Zurückhaltung weniger angebracht."
+    "Im Zweifel ruf in der Kinderarztpraxis an, statt zu Hause weiter zu grübeln. Die Notaufnahme sei laut den Ärzten für echte Notfälle gedacht; bei Säuglingen sei Zurückhaltung weniger angebracht."
    ],
    "sichtweisen": [
     {
@@ -5421,7 +5421,7 @@ window.WISSEN = {
     "Lass ein Baby nie absichtlich schreien, und wenn es immer sofort wie am Spieß schreit, lass es ärztlich abklären und lass nicht locker.",
     "Leg das Baby beim Sport oder Wäschefalten neben dich, damit es dich sehen kann.",
     "Probier, wenn nichts hilft, einmal einen Spielbogen aus und denk daran, dass Babys ab etwa drei Wochen gucken wollen und überreizt sein können.",
-    "Gegen Bauchweh helfen Tragen, Abhalten, Kümmel-Fenchel-Öl, Entschäumer-Tropfen und Bakterientropfen, doch sprecht das mit Hebamme oder Kinderarzt ab, denn Kümmel vertragen nicht alle Babys.",
+    "Gegen Bauchweh helfen Tragen, Abhalten, Kümmel-Fenchel-Öl, Entschäumer-Tropfen und Bakterientropfen, doch sprich das mit Hebamme oder Kinderarzt ab, denn Kümmel vertragen nicht alle Babys.",
     "Willst du beim ersten Kind vorbereitet sein, bring dich bei Babys im Umfeld ein, mit wickeln, baden, beruhigen und tragen, und zwar mit echter Verantwortung, nicht nur bei den schönen Momenten.",
     "Verplan nicht den ganzen Nachmittag und lass Raum für das Baby; rechne damit, dass es deinen Zeitplan komplett sprengen kann. Claudia Schwarzlmüller rät außerdem, das Tempo herauszunehmen und freundlich mit sich selbst zu sein, und abends fünf Minuten festzuhalten, was das Baby heute Neues konnte.",
     "Sag beim Wickeln und Pflegen vorher, was du tust, und benenne einfühlsam, was das Baby vermutlich erlebt, statt mechanisch zu hantieren."
@@ -6161,10 +6161,10 @@ window.WISSEN = {
     "Fällt dein Kind nach einem Urlaub zurück, mach einfach konsequent weiter.",
     "Probier verschiedene Schlafarrangements aus und sprich mit dem Kind darüber, was für alle passt, zum Beispiel ein Bodenbett, aus dem das Kind selbst aussteigen kann, oder Einschlafen im großen Bett und nach etwa einer halben Stunde ins eigene Bett tragen (Mischlösung einer der Hosts).",
     "Betone im Alltag das Gemeinsame, zum Beispiel: Wir sind alle zusammen, keiner ist allein.",
-    "Beim Baby im ersten Lebensjahr betonen Gästinnen die Regeln für sicheren Schlaf: Rückenlage, keine Kissen, keine schweren Decken, kein Wasserbett, Rausfallschutz, rauchfreie Umgebung. Frühgeborene oder vorerkrankte Babys sollen laut der Gästin besser im Beistellbett schlafen. Bei Unsicherheit fragt eine Ärztin oder einen Arzt.",
+    "Beim Baby im ersten Lebensjahr betonen Gästinnen die Regeln für sicheren Schlaf: Rückenlage, keine Kissen, keine schweren Decken, kein Wasserbett, Rausfallschutz, rauchfreie Umgebung. Frühgeborene oder vorerkrankte Babys sollen laut der Gästin besser im Beistellbett schlafen. Bei Unsicherheit frag eine Ärztin oder einen Arzt.",
     "Wenn alle gut schlafen, musst du nichts ändern; wenn nicht, pass die Schlafsituation ohne schlechtes Gewissen an. Auch ältere Kinder dürfen vorübergehend zurückkommen, ohne dass es heißt, na siehste.",
     "Frag das Kind, was es braucht, um allein schlafen zu können; manchmal helfen ungewöhnliche Ideen wie ein gemalter Ritter oder Monsterspray aus Wasser.",
-    "Bei Alkohol, Schlafmitteln oder starker Erschöpfung schlaft nicht mit dem Baby auf derselben Fläche."
+    "Bei Alkohol, Schlafmitteln oder starker Erschöpfung schlaf nicht mit dem Baby auf derselben Fläche."
    ],
    "sichtweisen": [
     {
@@ -6590,7 +6590,7 @@ window.WISSEN = {
     "Mach es dem Kind gemütlich: ein lauwarmes Handtuch auf Hände und Füße oder ein Lappen auf der Stirn, wenn es das mag; Vorlesen und Nähe zu einer vertrauten Person helfen laut dem Gast beim Entspannen.",
     "Biete Flüssigkeit löffelchenweise an, ohne dem Kind hinterherzulaufen. Spielt das Kind, weint es mit Tränen, hat es Spucke im Mund und lässt es in 24 Stunden dreimal Urin, ist laut dem Gast alles im grünen Bereich.",
     "Gib kein Fiebermittel, nur damit das Kind trotz Fieber in Kita oder Schule gehen kann; das Fieber kommt laut den Hosts oft wieder.",
-    "Bei einem Krampfanfall mit Fieber ruft die 112 und lasst das Kind im Krankenhaus abklären; der Krampf ist meist schon vorbei, wenn Hilfe kommt.",
+    "Bei einem Krampfanfall mit Fieber ruf die 112 und lass das Kind im Krankenhaus abklären; der Krampf ist meist schon vorbei, wenn Hilfe kommt.",
     "Hol dir Unterstützung, wenn die Angst nach einem Fieberkrampf nicht schwächer wird.",
     "Hab für Nächte und Wochenenden Fieber- und Schmerzmittel sowie ein Thermometer im Haus; im ersten Lebensjahr empfiehlt eine Gästin das Rektalthermometer, später ein Ohrthermometer."
    ],
@@ -6697,7 +6697,7 @@ window.WISSEN = {
     "Wenn du mitten im Clusterfeeding (das Baby will sehr oft trinken) nicht mehr kannst, kannst du zwischendurch eine Flasche geben, was nicht das Ende des Stillens sein muss.",
     "Halte für den Notfall Prämilch bereit.",
     "Wäge ab, wie viel Kraft dir eine Maßnahme spart und wie viel entspannter du dadurch bist.",
-    "Wenn das Baby die Flasche nicht versteht, gebt zuerst abgepumpte Muttermilch hinein, damit es den Zusammenhang lernt, und bietet die Flasche mehrfach an.",
+    "Wenn das Baby die Flasche nicht versteht, gib zuerst abgepumpte Muttermilch hinein, damit es den Zusammenhang lernt, und biete die Flasche mehrfach an.",
     "Probier verschiedene Prämilch-Sorten aus, denn Babys können beim Geschmack wählerisch sein.",
     "Achte auf die Temperatur, denn bei einem Baby passte der Handgelenkstest nicht und es trank lieber etwas wärmere Milch, und aus der Community kam der ungetestete Tipp, bei langsamem Trinken das Saugloch zu vergrößern.",
     "Bei sehr heißen Tagen nennen die Hosts als mögliche Maßnahme, die Flasche häufiger anzubieten und die Milch höchstens um 5 bis 10 Prozent stärker zu verdünnen; sprich dazu im Zweifel mit deiner Ärztin oder deinem Arzt.",
@@ -6834,9 +6834,9 @@ window.WISSEN = {
     "Frag statt „bitte räum auf“ nach der Bereitschaft: „Bist du bereit, dein Zimmer aufzuräumen?“ Kathy Weber hält „bitte“ oft für eine verpackte Forderung.",
     "Frag dich bei jedem „muss“ oder „soll“, welches Bedürfnis dahintersteckt: „Ich will früh aufstehen, weil mir Verlässlichkeit wichtig ist.“ Findest du keins, kannst du es lassen.",
     "Ersetze „immer“ und „nie“ durch eine konkrete Beobachtung im Hier und Jetzt: „Deine Schuhe und Jacke liegen im Wohnzimmer.“, und verteile keine Etiketten wie „faul“ oder „frech“; sie treffen laut einer Gästin das Wesen des Kindes statt sein Verhalten.",
-    "Statt „gleich“ nennt eine konkrete Zeit oder einen Ablauf, etwa „nachdem ich die Wäsche aufgehängt habe“, oder nehmt eine Sanduhr zu Hilfe.",
+    "Statt „gleich“ nenn eine konkrete Zeit oder einen Ablauf, etwa „nachdem ich die Wäsche aufgehängt habe“, oder nimm eine Sanduhr zu Hilfe.",
     "Beschreibe, was du willst, statt was nicht: „Das Messer bleibt auf dem Tisch“ oder „Du bleibst an meiner Hand“. Laut Kathy Weber blendet das Gehirn das „nicht“ aus Verzichte außerdem auf Ironie und Andeutungen („es zieht“), die kleine Kinder laut einer Gästin schlecht verstehen.",
-    "Statt „Ich verstehe dich“ benennt vermutetes Gefühl und Bedürfnis: „Du ärgerst dich, weil der Reißverschluss klemmt.“",
+    "Statt „Ich verstehe dich“ benenne vermutetes Gefühl und Bedürfnis: „Du ärgerst dich, weil der Reißverschluss klemmt.“",
     "Fang klein an: Such dir ein Wort aus, beobachte eine Woche, wann du es benutzt, und notiere Alternativen, ohne Druck Eine Gästin rät außerdem, einige Tage aufzuschreiben, welche Sätze oft fallen, und die Kinder zu fragen; sie melden das laut ihr erstaunlich genau zurück."
    ],
    "sichtweisen": [
@@ -8188,7 +8188,7 @@ window.WISSEN = {
    "tipps": [
     "Frag dich statt „Wie behandle ich alle gleich?“, was jedes Kind jetzt braucht und welche Lösung für alle in Ordnung ist.",
     "Wähle den Aspekt der Gerechtigkeit, der zur Situation passt: Geburtenrangfolge, wer zuerst gefragt hat, wem etwas gehört oder wessen Bedürfnis gerade am dringendsten ist. Kathy Weber setzt nicht immer die Geburtenrangfolge durch.",
-    "Beim Essen stellt Töpfe in die Tischmitte statt fertige Teller nach Rangfolge zu verteilen, und gebt zuerst dem, der zuerst meldet, dass er möchte. Prüft auch, ob wirklich alle gleichzeitig am Tisch sitzen.",
+    "Beim Essen stell Töpfe in die Tischmitte statt fertige Teller nach Rangfolge zu verteilen, und gib zuerst dem, der zuerst meldet, dass er möchte. Prüf auch, ob wirklich alle gleichzeitig am Tisch sitzen.",
     "Führe für kleine Privilegien wie Tür öffnen oder Hörbuch wählen feste Wechsel ein: heute darf das eine Kind, morgen das andere. Sag dem Kind, das gerade zurücksteht, dass du es siehst und morgen wieder bei ihm bist.",
     "Entscheide als Eltern bei Wünschen wie „Mama soll ins Bett bringen“ selbst, wer für welches Kind zuständig ist, und teile es mit. Die Kinder müssen nicht zustimmen, dürfen aber ihren Wunsch äußern.",
     "Begleite Frust und Wut mit Empathie, etwa: „Ich höre dich, du vermisst Mama, ich bin da, wir schaffen das.“ Das kann sich mehrfach wiederholen.",
@@ -8579,7 +8579,7 @@ window.WISSEN = {
     "Frag dein Kind nach Namen und Pronomen und nutze sie. Ein Kind erklärte, es fühle sich weder ganz als Junge noch ganz als Mädchen; die Familie nutzt zu Hause teils andere Pronomen als in der Schule, um Mobbing zu verringern.",
     "Hol früh Ärztinnen und Ärzte dazu, die das Kind begleiten, und such Beratungsstellen oder Austauschgruppen für Eltern.",
     "Frag bei der Schule nach praktischen Lösungen, etwa für Umkleiden beim Sport, zum Beispiel einen eigenen Raum oder versetztes Umziehen.",
-    "Rosa Kleidung ist nicht verboten. Ein Problem entsteht laut einer Gästin, wenn Kinder auf wenige typische Farben, Spielzeuge oder Rollen festgelegt werden. Setzt bewusst Gegengewichte, wenn Verwandte ein Kind nur mit Rosa und Puppen oder nur mit Autos beschenken.",
+    "Rosa Kleidung ist nicht verboten. Ein Problem entsteht laut einer Gästin, wenn Kinder auf wenige typische Farben, Spielzeuge oder Rollen festgelegt werden. Setz bewusst Gegengewichte, wenn Verwandte ein Kind nur mit Rosa und Puppen oder nur mit Autos beschenken.",
     "Frag dich selbst, wo dir Geschlecht begegnet und warum du etwas denkst. Es gibt kein Perfekt, du musst nicht alles sofort hinbekommen.",
     "Sprich ab etwa drei bis vier Jahren mit Kindern über Stereotype, zum Beispiel warum Rosa eine Mädchenfarbe sein soll. Stärke ein Kind gegen Mobbing, indem du erklärst, dass Vielfalt normal ist, statt es vor dem Auslachen zu warnen.",
     "Lies Bücher und Reime umformuliert vor, tausche Pronomen oder Namen aus und streich unnötige Stereotype. Kinderbücher und Serien mit vielfältigen Figuren können ein Einstieg sein.",
@@ -8698,7 +8698,7 @@ window.WISSEN = {
     "Vergleiche deine Kinder nicht; vergleicht sich ein Kind selbst ständig, hilft der Hinweis, dass beide verschieden sind.",
     "Kauf, was ein Kind gerade braucht, ohne dem anderen zwanghaft etwas mitzubringen, und begleite den Frust liebevoll.",
     "Geh selbst gelassen davon aus, dass Ungleichheit kein Problem ist; das überträgt sich auf die Kinder. Wenn Kinder mit kleinem Abstand nicht viel miteinander spielen, hast du nichts falsch gemacht, denn Miteinander muss jahrelang geübt werden.",
-    "Wenn ein Kind petzt, bleibt neutral, fragt, wie es reagieren würde, und haltet das andere Kind nicht in Hörweite zur Standpauke.",
+    "Wenn ein Kind petzt, bleib neutral, frag, wie es reagieren würde, und halte das andere Kind nicht in Hörweite zur Standpauke.",
     "Halte dich heraus, wenn Geschwister sich gegenseitig etwas beibringen.",
     "Arbeite möglichst ohne Etiketten wie großes Kind und Nesthäkchen und gib allen Kindern altersgemäß gleich viel Verantwortung."
    ],
@@ -9864,7 +9864,7 @@ window.WISSEN = {
     "Lass Meinungsänderungen zu: Das Kind darf sie äußern, ob sie umgesetzt werden, ist eine zweite Frage.",
     "Ersetze \"Das macht man nicht\" durch einen klaren Stopp, beschreibe, was du gesehen hast, und frag nach Gefühl und Bedürfnis.",
     "Sag, was du willst, statt zu verbieten, etwa \"Bleib hier bei mir stehen, da bist du in Sicherheit\".",
-    "Statt \"gleich\" nennt eine konkrete Zeit oder Bedingung, und statt \"aber\" probiert \"gleichzeitig\".",
+    "Statt \"gleich\" nenn eine konkrete Zeit oder Bedingung, und statt \"aber\" probier \"gleichzeitig\".",
     "Wenn du ein Nein erwägst, spiegle erst den Wunsch des Kindes und such dann eine Lösung für beide Bedürfnisse.",
     "Sei nachsichtig mit dir: Üben, aus Misslungenem lernen, nicht fertigmachen."
    ],
@@ -11538,7 +11538,7 @@ window.WISSEN = {
     "Sag in einfachen Ich-Sätzen, was du willst, und mach aus einer Erwartung keine Frage oder Bitte, denn ein Nein ist dann eine echte Option; laut Nicola Schmidt hilft es, mit der Stimme unten zu bleiben.",
     "Folge dem Kind zuerst in sein Spiel oder bei seinem Anliegen (zum Beispiel beim Suchen der Schlafmaske) und führe es danach in Mini-Schritten dorthin, wo du hinwillst.",
     "Red weniger und handle mehr: einmal sagen, dich selbst fertig machen, zur Tür gehen und dem Kind Zeit geben, ohne ihm hinterherzulaufen. Zwing es nicht körperlich mitzukommen.",
-    "Bei Schulkindern: Hört zuerst zu, fragt nach der Sicht des Kindes, legt vorher fest, welche Grenzen nicht verhandelbar sind, und sucht für den Rest gemeinsam eine Lösung, auch die zweitbeste.",
+    "Bei Schulkindern: Hör zuerst zu, frag nach der Sicht des Kindes, leg vorher fest, welche Grenzen nicht verhandelbar sind, und such für den Rest gemeinsam eine Lösung, auch die zweitbeste.",
     "Sieh ein Nein auch als Rückmeldung (zu schnell, zu viel, zu wenig Selbstbestimmung) und frag nach dem Grund; nicht jedes Verhalten muss als missglückte Kooperation analysiert werden, und kleine Kinder überblicken die Perspektive anderer noch nicht.",
     "Spiel vorher kooperativ mit dem Kind, etwa Wippen, Schaukeln oder Tanzen. Wenn du einen Partner oder eine Partnerin hast, zeigt sichtbar, dass auch ihr als Erwachsene miteinander kooperiert; laut einer Gästin kooperieren Kinder danach eher.",
     "Beschreib statt zu befehlen die Situation und deine Gefühle (hier ist es unordentlich, ich kann mich so schlecht konzentrieren), und streich Regeln, die nicht nötig sind, damit Platz für wichtige Neins bleibt."
@@ -11901,7 +11901,7 @@ window.WISSEN = {
     "Schließt dein Kind andere ohne Grund aus oder macht es beim Ausgrenzen mit, beende die Spielsituation, etwa indem ihr gemeinsam hineingeht oder nach Hause geht.",
     "Hör dem Kind zuerst zu und spiegle Gefühle und Körperempfindungen, bevor du Lösungen vorschlägst; sammle gemeinsam Strategien wie „Das mag ich nicht“.",
     "Nimm früh Kontakt zur Kita oder Schule auf und bitte darum, ein Auge auf das Kind zu haben; sag dem Kind, dass du das tust.",
-    "Wenn ein Kind andere vom Spiel ausschließt, fragt die Kinder, ob sie Hilfe brauchen, sammelt die Wünsche aller und lasst sie selbst nach Lösungen suchen.",
+    "Wenn ein Kind andere vom Spiel ausschließt, frag die Kinder, ob sie Hilfe brauchen, sammle die Wünsche aller und lass sie selbst nach Lösungen suchen.",
     "Wird dein Kind selbst ausgegrenzt, stärke es und fördere andere Spielkontakte, etwa im Verein; misch dich vor anderen Kindern nicht ein, sondern sprich danach darüber."
    ],
    "sichtweisen": [
@@ -13041,7 +13041,7 @@ window.WISSEN = {
     "Beurteile die Kita nicht danach, ob dein Kind beim Abgeben weint, sondern danach, wie es beim Abholen wirkt.",
     "Hat dein Kind länger keine Lust, frag es und die Erzieher, denn meist haben beide Seiten dasselbe Interesse. Nimm es ernst, wenn es mehrfach verstört nicht hinwill oder dauerhafte körperliche Symptome, starke Ängste oder eine Wesensveränderung nach der Eingewöhnung zeigt, und sprich dann mit der Leitung und auch mit anderen Eltern.",
     "Findet das Kind keinen Anschluss, organisiere Verabredungen mit anderen Kindern und deren Eltern.",
-    "Bei Tagesmüttern oder Tagesvätern behaltet im Blick, dass es weniger Kontrolle von außen gibt als in einer Kita.",
+    "Bei Tagesmüttern oder Tagesvätern behalte im Blick, dass es weniger Kontrolle von außen gibt als in einer Kita.",
     "Wenn du am Limit bist und eine gute Kita findest, nutze den Platz auch nur an einzelnen Tagen und ohne schlechtes Gewissen.",
     "Haut dein Kind in der Kita, tausch dich mit den Fachkräften aus und üb zu Hause, etwa mit Geschichten, in denen Figuren Alternativen zum Hauen finden.",
     "Gib deinem Kind Nähe von zu Hause mit, etwa ein getragenes T-Shirt, ein Kuscheltier am Gürtel oder ein aufgemaltes Herz am Arm.",
@@ -13751,7 +13751,7 @@ window.WISSEN = {
     "Beobachte zuerst und beschreibe neutral, was du siehst („Das Kind sitzt oben auf der Rutsche“), statt zu bewerten („blockiert“, „wegreißt“).",
     "Frag die Kinder, ob sie Hilfe brauchen. Bei Gefahr oder sehr kleinen Kindern greifst du direkt ein.",
     "Bei einem etwa anderthalbjährigen Kind entscheidest du, wann Schluss ist: ankündigen, Schaukel anhalten, Kind herausnehmen und den Frust begleiten.",
-    "Bei älteren Kindern fragt, ob es bereit ist, die Schaukel freizumachen, und lasst ein Nein zu. Spiegelt Freude und Bedürfnis („Du willst selbst entscheiden, wann du fertig bist“) und fragt später wieder.",
+    "Bei älteren Kindern frag, ob es bereit ist, die Schaukel freizumachen, und lass ein Nein zu. Spiegle Freude und Bedürfnis („Du willst selbst entscheiden, wann du fertig bist“) und frag später wieder.",
     "Verzichte auf Drohungen („sonst gehen wir nach Hause“), Bitten („das andere Kind will auch mal“) und leere „Noch zweimal“-Ansagen.",
     "Nimmt ein Kind einem anderen Spielzeug weg: Stopp sagen, benennen, wem es gehört und dass diese Person entscheidet. Gib dem nehmenden Kind Empathie für seinen Wunsch zu spielen, aber reiß es ihm nicht aus der Hand.",
     "Gib dem Kind, das warten muss oder dessen Spielzeug genommen wurde, ebenfalls Empathie und begleite seinen Frust. Geh bei einem Wutausbruch ein Stück von der Schaukel weg.",
@@ -14118,7 +14118,7 @@ window.WISSEN = {
     "Nimm Besonderes zum Beschäftigen mit, das es zu Hause nicht gibt, etwa neue Malbücher, Bilderbücher, Sachbücher oder Neues aus der Bibliothek.",
     "Nutz für Hörbücher richtige Kopfhörer, am besten mit Geräuschunterdrückung, und lade einzelne Hörspiele statt endloser Playlists, damit du nach jeder Geschichte prüfen kannst, ob eine Pause nötig ist.",
     "Spiel in Hörpausen Spiele wie „Ich sehe was, was du nicht siehst“, zähl rote Autos oder sing zusammen.",
-    "Wenn das Kind sich selbst anschnallen will: Gebt ihm den Gurt in die Hand, spielt unterwegs und helft nur so viel wie nötig; bleibt es bei Nein, schnallt es an, begleitet die Wut und endet in Verbindung."
+    "Wenn das Kind sich selbst anschnallen will: Gib ihm den Gurt in die Hand, spiel unterwegs und hilf nur so viel wie nötig; bleibt es bei Nein, schnall es an, begleite die Wut und ende in Verbindung."
    ],
    "sichtweisen": [
     {
@@ -14590,7 +14590,7 @@ window.WISSEN = {
     "Bei Rechnen lohnt früher Blick: Erkennt das Kind Mengen, etwa auf dem Würfel, ohne einzeln abzuzählen? Bleibt es lange beim zählenden Rechnen, sollte man laut einer Gästin spätestens Ende der ersten Klasse handeln.",
     "Setz dort an, was das Kind schon kann, feiere Gelungenes und sieh nicht nur die Fehler, damit es Selbstwirksamkeit erlebt.",
     "Mach Lernen greifbar: mit Händen, Bewegung und Material, und mit Themen, die das Kind liebt (zum Beispiel mit Lieblingstieren rechnen). Bei Rechenschwäche empfiehlt Claudia Schwarzlmüller andere Zugänge wie Bilder, Zahlenstrahl und Material wie Knetkügelchen statt mehr vom Gleichen, und sagt dem Kind, dass die Schwäche nichts über seine Intelligenz sagt.",
-    "Seid eher emotionale Stütze als Trainer; lest vor oder gemeinsam, gebt Raum für andere Stärken wie Sport oder Kreatives und steigt selbst aus Angst und Leistungsdruck aus.",
+    "Sei eher emotionale Stütze als Trainer; lies vor oder gemeinsam, gib Raum für andere Stärken wie Sport oder Kreatives und steig selbst aus Angst und Leistungsdruck aus.",
     "Sprich die Schule auf Entlastung an (Nachteilsausgleich), etwa mündliche Tests, mehr Zeit oder ruhiger Raum; bei Kosten für Therapie frag beim Jugendamt nach.",
     "Bei Konzentrationsproblemen helfen laut einem Gast klare Struktur, nur eine Aufgabe auf einmal, Bewegungspausen statt Strafen, und das Spiel im Flow nicht unnötig zu unterbrechen."
    ],
@@ -15274,7 +15274,7 @@ window.WISSEN = {
     "Denk in Etappen und Phasen statt an das große Ganze: Schau nur auf den nächsten Schritt.",
     "Schaffe dir ein Dorf, etwa Großeltern oder Freundinnen. Wenn du einen Partner oder eine Partnerin hast, spielt euch als Eltern die Bälle zu.",
     "Bündle Handgriffe: Wenn du ohnehin wickelst oder Brei machst, machst du es gleich für alle, und ein gemeinsamer Rhythmus erleichtert den Tag.",
-    "Wenn alle schreien, schaut kurz, was jedes Kind braucht, und versorgt zuerst das Dringendste; bleibt beim Füttern aufmerksam und lasst die Kinder nicht allein.",
+    "Wenn alle schreien, schau kurz, was jedes Kind braucht, und versorge zuerst das Dringendste; bleib beim Füttern aufmerksam und lass die Kinder nicht allein.",
     "Gib jedem Kind Zeit nach Bedarf, zum Beispiel fünf Minuten, und akzeptiere, dass du nicht jedem jederzeit gerecht werden kannst.",
     "Seid flexibel statt perfekt: Der Tag darf mal besser und mal schlechter laufen.",
     "Schau bei der Kita-Gruppe genau hin, wie deine Kinder sind, und sprich mit den Erzieherinnen.",
@@ -15815,7 +15815,7 @@ window.WISSEN = {
    "tipps": [
     "Achte auf Beschwerden, die immer wieder ähnlich ablaufen, nach einigen Stunden vergehen und sich nach Schlaf bessern, und sprich den Kinderarzt darauf an. Lass es einmal fachärztlich anschauen, am besten bei einer Kinderneurologie.",
     "Frag dein Kind offen, was es spürt, statt ihm Antworten in den Mund zu legen, und notiere, wie oft die Anfälle kommen und was vorher passiert ist. Frag auch in der Familie nach Migräne.",
-    "Beim akuten Anfall: Schafft Ruhe und Dunkelheit, lasst das Kind hinlegen und bleibt in der Nähe, wenn es das möchte. Mehr lasse sich über Medikamente hinaus kaum tun, sagt der Gast.",
+    "Beim akuten Anfall: Schaff Ruhe und Dunkelheit, lass das Kind hinlegen und bleib in der Nähe, wenn es das möchte. Mehr lasse sich über Medikamente hinaus kaum tun, sagt der Gast.",
     "Behandle nach ärztlicher Absprache früh, sobald Schmerzen da sind, nicht erst, wenn das Kind lange durchgehalten hat. Medikamente gibt der Arzt nach Alter und Gewicht vor.",
     "Als Basis nennt der Gast weniger Medienzeit, viel Bewegung, einen regelmäßigen Tag-Nacht-Rhythmus und Entspannung.",
     "Zufallsbefunde bei MRT oder EEG sind laut ihm oft ohne Bedeutung. Lass sie dir gut erklären, denn Nervosität der Eltern überträgt sich auf das Kind.",
@@ -16683,7 +16683,7 @@ window.WISSEN = {
     "Spiel, wenn du Lust hast. Wenn nicht, sag es ehrlich und freundlich und biete etwas an, das euch beiden gefällt, etwa kuscheln, ein Buch anschauen oder ein Hörbuch hören.",
     "Nimm dein Kind in den Alltag mit, zum Beispiel beim Wäschefalten, Kochen oder Ausräumen der Waschmaschine, und plan dafür mehr Zeit ein.",
     "Füll zuerst den Beziehungsbrunnen: Spiel, kuschle oder frühstücke erst gemeinsam und zieh dich dann Stück für Stück zurück. Wünsch dir Alleinspiel nicht genau dann, wenn das Kind am meisten Kontakt braucht, etwa am Sonntagmorgen.",
-    "Wenn das Kind nicht allein spielen mag, ermutigt es immer wieder dazu. Fangt klein an („ich komme in fünf Minuten“) und dehnt die Zeit langsam aus.",
+    "Wenn das Kind nicht allein spielen mag, ermutige es immer wieder dazu. Fang klein an („ich komme in fünf Minuten“) und dehne die Zeit langsam aus.",
     "Schenk dem Kind auch Aufmerksamkeit, wenn es ruhig und allein spielt, nicht nur, wenn es stört oder jammert.",
     "Halte den Frust aus, wenn das Kind spielen will und du gerade etwas anderes tust. Er legt sich nach einigen Malen.",
     "Gib Babys und Kleinkindern Alltagsgegenstände zum Entdecken, etwa Flaschen zum Auf- und Zuschrauben, und greif im freien Spiel nicht ständig korrigierend ein. Stör Momente tiefer Vertiefung nicht.",
@@ -17090,7 +17090,7 @@ window.WISSEN = {
     "Erklär dem Kind die Abklärung vom Kind aus: Was fällt dir schwer, was klappt gut? Ziel ist, herauszufinden, wie es unterstützt werden kann.",
     "Lass Stimming (selbstregulierende Bewegungen oder Laute) zu, solange sich niemand verletzt, und gib Spezialinteressen Raum und echtes Interesse.",
     "Finde Kompromisse bei Kleidung, Essen und Mahlzeiten (zum Beispiel vertraute Lebensmittel nach einem anstrengenden Schultag) und sorg zu Hause für einen Ort, an dem Rückzug erlaubt ist.",
-    "Bei Verdacht auf PDA geht es laut dem Gast um eine Haltung auf Augenhöhe und weniger Anforderungen: streicht Regeln und Rituale, die nicht wirklich nötig sind.",
+    "Bei Verdacht auf PDA geht es laut dem Gast um eine Haltung auf Augenhöhe und weniger Anforderungen: streich Regeln und Rituale, die nicht wirklich nötig sind.",
     "Such dir Entlastung und offene Ohren, etwa Familie, andere betroffene Eltern oder eigene therapeutische Unterstützung; Therapien wie Ergotherapie oder Logopädie gehen teils auch ohne Diagnose."
    ],
    "sichtweisen": [
@@ -18151,7 +18151,7 @@ window.WISSEN = {
     "Erzähl abends, was am Tag schön war, oder danke dafür, auch ohne religiösen Bezug.",
     "Mal gemeinsam ein Bild oder mach zusammen Musik, weil gemeinsames Erschaffen verbindet.",
     "Wähl kleine, verbindende Momente, die für alle machbar sind und allen Spaß machen, auch wenn sie nur zehn Minuten dauern, etwa nach stressigen Tagen ein gemeinsames Abendessen; bei unregelmäßigem Alltag halte nur ein bis zwei Anker wie das Vorlesen fest.",
-    "Bei großem Altersunterschied zwischen Geschwistern wählt abwechselnd für die Kleinen und für die Älteren aus, zum Beispiel Spielrunden nur mit den Älteren.",
+    "Bei großem Altersunterschied zwischen Geschwistern wähl abwechselnd für die Kleinen und für die Älteren aus, zum Beispiel Spielrunden nur mit den Älteren.",
     "Sammle abends die Hochs des Tages, etwa mit einem Foto oder Kieselsteinen, die für gute Momente von einer Tasche in die andere wandern.",
     "Gib deinem Kind in der Adventszeit Orientierung, etwa mit einem Adventskalender oder einem gemeinsamen Plan, und prüf Feiertagstraditionen gemeinsam: Behalte nur, was für alle und für dich umsetzbar ist."
    ],
@@ -19350,7 +19350,7 @@ window.WISSEN = {
     "Gib Sicherheit mit, etwa ein Mutmachtier, ein Foto oder einen Duft im Ranzen, und besprich Sicherheitsregeln wie nicht mit Fremden mitgehen, Bescheid sagen, wohin man geht, und nur von abgesprochenen Personen abgeholt werden.",
     "Rechne in den ersten Wochen mit mehr Anhänglichkeit und Gefühlsschwankungen, schenk mehr Nähe, plan keine Nachmittagsverabredungen und hol das Kind früh ab. Gib auch Widerwillen und Angst Raum.",
     "Plan für Hausaufgaben vorab, wie du reagieren willst, wenn dein Kind etwas nicht versteht, und bleib freundlich im Ton, ohne dich mit deinem Wissen aufzudrängen, wenn das Kind es anders gelernt hat.",
-    "Bei Hausaufgabenfrust beginnt mit Einfühlung („Du hast keine Lust, willst es aber schaffen“), benennt das Thema gemeinsam und stellt Wie-Fragen. Lasst das Kind mitentscheiden, womit es anfängt, erlaubt Pausen, probiert Ideen wie in einer Probewoche aus, und macht bei Überforderung Schluss und klärt mit der Lehrkraft, wie viel wirklich verlangt war."
+    "Bei Hausaufgabenfrust beginne mit Einfühlung („Du hast keine Lust, willst es aber schaffen“), benenne das Thema gemeinsam und stell Wie-Fragen. Lass das Kind mitentscheiden, womit es anfängt, erlaube Pausen, probier Ideen wie in einer Probewoche aus, und mach bei Überforderung Schluss und klär mit der Lehrkraft, wie viel wirklich verlangt war."
    ],
    "sichtweisen": [
     {
@@ -19637,7 +19637,7 @@ window.WISSEN = {
     "Nutz für Informationen verlässliche Quellen wie Broschüren und Leitlinien statt Suchmaschinen, die laut einer Gästin vor allem Angst machen.",
     "Halte schöne Alltagsmomente mit den Kindern als Foto oder Video fest. Wenn du einen Partner oder eine Partnerin hast, plant als Paar kleine Inseln, etwa einen Abend auf dem Sofa.",
     "Bei einem schwerstkranken Kind erlebten Eltern ein Palliativteam und ein Kinderhospiz als große Entlastung. Sie erlaubten sich dort auch Lachen und Feste und durften aktiv mitpflegen, statt nur zuzuschauen.",
-    "Bei Fragen von Kindern zu Krieg und Krisen: fragt zuerst zurück, was das Kind gesehen und verstanden hat, bleibt sachlich und zeigt, wo man helfen kann."
+    "Bei Fragen von Kindern zu Krieg und Krisen: frag zuerst zurück, was das Kind gesehen und verstanden hat, bleib sachlich und zeig, wo man helfen kann."
    ],
    "sichtweisen": [
     {
@@ -21101,7 +21101,7 @@ window.WISSEN = {
     "Setze Grenzen früh, bevor etwas eskaliert, und entscheide nicht im Zorn, denn Wut führt schnell in den Strafmodus und du überlegst besser später in Ruhe, was angemessen ist.",
     "Zieh die Folge direkt und sofort, etwa indem du nach der Pfütze gleich nach Hause gehst und das Kind umziehst, und kündige nur an, was du wirklich durchziehen willst; lange Strafen wie eine Woche Hausarrest kann ein Kind zeitlich nicht überblicken; bei Kindern unter etwa drei Jahren stellt laut Herbert Renz-Polster das Kind den Zusammenhang ohnehin nicht her.",
     "Probier vor einer Konsequenz andere Wege: ein Spiel, Gegenständen eine Stimme geben, gemeinsam anpacken oder nonverbale Hinweise. Geht etwas aus Versehen kaputt, braucht es keine Maßnahme, du wischst gemeinsam auf.",
-    "Statt Süßes zu verbieten, vertröstet verbindlich („Nach dem Frühstück gibt es Gummibärchen“) und haltet das Versprechen.",
+    "Statt Süßes zu verbieten, vertröste verbindlich („Nach dem Frühstück gibt es Gummibärchen“) und halte das Versprechen.",
     "Rechne damit, dass es viele Wiederholungen und Jahre brauchen kann, bis eine Konsequenz beim Kind ankommt.",
     "Frag dich im Stressmoment, ob du gerade selbst bereit bist zu kooperieren und was du dafür brauchst, etwa eine Pause oder Empathie, und frag, welches Bedürfnis hinter dem Verhalten des Kindes steckt (Kathy Weber, gfk).",
     "Hast du doch gestraft oder gedroht, verurteile dich nicht, sondern geh zum Kind, bedauere und sag, welches Bedürfnis dir dabei wichtig war; sprich nach Konflikten darüber, statt zu schweigen (Kathy Weber, gfk).",
@@ -21244,7 +21244,7 @@ window.WISSEN = {
     "Frag, ob das Kind eine Idee hat, warum die Lehrkraft so gehandelt hat, aber nur, wenn es dazu bereit ist.",
     "Biete Hilfe beim Klären an (Gespräch, E-Mail, Zettel), ohne etwas zu erzwingen; es muss nicht alles sofort geklärt werden.",
     "Such das Gespräch mit der Lehrkraft ohne Vorwurf, schildere deine Wahrnehmung, frag nach ihrer Sicht und bitte, bei Problemen anzurufen statt zu bestrafen.",
-    "Bei einer Note fragt ruhig nach, welche Note möglich ist und was das Kind dafür tun kann.",
+    "Bei einer Note frag ruhig nach, welche Note möglich ist und was das Kind dafür tun kann.",
     "Unterstütze das Kind, unklare Regeln im Klassenrat einzubringen, und frag später nach, wie es gelaufen ist.",
     "Bei Angst in der Schule helfen Schutz-Strategien wie ein Stein, ein Duft, Familienfotos oder die Möglichkeit, zu Hause anzurufen.",
     "Sag täglich, dass du da bist und dein Kind liebst, egal was es tut."
@@ -23278,7 +23278,7 @@ window.WISSEN = {
     "Gib dem Kind kleine Entscheidungen, etwa welche Puppe in welche Kiste kommt, und zeig Fotos vom neuen Haus und dem Zimmer, zu dem die Kiste gehört, und lass es wichtige Dinge wie Kuscheltier oder Bettdecke selbst einpacken.",
     "Frag nach Farben und Gestaltung des Zimmers erst, wenn das Kind dort angekommen ist und eine Nacht geschlafen hat; vorher überfordert die Mitbestimmung.",
     "Sammle vorab mit dem Kind Ideen für seine Ruhe-Oase und mal dazu Bilder, ohne sie als verbindlich zu verkaufen.",
-    "Bei einem Zweijährigen reicht es, es bei den Gefühlen zu begleiten, zu winken, Tschüss zu sagen und ein Bild malen zu lassen; benennt, dass man sich freuen und zugleich vermissen kann.",
+    "Bei einem Zweijährigen reicht es, es bei den Gefühlen zu begleiten, zu winken, Tschüss zu sagen und ein Bild malen zu lassen; benenne, dass man sich freuen und zugleich vermissen kann.",
     "Sag nicht „Mama muss los“, wenn eigentlich du losmöchtest, damit die Verantwortung nicht beim Kind liegt.",
     "Bei jeder größeren Veränderung gilt: Orientierung, Rituale und Führung anbieten und wiederholen, und am Verhalten ablesen, ob das Kind erneut Sicherheit braucht."
    ],
@@ -23384,7 +23384,7 @@ window.WISSEN = {
     "Wenn ein einzelnes Grab sich nicht richtig anfühlt, kann eine Gemeinschaftsgrabstätte tröstlich sein; eine Gästin fand das für sich passend.",
     "Hol dir für eine Schwangerschaft nach einem Verlust psychologische Begleitung oder Hilfe durch Hebamme oder Doula, am besten früh; sprich offen mit deinen Ärztinnen und Ärzten über Ängste und Wünsche zur Geburt.",
     "Schau vor einer neuen Schwangerschaft zuerst auf deinen Trauerweg: Eine Gästin würde im Rückblick eher warten und das Erlebte erst verarbeiten, eine andere Expertin gibt dazu keine Empfehlung, weil es individuell ist.",
-    "Als Freundin oder Freund: Fragt offen, ob die Person reden mag, seid da und vermeidet ständiges Nachfragen, Bemitleiden oder Kinderfotos."
+    "Als Freundin oder Freund: Frag offen, ob die Person reden mag, sei da und vermeide ständiges Nachfragen, Bemitleiden oder Kinderfotos."
    ],
    "sichtweisen": [
     {
@@ -23502,7 +23502,7 @@ window.WISSEN = {
     "Verzichte laut den Hosts bei Babys auf bestimmte ätherische Öle wie Kampfer oder Eukalyptus und setze auf feuchte Raumluft; lass Kinder nie im geparkten Auto.",
     "Prüfe Zimmer- und Gartenpflanzen auf Giftigkeit und bring Kindern früh bei, nichts zu essen, ohne nachzufragen; häng die Nummer des Giftnotrufs sichtbar auf.",
     "Trag im Straßenverkehr Helm (laut einer Gästin schon ab dem Bobbycar, auch beim Laufrad und im Anhänger), aber nicht auf dem Spielplatz, wo es zu Strangulationen kam; nutze im Dunkeln helle Kleidung oder Warnwesten. Rennt dein Kind gern weg, gilt an der Straße laut Claudia Schwarzlmüller eine feste Immer-Regel (Hand oder stehen bleiben, im Zweifel Buggy) ohne Ausnahmen, und die Haustür solltest du so sichern, dass das Kind sie nicht allein öffnen kann.",
-    "Beim Trampolin gelten laut Ärzten Regeln wie allein springen und erst ab etwa fünf Jahren; verwendet statt Wärmflaschen Kirschkern- oder Dinkelkissen und zieht Kinder nicht an den Armen hoch."
+    "Beim Trampolin gelten laut Ärzten Regeln wie allein springen und erst ab etwa fünf Jahren; verwende statt Wärmflaschen Kirschkern- oder Dinkelkissen und zieh Kinder nicht an den Armen hoch."
    ],
    "sichtweisen": [
     {
@@ -23629,12 +23629,12 @@ window.WISSEN = {
     "Sprich vorab mit Familie und Freunden: Frag, ob du Impulse geben darfst, was gebraucht wird, und nenne deine Grenzen, etwa dass du eher mit Holzspielzeug spielst.",
     "Bitte darum, das geplante Geschenk vorher als Foto zu sehen. So lässt sich vermeiden, dass aus Äpfeln Bananen werden.",
     "Teile Großeltern mit, was du dir fürs Jahr überlegt hast, und frag, ob sie sich an einer größeren Anschaffung beteiligen möchten. Kathy Weber macht das seit Jahren, meist machen sie mit, einige schenken zusätzlich eine Kleinigkeit.",
-    "Bei zu viel Spielzeug räumt einen Teil in eine Kiste und tauscht nach einigen Wochen mit dem, was gerade im Spiel ist. Bei lautem Spielzeug helfen Ohrstöpsel oder feste Zeiten, Räume und Dauer.",
+    "Bei zu viel Spielzeug räum einen Teil in eine Kiste und tausch nach einigen Wochen mit dem, was gerade im Spiel ist. Bei lautem Spielzeug helfen Ohrstöpsel oder feste Zeiten, Räume und Dauer.",
     "Findet das Kind ein Geschenk doof, nimm es nicht persönlich und gib Empathie statt „Freu dich doch“: „Du bist enttäuscht, du wolltest gern selbst entscheiden, und es ist alles ganz viel.“",
-    "Bei Reizüberflutung auf Festen helft dem Kind, sich zurückzuziehen, packt eins nach dem anderen aus und stellt auch mal etwas zurück.",
-    "Will das Kind das Geschenk für ein Geburtstagskind behalten, gebt zuerst Empathie und sucht dann gemeinsam eine Lösung, etwa ein Foto davon, eine Nacht im Zimmer oder die Wunschliste. Sagt schon vor dem Einkauf klar, dass es nur ein Geschenk für das Geburtstagskind gibt.",
-    "Ein Danke kann freiwillig kommen: Sprecht es notfalls selbst aus und benennt die Freude des Kindes oder fragt, ob es danken mag.",
-    "Bei Geschwistern fragt, was jedes Kind gerade braucht, und trennt Gemeinschaftsgut von individuellem Eigentum, zum Beispiel mit Kisten oder Farbstickern."
+    "Bei Reizüberflutung auf Festen hilf dem Kind, sich zurückzuziehen, pack eins nach dem anderen aus und stell auch mal etwas zurück.",
+    "Will das Kind das Geschenk für ein Geburtstagskind behalten, gib zuerst Empathie und such dann gemeinsam eine Lösung, etwa ein Foto davon, eine Nacht im Zimmer oder die Wunschliste. Sag schon vor dem Einkauf klar, dass es nur ein Geschenk für das Geburtstagskind gibt.",
+    "Ein Danke kann freiwillig kommen: Sprich es notfalls selbst aus und benenne die Freude des Kindes oder frag, ob es danken mag.",
+    "Bei Geschwistern frag, was jedes Kind gerade braucht, und trenne Gemeinschaftsgut von individuellem Eigentum, zum Beispiel mit Kisten oder Farbstickern."
    ],
    "sichtweisen": [
     {
@@ -23755,7 +23755,7 @@ window.WISSEN = {
     "Nimm dir pro Tag eine Aktivität vor, die Kindern und Erwachsenen Spaß macht, auch an Pooltagen nur etwas Kleines wie Eisessen. Wähle sie passend zu den Interessen der Kinder, etwa Burg, Aussichtsturm oder Bootsfahrt, und plane einen Spielplatz zum Ausklang ein.",
     "Plane mit Kleinkindern ein bis zwei feste Anker pro Tag, etwa ein gleiches Frühstücksritual und Mittagsschlaf zur gleichen Zeit, und mach danach einen kurzen Ausflug von etwa zwei Stunden statt langer Tage.",
     "Wähle Orte, an denen sich Kinder frei bewegen können, etwa einen kleinen überschaubaren Zeltplatz oder ein Hotel mit Innenhof, statt eines vollen Strands.",
-    "Seid dem Kind einen Schritt voraus: Plant Snacks und Pausen früher ein, gebt Zeit für Übergänge und kündigt Dinge früh an, besonders bei Zwei- bis Dreijährigen und Zeitdruck.",
+    "Sei dem Kind einen Schritt voraus: Plane Snacks und Pausen früher ein, gib Zeit für Übergänge und kündige Dinge früh an, besonders bei Zwei- bis Dreijährigen und Zeitdruck.",
     "Bleib nach einem großen Ausflug wie Freizeitpark nicht lange auf, geh nicht noch essen, mach am nächsten Tag etwas Ruhiges und lass zwischen großen Ausflügen mehrere Tage Pause.",
     "Pack für Zug, Flug und Auto Proviant, Beschäftigung (zum Beispiel Hörspiel, Spiele oder ein Knisterbuch) und Schlafmöglichkeiten gegen Hunger, Langeweile und Müdigkeit, und leite dein Kind an, damit du andere möglichst wenig störst.",
     "Mit Babys kehrt möglichst immer wieder an denselben Ort zurück, damit Mittagsschlaf und Einschlafen am gleichen Ort möglich sind, und nutzt das Tragen, etwa zum Wandern, wenn das Kind vor Sonne und Wetter geschützt ist.",
@@ -24036,7 +24036,7 @@ window.WISSEN = {
     "Beschreibe in Konflikten, was du beobachtest („Der Müll liegt noch da“), statt zu bewerten („schon wieder vergessen“).",
     "Bau Wertschätzung bewusst ein („Danke fürs Mitmachen“) und behandle das Kind so, wie du selbst behandelt werden möchtest.",
     "Formulier deine Gedanken über die Pubertät um: statt „Oh Gott, dann wird es schlimm“ lieber „Ich freue mich darauf und gehe in meine Verantwortung“.",
-    "Seid einfach da, ohne etwas zu erwarten, zum Beispiel still zusammen in der Küche, und fragt bei vermuteter Genervtheit nach, statt zu deuten; ein Ja lasst gelten. Kathy Weber erlebt das bei ihrem jugendlichen Sohn, übertragen lässt es sich auf ältere Schulkinder.",
+    "Sei einfach da, ohne etwas zu erwarten, zum Beispiel still zusammen in der Küche, und frag bei vermuteter Genervtheit nach, statt zu deuten; ein Ja lass gelten. Kathy Weber erlebt das bei ihrem jugendlichen Sohn, übertragen lässt es sich auf ältere Schulkinder.",
     "Behalte Familienrituale aus der Grundschulzeit bei, denn sie bleiben im Jugendalter eher bestehen und bieten Gelegenheit zur Nähe (Inke Hummel)."
    ],
    "sichtweisen": [
@@ -25094,9 +25094,9 @@ window.WISSEN = {
     "Beim Meltdown hilft vor allem, da zu sein, ruhig zu bleiben und abzuwarten. Geh mit dem Kind aus einer reizvollen Umgebung heraus. Zur Einordnung frag dich: Passt die Reaktion zum Anlass? Kann das Kind sich noch kontrollieren? Was ist vorher am Tag passiert?",
     "Bleib im Ausbruch möglichst still und nah beim Kind, sag höchstens „Ich bin da“ und sorge dafür, dass alle heil bleiben. Gefühle benennen und über die Situation sprechen kannst du erst danach, wenn das Kind wieder erreichbar ist.",
     "Erwarte nicht, dass sich ein Kleinkind schnell selbst reguliert. Laut Nicola Schmidt braucht das Hunderte bis Tausende Erfahrungen mit Hilfe, und es genügt, wenn du es einmal am Tag richtig gut schaffst.",
-    "Bei täglichen Dauerkrisen erwischt kleine gute Momente, auch wenn sie nur 30 Sekunden dauern, und benennt sie freundlich, zum Beispiel: Danke, dass du deinen Teller weggestellt hast. Schenkt Aufmerksamkeit auch dann, wenn gerade keine Krise ist.",
+    "Bei täglichen Dauerkrisen erwische kleine gute Momente, auch wenn sie nur 30 Sekunden dauern, und benenne sie freundlich, zum Beispiel: Danke, dass du deinen Teller weggestellt hast. Schenk Aufmerksamkeit auch dann, wenn gerade keine Krise ist.",
     "Schau im Wutanfall auf die Körpersprache: Zieht sich das Kind zurück, lass es in Ruhe, und biete Kontakt erst an, wenn es sich von sich aus wieder zuwendet. Wiederholte, lauter werdende Anweisungen erhöhen nur den Druck.",
-    "Nach einem Meltdown geht auf Schadensbegrenzung: Reize runter, Ruhe, Schlaf oder ruhiges Spiel statt Ausflug. Holt Kinder möglichst rein, bevor sie kippen, und prüft, was nach der Kita hilft, etwa rausgehen, im Auto kuscheln oder Aktivitäten aufs Wochenende zu legen. Kommt es jeden Abend zum Ausbruch, prüft Schlafenszeit und Tagesbelastung und setzt bei häufigen Ausbrüchen eher bei Schlaf, Reizen und Essen an als bei der Grenze.",
+    "Nach einem Meltdown geh auf Schadensbegrenzung: Reize runter, Ruhe, Schlaf oder ruhiges Spiel statt Ausflug. Hol Kinder möglichst rein, bevor sie kippen, und prüf, was nach der Kita hilft, etwa rausgehen, im Auto kuscheln oder Aktivitäten aufs Wochenende zu legen. Kommt es jeden Abend zum Ausbruch, prüf Schlafenszeit und Tagesbelastung und setz bei häufigen Ausbrüchen eher bei Schlaf, Reizen und Essen an als bei der Grenze.",
     "Üb Wut-Spiele außerhalb der Krise: Wutschrei, Wutknüller aus Zeitungspapier, Wutsocken in den Eimer werfen oder ein Wutmonster aus Kissen. Das Kind darf nur mitmachen, es ist eine Erinnerung für den Ernstfall. Bei einem Streitpunkt wie den Socken hilf stattdessen mit Spiel oder einem geänderten Ablauf.",
     "Verletzt sich ein Kleinkind selbst, hindere es ruhig und liebevoll daran, etwa durch In-den-Arm-Nehmen. Kathy Weber rät außerdem, Treten und Hauen nicht zu stoppen, sondern umzuleiten: Bein halten und mit der Bewegung mitgehen, beim Kopfschlagen den Kopf halten und ein Kissen unterlegen."
    ],

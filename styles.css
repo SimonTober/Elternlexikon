@@ -173,9 +173,7 @@ body.compact .search-area { padding-top: 16px; }
 }
 .card:hover { border-color: var(--accent); transform: translateY(-1px); }
 .card h3 { font: 600 20px/1.25 var(--serif); margin: 0 0 4px; }
-.card .also { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
 .card p.snippet { margin: 0; color: var(--text); font-size: 15px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.card .tags { margin-top: 10px; }
 mark { background: var(--warm-soft); color: inherit; border-radius: 3px; padding: 0 1px; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -835,6 +833,9 @@ body.fp-offen { overflow: hidden; }
 .fz-play.playing .i-pause { display: block; }
 .fz-play.playing .i-play { display: none; }
 .fz-body { min-width: 0; }
+.folge-zeile { cursor: pointer; transition: border-color .15s, background-color .15s; }
+.folge-zeile:active { background: var(--accent-soft); }
+@media (hover: hover) { .folge-zeile:hover { background: color-mix(in srgb, var(--accent) 9%, var(--surface)); } .folge-zeile:hover .fz-play::before { background: rgba(0, 0, 0, .18); } }
 .fz-t { font-weight: 600; font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
 .fz-m { font-size: 13px; color: var(--muted); margin-top: 2px; }
 @media (max-width: 360px) {
@@ -876,8 +877,7 @@ body.fp-offen { overflow: hidden; }
   body.start .search-area { padding: 12px 0 0; }
   body.start .hero-title { font-size: 28px; margin: 4px 0 14px; }
   .banner { font-size: 13px; padding: 8px 12px; }
-  /* Karten auf der Startseite kompakt: nur Titel und Kurztext */
-  body.start #view .card .also, body.start #view .card .tags { display: none; }
+  /* Karten auf der Startseite kompakt */
   body.start #view .card { padding: 14px 16px; }
   body.start #view .card h3 { font-size: 18px; }
   body.start #view .section-title { margin: 26px 0 10px; }
@@ -1777,12 +1777,16 @@ html[data-start="an"] { overflow: hidden; }
 .vdg-pod small { text-transform: uppercase; letter-spacing: .06em; font-size: 11.5px; font-weight: 700; color: #c46a86; }
 .vdg-pod strong { font-size: 16px; color: var(--text); }
 .ssw-box { margin: 4px 0 8px; padding: 12px; border-radius: 16px; background: var(--surface); border: 1px solid color-mix(in srgb, #c46a86 30%, var(--line)); }
-.ssw-kopf { display: flex; align-items: center; gap: 10px; }
+.ssw-kopf { display: flex; align-items: center; gap: 10px; min-height: 44px; margin: -12px; padding: 12px; border-radius: 16px; list-style: none; cursor: pointer; }
+.ssw-kopf::-webkit-details-marker { display: none; }
+.ssw-pfeil { flex: none; width: 24px; height: 24px; margin-left: auto; fill: none; stroke: var(--muted); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.ssw-box[open] .ssw-pfeil { transform: rotate(180deg); }
 .ssw-zahl { font: 700 30px/1 var(--serif); color: #c46a86; }
-.ssw-kopf span:last-child { display: flex; flex-direction: column; font-size: 14.5px; }
+.ssw-zahl + span { display: flex; flex-direction: column; font-size: 14.5px; }
 .ssw-kopf small { color: var(--muted); font-size: 13px; }
-.ssw-text { margin: 8px 0 4px; font-size: 14.5px; line-height: 1.45; }
+.ssw-text { margin: 16px 0 4px; font-size: 14.5px; line-height: 1.45; }
 .ssw-hinweis { margin: 0; font-size: 12.5px; color: var(--muted); }
+.ssw-kopf + .ssw-hinweis { margin-top: 16px; }
 .sensibel-hinweis { margin: 6px 0 12px; padding: 12px 14px; border-radius: 14px; font-size: 14px; line-height: 1.45;
   background: color-mix(in srgb, #e0a030 14%, var(--surface)); border: 1px solid color-mix(in srgb, #e0a030 55%, transparent); }
 .sensibel-hilfe { display: block; margin-top: 6px; font-weight: 600; }
@@ -1857,11 +1861,11 @@ html[data-start="an"] { overflow: hidden; }
 .listen { scroll-margin-top: 84px; }
 
 /* Tipps: Nummer ist zugleich das Häkchen, dadurch mehr Platz für den Text */
-.tips[data-art] li, .tips[data-art] li:nth-child(even) { padding: 14px 16px 14px 56px; background: var(--surface); border-color: var(--line); }
+.tips[data-art] li { padding: 14px 16px 14px 56px; }
 .tips[data-art] li::after { display: none; }
 .tips[data-art] li::before { left: 14px; background: transparent; color: var(--accent); border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent); box-sizing: border-box; }
 .tips[data-art] li.done::before { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.tips[data-art] li.done, .tips[data-art] li.done:nth-child(even) { background: color-mix(in srgb, var(--accent) 5%, var(--bg)); }
+.tips[data-art] li.done, .tips[data-art] li.done:nth-child(even) { background: transparent; }
 .tipp-kern { font-weight: 600; }
 
 @media (max-width: 999px) {
@@ -1877,3 +1881,36 @@ html[data-start="an"] { overflow: hidden; }
 }
 @media print { .art-schnell, .alle-stellen { display: none !important; } }
 
+/* =====================================================================
+   „Hat’s geholfen?“, Teilen, einfachere Themenlisten (21.12.2026)
+   ===================================================================== */
+.frage { margin-top: 10px; padding: 16px; border-radius: 20px; background: var(--surface); box-shadow: var(--card-shadow, var(--shadow)); outline: none; }
+.frage h2 { font: 600 19px/1.25 var(--serif); margin: 0 0 6px; }
+.frage-tipp { margin: 0; line-height: 1.5; }
+.frage-meta { margin: 6px 0 0; font-size: 13.5px; line-height: 1.4; color: var(--muted); }
+.frage-meta a { color: inherit; }
+.frage-wahl { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; margin-top: 14px; }
+.frage-wahl button { min-height: 48px; border: 0; border-radius: 14px; background: var(--accent-soft); color: var(--text); font: 600 16px/1.2 var(--sans); cursor: pointer; }
+.frage-wahl button:hover { background: color-mix(in srgb, var(--accent) 22%, var(--surface)); }
+.frage-wahl .frage-spaeter { padding: 0 10px; background: none; color: var(--muted); font-weight: 500; font-size: 15px; }
+.frage-link { display: inline-flex; align-items: center; min-height: 44px; margin: 4px 0 -10px; color: var(--accent); font-weight: 600; text-decoration: none; }
+@media (min-width: 1000px) { .frage-wahl { max-width: 420px; } }
+
+.klappt-marke { display: block; width: fit-content; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--text); font: 600 13px/1.4 var(--sans); }
+.klappt-sprung { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: 600 15px/1.3 var(--sans); cursor: pointer; }
+.ausprobiert { scroll-margin-top: 90px; }
+.ausprobiert.klappt .ausprobiert-liste ul { color: var(--text); }
+.ausprobiert-nein > summary { display: flex; align-items: center; min-height: 44px; color: var(--muted); font-weight: 600; cursor: pointer; }
+.tipp-frage { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0 6px; font-size: 14.5px; }
+.tipp-frage > span { flex-basis: 100%; }
+.tipp-frage button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--accent-soft); color: var(--text); font: 600 14.5px/1 var(--sans); cursor: pointer; }
+
+.teil-btn { color: var(--accent); }
+.teil-btn svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.teil-text { max-height: 38vh; overflow-y: auto; padding: 14px 16px; border-radius: 16px; background: var(--surface); font-size: 15px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.teil-mehr { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+
+.card h3 { font-size: 18px; }
+.card p.snippet { color: var(--muted); -webkit-line-clamp: 3; }
+.card .card-alter { margin: 8px 0 0; color: var(--accent); font-size: 13.5px; font-weight: 600; }
+@media print { .klappt-marke { display: none; } }
