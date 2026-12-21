@@ -936,9 +936,10 @@
       var gt = ["grosseltern", "frueher-nicht-geschadet"].map(function (id) { return NACH_ID[id]; }).filter(function (a) { return a && (a.tipps || []).length && liste.indexOf(a) < 0; });
       liste = liste.concat(gt);
     }
-    if (!liste.length) return null;
+    if (!liste.length) return "";
     var heute = new Date(), tag = Math.floor(Date.UTC(heute.getFullYear(), heute.getMonth(), heute.getDate()) / 864e5);
-    return liste[tag % liste.length];
+    var a = liste[tag % liste.length], tipp = a.tipps[tag % a.tipps.length];
+    return '<a class="impuls" href="#/artikel/' + encodeURIComponent(a.id) + '"><small>Impuls für heute</small><strong>' + esc(a.titel) + "</strong><span>" + esc(tipp) + "</span></a>";
   }
   // Themen sortiert nach Passung zu einer Altersgruppe (und genauem Alter, falls bekannt)
   function passendFuer(alter, mon) {
@@ -957,7 +958,7 @@
   function coverImg(p, groesse) {
     return COVER[p] ? '<img src="' + COVER[p].src + '" alt="" width="' + groesse + '" height="' + groesse + '" loading="lazy">' : '<span class="kachel-mono pod-' + esc(p) + '">' + esc(MONOGRAMM[p] || "♪") + "</span>";
   }
-  // Weiterhören, sonst Weiterlesen, sonst nichts
+  // Breite Kachel oben: Weiterhören, sonst Weiterlesen, sonst die neueste Folge
   function kachelWeiter() {
     var z = lies("zuletzt", null);
     if (z && z.p && FOLGEN[z.p] && FOLGEN[z.p][z.n] && sicherUrl(FOLGEN[z.p][z.n].a) && z.pos >= 10) {
@@ -980,63 +981,42 @@
     return "";
   }
   function kachelNeu() {
-    var neu = neueFolgen(), liste = neu.length ? neu : folgenListe("alle", true).slice(0, 5), pods = [];
-    liste.forEach(function (x) { if (pods.indexOf(x.p) < 0) pods.push(x.p); });
-    var offen = neu.filter(function (x) { return !istGehoert(x.p + "|" + x.n); }).length;
-    var text = !neu.length ? "Zuletzt " + wannText(liste[0] ? liste[0].d : "") : neu.length + " seit letzter Woche" + (offen && offen < neu.length ? ", " + offen + " ungehört" : "");
-    return '<button type="button" class="kachel kachel-breit kachel-neu" data-neue-folgen>' +
-      '<span class="kachel-stapel" aria-hidden="true">' + pods.slice(0, 3).map(function (p) { return coverImg(p, 44); }).join("") + "</span>" +
-      '<span class="kachel-text"><strong>' + (neu.length ? "Neue Folgen" : "Neueste Folgen") + '</strong><small class="kachel-meta">' + esc(text) + "</small></span>" +
-      '<span class="kachel-pfeil" aria-hidden="true">›</span></button>';
+    var neu = neueFolgen(), alle = folgenListe("alle", true), liste = alle.slice(0, 3);
+    if (!liste.length) return "";
+    return '<div class="kachel kachel-breit kachel-folgen"><div class="dran-kopf"><small>' + (neu.length ? "Neue Folgen · " + neu.length + " seit letzter Woche" : "Neueste Folgen") + "</small></div>" +
+      liste.map(function (x) {
+        var f = FOLGEN[x.p][x.n];
+        return '<button type="button" class="neu-zeile" data-folge="' + esc(x.p + "|" + x.n) + '" aria-label="Abspielen: ' + esc(f.t) + '">' +
+          '<span class="kachel-cover">' + coverImg(x.p, 48) + "</span>" +
+          '<span class="kachel-text"><strong>' + esc(f.t) + '</strong><small class="kachel-meta">' + esc(kurzName(x.p)) + " · " + esc(wannText(f.d)) + "</small></span>" +
+          '<span class="neu-knopf" aria-hidden="true">' + PLAY_SVG + "</span></button>";
+      }).join("") +
+      '<button type="button" class="kachel-link neu-alle" data-neue-folgen>Alle neuen Folgen ›</button></div>';
   }
-  // Vorschläge passend zum Alter: oben der Impuls für heute, darunter zwei Themen.
-  // Der Pfeil im Kopf dreht nur diese Themen weiter.
+  // „Jetzt dran“ lässt sich mit dem Pfeil weiterdrehen: jede Runde das nächste passende Thema je Kind
   var dranRunde = 0, DRAN_AUSWAHL = 15;
-  function vorschlagZeile(a, etikett) {
-    var pods = podcastsVon(a).length, n = (a.tipps || []).length;
-    return '<a class="vor-zeile' + (etikett === "Impuls für heute" ? " vor-impuls" : "") + '" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="vor-text">' +
-      (etikett ? "<small>" + esc(etikett) + "</small>" : "") + "<strong>" + esc(a.titel) + "</strong>" +
-      '<span class="kachel-meta">' + (n ? n + (n === 1 ? " Tipp" : " Tipps") : esc(lesedauer(a, true))) + (pods ? " · " + pods + (pods === 1 ? " Podcast" : " Podcasts") : "") + "</span></span>" +
-      '<span class="kachel-pfeil" aria-hidden="true">›</span></a>';
-  }
-  function vorschlaege() {
-    var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1, k = alle ? null : aktivesKind(), listen = [], impuls = impulsHeute();
-    function nimm(l, name) {
-      l = l.filter(function (a) { return a !== impuls && (!a.medizinisch || BABY_KERN.indexOf(a.id) >= 0); }).slice(0, DRAN_AUSWAHL);
-      if (l.length) listen.push({ l: l, name: name });
-    }
-    if (alle) ks.forEach(function (x, i) {
-      // Baby unterwegs: Dafür gibt es schon die Kachel „Vor der Geburt“
-      if (x.alter && !(vgAktiv && kindErwartet(x))) nimm(themenFuerKind(x), x.name || kindWort() + " " + (i + 1));
+  function kachelDran() {
+    var ks = kinderProfil().filter(function (k) { return k.alter; }).slice(0, 3), zeilen = [], schon = [];
+    ks.forEach(function (k, i) {
+      var kand = themenFuerKind(k).filter(function (x) { return schon.indexOf(x) < 0; });
+      if (!kindErwartet(k)) kand = kand.filter(function (x) { return !x.medizinisch; });
+      kand = kand.slice(0, DRAN_AUSWAHL); // nur die am besten passenden Themen kommen dran
+      var a = kand.length ? kand[dranRunde % kand.length] : null;
+      if (!a) return; schon.push(a);
+      var name = k.name || (ks.length > 1 ? kindWort() + " " + (i + 1) : kindErwartet(k) ? (istGrosseltern() ? "Enkelkind unterwegs" : "Baby unterwegs") : istGrosseltern() ? "Dein Enkelkind" : "Dein Kind");
+      zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-' + (i % 3) + '" aria-hidden="true">' + esc(name.charAt(0).toUpperCase()) + "</span>" +
+        '<span class="dran-text"><b>' + esc(name) + "</b><span>" + esc(a.titel) + "</span></span></a>");
     });
-    else if (k && kindErwartet(k)) {
-      if (vgAktiv) return ks.length > 1 ? '<section class="vorschlaege">' + kinderWahl() + "</section>" : "";
-      nimm(themenFuerKind(k));
-    } else if (k && (k.alter || kindMonate(k) != null)) nimm(passendFuer(kindMonate(k) != null ? bereichAus(kindMonate(k)) : k.alter, kindMonate(k)));
-    else if (kindalter) nimm(passendFuer(kindalter, null));
-
-    var bekannt = listen.length > 0, titel = !bekannt ? "Wie alt ist dein " + kindWort() + "?" : alle ? (ks.length === 2 ? "Passt zu beiden Kindern" : "Passt zu deinen Kindern") :
-      k && k.name ? "Passt zu " + k.name : "Passt zum Alter";
-    var html = '<section class="vorschlaege"><div class="vor-kopf"><h2 class="section-title">' + esc(titel) + "</h2>" +
-      (bekannt ? '<button type="button" class="dran-neu" data-dran-neu aria-label="Andere passende Themen zeigen" title="Andere Themen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>' : "") + "</div>" + kinderWahl();
-    if (!kinderMitAlter()) {
-      html += '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' + Object.keys(W.alter).filter(function (x) { return x !== "schwanger"; }).map(function (x) {
-        return '<button type="button" class="alter-chip" data-kindalter="' + x + '" aria-pressed="' + (kindalter === x) + '">' + esc(W.alter[x]) + "</button>";
-      }).join("") + "</div>" +
-        (bekannt ? "" : '<button type="button" class="alle-btn" data-profil-oeffnen>' + (ks.length ? "Alter genau eintragen" : kindWort() + " eintragen, oder ein Baby ist unterwegs") + "</button>");
+    if (!zeilen.length && kindalter) {
+      var bl = passendFuer(kindalter, null).filter(function (x) { return !x.medizinisch; }).slice(0, DRAN_AUSWAHL), b = bl.length ? bl[dranRunde % bl.length] : null;
+      if (b) zeilen.push('<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(b.id) + '"><span class="dran-av av-0" aria-hidden="true">' + esc(W.alter[kindalter].charAt(0)) + "</span>" +
+        '<span class="dran-text"><b>' + esc(W.alter[kindalter]) + "</b><span>" + esc(b.titel) + "</span></span></a>");
     }
-    var zeilen = impuls ? vorschlagZeile(impuls, "Impuls für heute") : "", schon = [], anzahl = Math.max(impuls ? 2 : 3, Math.min(3, listen.length));
-    for (var i = 0; bekannt && i < anzahl; i++) {
-      var q = listen[i % listen.length], start = dranRunde * Math.ceil(anzahl / listen.length) + Math.floor(i / listen.length);
-      for (var v = 0; v < q.l.length; v++) {
-        var a = q.l[(start + v) % q.l.length];
-        if (schon.indexOf(a) < 0) { schon.push(a); zeilen += vorschlagZeile(a, alle ? q.name : ""); break; }
-      }
-    }
-    html += '<div class="vor-karte">' + zeilen + "</div>";
-    var g = k && kindMonate(k) != null ? bereichAus(kindMonate(k)) : kindalter;
-    if (bekannt && !alle && g) html += '<button type="button" class="alle-btn" data-alle-alter="' + esc(g) + '">Alle ' + passendFuer(g, null).length + " Themen für " + esc(W.alter[g]) + "</button>";
-    return html + "</section>";
+    if (!zeilen.length) return '<button type="button" class="kachel" data-profil-oeffnen><small>Jetzt dran</small><span class="kachel-leer">Wie alt ist dein ' + kindWort() + "? Oder ist ein Baby unterwegs? Dann zeigen wir, was gerade passt.</span>" +
+      '<span class="kachel-link">' + kindWort() + " eintragen ›</span></button>";
+    return '<div class="kachel kachel-dran"><div class="dran-kopf"><small>Jetzt dran</small>' +
+      '<button type="button" class="dran-neu" data-dran-neu aria-label="Andere passende Themen zeigen" title="Andere Themen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button></div>' +
+      zeilen.join("") + "</div>";
   }
   // Woche für Woche (Vorschau): geschätztes Gewicht, Median (50. Perzentile), beide Geschlechter.
   // Quelle: WHO Fetal Growth Charts, Kiserud et al., PLOS Medicine 2017, Table 11 (https://doi.org/10.1371/journal.pmed.1002220).
@@ -1075,36 +1055,56 @@
       drei.map(function (a) { return '<a class="dran-zeile" href="#/artikel/' + encodeURIComponent(a.id) + '"><span class="dran-av av-1" aria-hidden="true">' + bereichIcon("schwangerschaft-geburt") + '</span><span class="dran-text"><span>' + esc(a.titel) + "</span></span></a>"; }).join("") +
       '<a class="kachel-link" href="#/themen/schwangerschaft-geburt">Alle ' + anzahl + " Themen ›</a></div>";
   }
+  function kachelImpuls() {
+    var h = impulsHeute();
+    if (!h) return "";
+    return h.replace('class="impuls"', 'class="kachel kachel-breit kachel-impuls"').replace("</a>", '<span class="kachel-pfeil" aria-hidden="true">›</span></a>');
+  }
+  // Unten: Themen zum Entdecken, passend zu den Kindern (wischbare Karten)
+  function entdecken() {
+    var ks = kinderProfil(), alle = ks.length > 1 && profil.aktiv === -1, wahl = [], etikett = {};
+    var html = '<h2 class="section-title">' + (kindalter || alle ? "Für dich entdecken" : "Wie alt ist dein " + kindWort() + "?") + "</h2>" + kinderWahl();
+    if (alle) {
+      var mitAlter = ks.filter(function (k) { return k.alter; });
+      var listen = mitAlter.map(themenFuerKind);
+      for (var r = 0; wahl.length < 8 && r < 30; r++) listen.forEach(function (l, i) {
+        if (wahl.length < 8 && l[r] && wahl.indexOf(l[r]) < 0) { wahl.push(l[r]); etikett[l[r].id] = (mitAlter[i].name || kindWort() + " " + (i + 1)) + (kindErwartet(mitAlter[i]) ? " · unterwegs" : mitAlter[i].geb ? " · " + alterText(kindMonate(mitAlter[i]), true) : ""); }
+      });
+    } else {
+      if (!kinderMitAlter()) {
+        html += '<div class="alter-wahl" role="group" aria-label="Alter des Kindes">' + Object.keys(W.alter).map(function (k) {
+          return '<button type="button" class="alter-chip" data-kindalter="' + k + '" aria-pressed="' + (kindalter === k) + '">' + esc(W.alter[k]) + "</button>";
+        }).join("") + "</div>";
+      }
+      if (!kindalter) return html;
+      var k = aktivesKind(), mon = kindMonate(k), erw = kindErwartet(k);
+      wahl = (erw ? themenFuerKind(k) : passendFuer(kindalter, mon)).slice(0, 8);
+      var et = erw ? (k.name ? k.name + " · unterwegs" : "Baby unterwegs") : k && k.name ? k.name + (mon != null ? " · " + alterText(mon, true) : "") : W.alter[kindalter];
+      wahl.forEach(function (a) { etikett[a.id] = et; });
+    }
+    html += '<div class="entdecken-reihe">' + wahl.map(function (a) {
+      var pods = podcastsVon(a).length, n = (a.tipps || []).length;
+      return '<a class="entdecken-karte" href="#/artikel/' + encodeURIComponent(a.id) + '"><small>' + esc(etikett[a.id] || "") + "</small><strong>" + esc(a.titel) + "</strong>" +
+        '<span class="kachel-meta">' + (n ? n + " Tipps" : esc(lesedauer(a, true))) + (pods ? " · " + pods + (pods === 1 ? " Podcast" : " Podcasts") : "") + "</span></a>";
+    }).join("") + "</div>";
+    if (!alle) html += '<button type="button" class="alle-btn" data-alle-alter>Alle ' + passendFuer(kindalter, null).length + " Themen für " + esc(W.alter[kindalter]) + "</button>";
+    return html;
+  }
   function feedbackKasten() {
     return '<button type="button" class="feedback-kasten" data-beta><span class="fb-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span>' +
       '<span class="fb-text"><strong>Eli ist noch in Arbeit</strong><span>Was fehlt dir, was stört dich? Schreib uns.</span></span><span class="kachel-pfeil" aria-hidden="true">›</span></button>';
   }
   function zeigeStart() {
-    // 1. Frage stellen, 2. akute Situationen, 3. passende Vorschläge, 4. weitermachen und Neues
-    var ints = interessen(), gruppen = [];
-    kinderProfil().forEach(function (k) {
-      var g = kindErwartet(k) ? "schwanger" : kindMonate(k) != null ? bereichAus(kindMonate(k)) : k.alter;
-      if (g && gruppen.indexOf(g) < 0) gruppen.push(g);
-    });
-    if (!gruppen.length && kindalter) gruppen.push(kindalter);
-    // Nur Situationen, die zum Alter passen. „Ich kann nicht mehr“ steht immer da.
-    var akut = SOFORT.filter(function (x) { var a = NACH_ID[x[0]]; return a && (x[0] === "erschoepfte-eltern" || passtZuAlter(a, gruppen)); });
-    var html = startKopf() +
-      '<section class="akut" id="soforthilfe"><h2 class="akut-titel">Gerade schwierig?</h2><div class="akut-raster">' + akut.map(function (x) {
-        return '<a class="akut-chip" href="#/soforthilfe/' + x[0] + '">' + esc(x[1]) + "</a>";
-      }).join("") + "</div></section>" + installHinweis();
-    var geburt = kachelGeburt(), weiter = kachelWeiter();
-    if (geburt) html += '<div class="dashboard dashboard-geburt">' + geburt + "</div>";
-    html += vorschlaege();
-    // Eigene Themen nur zeigen, wenn welche gewählt sind. Sonst reicht ein Link.
-    if (ints.length) html += '<section class="deine-themen"><h2 class="section-title">Deine Themen</h2><div class="deine-reihe">' + ints.map(function (k) {
+    var ints = interessen();
+    var schnell = ints.length ? '<div class="akut-reihe schnell-reihe" aria-label="Deine Themen">' + ints.map(function (k) {
         return '<a class="akut-chip deine-chip" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) + esc(W.bereiche[k]) + "</a>";
-      }).join("") + '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>Ändern</button></div></section>';
-    else html += '<button type="button" class="alle-btn themen-waehlen" data-profil-themen>Eigene Themen auswählen</button>';
-    html += '<h2 class="section-title">' + (weiter ? "Weitermachen" : "Zum Anhören") + '</h2><div class="dashboard dashboard-ruhig">' + weiter + kachelNeu() + "</div>";
+      }).join("") + '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>+ Ändern</button></div>' : "";
+    var html = startKopf() + schnell + installHinweis() +
+      '<h2 class="section-title">Dein Überblick</h2><div class="dashboard">' + kachelGeburt() + kachelWeiter() + kachelNeu() + kachelDran() + kachelImpuls() + "</div>" +
+      entdecken();
+    if (!ints.length) html += '<button type="button" class="alle-btn themen-waehlen" data-profil-themen>Eigene Themen auswählen</button>';
     html += feedbackKasten();
-    html += '<aside class="notfall notfall-start" id="hilfe"><strong>Akute Sorge?</strong><div class="notfall-reihe"><a href="tel:112"><b>112</b><span>Notruf</span></a>' +
-      '<a href="tel:08001110550"><b>0800 111 0 550</b><span>Elterntelefon</span></a></div><a class="notfall-alle" href="#/notfall">Alle Nummern</a></aside>';
+    html += '<aside class="notfall notfall-kurz" id="hilfe"><strong>Akute Sorge?</strong> Im Notfall <a href="tel:112">112</a>, Elterntelefon <a href="tel:08001110550">0800 111 0 550</a>. <a href="#/notfall">Alle Nummern</a></aside>';
     view.innerHTML = html;
     document.title = "Eli – Antworten aus Eltern-Podcasts";
   }
@@ -1826,8 +1826,8 @@
     if ((t = e.target.closest("[data-back]"))) { zurueck(); return; }
     if ((t = e.target.closest("[data-dran-neu]"))) {
       dranRunde++;
-      var alt = t.closest(".vorschlaege"), box = document.createElement("div");
-      box.innerHTML = vorschlaege(); var neu = box.firstElementChild;
+      var alt = t.closest(".kachel-dran"), box = document.createElement("div");
+      box.innerHTML = kachelDran(); var neu = box.firstElementChild;
       if (alt && neu) { alt.replaceWith(neu); var nb = neu.querySelector("[data-dran-neu]"); if (nb) { nb.classList.add("dreht"); nb.focus({ preventScroll: true }); } }
       return;
     }
@@ -1845,8 +1845,8 @@
       zeigeListe();
       return;
     }
-    if ((t = e.target.closest("[data-alle-alter]"))) {
-      zustand.filter.alter.clear(); zustand.filter.alter.add(t.dataset.alleAlter || kindalter); aktualisiereChips();
+    if (e.target.closest("[data-alle-alter]")) {
+      zustand.filter.alter.clear(); zustand.filter.alter.add(kindalter); aktualisiereChips();
       gehe("#/suche", function () { window.scrollTo(0, 0); }); return;
     }
     if (e.target.closest("[data-install]") && installEvent) {
