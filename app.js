@@ -2048,7 +2048,8 @@
     if (pf) { podFolgenFilter = pf.dataset.pfilter; podFolgenAnzahl = 10; rendereFolgen(); return; }
     if (e.target.closest("[data-liste-start]")) { player.startListe(folgenListe(podFolgenFilter), 0); return; }
     if (e.target.closest("[data-folgen-mehr]")) { podFolgenAnzahl += 10; rendereFolgen(); return; }
-    var fo = e.target.closest("[data-folge]");
+    // In den Folgenlisten spielt die ganze Kachel ab, nicht nur der Play-Knopf
+    var fz = e.target.closest(".folge-zeile"), fo = fz ? $("[data-folge]", fz) : e.target.closest("[data-folge]");
     if (fo) {
       var inPod = !!fo.closest("#folgen-sektion"), eigene = fo.closest("[data-folgenliste]");
       var liste = eigene ? folgenListe(eigene.dataset.folgenliste, true) : inPod ? folgenListe(podFolgenFilter) : folgenListe("alle", true), idx = -1;

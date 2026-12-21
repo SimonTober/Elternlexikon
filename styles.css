@@ -833,6 +833,9 @@ body.fp-offen { overflow: hidden; }
 .fz-play.playing .i-pause { display: block; }
 .fz-play.playing .i-play { display: none; }
 .fz-body { min-width: 0; }
+.folge-zeile { cursor: pointer; transition: border-color .15s, background-color .15s; }
+.folge-zeile:active { background: var(--accent-soft); }
+@media (hover: hover) { .folge-zeile:hover { background: color-mix(in srgb, var(--accent) 9%, var(--surface)); } .folge-zeile:hover .fz-play::before { background: rgba(0, 0, 0, .18); } }
 .fz-t { font-weight: 600; font-size: 15px; line-height: 1.35; overflow-wrap: anywhere; }
 .fz-m { font-size: 13px; color: var(--muted); margin-top: 2px; }
 @media (max-width: 360px) {
