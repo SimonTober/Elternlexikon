@@ -54,6 +54,114 @@
   }
 
 
+  /* ---------- „Hat’s geholfen?“: ausprobierte Tipps (nur auf diesem Gerät) ----------
+   * „tipps“ = { Artikel-ID: [{ x: Wortlaut, t: abgehakt am, a: "" | "ja" | "nein", w: frühestens wieder fragen, alt: Datum unbekannt }] }
+   * Gemerkt wird der Wortlaut, weil sich die Reihenfolge der Tipps bei Artikel-Updates ändert.
+   * „erledigt“ (Artikel-ID → Nummern der Tipps) wird daraus abgeleitet. */
+  var FRAGE_NACH = 3 * 864e5;
+  // Hier fragt Eli nie nach: Krisen, Verlust, Gewalt, akute Krankheit (dazu alle Themen rund um Schwangerschaft und Geburt)
+  var FRAGE_NIE = ["fieber", "erste-hilfe", "atemwegsinfekte-husten", "kita-gewalt-verdacht-kinderschutz", "uebergriffe-schutz", "eltern-psyche-hilfe", "erschoepfte-eltern",
+    "essstoerungen", "schock-trauma-begleiten", "psychische-gesundheit-kind", "krise-krankheit-familie", "tod-trauer", "kinderwunsch-verlust", "zwaenge-kind", "drogen-alkohol-rauchen",
+    "mobbing", "rassismus", "krieg-nachrichten-kinder", "trennung-scheidung", "vorsorge-erbrecht", "kind-mit-behinderung"];
+  function fragbar(a) { return !!a && !a.sensibel && FRAGE_NIE.indexOf(a.id) < 0 && VG_LEISE.indexOf(a.id) < 0 && (a.bereiche || [])[0] !== "schwangerschaft-geburt"; }
+  function tippsSchreiben(alle) {
+    var erl = lies("erledigt", {});
+    Object.keys(alle).forEach(function (id) {
+      if (!alle[id].length) { delete alle[id]; delete erl[id]; return; }
+      var a = NACH_ID[id];
+      if (a) erl[id] = alle[id].map(function (e) { return (a.tipps || []).indexOf(e.x); }).filter(function (i) { return i >= 0; });
+    });
+    schreib("tipps", alle); schreib("erledigt", erl);
+  }
+  // Beim Start: früher abgehakte Tipps übernehmen und Nummern an geänderte Artikel anpassen
+  function tippsAbgleichen() {
+    var alle = lies("tipps", {}), erl = lies("erledigt", {});
+    Object.keys(erl).forEach(function (id) {
+      var a = NACH_ID[id];
+      if (!a || alle[id]) return;
+      alle[id] = (erl[id] || []).filter(function (i) { return a.tipps && a.tipps[i]; }).map(function (i) { return { x: a.tipps[i], t: Date.now(), a: "", alt: true }; });
+    });
+    tippsSchreiben(alle);
+  }
+  function heuteTag() { return new Date().toDateString(); }
+  // Der am längsten offene Tipp, nach dem Eli jetzt fragen darf. Höchstens eine Frage am Tag.
+  function offeneFrage() {
+    if (lies("tippsGefragt", "") === heuteTag()) return null;
+    var alle = lies("tipps", {}), beste = null;
+    Object.keys(alle).forEach(function (id) {
+      if (!fragbar(NACH_ID[id])) return;
+      alle[id].forEach(function (e, k) {
+        if (!e.a && Date.now() >= Math.max(e.t + FRAGE_NACH, e.w || 0) && (!beste || e.t < beste.e.t)) beste = { id: id, k: k, e: e };
+      });
+    });
+    return beste;
+  }
+  function frageKarte() {
+    var f = offeneFrage();
+    if (!f) return "";
+    var tage = Math.floor((Date.now() - f.e.t) / 864e5), ziel = esc(f.id + "|" + f.k);
+    return '<section class="frage" id="frage" tabindex="-1" aria-labelledby="frage-titel"><h2 id="frage-titel">Hat’s geholfen?</h2>' +
+      '<p class="frage-tipp">' + esc(ersterSatz(f.e.x) || f.e.x) + "</p>" +
+      '<p class="frage-meta">' + (f.e.alt ? "Von dir ausprobiert" : "Vor " + tage + " Tagen ausprobiert") + ' · <a href="#/artikel/' + encodeURIComponent(f.id) + '">' + esc(NACH_ID[f.id].titel) + "</a></p>" +
+      '<div class="frage-wahl"><button type="button" data-frage="ja" data-tipp="' + ziel + '">Ja, klappt</button><button type="button" data-frage="nein" data-tipp="' + ziel + '">Eher nicht</button>' +
+      '<button type="button" class="frage-spaeter" data-frage="" data-tipp="' + ziel + '" aria-label="Später fragen">Später</button></div></section>';
+  }
+  // Ein anderer, noch nicht ausprobierter Tipp: erst aus demselben Artikel, dann aus verwandten
+  function andererTipp(id) {
+    var alle = lies("tipps", {}), start = NACH_ID[id], gruppen = kinderAlterGruppen(), fund = null;
+    if (!start) return null;
+    [start].concat((start.verwandt || []).map(function (v) { return NACH_ID[v]; }).filter(function (a) { return fragbar(a) && passtZuAlter(a, gruppen); })).some(function (a) {
+      var schon = (alle[a.id] || []).map(function (e) { return e.x; });
+      var t = (a.tipps || []).filter(function (x) { return schon.indexOf(x) < 0; })[0];
+      if (t) fund = { a: a, x: t };
+      return !!t;
+    });
+    return fund;
+  }
+  function tippAntwort(ziel, antwort) {
+    var z = ziel.split("|"), alle = lies("tipps", {}), e = (alle[z[0]] || [])[Number(z[1])];
+    if (!e) return;
+    e.a = antwort;
+    if (!antwort) e.w = Date.now() + FRAGE_NACH;
+    tippsSchreiben(alle);
+  }
+  // Karte auf der Startseite nach der Antwort
+  function frageDanach(id, antwort) {
+    if (antwort === "ja") return "<h2>Schön!</h2><p class=\"frage-tipp\">Der Tipp steht jetzt unter „Das klappt bei uns“.</p>" +
+      '<a class="frage-link" href="#/favoriten" data-zu-klappt>Ansehen ›</a>';
+    var n = andererTipp(id);
+    if (!n) return "<h2>Schade</h2><p class=\"frage-tipp\">Nicht jeder Tipp passt zu jedem Kind. Zu diesem Thema hast du schon alles ausprobiert.</p>" +
+      '<a class="frage-link" href="#/artikel/' + encodeURIComponent(id) + '">Podcast-Stellen dazu nachhören ›</a>';
+    return "<h2>Schade. Vielleicht passt das besser:</h2><p class=\"frage-tipp\">" + tippHtml(n.x) + "</p>" +
+      (n.a.medizinisch ? '<p class="frage-meta">Allgemeine Information, kein ärztlicher Rat. Bei Sorgen frag deine Kinderärztin oder deinen Kinderarzt.</p>' : "") +
+      '<a class="frage-link" href="#/artikel/' + encodeURIComponent(n.a.id) + '">Zum Artikel „' + esc(n.a.titel) + "“ ›</a>";
+  }
+  // Merkliste: ausprobierte Tipps, sortiert nach Antwort
+  function tippAbschnitte() {
+    var alle = lies("tipps", {}), html = { ja: "", "": "", nein: "" }, zahl = { ja: 0, "": 0, nein: 0 };
+    Object.keys(alle).forEach(function (id) {
+      var a = NACH_ID[id];
+      if (!a) return;
+      Object.keys(html).forEach(function (art) {
+        var li = alle[id].map(function (e, k) {
+          if ((e.a || "") !== art) return "";
+          var ziel = esc(id + "|" + k); zahl[art]++;
+          return "<li><div><span>" + esc(e.x) + "</span>" + (!art && fragbar(a)
+            ? '<div class="tipp-frage"><span>Hat’s geholfen?</span><button type="button" data-tipp-antwort="ja" data-tipp="' + ziel + '">Ja</button><button type="button" data-tipp-antwort="nein" data-tipp="' + ziel + '">Eher nicht</button></div>' : "") +
+            '</div><button type="button" class="tipp-weg" data-tipp-weg="' + ziel + '" aria-label="Tipp aus der Liste nehmen">×</button></li>';
+        }).join("");
+        if (li) html[art] += '<li><a class="tipp-art" href="#/artikel/' + encodeURIComponent(id) + '">' + esc(a.titel) + "</a><ul>" + li + "</ul></li>";
+      });
+    });
+    function liste(art) { return '<ul class="ausprobiert-liste">' + html[art] + "</ul>"; }
+    return {
+      klappt: zahl.ja,
+      html: (zahl.ja ? '<section class="ausprobiert klappt" id="klappt"><h2>Das klappt bei uns</h2><p class="muted">' + (zahl.ja === 1 ? "Ein Tipp, der" : zahl.ja + " Tipps, die") + " dir geholfen " + (zahl.ja === 1 ? "hat" : "haben") + ".</p>" + liste("ja") + "</section>" : "") +
+        (zahl[""] ? '<section class="ausprobiert"><h2>Ausprobierte Tipps</h2><p class="muted">Mit × nimmst du einen Tipp wieder aus der Liste.</p>' + liste("") + "</section>" : "") +
+        (zahl.nein ? '<details class="ausprobiert ausprobiert-nein"><summary>Hat nicht gepasst (' + zahl.nein + ")</summary>" + liste("nein") + "</details>" : "")
+    };
+  }
+
   /* ---------- Eli: immer genau das Logo (große und kleine Eule), nie abgewandelt ---------- */
   var ELI_LOGO = '<rect width="160" height="160" rx="36" fill="#5a49b0"/><rect x="86" y="20" width="56" height="38" rx="15.8" fill="#F5F3FA"/><path d="M98 56l-4 14 16-14z" fill="#F5F3FA"/><g transform="translate(114 40)"><path class="pulse" d="M0 12C-16 2-16-10-8-10c4 0 6 3 8 6 2-3 4-6 8-6 8 0 8 12-8 22z" fill="#E2603A"/></g><g transform="translate(8 42.8) scale(0.6)"><path d="M58 48C48 44 41 36 41 27c0-5 4-7 8-4 6 5 12 11 19 17z" fill="#CFC4F0"/><g transform="translate(160 0) scale(-1 1)"><path d="M58 48C48 44 41 36 41 27c0-5 4-7 8-4 6 5 12 11 19 17z" fill="#CFC4F0"/></g><ellipse cx="80" cy="92" rx="46" ry="50" fill="#F5F3FA"/><ellipse cx="80" cy="112" rx="27" ry="28" fill="#ECE7FB"/><path d="M64 106q4 5 8 0q4 5 8 0q4 5 8 0q4 5 8 0M68 118q4 5 8 0q4 5 8 0q4 5 8 0" fill="none" stroke="#D6CCF3" stroke-width="2.6" stroke-linecap="round"/><ellipse class="wing" cx="40" cy="100" rx="12" ry="27" fill="#DCD3F5"/><ellipse class="wing" cx="120" cy="100" rx="12" ry="27" fill="#DCD3F5"/><circle cx="62" cy="67" r="24" fill="#E6DFF9"/><circle cx="98" cy="67" r="24" fill="#E6DFF9"/><circle cx="62" cy="67" r="15" fill="#fff"/><g class="eye"><circle cx="63" cy="68" r="9.3" fill="#2A2350"/><circle cx="60" cy="64" r="3.3" fill="#fff"/><circle cx="66" cy="71" r="1.5" fill="#fff"/></g><circle cx="98" cy="67" r="15" fill="#fff"/><g class="eye"><circle cx="99" cy="68" r="9.3" fill="#2A2350"/><circle cx="96" cy="64" r="3.3" fill="#fff"/><circle cx="102" cy="71" r="1.5" fill="#fff"/></g><ellipse cx="46" cy="83" rx="6" ry="4.5" fill="#F4A8B8" opacity=".9"/><ellipse cx="114" cy="83" rx="6" ry="4.5" fill="#F4A8B8" opacity=".9"/><path d="M75 80q5-3 10 0q-2 7-5 9q-3-2-5-9z" fill="#F2B84B"/><path d="M64 140v8m-4-2l4 2 4-2M96 140v8m-4-2l4 2 4-2" stroke="#F2B84B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><g transform="translate(79.2 84.88) scale(0.36)"><g class="bob"><path d="M58 48C48 44 41 36 41 27c0-5 4-7 8-4 6 5 12 11 19 17z" fill="#EBAA8E"/><g transform="translate(160 0) scale(-1 1)"><path d="M58 48C48 44 41 36 41 27c0-5 4-7 8-4 6 5 12 11 19 17z" fill="#EBAA8E"/></g><ellipse cx="80" cy="92" rx="46" ry="50" fill="#F6C7B0"/><ellipse cx="80" cy="112" rx="27" ry="28" fill="#FCEAE1"/><path d="M64 106q4 5 8 0q4 5 8 0q4 5 8 0q4 5 8 0M68 118q4 5 8 0q4 5 8 0q4 5 8 0" fill="none" stroke="#F2C3AE" stroke-width="2.6" stroke-linecap="round"/><ellipse class="wing" cx="40" cy="100" rx="12" ry="27" fill="#EBAA8E"/><ellipse class="wing" cx="120" cy="100" rx="12" ry="27" fill="#EBAA8E"/><circle cx="62" cy="67" r="24" fill="#FBE1D4"/><circle cx="98" cy="67" r="24" fill="#FBE1D4"/><circle cx="62" cy="67" r="15" fill="#fff"/><g class="eye"><circle cx="63" cy="68" r="9.3" fill="#2A2350"/><circle cx="60" cy="64" r="3.3" fill="#fff"/><circle cx="66" cy="71" r="1.5" fill="#fff"/></g><circle cx="98" cy="67" r="15" fill="#fff"/><g class="eye"><circle cx="99" cy="68" r="9.3" fill="#2A2350"/><circle cx="96" cy="64" r="3.3" fill="#fff"/><circle cx="102" cy="71" r="1.5" fill="#fff"/></g><ellipse cx="46" cy="83" rx="6" ry="4.5" fill="#F4A8B8" opacity=".9"/><ellipse cx="114" cy="83" rx="6" ry="4.5" fill="#F4A8B8" opacity=".9"/><path d="M75 80q5-3 10 0q-2 7-5 9q-3-2-5-9z" fill="#F2B84B"/><path d="M64 140v8m-4-2l4 2 4-2M96 140v8m-4-2l4 2 4-2" stroke="#F2B84B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></g>';
   function eliLogo(cls, ohneKachel) { return '<svg class="eli ' + (cls || "") + '" viewBox="0 0 160 160" aria-hidden="true">' + (ohneKachel ? ELI_LOGO.replace(/^<rect[^>]*>/, "") : ELI_LOGO) + "</svg>"; }
@@ -542,15 +650,26 @@
   }
 
   /* ---------- Bausteine ---------- */
+  // Altersangabe in einem Stück: „1–10 Jahre“ statt einzelner Schildchen
+  function alterSpanne(a) {
+    var l = a.alter || [], teile = [], von = null, bis = null;
+    function ab() { if (von != null) teile.push(von + "–" + bis + (bis === 1 ? " Jahr" : " Jahre")); von = null; }
+    if (l.indexOf("schwanger") >= 0) teile.push("Vor der Geburt");
+    Object.keys(SPANNEN).forEach(function (k) {
+      if (l.indexOf(k) < 0) return ab();
+      if (von == null) von = SPANNEN[k][0] / 12;
+      bis = SPANNEN[k][1] / 12;
+    });
+    ab();
+    return teile.join(" · ");
+  }
+  // Themen in Listen: nur Titel, ein Satz und das Alter
   function karte(a) {
-    var alter = (a.alter || []).map(function (k) { return '<span class="tag age">' + esc(W.alter[k] || k) + "</span>"; }).join("");
-    var bereiche = (a.bereiche || []).map(function (k) { return '<span class="tag">' + esc(W.bereiche[k] || k) + "</span>"; }).join("");
-    var also = (a.synonyme || []).slice(0, 3).join(" · ");
+    var alter = alterSpanne(a);
     return '<li><a class="card" href="#/artikel/' + encodeURIComponent(a.id) + '">' +
       "<h3>" + esc(a.titel) + "</h3>" +
-      (also ? '<p class="also">auch: ' + esc(also) + "</p>" : "") +
-      '<p class="snippet">' + esc(a.kurz) + "</p>" +
-      '<div class="tags">' + alter + bereiche + "</div>" +
+      '<p class="snippet">' + esc(ersterSatz(a.kurz) || a.kurz) + "</p>" +
+      (alter ? '<p class="card-alter">' + esc(alter) + "</p>" : "") +
       "</a></li>";
   }
   function kartenListe(liste) { return '<ul class="cards">' + liste.map(karte).join("") + "</ul>"; }
@@ -1120,7 +1239,7 @@
       (ints.length ? '<div class="akut-reihe schnell-reihe" aria-label="Deine Themen">' + ints.map(function (k) {
         return '<a class="akut-chip deine-chip" href="#/themen/' + encodeURIComponent(k) + '">' + bereichIcon(k) + esc(W.bereiche[k]) + "</a>";
       }).join("") + '<button type="button" class="akut-chip deine-chip deine-mehr" data-profil-themen>+ Ändern</button></div>' : "");
-    var html = startKopf() + schnell + installHinweis() +
+    var html = startKopf() + schnell + frageKarte() + installHinweis() +
       '<h2 class="section-title">Dein Überblick</h2><div class="dashboard">' + kachelGeburt() + kachelWeiter() + kachelNeu() + kachelDran() + kachelImpuls() + "</div>" +
       entdecken();
     if (!ints.length) html += '<button type="button" class="alle-btn themen-waehlen" data-profil-themen>Eigene Themen auswählen</button>';
@@ -1470,26 +1589,31 @@
   }
   function zaehleBereich(b) { return W.artikel.filter(function (x) { return (x.bereiche || []).indexOf(b) >= 0; }).length; }
 
-  // Erster Satz fett, damit man die Tipps überfliegen kann. Der Wortlaut bleibt unverändert.
-  function tippHtml(t) {
+  // Erster vollständiger Satz, sonst "". Trennt nicht bei Abkürzungen („z. B.“, „Dr.“), Ordnungszahlen oder mitten im Zitat.
+  function ersterSatz(t) {
     t = String(t);
     var re = /[.!?][“"]?\s+(?=[A-ZÄÖÜ„])/g, m;
     while ((m = re.exec(t))) {
-      var ende = m.index + m[0].trimEnd().length, satz = t.slice(0, ende);
-      if (satz.length > 130) break;
-      // Nicht bei Abkürzungen („z. B.“, „Dr.“), Ordnungszahlen oder mitten im Zitat trennen
+      var satz = t.slice(0, m.index + m[0].trimEnd().length);
       if (satz.length < 12 || /(^|[\s(])(\d+|[A-Za-zÄÖÜäöü]|Dr|Nr|ca|bzw|etc|usw|vgl|inkl|evtl|ggf|Min|Std|Prof|St|Mio)\.$/.test(satz)) continue;
       if ((satz.match(/„/g) || []).length !== (satz.match(/“/g) || []).length || (satz.match(/"/g) || []).length % 2) continue;
-      return '<strong class="tipp-kern">' + esc(satz) + "</strong>" + esc(t.slice(ende));
+      return satz;
     }
-    return esc(t);
+    return "";
   }
-  // Direkt unter der Kurzantwort: nachhören und merken
+  // Erster Satz fett, damit man die Tipps überfliegen kann. Der Wortlaut bleibt unverändert.
+  function tippHtml(t) {
+    t = String(t);
+    var satz = ersterSatz(t);
+    return satz && satz.length <= 130 ? '<strong class="tipp-kern">' + esc(satz) + "</strong>" + esc(t.slice(satz.length)) : esc(t);
+  }
+  // Direkt unter der Kurzantwort: nachhören, teilen und merken
   function schnellLeiste(a) {
     var qs = a.quellen || [], s = qs.filter(audioVon)[0], von = s ? s.minute || "0:00" : "";
     var hoeren = s ? '<button type="button" class="hoer-knopf" data-play="' + esc(s.podcast) + "|" + esc(s.nr) + "|" + esc(von) + '">' + PLAY_SVG +
       "<span><strong>Nachhören</strong><small>" + esc(kurzName(s.podcast)) + (sekunden(von) > 0 ? " · ab " + esc(von) : "") + "</small></span></button>" : "";
     return '<div class="art-schnell">' + hoeren +
+      '<button type="button" class="fav-btn teil-btn" data-share-art aria-haspopup="dialog" aria-label="Artikel teilen" title="Teilen">' + TEILEN_SVG + "</button>" +
       '<button type="button" class="fav-btn" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '" aria-label="Auf die Merkliste setzen" title="Merken">' + HERZ + "</button></div>";
   }
   function zeigeArtikel(id) {
@@ -1529,10 +1653,11 @@
 
     if ((a.tipps || []).length) {
       var erledigt = (lies("erledigt", {})[a.id]) || [];
-      html += "<h2>Was du konkret tun kannst</h2><p class=\"tip-hint\">Tippe auf einen Tipp, wenn du ihn ausprobiert hast.</p><ol class=\"tips\" data-art=\"" + esc(a.id) + "\">" +
+      var klappt = (lies("tipps", {})[a.id] || []).filter(function (e) { return e.a === "ja"; }).map(function (e) { return e.x; });
+      html += "<h2>Was du konkret tun kannst</h2><p class=\"tip-hint\">Tippe auf einen Tipp, wenn du ihn ausprobiert hast." + (fragbar(a) ? " Ein paar Tage später fragt Eli, ob er geholfen hat." : "") + "</p><ol class=\"tips\" data-art=\"" + esc(a.id) + "\">" +
         a.tipps.map(function (t, i) {
           var d = erledigt.indexOf(i) >= 0;
-          return '<li role="checkbox" tabindex="0" data-tip="' + i + '" aria-checked="' + d + '"' + (d ? ' class="done"' : "") + ">" + tippHtml(t) + "</li>";
+          return '<li role="checkbox" tabindex="0" data-tip="' + i + '" aria-checked="' + d + '"' + (d ? ' class="done"' : "") + ">" + tippHtml(t) + (klappt.indexOf(t) >= 0 ? '<span class="klappt-marke">Klappt bei uns</span>' : "") + "</li>";
         }).join("") + "</ol>" +
         ((a.quellen || []).length > 1 ? '<button type="button" class="alle-btn alle-stellen" data-zu-stellen>Alle ' + a.quellen.length + " Stellen zum Nachhören</button>" : "");
     }
@@ -1610,7 +1735,7 @@
       weiter = '<a class="weiter-card" href="#/artikel/' + encodeURIComponent(nx.artikel.id) + '"><span class="weiter-label">Weiterlesen in „' + esc(W.bereiche[nx.bereich]) + '“</span>' +
         "<strong>" + esc(nx.artikel.titel) + "</strong></a>";
     }
-    var aktionen = '<section class="art-aktionen"><p>Hat dir das geholfen? Teil es mit anderen Eltern.</p><div class="actions">' +
+    var aktionen = '<section class="art-aktionen"><p>Hat dir das geholfen? Teil es mit Oma, Opa oder anderen Eltern.</p><div class="actions">' +
       '<button type="button" class="act-btn" data-share-art>Teilen</button><button type="button" class="act-btn" data-print>Drucken</button>' +
       '<button type="button" class="act-btn act-merken" data-fav="' + esc(a.id) + '" aria-pressed="' + istFavorit(a.id) + '">Merken</button></div>' +
       '<p class="feedback-zeile">Fehlt dir etwas oder stimmt etwas nicht? <a href="' + esc(feedbackMail(a.titel)) + '">Schreib Eli eine Nachricht</a></p></section>';
@@ -1633,22 +1758,18 @@
     view.innerHTML = '<h1 class="gross-titel">Merkliste</h1>' + (liste.length
       ? '<p class="result-meta">' + liste.length + " gemerkt</p>" + kartenListe(liste)
       : '<div class="empty">' + eliLogo("empty-eli") + '<strong>Noch nichts gemerkt</strong>Tipp in einem Artikel auf das Herz, dann merkt Eli sich das Thema hier für dich.<a class="primary-btn empty-btn" href="#/themen">Themen entdecken</a></div>');
-    // Ausprobierte Tipps: alles, was in Artikeln abgehakt wurde, an einem Ort
-    var erl = lies("erledigt", {}), zeilen = "", anzahl = 0;
-    Object.keys(erl).forEach(function (id) {
-      var a = NACH_ID[id];
-      if (!a || !(erl[id] || []).length) return;
-      var tipps = erl[id].filter(function (i) { return a.tipps && a.tipps[i]; });
-      if (!tipps.length) return;
-      anzahl += tipps.length;
-      zeilen += '<li><a class="tipp-art" href="#/artikel/' + encodeURIComponent(id) + '">' + esc(a.titel) + "</a><ul>" +
-        tipps.map(function (i) { return '<li><span>' + esc(a.tipps[i]) + '</span><button type="button" class="tipp-weg" data-tipp-weg="' + esc(id) + "|" + i + '" aria-label="Tipp aus der Liste nehmen">×</button></li>'; }).join("") + "</ul></li>";
-    });
-    if (anzahl) {
-      view.innerHTML += '<section class="ausprobiert"><h2>Ausprobierte Tipps</h2><p class="muted">' + anzahl + (anzahl === 1 ? " Tipp" : " Tipps") +
-        ' hast du schon ausprobiert. Mit × nimmst du einen Tipp wieder aus der Liste.</p><ul class="ausprobiert-liste">' + zeilen + "</ul></section>";
-    }
+    var tipps = tippAbschnitte();
+    if (tipps.klappt && liste.length) $(".gross-titel", view).insertAdjacentHTML("afterend", '<button type="button" class="klappt-sprung" data-zu-klappt>Das klappt bei uns: ' + tipps.klappt + (tipps.klappt === 1 ? " Tipp" : " Tipps") + " ↓</button>");
+    view.insertAdjacentHTML("beforeend", tipps.html);
     window.scrollTo(0, 0);
+  }
+
+  // Nach einer Änderung neu zeichnen, ohne nach oben zu springen
+  function merklisteNeu() {
+    var y = window.scrollY, d = $(".ausprobiert-nein"), offen = d && d.open;
+    zeigeFavoriten();
+    if (offen && (d = $(".ausprobiert-nein"))) d.open = true;
+    window.scrollTo(0, y);
   }
 
   function setzeNav(aktiv) {
@@ -1880,14 +2001,33 @@
     }
     if (e.target.closest("[data-share-art]")) {
       var ar = NACH_ID[decodeURIComponent((/^#\/artikel\/(.+)$/.exec(location.hash) || [])[1] || "")];
-      teilen(ar ? ar.titel : "Eli – Antworten aus Eltern-Podcasts", ar ? ar.kurz : "", location.href); return;
+      if (ar) zeigeTeilen(ar); return;
     }
     if (e.target.closest("[data-print]")) { window.print(); return; }
     var tw = e.target.closest("[data-tipp-weg]");
     if (tw) {
-      var tp = tw.dataset.tippWeg.split("|"), alle = lies("erledigt", {});
-      alle[tp[0]] = (alle[tp[0]] || []).filter(function (x) { return x !== Number(tp[1]); });
-      schreib("erledigt", alle); zeigeFavoriten(); return;
+      var tp = tw.dataset.tippWeg.split("|"), alle = lies("tipps", {});
+      alle[tp[0]] = (alle[tp[0]] || []).filter(function (x, k) { return k !== Number(tp[1]); });
+      tippsSchreiben(alle); merklisteNeu(); return;
+    }
+    if ((t = e.target.closest("[data-tipp-antwort]"))) {
+      tippAntwort(t.dataset.tipp, t.dataset.tippAntwort);
+      toast(t.dataset.tippAntwort === "ja" ? "Steht jetzt unter „Das klappt bei uns“" : "Verschoben zu „Hat nicht gepasst“");
+      merklisteNeu(); return;
+    }
+    if ((t = e.target.closest("[data-frage]"))) {
+      var fk = $("#frage"), antwort = t.dataset.frage;
+      tippAntwort(t.dataset.tipp, antwort);
+      schreib("tippsGefragt", heuteTag());
+      if (antwort) { fk.innerHTML = frageDanach(t.dataset.tipp.split("|")[0], antwort); fk.removeAttribute("aria-labelledby"); fk.focus({ preventScroll: true }); }
+      else { fk.remove(); toast("Eli fragt in ein paar Tagen noch mal"); }
+      return;
+    }
+    if (e.target.closest("[data-zu-klappt]")) {
+      e.preventDefault();
+      var zuKlappt = function () { var kl = $("#klappt"); if (kl) kl.scrollIntoView({ block: "start" }); };
+      if (location.hash === "#/favoriten") zuKlappt(); else gehe("#/favoriten", zuKlappt);
+      return;
     }
     var wh = e.target.closest("[data-weiterhoeren]");
     if (wh) {
@@ -1999,10 +2139,12 @@
   });
   function tipUmschalten(li) {
     var art = li.parentNode.dataset.art, i = Number(li.dataset.tip);
-    var alle = lies("erledigt", {}), liste = alle[art] || [];
-    var an = liste.indexOf(i) < 0;
-    liste = an ? liste.concat([i]) : liste.filter(function (x) { return x !== i; });
-    alle[art] = liste; schreib("erledigt", alle);
+    var alle = lies("tipps", {}), liste = alle[art] || [], text = NACH_ID[art].tipps[i];
+    var an = !liste.some(function (e) { return e.x === text; });
+    alle[art] = an ? liste.concat([{ x: text, t: Date.now(), a: "" }]) : liste.filter(function (e) { return e.x !== text; });
+    tippsSchreiben(alle);
+    var marke = li.querySelector(".klappt-marke");
+    if (marke) marke.remove();
     li.classList.toggle("done", an); li.setAttribute("aria-checked", an);
   }
   function toast(text) {
@@ -2234,11 +2376,31 @@
         : mitSeite ? "---\nSeite: " + document.title + "\n" + location.href + "\n" : "");
     return "mailto:" + FEEDBACK_MAIL + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text);
   }
+  // Artikel verschicken: „Kurz gesagt“ samt Link, zum Beispiel an Oma, Opa, Partner oder Partnerin
+  function zeigeTeilen(a) {
+    var basis = $('meta[property="og:url"]').content, link = basis + "#/artikel/" + encodeURIComponent(a.id);
+    var rest = a.kurz + "\n\n" + (a.medizinisch ? "Allgemeine Information aus Eltern-Podcasts, kein ärztlicher Rat.\n\n" : "") + "Tipps und Stellen zum Nachhören bei Eli:\n" + link;
+    var text = a.titel + "\n\n" + rest;
+    oeffneBlatt2('<h2 id="blatt-titel" class="akut-titel">Artikel teilen</h2><p class="blatt-sub">Das wird verschickt:</p>' +
+      '<div class="teil-text" tabindex="0">' + esc(text) + "</div>" +
+      '<a class="primary-btn blatt-btn" target="_blank" rel="noopener noreferrer" data-akut-zu href="https://wa.me/?text=' + encodeURIComponent("*" + a.titel + "*\n\n" + rest) + '">Per WhatsApp schicken</a>' +
+      '<div class="teil-mehr">' + (navigator.share ? '<button type="button" class="act-btn" data-teil="app">Andere App</button>' : "") +
+      '<button type="button" class="act-btn" data-teil="kopie">Text kopieren</button><button type="button" class="act-btn" data-akut-zu>Abbrechen</button></div>');
+    $("#blatt-inhalt").querySelectorAll("[data-teil]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        schliesseBlatt2();
+        if (b.dataset.teil === "app") { navigator.share({ text: text }).catch(function () {}); return; }
+        kopiere(text, "Text kopiert");
+      });
+    });
+  }
+  function kopiere(text, meldung) {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) { toast("Kopieren geht in diesem Browser nicht"); return; }
+    navigator.clipboard.writeText(text).then(function () { toast(meldung); }, function () { toast("Kopieren hat nicht geklappt"); });
+  }
   function teilen(titel, text, url) {
     if (navigator.share) { navigator.share({ title: titel, text: text, url: url }).catch(function () {}); return; }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () { toast("Link kopiert"); }, function () { toast("Link konnte nicht kopiert werden"); });
-    } else toast("Teilen wird von diesem Browser nicht unterstützt");
+    kopiere(url, "Link kopiert");
   }
   window.addEventListener("beforeprint", function () { document.querySelectorAll("details").forEach(function (d) { d.open = true; }); });
 
@@ -2728,6 +2890,7 @@
   // Testversion-Hinweis (W.meta.hinweis) bewusst nicht mehr eingeblendet; Fachprüfung siehe Fußzeile
   if (W.meta && W.meta.stand) $("#stand").textContent = "Stand: " + datumDe(W.meta.stand) + ".";
   if (window.VORSCHAU_GEBURT && window.VORSCHAU_GEBURT_ARTIKEL) vgAktivieren();
+  tippsAbgleichen();
   baueFilter();
   podLeiste();
   zeigeFavZahl();
