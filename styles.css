@@ -1858,11 +1858,11 @@ html[data-start="an"] { overflow: hidden; }
 .listen { scroll-margin-top: 84px; }
 
 /* Tipps: Nummer ist zugleich das Häkchen, dadurch mehr Platz für den Text */
-.tips[data-art] li, .tips[data-art] li:nth-child(even) { padding: 14px 16px 14px 56px; background: var(--surface); border-color: var(--line); }
+.tips[data-art] li { padding: 14px 16px 14px 56px; }
 .tips[data-art] li::after { display: none; }
 .tips[data-art] li::before { left: 14px; background: transparent; color: var(--accent); border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent); box-sizing: border-box; }
 .tips[data-art] li.done::before { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-.tips[data-art] li.done, .tips[data-art] li.done:nth-child(even) { background: color-mix(in srgb, var(--accent) 5%, var(--bg)); }
+.tips[data-art] li.done, .tips[data-art] li.done:nth-child(even) { background: transparent; }
 .tipp-kern { font-weight: 600; }
 
 @media (max-width: 999px) {
