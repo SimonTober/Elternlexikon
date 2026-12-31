@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src https:; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Eli – Antworten aus Eltern-Podcasts</title>
   <meta name="description" content="Erziehungsratgeber als Lexikon für Kinder von 0 bis 10 Jahren – mit Quellen aus ausgewählten Eltern-Podcasts.">
@@ -23,18 +24,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css?v=117">
-  <script>
-    // Theme vor dem ersten Rendern setzen, damit nichts aufblitzt
-    // Glas-Effekt: eigene Wahl, sonst wie am Gerät („Transparenz reduzieren“)
-    try { var g = localStorage.getItem("glas"); document.documentElement.dataset.glas = g || (window.matchMedia && matchMedia("(prefers-reduced-transparency: reduce)").matches ? "aus" : "an"); } catch (e) { document.documentElement.dataset.glas = "an"; }
-    try { var t = localStorage.getItem("theme"); document.documentElement.dataset.theme = t || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch (e) { document.documentElement.dataset.theme = "light"; }
-    // Statusleiste in der Farbe des App-Schemas (nicht des Geräts): iOS legt sie beim Start fest
-    document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.content = document.documentElement.dataset.theme === "dark" ? "#16141f" : "#f5f3fa"; });
-    // Kein status-bar-style setzen: „default“ erzwingt Weiß, „black-translucent“ lässt iOS 26 Logo und „Eli“ verschwimmen.
-    // Ohne Angabe färbt iOS die Statusleiste mit theme-color (oben passend zum App-Schema gesetzt).
-    // Start-Animation nur beim echten Neustart (sessionStorage leert sich, wenn die App ganz geschlossen wird)
-    try { if (!sessionStorage.getItem("gestartet") && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) document.documentElement.dataset.start = "an"; sessionStorage.setItem("gestartet", "1"); } catch (e) {}
-  </script>
+  <script src="start.js?v=1"></script>
 </head>
 <body>
   <div class="startanim" id="startanim" aria-hidden="true">
@@ -72,20 +62,7 @@
   </g></g>
 </svg>
   </div>
-  <script>
-    // Start-Animation: Statusleiste lila, Antippen überspringt, danach entfernen
-    (function () {
-      var s = document.getElementById("startanim"), d = document.documentElement;
-      if (d.dataset.start !== "an") { s.remove(); return; }
-      var metas = document.querySelectorAll('meta[name="theme-color"]'), alt = [];
-      metas.forEach(function (m, i) { alt[i] = m.content; m.content = "#5a49b0"; });
-      var fertig = false;
-      function ende() { if (fertig) return; fertig = true; s.remove(); delete d.dataset.start; metas.forEach(function (m, i) { m.content = alt[i]; }); }
-      s.addEventListener("animationend", function (e) { if (e.target === s) ende(); });
-      s.addEventListener("pointerdown", function () { s.classList.add("weg"); setTimeout(ende, 260); });
-      setTimeout(ende, 4500);
-    })();
-  </script>
+  <script src="startanim.js?v=1"></script>
   <a class="skip" href="#main">Zum Inhalt springen</a>
 
   <div class="top-glas" aria-hidden="true"></div>
@@ -124,7 +101,7 @@
     <section class="search-area" id="search-area">
       <h1 class="hero-title" id="hero-title">Suche</h1>
       <p class="hero-sub" id="hero-sub">Kurze, verständliche Antworten auf Erziehungsfragen, zusammengefasst aus ausgewählten Eltern-Podcasts – mit Tipps zum Ausprobieren und der Stelle zum Nachhören.</p>
-      <form class="search" role="search" onsubmit="return false">
+      <form class="search" role="search">
         <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
         <input id="q" type="search" autocomplete="off" spellcheck="false"
                placeholder="Frage oder Thema suchen"
@@ -260,6 +237,6 @@
   <script src="suche.js?v=27"></script>
   <script src="vorschau/geburt.js?v=6"></script>
   <script src="vorschau/geburt_artikel.js?v=9"></script>
-  <script src="app.js?v=133"></script>
+  <script src="app.js?v=134"></script>
 </body>
 </html>

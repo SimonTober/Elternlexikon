@@ -2895,6 +2895,8 @@
       else if (!e.shiftKey && document.activeElement === letzt) { e.preventDefault(); erst.focus(); }
     }
   });
+  // Suchfeld: Enter soll die Seite nicht neu laden
+  $("form.search").addEventListener("submit", function (e) { e.preventDefault(); });
   $("#profil-btn").addEventListener("click", function () { if (location.hash !== "#/profil") gehe("#/profil"); });
   // „Über die App“ in der Fußzeile und im Profil bleibt über das Profil erreichbar
   if (!lies("willkommen_aus", false)) setTimeout(function () { if (wk.hidden) wkOeffne("info", true); }, 500);
